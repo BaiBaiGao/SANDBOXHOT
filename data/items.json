@@ -943,8 +943,8 @@
     "对话生成",
     "评测"
    ],
-   "title_zh": "MIT 开源 Python 工具包 SDialog 统一对话生成、用户模拟与评测",
-   "summary_zh": "SDialog 以统一的 Dialog 表示为核心，提供人格驱动的多智能体对话模拟、语言指标加 LLM-as-a-judge 的评测、激活检查与特征消融等可解释性工具，以及含 3D 房间建模的音频仿真。支持主流 LLM 后端混合调用，MIT 许可开源。",
+   "title_zh": "SDialog：一个统一对话生成、评测与可解释性的开源 Python 工具包",
+   "summary_zh": "作者发布了 MIT 协议的 Python 工具包 SDialog，把 LLM 对话智能体的构建、用户模拟、对话生成和评测整合到一个端到端框架里。它以标准化的 Dialog 表示为核心，支持多后端 LLM 混合实验，还带机制可解释性工具和带 3D 房间建模的音频生成。",
    "cluster": "026607611efdcaa8",
    "cluster_size": 1,
    "is_lead": true,
@@ -954,7 +954,7 @@
    "relevant": true,
    "topics": [
     "framework",
-    "human-behavior"
+    "generative-agents"
    ],
    "score1": 58,
    "score2": 65,
@@ -2100,8 +2100,8 @@
     "推荐系统",
     "多模态智能体"
    ],
-   "title_zh": "VRAgent-R1 用多模态大模型智能体模拟用户，强化学习提升视频推荐",
-   "summary_zh": "作者提出 VRAgent-R1，把视频推荐拆成物品感知智能体和用户模拟智能体两个角色，前者用多模态大模型理解视频内容，后者模拟用户偏好，再用强化学习训练。论文称这种用户模拟方式优于冻结大模型的提示式模拟。",
+   "title_zh": "VRAgent-R1：用多模态智能体加强化学习改进视频推荐中的用户模拟",
+   "summary_zh": "作者提出 VRAgent-R1，用两个基于多模态大模型的智能体做视频推荐里的用户模拟：物品感知智能体模拟人类渐进式思考来理解视频内容，用户模拟智能体用思维链加强化学习对齐真实用户偏好。在 MicroLens-100k 上，物品感知智能体的 NDCG@10 提升 6.0%，用户决策模拟准确率比最强基线高约 45.0%。",
    "cluster": "0541b4d3134738d8",
    "cluster_size": 1,
    "is_lead": true,
@@ -2110,7 +2110,8 @@
    "triaged": "2026-11-20T14:12:38Z",
    "relevant": true,
    "topics": [
-    "human-behavior"
+    "human-behavior",
+    "framework"
    ],
    "score1": 58,
    "score2": 65,
@@ -4908,8 +4909,8 @@
     "多智能体",
     "开源代码"
    ],
-   "title_zh": "SRAP-Agent把LLM智能体接入稀缺资源分配仿真，以公租房分配为例做政策优化",
-   "summary_zh": "作者提出SRAP-Agent框架，将LLM智能体引入经济仿真，弥补理论模型完全信息与完全理性假设的不足，并以公共住房分配为案例做政策仿真实验，配合带优化目标的策略优化算法。代码已在GitHub开源。论文发布于2024年10月。",
+   "title_zh": "SRAP-Agent：用大模型智能体仿真并优化公共住房稀缺资源分配政策",
+   "summary_zh": "作者提出 SRAP-Agent 框架，把大语言模型接入经济仿真，用智能体模拟个体在稀缺资源分配中的行为。以公共住房分配为案例做了大量政策仿真实验，并用带优化目标的策略优化算法改进分配政策。传统方法依赖完全信息和个体理性的理想化假设，这个框架试图弥合理论模型与真实动态之间的差距。",
    "cluster": "0b7459952ea1e704",
    "cluster_size": 1,
    "is_lead": true,
@@ -4919,13 +4920,12 @@
    "relevant": true,
    "topics": [
     "policy",
-    "economy",
-    "framework"
+    "economy"
    ],
    "score1": 63,
    "score2": 85,
    "model2": "Qwen3.8-27B",
-   "applied": false
+   "applied": true
   },
   "0ba245dde78a30ed": {
    "id": "0ba245dde78a30ed",
@@ -5354,7 +5354,7 @@
    "cluster": "0c62bc20e5192e24",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.6,
+   "hot": 13.94,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -7747,7 +7747,7 @@
    "cluster": "13a0c3ba04fb07c9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.76,
+   "hot": 14.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -13937,8 +13937,8 @@
     "意图发现",
     "强化学习"
    ],
-   "title_zh": "DiscoverLLM 训练模型帮用户发现自己尚未成形的意图，用意图具体化程度当奖励",
-   "summary_zh": "作者认为用户说不清需求，往往是因为意图还没形成，需要先看到选项才能确定。DiscoverLLM 用一个分层意图的用户模拟器建模认知状态，意图随模型呈现选项逐步具体化，具体化程度作为奖励信号训练模型：意图模糊时发散探索，意图清晰时收敛实现。在创意写作、技术写作和 SVG 绘图三个交互基准上任务表现提升超过 10%。",
+   "title_zh": "DiscoverLLM：训练大模型帮用户发现意图，任务表现提升超10%",
+   "summary_zh": "用户提模糊需求往往是因为自己还没想清楚要什么，追问澄清没用。作者提出 DiscoverLLM 框架，用一个分层意图的用户模拟器训练大模型，让模型在意图不清时发散探索、意图明确后收敛执行。在创意写作、技术写作和 SVG 绘图三个交互基准上，任务表现提高超 10%，对话长度最多缩短 40%，75 人用户研究也显示满意度和效率更好。",
    "cluster": "23cc31f80e887750",
    "cluster_size": 1,
    "is_lead": true,
@@ -14071,8 +14071,8 @@
     "评测基准",
     "arXiv"
    ],
-   "title_zh": "SWE-Together：从 11260 段真实会话重建多轮编程智能体评测基准",
-   "summary_zh": "作者从 11260 段真实用户与编程智能体的会话中筛出 109 个仓库级任务，构建多轮交互基准，并用保留原用户意图的反应式大模型用户模拟器回放交互。评测同时看最终代码正确率和所需纠正反馈轮数，前沿模型越强则成功率越高、干预越少。",
+   "title_zh": "SWE-Together：从真实用户会话重建的多轮编程智能体评测基准",
+   "summary_zh": "现有编程智能体基准大多是静态单轮任务，SWE-Together 从 11,260 条真实用户与智能体的编程会话中筛出 109 个仓库级任务，构建多轮交互基准。作者训练了一个保留原用户意图的反应式 LLM 用户模拟器，与被测智能体对话并按需给出反馈。实验发现更强的智能体不仅最终成功率更高，需要的纠正反馈轮数也更少。",
    "cluster": "2406366e4b2e93b7",
    "cluster_size": 1,
    "is_lead": true,
@@ -14081,8 +14081,8 @@
    "triaged": "2026-11-20T14:13:29Z",
    "relevant": true,
    "topics": [
-    "human-behavior",
-    "eval"
+    "eval",
+    "human-behavior"
    ],
    "score1": 55,
    "score2": 70,
@@ -17052,8 +17052,8 @@
     "场景生成",
     "多智能体"
    ],
-   "title_zh": "TTSG：用大模型从自然语言描述生成自动驾驶测试交通场景，SafeBench 平均碰撞率 3.5%",
-   "summary_zh": "框架分提示解析、道路检索、智能体规划和道路排序四步，把自由文本落成空间可行的多智能体场景，无需预设路线和出生点。在 SafeBench 三个关键场景上平均碰撞率 3.5%，为最低。",
+   "title_zh": "TTSG：用大语言模型从自然语言生成自动驾驶测试交通场景，碰撞率降至 3.5%",
+   "summary_zh": "作者提出模块化框架 TTSG，把自由文本描述转成空间有效、语义连贯的交通场景，包含提示分析、道路检索、智能体规划和一种新的感知规划的道路排序算法。在 SafeBench 上三个关键场景中取得最低平均碰撞率 3.5%，用生成场景训练的驾驶描述模型在动作推理上提升超过 30 个 CIDEr 分。",
    "cluster": "2b09014f7653140f",
    "cluster_size": 1,
    "is_lead": true,
@@ -21549,8 +21549,8 @@
     "群组推荐",
     "用户模拟"
    ],
-   "title_zh": "AgentGR 用 LLM 智能体扮演群组成员，模拟真实群体决策过程做推荐",
-   "summary_zh": "针对现有群组推荐把群体偏好当成简单聚合的问题，AgentGR 让 LLM 智能体扮演成员角色，用语义元路径引导的偏好推理刻画用户偏好，并模拟动态群体互动，以提升推荐效果。",
+   "title_zh": "AgentGR：用大模型智能体模拟群体决策过程，提升群组推荐准确率",
+   "summary_zh": "作者提出 AgentGR，用 LLM 智能体扮演群组成员并模拟群体决策动态来做群组推荐。它通过语义元路径引导的偏好推理链刻画用户偏好，再识别群组主题与领导力，用静态工作流和动态对话两种多智能体策略模拟决策。在两个真实数据集上，推荐准确率和群体决策模拟效果都超过了现有最优基线。",
    "cluster": "3775d7600b0e6473",
    "cluster_size": 1,
    "is_lead": true,
@@ -22970,8 +22970,8 @@
     "多智能体",
     "量化交易"
    ],
-   "title_zh": "TiMi：把策略开发与分钟级部署解耦的多智能体量化交易系统",
-   "summary_zh": "作者提出 TiMi，一个由理性驱动的多智能体系统，把交易策略开发与分钟级部署分开，用大模型做语义分析、代码生成和数学推理，形成策略优化到部署的闭环。在股票和加密货币 200 多个交易对上做了评测。",
+   "title_zh": "TiMi：把策略研发与分钟级执行解耦的理性量化交易多智能体系统",
+   "summary_zh": "作者提出 TiMi，一个理性驱动的多智能体交易系统，把策略开发与分钟级部署在架构上分开，用 LLM 的语义分析、代码编程和数学推理组成策略、优化、部署的完整链条。在股票和加密货币市场 200 多个交易对上评测，系统在波动行情下表现出稳定盈利、动作效率和风险控制能力。",
    "cluster": "3b4f92832d18160f",
    "cluster_size": 1,
    "is_lead": true,
@@ -22980,8 +22980,7 @@
    "triaged": "2026-11-21T23:32:04Z",
    "relevant": true,
    "topics": [
-    "economy",
-    "framework"
+    "economy"
    ],
    "score1": 62,
    "score2": 85,
@@ -23562,7 +23561,7 @@
    "cluster": "3c8e24170a0e4ee2",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.95,
+   "hot": 16.04,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -23904,8 +23903,8 @@
     "LLM智能体",
     "合成数据"
    ],
-   "title_zh": "LLM智能体注入行为异常，生成带标注的人类轨迹异常数据集",
-   "summary_zh": "针对真实轨迹异常数据稀缺、隐私受限的问题，作者提出端到端生成框架，在基线模拟轨迹上施加真实物理约束，用LLM智能体注入语义上有意义的行为异常（如异常签到、跳过惯常访问），再由地图约束路由模块重算路径以保证空间有效性。",
+   "title_zh": "用大模型智能体合成带标注的人类轨迹异常数据，结合地图约束路径与传感器噪声模拟",
+   "summary_zh": "真实轨迹数据里异常事件稀少且难采集，作者提出一个端到端生成框架，用 LLM 智能体往基线轨迹中注入语义上有意义的异常行为，再用地图约束路由保证空间有效性，并叠加空间噪声模型模拟 GPS 退化。最终产出带标注的 CTI & EBI 格式移动数据集，可作为空间数据挖掘的基准。",
    "cluster": "3db5c502ed5a13a7",
    "cluster_size": 1,
    "is_lead": true,
@@ -23915,7 +23914,7 @@
    "relevant": true,
    "topics": [
     "human-behavior",
-    "urban"
+    "eval"
    ],
    "score1": 58,
    "score2": 65,
@@ -25590,8 +25589,8 @@
     "隐私决策",
     "人格生成"
    ],
-   "title_zh": "Narriva 用历史隐私决策生成文本人格，模拟用户隐私选择准确率最高87%",
-   "summary_zh": "作者用大规模问卷中的既往隐私决策而非人口统计刻板印象来生成可读的文本人格，并按隐私理论组织摘要。在五个数据集上评测，基于过往隐私行为的人格对个体隐私偏好的预测准确率最高达87%。",
+   "title_zh": "Narriva 用文本化隐私人格模拟用户隐私决策，预测准确率达 87%",
+   "summary_zh": "作者提出 Narriva，基于用户过往隐私决策生成简洁可读的文本人格，在五个数据集上取得最高 87% 的个体隐私决策预测准确率，比非个性化 LLM 基线高 6 到 17 个百分点，同时把提示 token 减少 80% 到 95%。用单一调查合成的人格还能复现其他研究的群体隐私行为分布。",
    "cluster": "40f378fd3bda92a7",
    "cluster_size": 1,
    "is_lead": true,
@@ -25600,7 +25599,8 @@
    "triaged": "2026-11-20T14:14:52Z",
    "relevant": true,
    "topics": [
-    "human-behavior"
+    "human-behavior",
+    "eval"
    ],
    "score1": 63,
    "score2": 60,
@@ -26675,7 +26675,7 @@
    "cluster": "436c3f3208323140",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.71
+   "hot": 9.57
   },
   "438f92da92ae0190": {
    "id": "438f92da92ae0190",
@@ -29225,7 +29225,7 @@
    "cluster": "4b21b4815c9b2d5c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.41,
+   "hot": 11.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T04:57:25Z",
    "relevant": true,
@@ -29293,7 +29293,7 @@
    "cluster": "4b55c71e9cce2644",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.22,
+   "hot": 12.71,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -29822,8 +29822,8 @@
     "多智能体",
     "开源数据"
    ],
-   "title_zh": "多智能体 LLM 从搜索日志推断认知轨迹，标注 5 万会话 53 万条标签",
-   "summary_zh": "方法基于信息觅食理论构建多智能体 LLM 系统，由人类专家验证，为 AOL、Stack Overflow、MovieLens 三个公开数据集标注超过 53 万条认知标签。跨数据集评估显示，认知标签在行为特征最弱处增益最大，MovieLens 上 F1 最多提升 6.6%，AOL 上几乎为零。标注集、工具与代码已开源。",
+   "title_zh": "用多智能体 LLM 从搜索行为日志推断用户认知轨迹，标注 5 万会话 53 万条认知标签",
+   "summary_zh": "作者提出一个基于信息觅食理论的多智能体 LLM 框架，从交互日志推断用户认知状态，并由人类专家验证。他们在 AOL、Stack Overflow、MovieLens 三个公开数据集上标注了 5 万个会话、超过 53 万条认知标签。跨数据集评测显示，认知标签在行为特征弱的地方最有用：MovieLens 上 F1 比行为基线最高提升 6.6%，而点击模式本身就很强的 AOL 上提升接近零。",
    "cluster": "4c57c27fd1150e59",
    "cluster_size": 1,
    "is_lead": true,
@@ -29838,7 +29838,7 @@
    "score1": 64,
    "score2": 60,
    "model2": "Qwen3.8-27B",
-   "applied": true
+   "applied": false
   },
   "4c619e81ccd04b8c": {
    "id": "4c619e81ccd04b8c",
@@ -30851,8 +30851,8 @@
     "ABM",
     "科学哲学"
    ],
-   "title_zh": "生成式智能体建模中的“机制合理性”：把“能生成现象”和“能解释现象”分开评",
-   "summary_zh": "作者结合科学哲学与机制文献，提出一个四级“合理性”量表，把模型能否复现现象的生成充分性，与现象如何被产生出来的机制合理性分开评估。文章面向 LLM-ABM 建模者，讨论如何判断一次仿真算能力展示还是解释进展。",
+   "title_zh": "用四级量表区分生成能力与机制合理性：LLM 智能体仿真评估新框架",
+   "summary_zh": "作者把 LLM 智能体仿真与科学哲学中的机制文献结合，提出 Mechanism Plausibility Scale 四级量表。量表把模型能否复现现象（生成充分性）与现象如何被产生（机制合理性）分开评估，并厘清预测型与解释型模型的不同角色。",
    "cluster": "4e4c7e5466794e6d",
    "cluster_size": 1,
    "is_lead": true,
@@ -32954,8 +32954,8 @@
     "数字孪生",
     "生产物流"
    ],
-   "title_zh": "自组织生产物流 SOPL：融合具身智能体与数字孪生的多智能体架构",
-   "summary_zh": "论文按设计科学研究方法提出自组织生产物流（SOPL）的概念框架，给出整合具身与非具身智能体、事件驱动协调、语义知识结构和数字孪生的多智能体架构，并规划从实验室演示到分布式自适应系统的三阶段路线图。",
+   "title_zh": "面向自组织生产物流的多智能体架构：概念框架与三阶段演示路线图",
+   "summary_zh": "作者用设计科学研究方法，为自组织生产物流（SOPL）系统建立了概念基础。论文识别了推动 SOPL 的技术驱动因素，提出一个整合具身与非具身智能体、事件驱动协调、语义知识结构和数字孪生的多智能体架构，并给出从实验室演示器逐步走向分布式自适应系统的三阶段路线图。第一阶段演示器围绕订单驱动的配料与供应场景，用于研究扰动处理、人的参与和监督协调。",
    "cluster": "52f656236c36b35c",
    "cluster_size": 1,
    "is_lead": true,
@@ -32964,6 +32964,7 @@
    "triaged": "2026-11-21T23:30:42Z",
    "relevant": true,
    "topics": [
+    "framework",
     "org",
     "world-env"
    ],
@@ -33310,6 +33311,42 @@
     "eval"
    ],
    "applied": false
+  },
+  "53ed084752fdeb33": {
+   "id": "53ed084752fdeb33",
+   "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+   "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+   "text": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. The article New study casts doubt on how AI companies test the safety systems meant to keep their agents in check appeared first on The Decoder .",
+   "source_id": "rss-the-decoder",
+   "source_name": "The Decoder",
+   "source_group": "aihot",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-28T18:46:09Z",
+   "authors": [
+    "Matthias Bastian"
+   ],
+   "extra": {},
+   "kw_score": 46,
+   "kw_terms": [
+    "simulated",
+    "simulate",
+    "agents",
+    "gpt",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-11-28T21:13:27Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 46,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "5408406205e1731d": {
    "id": "5408406205e1731d",
@@ -34516,7 +34553,7 @@
    "cluster": "56532dce8567fc86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.07,
+   "hot": 13.46,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -38831,8 +38868,8 @@
     "谈判仿真",
     "组织心理学"
    ],
-   "title_zh": "LLM 多智能体系统的互动公平性评测框架，用资源谈判仿真做试点验证",
-   "summary_zh": "作者把组织心理学中的互动公平拆成人际公平与信息公平，改编 Colquitt 组织公平量表和关键事件法，把公平当作智能体交互的行为属性来测量。在受控的资源谈判仿真中操纵语气、解释质量、结果不平等和任务框架，发现语气与理由质量显著影响接受率。",
+   "title_zh": "把组织心理学量表搬进 LLM 多智能体系统，评估智能体之间沟通的互动公平性",
+   "summary_zh": "作者提出一个评估 LLM 多智能体系统互动公平性的框架，涵盖人际公平与信息公平两个维度，并改造 Colquitt 组织公平量表和关键事件技术来测量。在资源谈判任务的受控仿真试点中，语气和解释质量在客观结果不变的情况下仍显著影响智能体的接受决策。",
    "cluster": "61ceb6376b1ec092",
    "cluster_size": 1,
    "is_lead": true,
@@ -40154,7 +40191,7 @@
    "cluster": "65a6177cefba9d11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.68,
+   "hot": 20.26,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -47950,8 +47987,8 @@
     "LLM智能体",
     "决策支持"
    ],
-   "title_zh": "对话式智能体接口让住户用自然语言调用住宅能耗数字孪生做决策",
-   "summary_zh": "作者把基于 GridLAB-D 的住宅数字孪生通过 REST 微服务暴露出来，再叠一层两级 LLM 智能体，把用户自然语言请求转成符合 schema 的仿真输入。系统用意图路由、领域知识库、输出确定性后处理和工具执行策略来提高可靠性，面向住户改造、区域规划和需求响应等决策场景。",
+   "title_zh": "用对话式 LLM 智能体接口操作家庭能源数字孪生，仿真成功率 95.6%",
+   "summary_zh": "作者把基于 GridLAB-D 的家庭数字孪生封装成 REST 微服务，再接一个两层 LLM 智能体，让用户用自然语言就能跑物理级住宅能耗仿真。在 45 条不同复杂度的测试指令上，schema 完全合规，字段级 F1 达 96.1%，值准确率 90.4%，端到端仿真成功率 95.6%。",
    "cluster": "799d45c57b9a0c45",
    "cluster_size": 1,
    "is_lead": true,
@@ -47961,7 +47998,6 @@
    "relevant": true,
    "topics": [
     "world-env",
-    "urban",
     "framework"
    ],
    "applied": false,
@@ -49978,7 +50014,7 @@
    "cluster": "7db283e3aa9596cf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.9,
+   "hot": 7.06,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -50109,8 +50145,8 @@
     "合成样本",
     "教育仿真"
    ],
-   "title_zh": "用生成-过滤流水线造出学生错误推理路径，供用户模拟器使用",
-   "summary_zh": "arXiv 论文针对 LLM 模拟学生时容易自我纠正、难以维持错误推理的问题，提出生成-过滤流水线：用 forward consistency 检验错误路径能否还原学生的真实错误答案，再用 LLM-as-a-judge 把关真实性。结果显示小模型经监督微调后比大模型更能保持错误路径。",
+   "title_zh": "用生成加过滤管线模拟学生错误推理，小模型比大模型更能维持错误",
+   "summary_zh": "作者提出一个生成加过滤的管线，用来产生多样且真实的学生错误推理轨迹。管线用前向一致性检验错误推理能否推出学生的真实错误答案，再用 LLM 裁判把关真实性。评测发现多数大模型会在推理中途自动纠正错误，经过监督微调的小模型反而能维持这些错误路径。",
    "cluster": "7e2ea2be49fa9dc1",
    "cluster_size": 1,
    "is_lead": true,
@@ -52635,7 +52671,7 @@
    "cluster": "84b21af4658669d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.67,
+   "hot": 10.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -53011,8 +53047,8 @@
     "生成式智能体",
     "社会交换理论"
    ],
-   "title_zh": "用三个 LLM 智能体组成虚拟社会，验证并扩展 Homans 社会交换理论",
-   "summary_zh": "作者搭建由三个 LLM 智能体组成的虚拟社会，让它们进行社会交换博弈，发现 Homans 社会交换理论在智能体社会中得到验证，智能体行为与人类行为一致。随后作者主动改动社会设定，对原理论做出更细的扩展。",
+   "title_zh": "用三个大模型智能体验证霍曼斯社会交换理论，并扩展出更细的版本",
+   "summary_zh": "作者用三个 LLM 智能体组成虚拟社会，让它们玩社会交换博弈，检验霍曼斯的社会交换理论。实验发现该理论在智能体社会中得到验证，说明智能体行为与人类行为一致。在此基础上，作者改动智能体社会的设置，把传统理论扩展得更全面、更细致。",
    "cluster": "85e81319d1d813bc",
    "cluster_size": 1,
    "is_lead": true,
@@ -53022,6 +53058,7 @@
    "relevant": true,
    "topics": [
     "social-sim",
+    "human-behavior",
     "generative-agents"
    ],
    "score1": 62,
@@ -53388,7 +53425,7 @@
    "cluster": "87097a060214af63",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.3,
+   "hot": 14.57,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -57850,8 +57887,8 @@
     "评测基准",
     "真实语料"
    ],
-   "title_zh": "REALTALK 发布 21 天真实聊天语料，测试大模型能否扮演特定用户并记住长期对话",
-   "summary_zh": "作者收集 21 天真实通讯应用对话，构建 REALTALK 语料，与 LLM 生成的合成对话对比，发现真实对话的情绪表达更多样、人设更不稳定。基于此设两个基准任务：依据历史对话扮演某位用户继续聊天，以及回答需要长期记忆的问题。结果显示模型仅凭对话历史很难模拟用户。",
+   "title_zh": "REALTALK 发布 21 天真实聊天数据集，检验大模型的长程对话与人格模拟能力",
+   "summary_zh": "作者收集了 21 天的真实即时通讯对话，构成 REALTALK 数据集，用来对照检验大模型生成的合成对话。分析发现合成对话缺少真实对话中多样的情绪表达，人格稳定性也有差异。在人格模拟和长期记忆探查两个基准任务上，现有模型仅凭对话历史难以模拟特定用户，微调后有所改善，但长程记忆仍是短板。",
    "cluster": "9118441302b6edff",
    "cluster_size": 1,
    "is_lead": true,
@@ -60850,7 +60887,7 @@
    "cluster": "971375198b0419b1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.62,
+   "hot": 8.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -61390,7 +61427,7 @@
    "cluster": "97d20f0e1995d57f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.78,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-21T23:29:09Z",
    "relevant": true,
@@ -66231,6 +66268,37 @@
    "topics": [],
    "applied": false
   },
+  "a2514e8a16920ab4": {
+   "id": "a2514e8a16920ab4",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdG1DMmxtMHNYQ0Z4dDhiU0ZyS0JrTEJMU3B4enlBTzVOa29EOF85UGJoSF9pSjN1c2ZRa21EUHdJRGlpZGV4SmFwYkZWaXJKMjRDRnB4eVI3R2RES3FTUGt0d1JVWVNWeHpaaFpCSmo0LXdkVkJZc0FSMUc1VExhOWFKb1F3RmNldUFJ?oc=5",
+   "title": "我AI学新词㉟｜你有没有在景区里遇到过NPC？ - Sohu",
+   "text": "我AI学新词㉟｜你有没有在景区里遇到过NPC？ Sohu",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-25T08:34:13Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 33,
+   "kw_terms": [
+    "npc",
+    "ai"
+   ],
+   "domain_guess": "game",
+   "added": "2026-11-28T21:13:27Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 33,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "a25772d06d49613c": {
    "id": "a25772d06d49613c",
    "url": "https://arxiv.org/abs/2503.03335",
@@ -68866,8 +68934,8 @@
     "金融仿真",
     "交易智能体"
    ],
-   "title_zh": "ASFM：带真实撮合系统的大模型交易智能体股市仿真",
-   "summary_zh": "作者搭建了带真实订单撮合机制的模拟股市，交易智能体由画像、观察和工具学习动作模块组成。在两个可控情景下，仿真市场反应与真实股市一致；在两个经济学研究方向上的结论也与已有研究相符。",
+   "title_zh": "ASFM：用大模型交易智能体搭建带真实撮合系统的模拟股票市场",
+   "summary_zh": "作者提出 ASFM，一个基于大语言模型智能体的模拟股票市场，内置真实的订单撮合系统。交易智能体包含人设、观察和基于工具学习的行动模块，能理解市场动态与金融政策后按自身策略下单。实验显示 ASFM 在两个可控场景下的反应与真实股市一致，两个经济学研究方向上的结论也与已有研究初步发现相符。",
    "cluster": "a81df975afe0f0fb",
    "cluster_size": 1,
    "is_lead": true,
@@ -68876,8 +68944,7 @@
    "triaged": "2026-11-20T02:29:26Z",
    "relevant": true,
    "topics": [
-    "economy",
-    "human-behavior"
+    "economy"
    ],
    "score1": 63,
    "score2": 85,
@@ -69677,17 +69744,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-11-28T13:26:04Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 12,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "aa767d1260bdd08a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 0.0
+   "hot": 0.0,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-11-28T21:05:36Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "aa8e964eeccef16d": {
    "id": "aa8e964eeccef16d",
@@ -70269,8 +70341,8 @@
     "多智能体强化学习",
     "在线学习"
    ],
-   "title_zh": "TwinLoop：把数字孪生放进仿真回路，加速多智能体在线强化学习的环境切换适应",
-   "summary_zh": "当运行条件变化时，TwinLoop 触发数字孪生重建系统状态，从最新策略出发做加速的策略改进和 what-if 仿真分析，再把参数同步回物理系统。在负载与基础设施条件变化的车辆边缘计算任务卸载场景中评估，结果显示切换后的适应效率提高，对在线试错的依赖减少。",
+   "title_zh": "TwinLoop：用仿真在环数字孪生加速多智能体在线强化学习的环境切换适应",
+   "summary_zh": "作者提出 TwinLoop，一个仿真在环的数字孪生框架，用于在线多智能体强化学习。当运行环境发生变化时，数字孪生重建系统状态、从最新策略初始化，做加速的策略改进和 what-if 分析，再把更新后的参数同步回物理系统。在车联网边缘计算任务卸载场景的实验里，TwinLoop 提升了环境变化后的适应效率，减少了对在线试错的依赖。",
    "cluster": "ac1be220a2fcbaaa",
    "cluster_size": 1,
    "is_lead": true,
@@ -70587,8 +70659,8 @@
     "用户行为模拟",
     "数据生成"
    ],
-   "title_zh": "用多智能体LLM模拟带人设的浏览行为，生成网站指纹攻击数据集",
-   "summary_zh": "研究指出同一网站下不同用户的行为差异很大，使网站指纹识别比以往假设更难。作者用多智能体LLM协调决策与浏览器交互，模拟由人设驱动的真实浏览行为，采集成本比人工低3到5倍，并用它评测了九个网站指纹识别模型。",
+   "title_zh": "多智能体 LLM 生成拟真浏览流量，让网站指纹攻击准确率从不足 10% 升到 80%",
+   "summary_zh": "作者用多智能体 LLM 系统模拟带人格设定的真实用户浏览行为，生成加密流量数据，成本只有真人采集的三到五分之一。在 20 个现代网站、30 名真实用户的流量上评测九个 WFP 模型，用脚本流量训练的模型在真人数据上准确率不到 10%，换成 LLM 生成的流量训练则能到 80% 左右。",
    "cluster": "ada2b4d5f7f1b58f",
    "cluster_size": 1,
    "is_lead": true,
@@ -70598,7 +70670,7 @@
    "relevant": true,
    "topics": [
     "human-behavior",
-    "framework"
+    "eval"
    ],
    "score1": 58,
    "score2": 65,
@@ -71939,8 +72011,8 @@
     "角色扮演",
     "评测基准"
    ],
-   "title_zh": "PALATE：用 300 个角色档案训练用户模拟器评测角色扮演智能体",
-   "summary_zh": "作者指出固定对话历史和固定评分标准会扭曲角色扮演智能体的评测，且不同用户的满意度差异很大。PALATE 为每个用户训练一个模拟器，让它们与候选智能体自由多轮对话，并配套 300 个角色档案。",
+   "title_zh": "PALATE：用按用户定制的模拟用户评测角色扮演智能体",
+   "summary_zh": "作者提出 PALATE 基准，用按用户训练的 LLM 模拟用户与候选角色扮演智能体自由多轮对话，替代固定对话历史加固定评分表的旧做法。在 300 个人物档案和 16 个候选系统上，它分别刻画单轮质量、长程会话能力和逐用户体验，个性化评分表与人类判断的一致性高于通用评分表。",
    "cluster": "b027be94af8fb24d",
    "cluster_size": 1,
    "is_lead": true,
@@ -73709,7 +73781,7 @@
    "cluster": "b4d1668269dc5edb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.58,
+   "hot": 12.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
@@ -76208,7 +76280,7 @@
    "cluster": "bcbc6e9ed72f9565",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.24,
+   "hot": 18.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -76626,8 +76698,8 @@
     "推荐系统",
     "对话智能体"
    ],
-   "title_zh": "PerCRS：用 LLM 模拟不同人格用户来测试对话推荐系统",
-   "summary_zh": "论文构建 PerCRS，让用户智能体按可配置的人格特质和偏好发言，系统智能体则具备说服能力，模拟多轮对话推荐。实验显示主流 LLM 能生成与指定人格一致的多样回复，并促使推荐系统调整策略。",
+   "title_zh": "用大模型模拟带人格特质的用户，测试对话式推荐系统的表现",
+   "summary_zh": "作者提出 PerCRS，用大模型智能体模拟具有可定制人格特质和偏好的用户，与具备说服能力的推荐系统智能体进行多轮对话。实验显示主流大模型能生成符合指定人格的多样化用户回复，并促使推荐系统动态调整策略，为研究人格特质如何影响对话推荐结果提供了实证依据。",
    "cluster": "bdd0167d50d92395",
    "cluster_size": 1,
    "is_lead": true,
@@ -76636,7 +76708,8 @@
    "triaged": "2026-11-19T17:32:42Z",
    "relevant": true,
    "topics": [
-    "human-behavior"
+    "human-behavior",
+    "eval"
    ],
    "score1": 58,
    "score2": 65,
@@ -78017,8 +78090,8 @@
     "数字孪生",
     "生成式社会仿真"
    ],
-   "title_zh": "SD-AgentFoundry 发布 2D 多智能体与 3D 数字孪生两套极简本地仿真底座",
-   "summary_zh": "作者给出两套刻意精简的仿真基础代码：2D 版本让本地部署的 LLM 智能体移动、通信、响应位置占用并遭遇局部火灾事件；3D 版本让本地 VLM 接收第一人称图像并输出自然语言移动指令。两套代码可在 macOS、Windows、Linux 本地运行，面向教学和快速原型。",
+   "title_zh": "面向教学与快速原型的极简 LLM/VLM 智能体仿真基础：2D 多智能体环境与 3D 数字孪生",
+   "summary_zh": "作者发布了两套刻意保持极简的仿真基础代码：SD-AgentFoundry-2D 让本地部署的 LLM 智能体在二维环境中移动、通信并响应局部火灾事件；SD-AgentFoundry-3D 让本地 VLM 接收第一人称图像并输出自然语言移动指令。两套代码均可在 macOS、Windows 和 Linux 上本地运行，定位是教学与快速原型的起点，而非成品应用。",
    "cluster": "c16b3de4025bbbc6",
    "cluster_size": 1,
    "is_lead": true,
@@ -78027,8 +78100,8 @@
    "triaged": "2026-11-20T02:27:50Z",
    "relevant": true,
    "topics": [
-    "world-env",
-    "framework"
+    "framework",
+    "world-env"
    ],
    "applied": false,
    "score1": 52,
@@ -79790,7 +79863,7 @@
    "cluster": "c5a70dd0609bfa7e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.1
+   "hot": 19.75
   },
   "c5ea418997695a4e": {
    "id": "c5ea418997695a4e",
@@ -79892,7 +79965,7 @@
    "cluster": "c5fad41f7b61d2ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.66
+   "hot": 6.85
   },
   "c60558e98558e0e7": {
    "id": "c60558e98558e0e7",
@@ -80851,8 +80924,8 @@
     "协作仿真",
     "评测指标"
    ],
-   "title_zh": "7500 场多智能体讨论实验：大模型群体在归纳编码中自发收敛",
-   "summary_zh": "作者让大模型智能体进行 7500 场多轮归纳编码讨论，产生逾 12.5 万条发言，用编码稳定性、语义自一致性等过程指标追踪协调动态，发现群体在词汇和语义上收敛、出现不对称影响模式，并在无角色提示下表现出类似谈判的行为。",
+   "title_zh": "7500 轮多智能体 LLM 编码讨论实验显示智能体自发收敛并出现谈判式行为",
+   "summary_zh": "作者模拟了 750 场多智能体、多轮的归纳编码讨论，产出超过 12.5 万条发言。结果显示 LLM 群体在词汇和语义上自发收敛，出现不对称影响模式和类似谈判的行为，且没有任何显式角色提示。输出嵌入的内蕴维度随轮次下降，提示语义在压缩。",
    "cluster": "c9143a1f2ac2cace",
    "cluster_size": 1,
    "is_lead": true,
@@ -80862,7 +80935,6 @@
    "relevant": true,
    "topics": [
     "org",
-    "social-sim",
     "eval"
    ],
    "score1": 62,
@@ -82282,7 +82354,7 @@
    "cluster": "ccf0e1c839b42618",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.03
+   "hot": 9.86
   },
   "ccf98a938b2cc8ad": {
    "id": "ccf98a938b2cc8ad",
@@ -84189,8 +84261,8 @@
     "认知偏差",
     "多智能体"
    ],
-   "title_zh": "PsybORG+：用多智能体仿真建模受认知偏差影响的 APT 攻击者",
-   "summary_zh": "作者搭建多智能体网络安全仿真环境 PsybORG+，模拟损失厌恶、确认偏误等认知偏差如何影响 APT 攻击者的决策，并训练分类模型从行为中推断偏差类型，准确率至少 0.83。环境同时用于生成合成数据。",
+   "title_zh": "PsybORG+：用认知偏差建模 APT 攻击者的多智能体网络安全仿真环境",
+   "summary_zh": "作者提出了 PsybORG+，一个多智能体网络安全仿真环境，用来模拟受认知弱点影响的高级持续性威胁（APT）攻击行为。环境里建了认知弱点推断的分类模型和生成合成数据的模拟器。实验显示它能刻画不同损失厌恶和确认偏差水平的攻击者，分类模型预测认知弱点的准确率至少 0.83。",
    "cluster": "d14b79dec4b10b5a",
    "cluster_size": 1,
    "is_lead": true,
@@ -84200,7 +84272,8 @@
    "relevant": true,
    "topics": [
     "wargame",
-    "human-behavior"
+    "framework",
+    "eval"
    ],
    "score1": 56,
    "score2": 70,
@@ -85087,8 +85160,8 @@
     "多智能体",
     "人在回路"
    ],
-   "title_zh": "arXiv 论文发布 Sky-Drive 分布式多智能体交通仿真平台，支持人机协同与数字孪生",
-   "summary_zh": "Sky-Drive 面向未来交通研究，提供跨终端同步的分布式仿真、多模态人在回路数据采集、持续自适应的人机协同机制，以及真实交通环境的高保真数字孪生。平台可支持自动驾驶与行人交互建模、社会感知强化学习等应用。",
+   "title_zh": "Sky-Drive：支持人机协作与社会感知驾驶的多智能体分布式交通仿真平台",
+   "summary_zh": "Sky-Drive 是一个分布式多智能体交通仿真平台，针对现有模拟器难以支持人机协作和社会感知驾驶研究的不足，提出四项设计：多终端同步的分布式架构、融合多传感器的真人在线框架、持续自适应的人机知识交换机制，以及高保真交通环境数字孪生。平台可支撑自动驾驶车与人类道路使用者的交互建模、在线训练、社会感知强化学习和定制场景生成，代码与演示视频已公开。",
    "cluster": "d3354ba7c4a78721",
    "cluster_size": 1,
    "is_lead": true,
@@ -85098,6 +85171,7 @@
    "relevant": true,
    "topics": [
     "urban",
+    "framework",
     "world-env"
    ],
    "score1": 58,
@@ -88459,16 +88533,29 @@
    "domain_guess": "academic",
    "added": "2026-11-28T13:26:04Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 76,
+   "tags": [
+    "兵棋推演",
+    "数字孪生",
+    "合成智能体",
+    "认知建模"
+   ],
+   "title_zh": "为北约任务空间数字孪生加认知层：用环境先验和合成智能体群体推演希腊与霍尔木兹海峡情景",
+   "summary_zh": "作者为北约任务空间数字孪生提出两层认知架构：第一层编码叙事与认知环境的“环境先验”，第二层用合成智能体群体在该环境中生成异质判断。在三轮希腊/霍尔木兹海峡情景中，结构化环境先验带来更大的跨轮判断变化和沿海/内陆分化，递归分支显示认知历史可以留在演化环境里而不依赖个体记忆。",
    "cluster": "db255b3b91a7c953",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 0.0
+   "hot": 0.0,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-11-28T21:05:36Z",
+   "relevant": true,
+   "topics": [
+    "wargame",
+    "world-env"
+   ],
+   "applied": true
   },
   "db5807f04cd66534": {
    "id": "db5807f04cd66534",
@@ -91010,7 +91097,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.46
+   "hot": 27.22
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -94229,7 +94316,7 @@
    "cluster": "ea4ec8bb42c1fcbf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.47,
+   "hot": 7.57,
    "score1": 58,
    "score2": 75,
    "model2": "Qwen3.8-27B"
@@ -94674,7 +94761,7 @@
    "cluster": "eb23f0e3187b6aeb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.0,
+   "hot": 25.02,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T09:40:49Z",
    "relevant": true,
@@ -95205,12 +95292,17 @@
    "domain_guess": "academic",
    "added": "2026-11-28T13:26:04Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 25,
+   "score": 28,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-11-28T21:05:36Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "ecb95581790f3cc6": {
    "id": "ecb95581790f3cc6",
@@ -98026,7 +98118,7 @@
    "cluster": "f22c13987bf9ec77",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.47
+   "hot": 9.35
   },
   "f23f3f241ac47b98": {
    "id": "f23f3f241ac47b98",
@@ -98910,8 +99002,8 @@
     "评测基准",
     "Minecraft"
    ],
-   "title_zh": "MineExplorer：在 Minecraft 中评测多模态大模型智能体的开放世界探索能力",
-   "summary_zh": "作者先过滤掉依赖 Minecraft 专属知识的原子任务，再按 ReAct 式能力框架把原子任务组合成隐式多跳任务，用多智能体流程联合设计任务图、沙箱场景和规则化里程碑评测器。人类评估显示该流程比单智能体基线更可靠，先进 MLLM 智能体在开放世界探索上仍表现吃力。",
+   "title_zh": "MineExplorer 基准：在 Minecraft 中评测多模态大模型智能体的开放世界探索能力",
+   "summary_zh": "作者提出了 MineExplorer 基准，用 Minecraft 评测多模态大模型智能体在开放世界中的持续探索能力。他们先用多智能体合成流程构造任务图、沙盒场景和基于规则的里程碑评估器，人工评估显示该流程比单智能体基线更可靠。实验发现强模型能完成多数单跳任务，但需要长轨迹协调隐藏前置条件时性能急剧下降。",
    "cluster": "f4d061b6e7a3a39c",
    "cluster_size": 1,
    "is_lead": true,
@@ -98921,7 +99013,8 @@
    "relevant": true,
    "topics": [
     "world-env",
-    "eval"
+    "eval",
+    "game"
    ],
    "score1": 62,
    "score2": 88,
@@ -99701,8 +99794,8 @@
     "任务合成",
     "评测基准"
    ],
-   "title_zh": "GAIS用真实MCP服务器构建智能体环境与任务，替代LLM无约束生成",
-   "summary_zh": "作者提出Grounded Agentic Interaction Synthesis框架，从真实MCP服务器构造协议锚定的环境，再用结构引导规划施加逻辑依赖与对抗策略生成复杂任务，在BFCL、τ²-Bench和ACEBench上做了实验。",
+   "title_zh": "GAIS：基于真实 MCP 服务器合成智能体交互数据，让基座模型追平官方指令微调版",
+   "summary_zh": "作者提出 GAIS 框架，用两阶段接地机制自动合成智能体环境与任务：先从真实 MCP 服务器构建环境保证功能多样性和难度，再用结构引导规划生成有逻辑依赖和对抗策略的复杂任务。在 BFCL、τ²-Bench 和 ACEBench 上，GAIS 合成数据训练的基座模型追平甚至超过官方指令微调版本，且数据效率更高。",
    "cluster": "f74e0826be73c7ed",
    "cluster_size": 1,
    "is_lead": true,
@@ -99711,9 +99804,9 @@
    "triaged": "2026-11-21T23:30:01Z",
    "relevant": true,
    "topics": [
+    "framework",
     "world-env",
-    "eval",
-    "framework"
+    "eval"
    ],
    "score1": 58,
    "score2": 65,
@@ -100229,7 +100322,7 @@
    "cluster": "f88b32686a7aa762",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.29,
+   "hot": 14.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
@@ -101546,8 +101639,8 @@
     "数字孪生",
     "CityGPT"
    ],
-   "title_zh": "UGI：把 LLM 智能体放进城市仿真器与知识图谱的具身城市平台",
-   "summary_zh": "论文提出 Urban Generative Intelligence（UGI）平台，用基于城市多源数据训练的 CityGPT 生成具身智能体，让它们在由城市仿真器和城市知识图谱构成的文本化城市环境中，通过自然语言接口执行各类城市任务。目标是给城市计算与数字孪生提供一个开放的智能体实验平台。",
+   "title_zh": "清华团队提出 UGI 平台：用 CityGPT 在文本城市环境中构建具身智能体",
+   "summary_zh": "清华 FIB 实验室提出 Urban Generative Intelligence（UGI）基础平台，把大语言模型接入城市系统。平台用城市多源数据训练的 CityGPT 基础模型生成具身智能体，让它们在城市模拟器和城市知识图谱构成的文本化城市环境中通过自然语言交互，服务于交通、环境等城市任务的仿真与决策。代码仓库即将开源。",
    "cluster": "fca4351615a523ee",
    "cluster_size": 1,
    "is_lead": true,
