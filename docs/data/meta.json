@@ -4,15 +4,15 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-11-29T10:49:34Z",
+ "generated": "2026-11-29T15:54:49Z",
  "counts": {
   "academic": 876,
-  "application": 172,
-  "platform": 4,
+  "application": 173,
+  "platform": 5,
   "business": 13,
   "game": 1
  },
- "total": 910,
+ "total": 912,
  "reads": 786,
  "research": 6,
  "ai_items": 909,
@@ -36,7 +36,7 @@
    "group": "wechat",
    "tier": "T2",
    "enabled": true,
-   "items": 0,
+   "items": 1,
    "home": "https://wechat2rss.xlab.app/feed/7131b577c61365cb47e81000738c10d872685908.xml",
    "query": "",
    "ok": true
@@ -447,7 +447,7 @@
    "items": 3,
    "home": "",
    "query": "llm agent simulation",
-   "ok": true
+   "ok": false
   },
   {
    "id": "github-multi-agent-sandbox",
@@ -459,7 +459,7 @@
    "items": 0,
    "home": "",
    "query": "multi-agent social simulation",
-   "ok": true
+   "ok": false
   },
   {
    "id": "rss-gamedeveloper",
@@ -564,7 +564,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 2,
+   "items": 3,
    "home": "https://news.google.com/rss/search?q=%E5%85%B5%E6%A3%8B%E6%8E%A8%E6%BC%94+%28%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B+OR+%E6%99%BA%E8%83%BD%E4%BD%93%29+when%3A14d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
    "query": "",
    "ok": true
@@ -895,14 +895,14 @@
   }
  ],
  "last_run": {
-  "at": "2026-11-29T10:49:34Z",
+  "at": "2026-11-29T15:54:49Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1460,
-  "kept_7d": 161,
+  "collected_7d": 1471,
+  "kept_7d": 163,
   "selected_7d": 38,
   "digests_7d": 6
  }

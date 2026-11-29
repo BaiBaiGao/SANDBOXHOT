@@ -5355,7 +5355,7 @@
    "cluster": "0c62bc20e5192e24",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.45,
+   "hot": 10.64,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -7748,7 +7748,7 @@
    "cluster": "13a0c3ba04fb07c9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.31,
+   "hot": 11.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -23567,7 +23567,7 @@
    "cluster": "3c8e24170a0e4ee2",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.18,
+   "hot": 12.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -26681,7 +26681,7 @@
    "cluster": "436c3f3208323140",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.86
+   "hot": 7.31
   },
   "438f92da92ae0190": {
    "id": "438f92da92ae0190",
@@ -28609,7 +28609,7 @@
    "cluster": "49c3b770565e017e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 52.0
+   "hot": 48.32
   },
   "49cd6dfdad394a02": {
    "id": "49cd6dfdad394a02",
@@ -29268,7 +29268,7 @@
    "cluster": "4b21b4815c9b2d5c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.84,
+   "hot": 9.15,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T04:57:25Z",
    "relevant": true,
@@ -29336,7 +29336,7 @@
    "cluster": "4b55c71e9cce2644",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.44,
+   "hot": 9.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -31562,6 +31562,42 @@
    "score1": 52,
    "score2": 60,
    "model2": "Qwen3.8-27B"
+  },
+  "501a4d2e1f1528a9": {
+   "id": "501a4d2e1f1528a9",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5taXVhY2ZIYUVPUUVOY3dabjZtMmxBeGdsWTdGZllGc0tnb2VRTV9hQ1ZJV3Z1bzF3V1VKb3poQW5SMWlWMFRWX3ZTaVp1WDNOaUZGTkVWZ0tVUDMtSFFrdVFnTW5QZmNh?oc=5",
+   "title": "第十二届北京高校兵棋推演大赛在清华大学举办 - 中国新闻网",
+   "text": "第十二届北京高校兵棋推演大赛在清华大学举办 中国新闻网",
+   "source_id": "gnews-zh-wargame",
+   "source_name": "Google 新闻 · 中文：兵棋推演与人工智能",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-29T11:40:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 80,
+   "kw_terms": [
+    "推演",
+    "兵棋",
+    "兵棋推演"
+   ],
+   "domain_guess": "application",
+   "added": "2026-11-29T15:54:48Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "501a4d2e1f1528a9",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 75.24
   },
   "501c6e0c202973f4": {
    "id": "501c6e0c202973f4",
@@ -34609,7 +34645,7 @@
    "cluster": "56532dce8567fc86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.06,
+   "hot": 10.28,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -40247,7 +40283,7 @@
    "cluster": "65a6177cefba9d11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.65,
+   "hot": 15.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -52546,6 +52582,36 @@
    "topics": [],
    "applied": false
   },
+  "841dd8da2ef4d22e": {
+   "id": "841dd8da2ef4d22e",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oeTVVVEZZXzZucnNTal9qWU1aM2VzVXJ4YTVUdTdMd2Zpa3NmNG5jRVVKdngyb25WdEFkNWdwUkJQU3M1Y3pXb2JEbFNhQ1dtazF6MDdYZlNsXzBMX1hIZA?oc=5",
+   "title": "动视专利申请拟让游戏NPC通过玩家语音聊天学习“拟人化”反应 - cnBeta.COM",
+   "text": "动视专利申请拟让游戏NPC通过玩家语音聊天学习“拟人化”反应 cnBeta.COM",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-23T05:55:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-11-29T15:54:48Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "8457feaa32c91e1b": {
    "id": "8457feaa32c91e1b",
    "url": "https://arxiv.org/abs/2509.02163",
@@ -52725,7 +52791,7 @@
    "cluster": "84b21af4658669d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.57,
+   "hot": 7.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -53479,7 +53545,7 @@
    "cluster": "87097a060214af63",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.97,
+   "hot": 11.12,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -60972,7 +61038,7 @@
    "cluster": "971375198b0419b1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.06,
+   "hot": 6.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -73903,7 +73969,7 @@
    "cluster": "b4d1668269dc5edb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.97,
+   "hot": 9.27,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
@@ -76402,7 +76468,7 @@
    "cluster": "bcbc6e9ed72f9565",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.86,
+   "hot": 13.81,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -79985,7 +80051,7 @@
    "cluster": "c5a70dd0609bfa7e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.23
+   "hot": 15.08
   },
   "c5ea418997695a4e": {
    "id": "c5ea418997695a4e",
@@ -80087,7 +80153,7 @@
    "cluster": "c5fad41f7b61d2ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.63
+   "hot": 5.23
   },
   "c60558e98558e0e7": {
    "id": "c60558e98558e0e7",
@@ -82475,7 +82541,7 @@
    "cluster": "ccf0e1c839b42618",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.1
+   "hot": 7.53
   },
   "ccf98a938b2cc8ad": {
    "id": "ccf98a938b2cc8ad",
@@ -90989,6 +91055,45 @@
    "topics": [],
    "applied": false
   },
+  "e19717296f7d5392": {
+   "id": "e19717296f7d5392",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247949725&idx=1&sn=b8aa039ef0075b42e10b1a0f76020166",
+   "title": "MEET2027第三批嘉宾亮相！",
+   "text": "第三批重磅嘉宾来袭！速戳报名MEET2027，驭见AI新共识！ 点击报名 📅 2026年12月9日 📍北京·金茂万丽酒店 🎤 第三批嘉宾来袭，个个有干货 张艺｜网易有道智能应用事业部负责人 负责有道 AI 产品的开发与运营，主导有道词典、有道翻译等产品落地，累计用户超 10 亿；同时孵化叭哥说、Hi Echo、有道小P 等 Agent 产品。 杨海波｜光轮智能联合创始人兼总裁 中国人民大学毕业，北京市海淀区政协委员、中国电子学会世界模型专家委员会委员。负责物理 AI 数据与评测基础设施，推进仿真合成数据、规模化仿真评测、人类视频数据三条业务线，业务规模居全球交付首位。 张毅泷｜Agnes AI 联合创始人兼 COO 法国综合理工学院硕士。负责公司整体运营、品牌市场、全球化布局与商业化落地，主导全模态基础大模型、Agent 智能基础设施及 Agnes code、Pavo 等产品；此前任猎萝卜 COO、惠而浦（中国）董事长特别助理。 常峰｜中科类脑合伙人、副总经理 合肥市 C 类人才、江淮英才、安徽省人工智能卓越工程师。长期从事 AI Infra，专注大模型在异构计算芯片上的训练推理系统优化，参与类脑国家工程实验室类脑开放计算平台、鹏城实验室云脑开源开放平台等项目。 赵天成｜OmAI联汇CEO兼首席科学家 浙江大学滨江研究院 Om 人工智能研究中心主任，卡内基梅隆大学毕业。研发的 Om 多模态大模型是国内首个通过工信部信通院评测认证的预训练大模型；2025 年发布开源视觉语言大模型 VLM-R1 与终端智能平台 OmAgent。 截止目前，已有20+位行业大咖确认出席MEET2027智能未来大会。 点击回顾 👀 📌 现场还将发布 2026 人工智能年度榜单与《2026 年度 AI 十大趋势报告》。 台上讲判断，台下能讨论。去年现场什么阵仗，去过的朋友都懂！今年你还不来MEET大会现场面基吗？ 点击报名",
+   "source_id": "wechat-qbitai",
+   "source_name": "量子位",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-29T07:39:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 70,
+   "kw_terms": [
+    "仿真",
+    "合成数据",
+    "agent",
+    "ai",
+    "大模型",
+    "人工智能"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-11-29T15:54:48Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 70,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "e19717296f7d5392",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 62.13
+  },
   "e19aa5840619a2b8": {
    "id": "e19aa5840619a2b8",
    "url": "https://arxiv.org/abs/2609.12191",
@@ -91219,7 +91324,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.37
+   "hot": 20.78
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -94438,7 +94543,7 @@
    "cluster": "ea4ec8bb42c1fcbf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.22,
+   "hot": 0.0,
    "score1": 58,
    "score2": 75,
    "model2": "Qwen3.8-27B"
@@ -94883,7 +94988,7 @@
    "cluster": "eb23f0e3187b6aeb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.56,
+   "hot": 19.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T09:40:49Z",
    "relevant": true,
@@ -98241,7 +98346,7 @@
    "cluster": "f22c13987bf9ec77",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.68
+   "hot": 7.14
   },
   "f23f3f241ac47b98": {
    "id": "f23f3f241ac47b98",
@@ -99015,6 +99120,45 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "f458f6271502b179": {
+   "id": "f458f6271502b179",
+   "url": "https://doi.org/10.1111/1758-5899.70267",
+   "title": "Cyber Operations as Signals of Power Rivalry: Forecasts, Foresight and Hybrid Approaches",
+   "text": "Recent inter‐ and intrastate armed conflicts increasingly suggest an association between conventional attacks and cyber operations. At the same time, data on cyber operations can shed light on more latent conflicts, as illustrated by the rivalry between the member states of the North Atlantic Treaty Organization (NATO) and the People's Republic of China. Drawing on the argument that cyber operations constitute an integral component of contemporary power rivalry, this article discusses the potential of cyber operations as informative signals for conflict early warning. Critically assessing quantitative conflict early warning approaches, the article argues that existing efforts incorporating cyber operations into conventional conflict forecasting remain at an early stage, with statistical properties insufficiently understood and empirical results that remain mixed. In light of these limitations, hybrid approaches that combine forecasting and foresight offer a more suitable framework for analysis under conditions of uncertainty. Focusing on cyber operations as signals, Trend‐Impact‐Analysis, campaign analysis, and wargaming are outlined to demonstrate how different methodological configurations may be better suited to analyzing the NATO‐China rivalry. Overall, the article argues that methodological plurality strengthens conflict studies' analytical toolkit and improves the assessment of potential future conflict.",
+   "source_id": "openalex-wargame-llm",
+   "source_name": "OpenAlex · 期刊/会议（兵棋推演与 AI）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-01T00:00:00Z",
+   "authors": [
+    "Lena Runge",
+    "Daniel Racek"
+   ],
+   "extra": {
+    "venue": "Global Policy",
+    "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1758-5899.70267",
+    "doi": "https://doi.org/10.1111/1758-5899.70267",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 50,
+   "kw_terms": [
+    "wargaming"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-11-29T15:54:48Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "f4a24bf226024f74": {
    "id": "f4a24bf226024f74",
@@ -100445,7 +100589,7 @@
    "cluster": "f88b32686a7aa762",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.96,
+   "hot": 11.11,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
