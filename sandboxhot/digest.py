@@ -70,22 +70,73 @@ def _rule_digest(items: list[dict], title: str) -> str:
     return "\n".join(lines).rstrip()
 
 
+def _material(it: dict) -> dict:
+    return {"domain": DOMAIN_ZH.get(it.get("domain"), ""), "score": it.get("score"), "title": it.get("title_zh") or it["title"],
+            "summary": it.get("summary_zh") or it.get("text", "")[:240], "why": (it.get("read") or {}).get("why", ""),
+            "resources": [r["url"] for r in (it.get("read") or {}).get("resources", [])][:3],
+            "source": it["source_name"], "url": it["url"]}
+
+
+def _recent_material(store, start: datetime, end: datetime, exclude: set[str], n: int = 12) -> list[dict]:
+    """头脑风暴的素材：近 7 天入选、有摘要的事件代表条目，按分数取前 n 条（报过的也算）。"""
+    out = []
+    for it in store.items.values():
+        if it.get("status") != "selected" or not it.get("is_lead", True) or not _substantive(it) or it["id"] in exclude:
+            continue
+        t = parse_iso(it.get("added"))
+        if t and start - timedelta(days=7) <= t < end and not it.get("backfill"):
+            out.append(it)
+    out.sort(key=lambda it: it.get("score", 0), reverse=True)
+    return out[:n]
+
+
+def _make_brainstorm(store, cfg, llm: LLM, key: str, start, end, label: str, items: list[dict], lst: list,
+                     existing: dict | None, log) -> bool:
+    """新内容不足 3 条的日子：有条目就出“短日报 + 头脑风暴”，一条都没有就出纯头脑风暴。
+    头脑风暴只能靠模型写：模型不可用时，有条目先出规则版，没条目就先不出，等有额度再补。"""
+    md, ai, model = None, False, None
+    recent = _recent_material(store, start, end, {it["id"] for it in items})
+    if llm.available and (items or recent):
+        system = prompt("brainstorm", mode="短日报加头脑风暴" if items else "头脑风暴", length="700" if items else "600")
+        user = f"{label}，当天新条目 {len(items)} 条：\n" + json.dumps(
+            {"today": [_material(it) for it in items], "recent": [_material(it) for it in recent]}, ensure_ascii=False)
+        try:
+            md, model = llm.chat("digest", system, user, max_tokens=2000, timeout=300, purpose="digest-brainstorm",
+                                 stop_ratio=cfg["budget"]["digest_stop_ratio"], temperature=0.7)
+            md = tidy(md.strip().removeprefix("```markdown").removeprefix("```").removesuffix("```").strip())
+            ai = bool(md)
+        except (BudgetExceeded, LLMUnavailable) as exc:
+            log(f"  ! {label}头脑风暴暂不可用：{exc}")
+    if not md:
+        if not items or existing:
+            return False
+        md = _rule_digest(items, label)
+    if not items:
+        label = f"{label} · 头脑风暴"
+    # item_ids 只记当天的新条目：头脑风暴引用的旧条目不算“报过”，不影响后面的去重
+    entry = {"key": key, "label": label, "markdown": md, "ai": ai, "model": model, "item_ids": [it["id"] for it in items],
+             "created": iso(now_utc())}
+    if existing:
+        lst.remove(existing)
+    lst.append(entry)
+    log(f"  · 生成{label}（{'模型' if ai else '规则'}版，{len(items)} 条新条目）")
+    return True
+
+
 def _make(store, cfg, llm: LLM, kind: str, key: str, start, end, label: str, log) -> bool:
     limit = cfg["digest"]["daily_items" if kind == "daily" else "weekly_items"]
     items = _items_between(store, start, end, _reported(store, kind, key))[:limit]
-    if len(items) < (3 if kind == "daily" else 5):
-        return False
     lst = store.digests.setdefault(kind, [])
     existing = next((d for d in lst if d["key"] == key), None)
     if existing and (existing.get("ai") or not llm.available):
         return False
+    if kind == "daily" and len(items) < 3:
+        return _make_brainstorm(store, cfg, llm, key, start, end, label, items, lst, existing, log)
+    if len(items) < 5 and kind == "weekly":
+        return False
     md, ai, model = None, False, None
     if llm.available:
-        material = [{"domain": DOMAIN_ZH.get(it.get("domain"), ""), "score": it.get("score"), "title": it.get("title_zh") or it["title"],
-                     "summary": it.get("summary_zh") or it.get("text", "")[:240], "why": (it.get("read") or {}).get("why", ""),
-                     "resources": [r["url"] for r in (it.get("read") or {}).get("resources", [])][:3],
-                     "source": it["source_name"], "url": it["url"]}
-                    for it in items]
+        material = [_material(it) for it in items]
         system = prompt("digest").replace("{{period}}", "日报" if kind == "daily" else "周报").replace(
             "{{length}}", "900" if kind == "daily" else "1800")
         user = f"{label}，共 {len(items)} 条：\n" + json.dumps(material, ensure_ascii=False)
