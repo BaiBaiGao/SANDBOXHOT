@@ -1839,8 +1839,8 @@
     "对话推荐",
     "评测"
    ],
-   "title_zh": "AdaptSim：可跨域适配的对话推荐系统用户模拟器",
-   "summary_zh": "针对 LLM 用户模拟器缺乏领域适配、用户建模粗糙、评测效度不足三点，论文提出 AdaptSim，用自动提示生成和开放动作机制支持跨域迁移，并以“先想后答”的受控生成控制语言风格，用于评测对话推荐系统。",
+   "title_zh": "AdaptSim：面向对话推荐系统评测的自适应领域用户模拟器",
+   "summary_zh": "作者提出 AdaptSim，一个用大模型构建的自适应用户模拟器，解决现有 LLM 用户模拟器领域迁移难、用户建模粗、评测有效性不足三个问题。它用自动生成提示和开放动作机制减少人工，用“先思考再回复”的受控文本生成控制语言风格，并设计了基于广度优先搜索的轮级成对比较评测框架。在三个领域、四个 LLM 上的实验表明它能生成真实对话，可靠评测对话推荐系统的能力与鲁棒性。",
    "cluster": "04ec9875fe98aa04",
    "cluster_size": 1,
    "is_lead": true,
@@ -3455,8 +3455,8 @@
     "设计空间探索",
     "仿真"
    ],
-   "title_zh": "多智能体 LLM 框架自动探索自动驾驶系统设计空间，在 robotaxi 案例上优于遗传算法",
-   "summary_zh": "作者提出一个多智能体 LLM 框架，把多模态推理与 3D 仿真、性能剖析工具结合，自动解读执行输出并生成设计点。在 SAE L4 robotaxi 案例上，相比遗传算法基线找到更多帕累托最优且成本更低的方案。",
+   "title_zh": "多智能体 LLM 框架用于自动驾驶系统设计空间探索，在 Robotaxi 案例中超越遗传算法基线",
+   "summary_zh": "作者提出一个基于多智能体大语言模型的设计空间探索框架，用专门的 LLM 智能体负责用户输入解释、设计点生成、执行编排和视觉与文本执行输出的分析，结合 3D 仿真与性能剖析工具，无需人工判断即可发现潜在瓶颈。在 SAE L4 级 Robotaxi 案例上，相同探索预算下找到的 Pareto 最优解比遗传算法基线更多，导航时间更短、成本更低。",
    "cluster": "07a258f8bcaa38ef",
    "cluster_size": 1,
    "is_lead": true,
@@ -3465,7 +3465,7 @@
    "triaged": "2026-11-21T17:40:44Z",
    "relevant": true,
    "topics": [
-    "world-env",
+    "urban",
     "framework"
    ],
    "score1": 58,
@@ -5153,14 +5153,14 @@
     "社交记忆",
     "生成式智能体"
    ],
-   "title_zh": "多智能体喜剧俱乐部沙盒：社区讨论让 LLM 脱口秀稿胜率升至 75.6%",
-   "summary_zh": "作者在受控多智能体沙盒里让评论者和观众发帖，帖子经筛选后存为社交记忆，供后续生成调用。50 轮共 250 对独白由 5 名专家盲评，带讨论的版本在 75.6% 的对比中胜出，技巧与清晰度提升 0.440，社交回应提升 0.422，攻击性幽默偶有增加。",
+   "title_zh": "多智能体喜剧俱乐部：社区讨论让大模型写段子胜率提升至75.6%",
+   "summary_zh": "作者在受控多智能体沙盒里测试社区讨论能否改进大模型的脱口秀创作。讨论组的评论和观众发言被记录、过滤并存为社交记忆，供后续生成调用。五位专家评审对50轮共250对段子做A/B偏好判断，讨论组赢了75.6%，在表达技巧和社交回应两项指标上也明显更高。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:08:31Z",
    "relevant": true,
    "topics": [
     "generative-agents",
-    "social-sim"
+    "eval"
    ],
    "score1": 60,
    "score2": 55,
@@ -5355,7 +5355,7 @@
    "cluster": "0c62bc20e5192e24",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.75,
+   "hot": 11.45,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -7748,7 +7748,7 @@
    "cluster": "13a0c3ba04fb07c9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.71,
+   "hot": 12.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -12373,8 +12373,8 @@
     "提示词策略",
     "对话仿真"
    ],
-   "title_zh": "把提示词当动作参数化，无需训练即可调控 LLM 多智能体讨论走向",
-   "summary_zh": "研究提出用策略参数化的提示词影响 LLM 多智能体对话，把提示视为智能体执行的动作，按当前状态由五个组件动态拼装。在两组公众议题讨论场景中，用响应性、反驳、证据使用、不重复和立场转变五项指标评估，显示该方法能改变对话动态。",
+   "title_zh": "把提示词当动作：无需训练即可调控 LLM 多智能体对话的轻量策略框架",
+   "summary_zh": "作者提出把提示词参数化为动作，构建由状态-动作对组成的轻量策略，在不训练模型的前提下影响 LLM 多智能体的对话行为。实验在两个面向公众的讨论场景中测试，用回应性、反驳、证据使用、不重复和立场转变五个指标衡量，结果显示提示词参数化确实能改变对话动态。",
    "cluster": "2033c825a48f99e3",
    "cluster_size": 1,
    "is_lead": true,
@@ -12384,7 +12384,7 @@
    "relevant": true,
    "topics": [
     "social-sim",
-    "framework"
+    "generative-agents"
    ],
    "score1": 58,
    "score2": 60,
@@ -13433,8 +13433,8 @@
     "人格建模",
     "评测框架"
    ],
-   "title_zh": "Deep Persona：三层心理架构与无参考评测框架，用于角色扮演智能体",
-   "summary_zh": "Deep Persona 把人格拆成可观察表达、潜在信念与核心动机驱动三层，用“脚本化确定性 + 有限能动性”约束模型，使其成为受内部脚本引导的反应引擎。配套的无参考评测框架用心理临床量表和对抗压力测试对照真实人类分布，发现 LLM 语用流畅但情绪表达与共同注意存在系统性短板。",
+   "title_zh": "Deep Persona：用心理学三层结构构建角色扮演智能体并配套免参照评测框架",
+   "summary_zh": "作者提出 Deep Persona，把人格拆成外显表达、潜在信念和核心动机三层，用剧本决定论和有限能动性约束 LLM，让角色在长对话中保持一致。同时给出一个免参照评测框架，用心理临床量表和对抗压力测试对照真实人类对话分布。评测发现 LLM 语用流利但情感表达和共同注意有系统性缺陷，结构化人格能缓解这些问题。",
    "cluster": "228357f33e93d541",
    "cluster_size": 1,
    "is_lead": true,
@@ -13444,6 +13444,7 @@
    "relevant": true,
    "topics": [
     "human-behavior",
+    "generative-agents",
     "eval"
    ],
    "score1": 58,
@@ -13870,8 +13871,8 @@
     "同行评审",
     "图神经网络"
    ],
-   "title_zh": "ReViewGraph 用 LLM 模拟审稿人与作者多轮辩论，再以异构图推理给出评审结论",
-   "summary_zh": "作者让 LLM 多智能体模拟审稿人与作者的多轮往来，把接受、拒绝、澄清、妥协等意见关系抽成带类型的边，构建异构图后用图神经网络推理评审决定。三个数据集上平均相对提升 15.73%。",
+   "title_zh": "ReViewGraph：用大模型模拟审稿人与作者多轮辩论并做异构图推理，自动论文评审平均提升 15.73%",
+   "summary_zh": "作者提出 ReViewGraph 框架，用大模型多智能体模拟审稿人与作者的多轮辩论，把接受、拒绝、澄清、妥协等意见关系编码成异构交互图的类型化边，再用图神经网络推理。在三个数据集上实验，比强基线平均相对提升 15.73%。",
    "cluster": "2389a96618303f62",
    "cluster_size": 1,
    "is_lead": true,
@@ -14384,8 +14385,8 @@
     "社会涌现",
     "多智能体"
    ],
-   "title_zh": "ITCMA-S：让无身份生成式智能体在沙盒中自发形成派系与层级",
-   "summary_zh": "作者提出生成式智能体架构 ITCMA-S，含个体基础框架和支撑多智能体社交的 LTRHA 框架，能识别并过滤不利于社交的行为。在自建沙盒中，多个无身份智能体通过持续行动与对话建立联系，自发围绕选出的领导者形成有内部层级的派系并组织集体活动。",
+   "title_zh": "ITCMA-S 架构让无身份智能体在沙盒中自发形成带层级的派系社会",
+   "summary_zh": "作者提出 ITCMA-S 生成式智能体架构，包含个体智能体框架和支持多智能体社会互动的 LTRHA 框架，能识别并过滤损害社会互动的行为。在模拟多个无身份智能体自然演化的沙盒环境中，智能体主动探索环境、结识新个体，随连接增多自发形成围绕领导者的层级派系并组织集体活动。",
    "cluster": "24e3e4598b53961d",
    "cluster_size": 1,
    "is_lead": true,
@@ -14396,7 +14397,7 @@
    "topics": [
     "generative-agents",
     "social-sim",
-    "framework"
+    "world-env"
    ],
    "score1": 60,
    "score2": 82,
@@ -23566,7 +23567,7 @@
    "cluster": "3c8e24170a0e4ee2",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.68,
+   "hot": 13.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -24629,8 +24630,8 @@
     "强化学习",
     "自动驾驶测试"
    ],
-   "title_zh": "GOOSE用目标条件强化学习自动生成自动驾驶安全关键测试场景",
-   "summary_zh": "作者把场景生成建模为目标条件强化学习问题，每个RL步对应一次场景仿真，用NURBS建模车辆轨迹，并以OpenScenario DSL风格的约束目标引导智能体。在UN Regulation No.157主动车道保持系统的多个碰撞前场景上生成了安全关键事件。",
+   "title_zh": "GOOSE：用目标条件强化学习自动生成挑战自动驾驶系统的安全关键测试场景",
+   "summary_zh": "作者提出 GOOSE，一种目标条件强化学习方法，自动生成安全关键场景来测试 ADAS 和自动驾驶系统。方法在场景层面控制车辆轨迹，用 NURBS 建模轨迹，以受 OpenScenario DSL 启发的约束式目标引导智能体。在基于 UN R157 法规的 ALKS 碰撞前场景上实验，GOOSE 成功生成了引发安全关键事件的场景。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:11:04Z",
    "relevant": true,
@@ -26680,7 +26681,7 @@
    "cluster": "436c3f3208323140",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.76
+   "hot": 7.86
   },
   "438f92da92ae0190": {
    "id": "438f92da92ae0190",
@@ -28572,6 +28573,44 @@
    "score2": 20,
    "model2": "Qwen3.8-27B"
   },
+  "49c3b770565e017e": {
+   "id": "49c3b770565e017e",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652745684&idx=1&sn=fcf954f91ebc3b78892d1222b18075a6",
+   "title": "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏",
+   "text": "原创 ASI启示录 2026-11-29 10:05 北京 新智元报道 AI股神，又回来了！ 今年8月初，25岁前OpenAI神童Leopold Aschenbrenner在加州卡梅尔办了婚礼，新娘是Anthropic CEO的幕僚长Avital Balwit。 就在婚礼那一周，他管理的百亿美元基 金遭遇追保，一夜爆仓450亿。 四个月后，这位从爆仓边缘杀回牌桌的年轻人， 向投资人甩出了一份 整整167页的长信 。 这里面全是硬核测算和推演，信息含金量拉满。 甫一流出，整个硅谷和华尔街彻底沸腾了。 无数投资人和AI圈大佬连夜拆解，直呼这是 今年最值得好好拜读的「AI圣经」 。 说实话，看完这封信，很难不让人倒吸一口凉气。Leopold几乎把华尔街现有的认知，掀了个底朝天： 2027年，AI将迎来超级加 速，递归自我改进（RSI）已经点火，一年研发顶过去三年 2027年底，顶尖AI实验室的年化收入有望冲破1万亿美元， Anthropic将成为全球最赚钱的公司 2028年，人类将直面「全面超级智能」，所有靠人力堆护城河的传统科技巨头都将面临大洗牌 为什么Anthropic能成为全球最赚钱的公司？ 信里揭开了那个最核心的秘密：在内部， 全世界超1/3的Claude用量被自己人吃掉， AI 直接当上了「 总经理 助理」，自己管理下属虚拟部门、自己组织下一代研发 。 也正因为看清了「AI成为公司主体」带来的恐怖自我进化速度，长信中最狠的一刀，直接捅向了所有科技巨头。 英伟达、苹果、微软、特斯拉、SpaceX等全球科技巨头，都要面临残酷的重新定价。 一场科技圈的大洗牌，已经开始了！ 两年前，Leopold凭借「Situational Awareness」精准押中AGI算力狂潮，一战封神。 经历今年7月单月回撤67%的爆仓生死劫后，他又靠死拿Anthropic狂赚14.8倍（年内净赚88.5%）满血杀回牌桌。 如今，他的投资逻辑彻底变了。他不再只盯着算力卖家，而是 开始寻找超级智能时代真正把AI变成公司主体的「幸存者」 ！ Anthropic将成为全球最赚钱公司 Leopold最重仓的标杆，正是Anthropic！ 凭什么他敢断言，Anthropic明年就能登顶全球最赚钱的公司？ 全球1/3的Claude喂自己，「AI幕僚长」统管虚拟部门 整封167页长信，咱们先挑全网引爆热议的内部算力数据来看。 今年上半年，Anthropic内部每月烧在自家模型上的算力，还只有4410万美元。 到了第三季度，直接暴涨近十倍，冲到了每月4.2亿美元。 把Anthropic每月32.9亿美元的总算力拆开看，其中19.1亿美元用于模型训练和实验。 剩下的推理算力里，服务全球所有外部客户每月消耗9.61亿美元，留给自家内部使用的算力就高达4.2亿美元。 换算下来， 全球约1/3（30.4%）的Claude推理算力，全被Anthropic自己人吃掉了 （占全公司总算力的13%～15%）。 平摊到每个人身上，每名员工一年消耗超2000万美元算力，一天就要烧掉超过250亿个Token。 早从今年4月起， Anthropic内部用Claude的Token开销（按对外标价折算）就已经超过了全体员工的薪酬总额 。 目前这项AI支出占公司运营费用的比例高达 54% ，而传统财富500强企业平均还不到0.1%。 单靠人类肉身去写Prompt、看回复，一辈子都用不完每天250亿Token的额度。 能吃下如此庞大的算力，唯一的原因是实验室内部的工作与组织形态已经彻底变了。 外部多数人现在用的Agent还只是「虚拟实习生」，需要人每隔几小时盯着。 可在OpenAI和Anthropic围墙内，真正跑满算力的已经是下一代组织范式，即 HPMA（高度持久的多Agent系统），也就是「虚拟部门」 。 在这套架构下， 每名员工都不再单打独斗，而是配有一位全天候在线的「 AI 幕僚长」，底下整个部门都由它替你管理 。 人类只需设定整体方向，拍板最难的决策。 这位「AI幕僚长」就会自己指挥协调员Agent拆解任务，调度底下几百个执行Agent连续数周24小时写代码、跑实验，还能跨部门与同事的AI幕僚长自动对接。 这种「AI虚拟部门」还在从写代码迅速向公司的所有职能部门扩散。 在Anthropic内部，不仅工程师效率狂飙，连数据科学家的日均查询量、法务部门的日均合同处理量都双双暴涨了 3.1倍 ，销售（1.7倍）、财务与招聘（1.4倍）的人均产出也全面起飞。 这也引出了信中最核心的一条商业判断： Anthropic今天的内部用法，就是外部世界明天的先行指标。 代码产出暴涨45倍，RSI速度甩开OpenAI 当AI组成的「虚拟部门」开始反过来参战下一代AI的研发， 递归自我改进（RSI） 的飞轮就正式点火启动了。 谁让AI参与自身研发越深，谁的进化速度就越快。 信中用多组内部数据，把Anthropic与OpenAI的RSI研发加速拉到台面上做了直接对比。 先看每1小时人类工作撬动的Agent工时。今年2月，Anthropic研究员每工作1小时，调用的Agent只工作0.2小时。 到了8月底， Anthropic研究员每工作1小时，背后的Agent就要替他连续干上19小时 （外推至年底将达49小时），全公司平均也达到6.2倍。 OpenAI研究部门的走势也很相近，同期从5月初的0.7倍一路追到了 8倍 。 再看直接反映研发迭代快慢的工程师人均每日代码合并量。 多年来保持平缓的人均代码产出，在今年初夏突然迎来了陡峭跃升。 到了第三季度， Anthropic工程师的人均每日代码合并量已飙升至2025年前基准线的45倍以上 ，OpenAI在同期披露节点也达到了 5.1倍 。 按基金测算，每个研究员和工程师身后都像带着成百上千个不知疲倦的 AI 工程师，让实验室里区区几千人， 每天交付的代码量直接抵得上一个 10万人规模的超级工程军团 。 支撑这种产出差距的，是喂给每名研究员的算力火力。 Anthropic员工仅交互式会话人均每月消耗的AI算力就达 140万美元 ，算上后台自主运行的Agent会话更高达 220万美元/月 ，研究员自评提效中位数达12倍。 作为对比，OpenAI员工的人均月度AI算力消耗约为 38万美元 ，两边在算力投入强度上相差了近4到6倍。 这种研发身位的领先，很快外溢到了算力变现效率与跨领域通用能力上。 同样消耗1千瓦时（kWh）算力，挖比特币只赚0.15美元，OpenAI能创造1.30美元收入，而 Anthropic每度电算力已经能赚回2.70美元（纯对外推理更高达11美元/kWh） 。 在零机器人专项微调的RoboDojo具身智能基准上，Anthropic通用模型Claude Fable 5.2一举拿到 65分 。 这一成绩不仅超过了所有专用机器人模型（最高43分）， 得分也是OpenAI GPT-6 Astra（29分）的两倍多 。 基金在信中明确指出，Anthropic在「利用AI加速自身研发」上目前已领先OpenAI几个月。 而在递归自我改进启动后，更强的模型会更快造出下一代模型，短短几个月的领先很容易在复利下滚雪球般拉大。 当然，两大实验室在RSI点火后的整体爆发，都已经开始突破人类智力的上限。 继Claude协助数学家证明黎曼猜想后， OpenAI内部模型也调动10,000个同时运行的Agent集群，攻克了千禧年数学难题之一的纳维-斯托克斯（Navier-Stokes）方程 。 综合第三方机构METR的审计与内部数据，AI对自身研发效率的提升已从2025年秋天的5%，跳升到2026年底的 1.5到2倍 。 对照Anthropic内部的研发自动化分级（AL1至AL5），今年10月已有50%的研发任务进入AI主导的AL4级。 照每7个月升一级的S型曲线外推， 到2027年6月Claude将完全自动化（AL5级）一半的研发工作，到2027年11月完全自动化的比例将高达95% ！ 2027年AI进步的加速倍率将由此冲上3倍，也就是 一年之内走完过去三年才能走完的技术路程 ，并在2028年直面「全面超级智能」。 5万只「蚂蚁」撑起万亿收入 推理毛利率高达86% 如果2027年真的上演「一年顶三年」，AI实验室的商业变现将迎来指数级爆发。 信中梳理了一条清晰的行业传导链条， 数学领先代码6到9个月，代码再领先所有其他广义白领工作12到18个月 。 今年初在代码领域上演的暴力起飞，明后年就将在金融、法律、制药、工程设计等所有白领行业重演。 市场过去总盯着每月20美元的聊天机器人订阅数，却严重低估了企业买下整套「AI虚拟部门」后的付费深度。 Anthropic内部，把员工昵称为「Ant（蚂蚁）」。 只要全美有5万名核心知识工作者（仅占美国劳动力总数的0.03%）像Anthropic研究员一样每年指挥一支2000万美元算力的Agent虚拟部门，就能撑起1万亿美元的年收入！ 华尔街买方目前给Anthropic明年底的年化收入预期只有1200亿到2000亿美元，按基金模型反推，这相当于赌2027年AI只进步0.3到0.6年。 而在基金的推演中，哪怕2027年遭遇严格减速，收入也能达到4200亿美元。 一旦按基准路径走完3年技术进度，到2027年底OpenAI和Anthropic的合计年化收入必将突破1万亿美元 ！ 很多人以为大模型公司还在靠烧钱换增长，招股书披露的盈利能力却高得惊人。 Anthropic每1GW算力一年的成本约140亿美元，却能创造240亿美元收入。 其第三季度的推理 毛利率 已经高达86%，哪怕把全部",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-29T02:05:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 59,
+   "kw_terms": [
+    "推演",
+    "agent",
+    "gpt",
+    "claude",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-11-29T10:49:33Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 59,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "49c3b770565e017e",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 52.0
+  },
   "49cd6dfdad394a02": {
    "id": "49cd6dfdad394a02",
    "url": "https://arxiv.org/abs/2604.24698",
@@ -29229,7 +29268,7 @@
    "cluster": "4b21b4815c9b2d5c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.96,
+   "hot": 9.84,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T04:57:25Z",
    "relevant": true,
@@ -29297,7 +29336,7 @@
    "cluster": "4b55c71e9cce2644",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.63,
+   "hot": 10.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -29900,8 +29939,8 @@
     "综述",
     "对话系统"
    ],
-   "title_zh": "综述：基于大模型的对话用户模拟，按用户粒度与模拟目标建立分类体系",
-   "summary_zh": "这篇综述梳理 LLM 驱动的对话用户模拟研究，提出覆盖用户粒度与模拟目标的分类法，系统分析核心技术与评估方法，并整理开放挑战。",
+   "title_zh": "基于大语言模型的对话式用户仿真综述：新分类框架与开放挑战",
+   "summary_zh": "这是一篇综述，梳理了用大语言模型模拟用户对话行为的最新进展。作者提出一个按用户粒度和仿真目标划分的新分类法，系统分析了核心技术与评测方法，并指出开放挑战，把已有工作纳入统一框架。",
    "cluster": "4c619e81ccd04b8c",
    "cluster_size": 1,
    "is_lead": true,
@@ -30472,8 +30511,8 @@
     "强化学习",
     "分层控制"
    ],
-   "title_zh": "LLM 分层协调框架加 Continuation-Aware GRPO，在多匝道交通控制和虚拟电厂调度上优于基线",
-   "summary_zh": "框架让 LLM 依据异构运行信息协调多个交互单元，底层控制器生成满足约束的动作；新提出的 Continuation-Aware GRPO 会评估决策后系统后续演化，而非只看即时结果。在多匝道交通控制和虚拟电厂能量管理两个任务上，该方法优于端到端强化学习、规则与 RL 分层协调以及纯提示 LLM 协调器。",
+   "title_zh": "用 LLM 做多单元协调控制器，结合续延感知 GRPO，在交通与电厂任务上超越基线",
+   "summary_zh": "作者提出一个分层框架：LLM 根据异构运行信息协调多个交互单元，底层控制器负责生成满足约束的动作，并用 Continuation-Aware GRPO 评估协调决策的后续影响。在多匝道交通控制和虚拟电厂两个任务上，该方法稳定优于直接控制、端到端强化学习和纯提示 LLM 协调器。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:09:27Z",
    "relevant": true,
@@ -33097,8 +33136,8 @@
     "场景生成",
     "智能体进化"
    ],
-   "title_zh": "EvoDrive：LLM 智能体进化生成自动驾驶安全关键场景",
-   "summary_zh": "EvoDrive 用模拟器接地的 actor-critic 结构让 LLM 智能体迭代改进场景生成器，critic 过滤不合理候选，并维护攻击性与真实性的 Pareto 存档。在 MetaDrive 和 CARLA 上做了基准测试。",
+   "title_zh": "EvoDrive：用自改进 LLM 智能体做帕累托进化，生成安全关键的自动驾驶测试场景",
+   "summary_zh": "作者提出 EvoDrive，一个基于 LLM 智能体的自动化场景进化框架，用于生成安全关键的自动驾驶测试场景。它用模拟器接地的 actor-critic 架构和帕累托存档，保留对抗性与真实感的多样权衡。在 MetaDrive 和 CARLA 上，EvoDrive 扩展了帕累托前沿，生成的场景还能用于策略训练。",
    "cluster": "5315bf5df2fb86a3",
    "cluster_size": 1,
    "is_lead": true,
@@ -34570,7 +34609,7 @@
    "cluster": "56532dce8567fc86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.32,
+   "hot": 11.06,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -35060,8 +35099,8 @@
     "评测基准",
     "arXiv"
    ],
-   "title_zh": "VibeSearchBench：200 个双语任务评测长程主动搜索，最佳 F1 仅 30.30",
-   "summary_zh": "作者提出 VibeSearch 范式，指用户与智能体通过多轮对话逐步澄清模糊意图的搜索，并构建含 200 个中英双语任务、覆盖 20 个领域的基准。每个任务配用户画像和无固定模式的知识图谱，用渐进披露的用户模拟器评测，七个前沿模型最佳 F1 为 30.30。",
+   "title_zh": "小红书发布 VibeSearchBench：200 个中英双语任务评测多轮主动搜索，最强模型 F1 仅 30.30",
+   "summary_zh": "小红书团队指出，现有搜索基准依赖过度明确的查询、单轮交互和固定 schema 评估，与真实用户行为脱节。他们构建了 VibeSearchBench，包含 200 个中英双语任务，用渐进披露的用户模拟器和无 schema 知识图谱做评估。七个前沿模型在 ReAct 和 OpenClaw 框架下测试，最好成绩 F1 只有 30.30。",
    "cluster": "5841c527683b9974",
    "cluster_size": 1,
    "is_lead": true,
@@ -35070,8 +35109,8 @@
    "triaged": "2026-11-20T14:13:29Z",
    "relevant": true,
    "topics": [
-    "human-behavior",
-    "eval"
+    "eval",
+    "human-behavior"
    ],
    "applied": false,
    "score1": 52,
@@ -40139,8 +40178,8 @@
     "交易策略",
     "演化仿真"
    ],
-   "title_zh": "MAS-Utopia 用一万个智能体五年高频数据推演趋势跟随策略的演化优势",
-   "summary_zh": "作者构建含 10,000 个智能体、五类原型的 MAS-Utopia，在零交易摩擦和 UBI 兜底的反事实设定下跑五年高频数据。均值回归策略结构性脆弱，趋势跟随成为主导表型；作者据此搭了一个 LLM 驱动系统来模仿这套逻辑。",
+   "title_zh": "MAS-Utopia 万智能体五年仿真：趋势跟随策略在演化中胜出，均值回归脆弱",
+   "summary_zh": "作者构建了含一万个智能体、五种策略原型的多智能体市场仿真 MAS-Utopia，在零交易摩擦和 UBI 安全网的反事实基线下灌入五年高频数据。结果显示均值回归（抄底）策略结构上脆弱，趋势跟随成为主导表型。作者据此设计了一个模拟该逻辑的 LLM 驱动系统。",
    "cluster": "65a043869d229904",
    "cluster_size": 1,
    "is_lead": true,
@@ -40149,8 +40188,7 @@
    "triaged": "2026-11-20T02:28:50Z",
    "relevant": true,
    "topics": [
-    "economy",
-    "generative-agents"
+    "economy"
    ],
    "score1": 58,
    "score2": 85,
@@ -40209,7 +40247,7 @@
    "cluster": "65a6177cefba9d11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.54,
+   "hot": 16.65,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -41860,8 +41898,8 @@
     "网络仿真",
     "LLM"
    ],
-   "title_zh": "NDT Factory 用多智能体 LLM 从语义模型合成可执行网络数字孪生",
-   "summary_zh": "作者提出 NDT Factory，一个多智能体系统，按需从语义模型生成可执行的网络数字孪生。在呼叫准入控制案例中，生成的孪生编译与测试通过率均为 100%，对 300 个网络服务意图的仿真决策与参考实现一致率 99.3%，准入率 90%，所有拒绝均归因正确。",
+   "title_zh": "NDT Factory：用多智能体 LLM 从语义模型自动合成可验证的网络数字孪生",
+   "summary_zh": "作者提出 NDT Factory，一个多智能体软件系统，用 LLM 从语义模型按需合成可执行的行为网络数字孪生（NDT）。在呼叫准入控制（CAC）案例上，生成的 NDT 编译和测试通过率均为 100%，对 300 个网络服务意图的仿真决策与参考实现 99.3% 一致，所有拒绝都能正确归因。",
    "cluster": "69c6bd5ab39923dd",
    "cluster_size": 1,
    "is_lead": true,
@@ -41870,8 +41908,8 @@
    "triaged": "2026-11-20T14:14:59Z",
    "relevant": true,
    "topics": [
-    "framework",
-    "eval"
+    "world-env",
+    "framework"
    ],
    "score1": 58,
    "score2": 80,
@@ -41996,8 +42034,8 @@
     "组合泛化",
     "智能体架构"
    ],
-   "title_zh": "AGEL-Comp：用因果程序图与归纳逻辑编程提升交互智能体的组合泛化",
-   "summary_zh": "AGEL-Comp 把因果程序图作为世界模型，用归纳逻辑编程从交互反馈中合成 Horn 子句，再由 LLM 提出候选子目标、神经定理证明器校验一致性。作者在 Retro Quest 仿真环境中设计评测协议检验组合泛化。",
+   "title_zh": "AGEL-Comp：神经符号框架让交互智能体在 Retro Quest 中提升组合泛化能力",
+   "summary_zh": "作者提出 AGEL-Comp，一个神经符号架构的智能体，用来解决 LLM 智能体在交互环境中组合泛化能力差的问题。它用因果程序图做世界模型，用归纳逻辑编程从经验中合成新规则，再让 LLM 提出候选子目标、由神经定理证明器做逻辑校验。在 Retro Quest 仿真环境的测试中，AGEL 的表现优于纯 LLM 智能体。",
    "cluster": "69f7bae4ba9b6ac5",
    "cluster_size": 1,
    "is_lead": true,
@@ -42007,7 +42045,8 @@
    "relevant": true,
    "topics": [
     "world-env",
-    "framework"
+    "framework",
+    "eval"
    ],
    "applied": false,
    "score1": 50,
@@ -42063,8 +42102,8 @@
     "课程学习",
     "仿真环境"
    ],
-   "title_zh": "cMALC-D 用 LLM 生成课程并混合上下文，训练上下文无关的多智能体策略",
-   "summary_zh": "针对上下文多智能体强化学习依赖价值估计等噪声代理信号的问题，作者让 LLM 生成语义上有意义的课程并提供更稳健的评估信号，同时引入基于多样性的上下文混合机制，把已有上下文的特征组合成新训练场景，避免模式坍缩。",
+   "title_zh": "cMALC-D：用大模型生成课程并混合上下文，改进多智能体强化学习的泛化能力",
+   "summary_zh": "多智能体强化学习在固定仿真环境里训练后，换到复杂多变的真实场景容易失效。作者提出 cMALC-D 框架，用大语言模型生成语义上有意义的课程并提供更稳定的评估信号，再配合一种基于多样性的上下文混合机制防止模式坍缩。在交通信号控制任务上，该方法的泛化能力和样本效率都明显超过现有课程学习基线。",
    "cluster": "6a01813862cec28a",
    "cluster_size": 1,
    "is_lead": true,
@@ -42073,7 +42112,7 @@
    "triaged": "2026-11-21T01:37:53Z",
    "relevant": true,
    "topics": [
-    "world-env",
+    "urban",
     "framework"
    ],
    "score1": 55,
@@ -47888,8 +47927,8 @@
     "交通场景",
     "用户研究"
    ],
-   "title_zh": "AIroad：LLM 模拟不同意图的司机，帮自闭症儿童理解交通场景社交信号",
-   "summary_zh": "作者提出 17 条设计考量，做出沉浸式投影系统 AIroad，用 LLM 模拟带不同社交意图的司机，通过多模态信号呈现。14 名自闭症儿童参与的用户研究显示，其对交通场景社交可供性的理解有显著提升，家长评价可用性高。",
+   "title_zh": "AIroad：用大模型模拟驾驶员社交意图，帮自闭症儿童理解交通场景中的社交可供性",
+   "summary_zh": "作者开发了沉浸式投影系统 AIroad，用大模型模拟带有不同社交意图的驾驶员，通过多模态社交信号训练自闭症儿童识别他人行为背后的意图并学会恰当回应。14 名儿童参与的用户研究显示，他们对交通场景中社交可供性的理解显著提升，家长也认为系统可用性很高。",
    "cluster": "78e2d06de9b6dd47",
    "cluster_size": 1,
    "is_lead": true,
@@ -47898,14 +47937,13 @@
    "triaged": "2026-11-21T09:59:17Z",
    "relevant": true,
    "topics": [
-    "human-behavior",
     "urban",
-    "world-env"
+    "human-behavior"
    ],
    "score1": 55,
    "score2": 65,
    "model2": "Qwen3.8-27B",
-   "applied": false
+   "applied": true
   },
   "798f36df6a71ed6b": {
    "id": "798f36df6a71ed6b",
@@ -48400,8 +48438,8 @@
     "用户模拟",
     "评测基准"
    ],
-   "title_zh": "LSLE：按可视化素养分层的人格模拟能替代真人评审吗",
-   "summary_zh": "作者提出 Literacy-Stratified LLM Evaluation 框架，基于 VLAT 等量表构建可视化素养人格，让大模型扮演分层评审者，并用 VLAT 和 BeauVIS 原始人类研究数据做对照，讨论这种人格模拟在什么条件下成立、什么条件下失效。",
+   "title_zh": "用按视觉素养分层的人格让大模型评估可视化，与真人数据对比找出可行边界",
+   "summary_zh": "作者提出 LSLE 框架，先基于 VLAT 等量表构建不同视觉素养的人格，再让大模型扮演这些人格去评估可视化作品。用 VLAT 和 BeauVIS 验证研究中的公开人类数据做基准对比，发现人格模拟在哪些任务类型上接近人类反应分布、哪些地方系统性失败，并给出适用边界：适合早期设计探索和快速比较筛选，不适合总结性评估。",
    "cluster": "79fbe3d280f684c6",
    "cluster_size": 1,
    "is_lead": true,
@@ -50031,7 +50069,7 @@
    "cluster": "7db283e3aa9596cf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.46,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -50542,8 +50580,8 @@
     "多智能体",
     "自我改进"
    ],
-   "title_zh": "AQuA：在固定沙箱中递归自我改进的量化投研智能体，加密因子验证 IC 约 0.190",
-   "summary_zh": "AQuA 由两个语言模型驱动的研究系统组成，分别做符号因子发现和可训练模型开发，各自记录实验结果并用于指导后续提案。因子系统在加密资产上取得约 0.190 的组合验证信息系数；模型系统在美股上取得每股 +0.0843 的信息系数，转成阈值多空策略后样本外 Sharpe 最高 +2.50。",
+   "title_zh": "AQuA：递归自我改进的量化投研智能体，在加密货币与美股上取得显著超额收益",
+   "summary_zh": "作者提出 AQuA，用两个语言模型驱动的研究系统分别做符号因子挖掘和可训练模型开发，各自记录实验结果并用于指导后续迭代。因子系统在加密货币上取得约 0.190 的组合验证 IC，模型系统在美股上取得每股 IC +0.0843，转成多空策略后留出集夏普最高 +2.50，2021 到 2025 年每年为正。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:09:38Z",
    "relevant": true,
@@ -50804,8 +50842,8 @@
     "仿真数据",
     "自动驾驶"
    ],
-   "title_zh": "Talk2DM：用 VRCsim 仿真生成车路云动态地图问答数据，让 LLM 支持自然语言查询",
-   "summary_zh": "作者提出 VRCsim 车路云协同感知仿真框架，生成流式感知数据并构建 VRC-QA 数据集，覆盖混合交通场景的空间查询与推理。基于此的 Talk2DM 模块用链式提示把人工规则与 LLM 常识结合，为动态地图加上自然语言查询能力。",
+   "title_zh": "Talk2DM：给车路云动态地图加上自然语言问答与常识推理的即插模块",
+   "summary_zh": "作者针对车路云协同自动驾驶的动态地图缺少自然语言人机接口的问题，先构建了协同感知仿真框架 VRCsim 生成流式数据，再据此造出问答数据集 VRC-QA，并提出即插即用模块 Talk2DM。它用链式提示机制把人工规则与 LLM 常识结合，在 VRC-QA 上用 Qwen3:8B、Gemma3:27B 和 GPT-oss 达到 93% 以上的查询准确率，平均响应 2 到 5 秒。",
    "cluster": "80025ad6357df175",
    "cluster_size": 1,
    "is_lead": true,
@@ -50815,7 +50853,8 @@
    "relevant": true,
    "topics": [
     "urban",
-    "world-env"
+    "world-env",
+    "framework"
    ],
    "applied": false,
    "score1": 50,
@@ -51971,8 +52010,8 @@
     "沙盒环境",
     "多轮仿真"
    ],
-   "title_zh": "HAICOSYSTEM：用沙盒模拟人机多轮交互，测出主流 LLM 超半数场景有安全风险",
-   "summary_zh": "HAICOSYSTEM 是一个模块化沙盒环境，模拟带工具（如患者管理平台）的 AI 智能体与人类用户的多轮交互，覆盖医疗、金融、教育等七个领域的 92 个场景，共运行 1840 次仿真。作者用运营、内容、社会和法律四类指标评估，发现主流闭源与开源 LLM 在超过 50% 的案例中存在安全风险，面对模拟恶意用户时风险更高。",
+   "title_zh": "HAICOSYSTEM：用沙盒模拟人机多轮交互，发现主流大模型过半场景存在安全风险",
+   "summary_zh": "作者提出 HAICOSYSTEM 框架，在沙盒环境中模拟人类用户与配备工具的 AI 智能体之间的多轮交互，并用覆盖运营、内容、社会和法律风险的多维指标评估安全性。基于 7 个领域 92 个场景共 1840 次仿真，结果显示最先进的大模型无论开源还是闭源，在超过 50% 的案例中表现出安全风险，面对恶意用户时风险更高。",
    "cluster": "829aa8d0fdaf0a08",
    "cluster_size": 1,
    "is_lead": true,
@@ -51982,8 +52021,8 @@
    "relevant": true,
    "topics": [
     "eval",
-    "human-behavior",
-    "health"
+    "framework",
+    "wargame"
    ],
    "score1": 60,
    "score2": 85,
@@ -52686,7 +52725,7 @@
    "cluster": "84b21af4658669d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.55,
+   "hot": 8.57,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -53440,7 +53479,7 @@
    "cluster": "87097a060214af63",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.33,
+   "hot": 11.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -54010,8 +54049,8 @@
     "多轮交互",
     "评测方法"
    ],
-   "title_zh": "arXiv 论文用动力系统刻画多轮对话中的上下文漂移，并在 τ-Bench 用户模拟器上测量",
-   "summary_zh": "研究把 LLM 多轮交互中的上下文漂移定义为测试模型与目标一致参考模型之间逐轮 KL 散度，用带恢复力和可干预项的随机过程建模。在合成长程改写任务和 τ-Bench 等用户—智能体模拟中测量多个开源权重模型，发现漂移呈稳定、带噪声的演化。",
+   "title_zh": "多轮 LLM 交互中的上下文漂移可被建模为可控均衡现象",
+   "summary_zh": "作者研究多轮对话中模型输出逐渐偏离目标的 context drift 问题，把漂移定义为测试模型与目标一致参考模型逐轮 token 分布的 KL 散度，并用带恢复力的随机过程刻画其演化。在合成改写任务和 τ$-Bench 用户模拟上测量多个开源 LLM，发现漂移收敛到稳定均衡而非持续恶化，简单的提醒干预能可靠降低偏移。",
    "cluster": "88d4bd38c0b9feb3",
    "cluster_size": 1,
    "is_lead": true,
@@ -54736,8 +54775,8 @@
     "对话评测",
     "心理仿真"
    ],
-   "title_zh": "EMPA 用多智能体沙盒把共情对话拆成过程来评测",
-   "summary_zh": "EMPA 把真实对话蒸馏成可控的心理场景，放进开放式多智能体沙盒，让对话智能体在其中长期互动，再在潜在心理空间里按方向对齐、累积影响和稳定性给整条轨迹打分。作者称这套指标可复现地比较长程共情行为，也能迁移到反馈稀疏、状态隐性的其他智能体场景。",
+   "title_zh": "EMPA：把共情当作持续过程，在多智能体沙盒中评测对话智能体的人格对齐支持行为",
+   "summary_zh": "EMPA 提出面向过程的评测框架，不再只看单轮回复，而是把人格对齐的共情支持当作持续干预来评估。框架从真实交互中提炼可控的心理学场景，配合开放式多智能体沙盒，在潜在心理空间中按方向对齐、累积影响和稳定性给轨迹打分。",
    "cluster": "8a40abdadfe1e5c3",
    "cluster_size": 1,
    "is_lead": true,
@@ -54746,8 +54785,9 @@
    "triaged": "2026-11-21T17:39:43Z",
    "relevant": true,
    "topics": [
-    "human-behavior",
-    "eval"
+    "eval",
+    "generative-agents",
+    "world-env"
    ],
    "score1": 58,
    "score2": 60,
@@ -55309,8 +55349,8 @@
     "本体仿真",
     "可审计"
    ],
-   "title_zh": "LOM-action 用本体驱动的图仿真为企�� AI 决策留审计轨迹，工具链 F1 达 98.74%",
-   "summary_zh": "作者提出事件驱动的本体仿真：业务事件触发企业本体中的情景条件，在隔离沙盒里对子图做确定性变更，生成情景有效的仿真图，决策只从该图推导并留下审计日志。对比 Doubao-1.8 和 DeepSeek-V3.2，LOM-action 准确率 93.82%、工具链 F1 98.74%，基线 F1 仅 24% 到 36%。",
+   "title_zh": "LOM-action：用本体驱动的事件仿真让企业 AI 决策可审计，工具链 F1 达 98.74%",
+   "summary_zh": "作者提出 LOM-action，让业务事件触发企业本体中的场景条件，在隔离沙盒里对子图做确定性演化，决策只从演化后的仿真图推导。在工具链任务上取得 98.74% 的 F1，而 Doubao-1.8 和 DeepSeek-V3.2 只有 24–36%，暴露了高准确率掩盖工具调用不可靠的“幻觉式准确”问题。",
    "cluster": "8ae748ed5a8810bf",
    "cluster_size": 1,
    "is_lead": true,
@@ -55319,8 +55359,8 @@
    "triaged": "2026-11-21T01:38:37Z",
    "relevant": true,
    "topics": [
-    "org",
-    "policy"
+    "world-env",
+    "framework"
    ],
    "score1": 55,
    "score2": 60,
@@ -60670,6 +60710,36 @@
    "topics": [],
    "applied": false
   },
+  "96a93963caf004b8": {
+   "id": "96a93963caf004b8",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56TjhpZWUtemdma29UZFpMWExQWGVobnV1TnNCWnIwLWpYTGtsbkp5OHhiTVRzWEFoZk5pODhVdDcwZFFERFY2R0tVNXJweWJkaDZuNGVqWDdjNERteVJvMnVmaXNiRnp1NTVv?oc=5",
+   "title": "英伟达发布Rubin HPC：一款专攻科学仿真的新GPU，超5万个CUDA核心 - Sohu",
+   "text": "英伟达发布Rubin HPC：一款专攻科学仿真的新GPU，超5万个CUDA核心 Sohu",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-17T09:52:36Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 32,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-11-29T10:49:33Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 32,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "96ba4d7793826827": {
    "id": "96ba4d7793826827",
    "url": "https://arxiv.org/abs/2507.17761",
@@ -60902,7 +60972,7 @@
    "cluster": "971375198b0419b1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.87,
+   "hot": 7.06,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -73746,6 +73816,37 @@
    "topics": [],
    "applied": false
   },
+  "b4bb681c607948aa": {
+   "id": "b4bb681c607948aa",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xRF9oVlVIYlh6cktfYko5Wjg5Ulphdl94NU5JeWkwb2dIUFJGU3QyRW9IVzRfV1R5bjdjWV9DNWlWdFZMaVBOcFpUaFBlOVJHYkNhZkFqdXpxZmtQSEgwUzJycHU?oc=5",
+   "title": "细思极恐！动视AI新专利，NPC可偷听玩家语音实时回应 - 17173",
+   "text": "细思极恐！动视AI新专利，NPC可偷听玩家语音实时回应 17173",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-24T07:31:23Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 33,
+   "kw_terms": [
+    "npc",
+    "ai"
+   ],
+   "domain_guess": "game",
+   "added": "2026-11-29T10:49:33Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 33,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "b4d1668269dc5edb": {
    "id": "b4d1668269dc5edb",
    "url": "https://arxiv.org/abs/2611.32209",
@@ -73802,7 +73903,7 @@
    "cluster": "b4d1668269dc5edb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.11,
+   "hot": 9.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
@@ -76301,7 +76402,7 @@
    "cluster": "bcbc6e9ed72f9565",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.55,
+   "hot": 14.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -79884,7 +79985,7 @@
    "cluster": "c5a70dd0609bfa7e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.07
+   "hot": 16.23
   },
   "c5ea418997695a4e": {
    "id": "c5ea418997695a4e",
@@ -79986,7 +80087,7 @@
    "cluster": "c5fad41f7b61d2ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.27
+   "hot": 5.63
   },
   "c60558e98558e0e7": {
    "id": "c60558e98558e0e7",
@@ -80070,8 +80171,8 @@
     "用户模拟",
     "对话治理"
    ],
-   "title_zh": "Experience Orchestrator 用控制层治理双 LLM 智能体对话，高意向转化率提升 32 个百分点",
-   "summary_zh": "论文在模拟金融服务环境中让站点智能体引导访客联系顾问，访客保持拟真的抵触。治理层由上下文老虎机、PID 控制器和 POMDP 意图追踪器组成，6 万次仿真中高意向顾问联系率 78.1%，朴素 LLM 对照为 46.1%，其中老虎机选臂解释了 97% 的组间结果方差。",
+   "title_zh": "用控制论治理层协调多智能体对话，高意向顾问接触率提升 32 个百分点",
+   "summary_zh": "作者发现两个目标对立的 LLM 智能体多轮对话不会形成竞争，而是直接崩溃。他们提出 Experience Orchestrator 治理层，用上下文老虎机、PID 控制器和 POMDP 信念追踪器联合调控对话轨迹。在 6 万次金融场景仿真中，高意向顾问接触率达到 78.1%，比朴素 LLM 对照的 46.1% 高出 32 个百分点。",
    "cluster": "c6693bb7de7b2dd9",
    "cluster_size": 1,
    "is_lead": true,
@@ -80081,7 +80182,6 @@
    "relevant": true,
    "topics": [
     "org",
-    "human-behavior",
     "eval"
    ],
    "score1": 58,
@@ -82375,7 +82475,7 @@
    "cluster": "ccf0e1c839b42618",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.02
+   "hot": 8.1
   },
   "ccf98a938b2cc8ad": {
    "id": "ccf98a938b2cc8ad",
@@ -84851,8 +84951,8 @@
     "反馈回路",
     "AIGC"
    ],
-   "title_zh": "推荐系统仿真显示 AIGC 内容被系统性高排，用户点击反馈会进一步放大这种来源偏差",
-   "summary_zh": "作者构建引入 AIGC 的推荐环境，发现主流序列推荐模型给 AIGC 内容的排名偏高。再用带真实感模拟器的反馈回路做长期推演，随着用户点击 AIGC 增多、模型在模拟点击数据上训练，模型对 AIGC 的偏好持续上升，造成流量分配不公，长期看 AIGC 会主导内容生态。",
+   "title_zh": "用仿真反馈循环揭示推荐系统对 AI 生成内容的来源偏见及其去偏方法",
+   "summary_zh": "作者构建了纳入 AIGC 的推荐仿真环境，发现主流序列推荐模型系统性地把 AI 生成内容排在更靠前的位置。仿真反馈循环显示，用户点击越多、模型越偏好 AIGC，长期会让 AIGC 主导内容生态并拉低推荐性能。作者提出基于 L1 损失的去偏方法，在真实 LLM 生成内容的环境里维持了 AIGC 与人类内容的平衡。",
    "cluster": "d2bd278b44c7b809",
    "cluster_size": 1,
    "is_lead": true,
@@ -84861,8 +84961,8 @@
    "triaged": "2026-11-21T01:38:01Z",
    "relevant": true,
    "topics": [
-    "social-sim",
-    "human-behavior"
+    "eval",
+    "social-sim"
    ],
    "score1": 60,
    "score2": 60,
@@ -86543,8 +86643,8 @@
     "自主提问",
     "多智能体"
    ],
-   "title_zh": "让 LLM 智能体自己提出问题的框架，在多智能体仿真中减少无效行为",
-   "summary_zh": "作者把“提出问题”当作任务选择之前的独立决策环节，用内部状态、环境观察和与其他智能体的交互三种提示范围逐步扩展认知覆盖，并支持从经验中学习提问过程。多智能体仿真实验里，环境感知提示相比内部驱动基线显著减少了 no-eat 事件。",
+   "title_zh": "让 LLM 系统自主提问：多智能体沙盒中提问范围扩展显著减少智能体挨饿事件",
+   "summary_zh": "作者提出一个基于人类仿真思路的框架，让 LLM 驱动的 AI 系统在动态环境中自主形成问题、设定任务，而不是依赖预定义任务和固定提示。在多智能体仿真环境里，环境感知提示比内部驱动基线显著减少未进食事件，智能体间感知提示在 20 天仿真中把累计未进食事件再降低 60% 以上（p < 0.05）。",
    "cluster": "d58a3b42ac6b4793",
    "cluster_size": 1,
    "is_lead": true,
@@ -86554,7 +86654,7 @@
    "relevant": true,
    "topics": [
     "generative-agents",
-    "framework"
+    "world-env"
    ],
    "applied": false,
    "score1": 52,
@@ -88629,8 +88729,8 @@
     "策略优化",
     "社会仿真"
    ],
-   "title_zh": "ALSO：把多轮社交互动建模为对抗老虎机，在线优化社交智能体策略",
-   "summary_zh": "针对社交仿真中对手策略不断变化、静态人格不够用的问题，作者提出 ALSO 框架，把静态人格与动态策略指令的组合当作老虎机臂，用对抗老虎机方法做在线策略优化，不依赖环境平稳假设，也不需要离线强化学习那样的大额训练开销。",
+   "title_zh": "ALSO 用对抗式在线策略优化让大模型社会智能体适应非平稳对话环境",
+   "summary_zh": "作者提出 ALSO，首个面向多智能体社会仿真的在线策略优化框架。它把多轮交互建模成对抗式赌博机问题，把静态人设与动态策略指令的组合当作臂，并用轻量神经代理从交互历史预测奖励。在 Sotopia 基准上，ALSO 稳定超过静态基线和已有优化方法。",
    "cluster": "db5807f04cd66534",
    "cluster_size": 1,
    "is_lead": true,
@@ -88640,7 +88740,8 @@
    "relevant": true,
    "topics": [
     "social-sim",
-    "org"
+    "generative-agents",
+    "eval"
    ],
    "score1": 58,
    "score2": 80,
@@ -91118,7 +91219,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.91
+   "hot": 22.37
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -92799,8 +92900,8 @@
     "提示优化",
     "合成数据"
    ],
-   "title_zh": "自动优化 LLM 用户模拟器提示词，缓解对话推荐评测中的正向偏差",
-   "summary_zh": "针对对话推荐系统评测成本高、交互数据难获取的问题，作者提出多目标框架自动优化 LLM 用户模拟器的提示词，同时缓解系统性正向偏差、数据泄漏和行为多样性不足。实验显示模拟行为指标有改善。",
+   "title_zh": "面向对话推荐系统的用户模拟器提示词自动优化框架，行为对齐优于人工基线",
+   "summary_zh": "作者提出一个多目标框架，自动优化对话推荐系统里基于大模型的用户模拟器的提示词。现有方法存在系统性正向偏置、数据泄漏和行为多样性不足的问题，且依赖脆弱的人工提示工程。实验显示该框架在多种提示设置下，与人类交互模式的行为对齐优于基线方法。",
    "cluster": "e62663c24c5cbe47",
    "cluster_size": 1,
    "is_lead": true,
@@ -94337,7 +94438,7 @@
    "cluster": "ea4ec8bb42c1fcbf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.93,
+   "hot": 6.22,
    "score1": 58,
    "score2": 75,
    "model2": "Qwen3.8-27B"
@@ -94782,7 +94883,7 @@
    "cluster": "eb23f0e3187b6aeb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.9,
+   "hot": 20.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T09:40:49Z",
    "relevant": true,
@@ -97630,8 +97731,8 @@
     "微调",
     "决策智能体"
    ],
-   "title_zh": "用 BlueSky 仿真数据微调 Qwen-Math-7B 做小型无人机战术解冲突",
-   "summary_zh": "作者基于 BlueSky 空管模拟器搭建从仿真到语言的数据生成流程，产出符合规则的小型无人机战术解冲突数据集，再用 LoRA 监督微调和偏好微调训练 Qwen-Math-7B，让模型在密集、部分可观测的多智能体空域中做短时决策。",
+   "title_zh": "微调 Qwen-Math-7B 做小型无人机协同避让决策，BlueSky 仿真数据让近距相撞明显减少",
+   "summary_zh": "作者用 BlueSky 空管仿真器生成符合安全规则的避让决策数据集，再用 LoRA 监督微调和 LoRA+GRPO 偏好微调两种方法训练 Qwen-Math-7B，让大模型在多智能体战术避让任务里做决策。闭环仿真显示监督 LoRA 微调显著提高了决策准确率、一致性和间隔保持表现，近距相撞次数大幅下降。GRPO 带来额外协同收益，但面对异构智能体策略时鲁棒性变差。",
    "cluster": "f124886f790e661d",
    "cluster_size": 1,
    "is_lead": true,
@@ -97640,8 +97741,9 @@
    "triaged": "2026-11-21T01:39:04Z",
    "relevant": true,
    "topics": [
-    "wargame",
-    "world-env"
+    "urban",
+    "framework",
+    "eval"
    ],
    "score1": 58,
    "score2": 82,
@@ -98139,7 +98241,7 @@
    "cluster": "f22c13987bf9ec77",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.56
+   "hot": 7.68
   },
   "f23f3f241ac47b98": {
    "id": "f23f3f241ac47b98",
@@ -100343,7 +100445,7 @@
    "cluster": "f88b32686a7aa762",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.32,
+   "hot": 11.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
