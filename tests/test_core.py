@@ -382,6 +382,36 @@ class TestPipeline(Base):
         run_digests(st, self.cfg, llm, log=lambda *a: None)
         self.assertTrue(any(not d["ai"] for d in st.digests["daily"]))
 
+    def _digest_item(self, k, when):
+        return {"id": f"i{k}", "url": f"https://e.com/{k}", "title": f"T{k}", "status": "selected", "score": 70,
+                "domain": "academic", "source_name": "S", "source_id": "s", "added": iso(when.replace(hour=4)),
+                "published": iso(when), "text": "An agent-based simulation study of crowd evacuation. " * 3}
+
+    def test_short_digest_without_llm(self):
+        st = store_mod.Store()
+        st.items["i0"] = self._digest_item(0, now_utc() - timedelta(days=1))
+        llm = LLM(self.cfg, Budget(self.cfg, path=self.ledger), enabled=False, log=lambda *a: None)
+        run_digests(st, self.cfg, llm, log=lambda *a: None)
+        # 只有 1 条也出规则版短日报；完全没内容的日子没有模型就先不出
+        self.assertEqual([d["item_ids"] for d in st.digests["daily"]], [["i0"]])
+
+    def test_brainstorm_on_empty_day(self):
+        base = self._server()
+        env = {"TONGJI_API_KEY": "sk-test", "TONGJI_BASE_URL": base, "NO_PROXY": "127.0.0.1,localhost", "no_proxy": "127.0.0.1,localhost"}
+        st = store_mod.Store()
+        for k in range(3):
+            st.items[f"i{k}"] = self._digest_item(k, now_utc() - timedelta(days=4))
+        with mock.patch.dict(os.environ, env):
+            FakeLLM.calls = []
+            llm = LLM(self.cfg, Budget(self.cfg, path=self.ledger), log=lambda *a: None)
+            run_digests(st, self.cfg, llm, log=lambda *a: None)
+        daily = st.digests["daily"]
+        self.assertEqual(len(daily), 3)  # 最近 3 天都没新条目，各出一份头脑风暴
+        self.assertTrue(all(d["ai"] and d["item_ids"] == [] and d["label"].endswith("头脑风暴") for d in daily))
+        system = FakeLLM.calls[0]["messages"][0]["content"]
+        self.assertIn("头脑风暴", system)
+        self.assertIn("https://e.com/0", FakeLLM.calls[0]["messages"][1]["content"])  # 近 7 天条目作为素材
+
 
 class TestCloudGate(unittest.TestCase):
     def setUp(self):
