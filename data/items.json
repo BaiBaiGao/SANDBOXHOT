@@ -113,8 +113,8 @@
     "LLM 智能体",
     "奖励设计"
    ],
-   "title_zh": "LearningFlow 用多个 LLM 智能体自动生成课程与奖励函数，加速城市驾驶强化学习",
-   "summary_zh": "LearningFlow 让多个大模型智能体协作完成强化学习训练流程：一个生成智能体产出课程序列和奖励函数，另一个分析智能体评估训练进度并反馈。作者称这套流程减少了人工设计奖励函数的工作量，并提高了样本效率，在多个复杂驾驶任务上完成验证。",
+   "title_zh": "LearningFlow：用多个大模型智能体协作自动生成课程与奖励函数，改进城市驾驶强化学习",
+   "summary_zh": "作者提出 LearningFlow，一个面向城市自动驾驶的自动化策略学习流程。多个大模型智能体在强化学习训练过程中协作，自动生成训练课程和奖励函数，减少人工设计奖励的工作量并提高样本效率。在 CARLA 仿真器上的实验显示，该方法在多种驾驶任务上性能和泛化能力优于现有方法。",
    "cluster": "003a2f82749b2679",
    "cluster_size": 1,
    "is_lead": true,
@@ -123,7 +123,7 @@
    "triaged": "2026-11-21T17:39:53Z",
    "relevant": true,
    "topics": [
-    "world-env",
+    "urban",
     "framework"
    ],
    "score1": 58,
@@ -1855,7 +1855,8 @@
    "score1": 55,
    "score2": 65,
    "model2": "Qwen3.8-27B",
-   "applied": false
+   "applied": false,
+   "read_fail": 1
   },
   "04fce0395d5d8b0c": {
    "id": "04fce0395d5d8b0c",
@@ -5354,7 +5355,7 @@
    "cluster": "0c62bc20e5192e24",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.8,
+   "hot": 12.92,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -7747,7 +7748,7 @@
    "cluster": "13a0c3ba04fb07c9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.83,
+   "hot": 13.88,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -16920,8 +16921,8 @@
     "合成样本",
     "可信度"
    ],
-   "title_zh": "论文主张把大模型当模式匹配器而非概率推断替代品，并给出四条使用护栏",
-   "summary_zh": "文章梳理用大模型做合成社会智能体时的解读风险，建议在明确适用范围下把它当作高容量模式匹配器做准预测性插值，而不是替代概率推断。提出独立抽样、预注册人类基线、可靠性感知验证和子群校准等护栏，帮助研究者做原型与预测时避免范畴错误。",
+   "title_zh": "单作者论文提出把大模型当“模式匹配器”用，并给出社会科学仿真的四条护栏",
+   "summary_zh": "Emma Rose Madden 的论文讨论社会科学研究中把大模型当合成智能体使用的风险。结论是别把 LLM 输出当成概率推断的替代品，应把它重新定位为在明确适用范围内的准预测插值工具。论文给出了独立抽样、预注册人类基线等四条实用护栏。",
    "cluster": "2afe8c6941d4d2ab",
    "cluster_size": 1,
    "is_lead": true,
@@ -16930,6 +16931,7 @@
    "triaged": "2026-11-19T17:30:56Z",
    "relevant": true,
    "topics": [
+    "human-behavior",
     "eval",
     "social-sim"
    ],
@@ -17442,8 +17444,8 @@
     "仿真框架",
     "图结构"
    ],
-   "title_zh": "GAMMS：面向图结构环境的轻量多智能体对抗仿真框架",
-   "summary_zh": "GAMMS 面向可表示为图的环境，如城市路网和通信系统，强调可扩展、易用、可集成外部工具与快速可视化，支持启发式、优化和学习型智能体，包括使用大模型的智能体。定位是降低快速原型与大规模部署的门槛。",
+   "title_zh": "GAMMS：基于图的轻量级多智能体对抗仿真框架，支持城市路网与通信系统模拟",
+   "summary_zh": "作者发布了 GAMMS，一个开源的图结构多智能体仿真框架。它主打可扩展、易用、集成优先、可视化反馈快和贴近真实场景五个目标，能在普通硬件上跑城市道路网络和通信系统这类复杂场景。框架不限定智能体策略类型，支持启发式、优化式和学习式智能体，包括用大语言模型驱动的。",
    "cluster": "2d71bcc273fdcb24",
    "cluster_size": 1,
    "is_lead": true,
@@ -17453,7 +17455,8 @@
    "relevant": true,
    "topics": [
     "framework",
-    "urban"
+    "urban",
+    "world-env"
    ],
    "applied": false,
    "score1": 52,
@@ -17885,8 +17888,8 @@
     "政策推演",
     "微调"
    ],
-   "title_zh": "用英国家庭纵向调查数据微调 LLM，提升环境政策民意模拟的准确度",
-   "summary_zh": "作者把 UK Household Longitudinal Study 中的年龄、性别、收入、教育和地区等画像信息用于微调，生成合成受访者对环境政策的看法。卡方、余弦相似度、Jaccard 指数和 KL 散度显示，微调模型在人口特征还原上明显优于预训练模型。",
+   "title_zh": "用英国家庭追踪调查数据微调大模型，更准确模拟公众对环境政策的意见",
+   "summary_zh": "作者用英国纵向家庭研究的社会人口数据（年龄、性别、收入、教育、地区）微调大语言模型，让模型扮演不同人群生成对环境政策的看法。微调后的模型在多项指标上明显超过未微调的基线，合成意见与真实调查数据高度对齐。",
    "cluster": "2e0b58b315355f25",
    "cluster_size": 1,
    "is_lead": true,
@@ -17895,6 +17898,7 @@
    "triaged": "2026-11-20T02:29:13Z",
    "relevant": true,
    "topics": [
+    "social-sim",
     "human-behavior",
     "policy"
    ],
@@ -18942,8 +18946,8 @@
     "场景生成",
     "知识检索"
    ],
-   "title_zh": "ChatScene：LLM 智能体把自然语言指令变成 CARLA 安全关键场景",
-   "summary_zh": "ChatScene 先把语言指令拆成车辆行为、位置等子描述，再转成领域特定语言和仿真器代码，在 CARLA 里生成安全关键场景。作者训练了场景描述与代码配对的知识库做检索，称生成场景的碰撞率比基线高 15%。",
+   "title_zh": "ChatScene：用大模型智能体从自然语言生成自动驾驶安全关键测试场景",
+   "summary_zh": "ChatScene 是一个基于大语言模型的智能体，把非结构化的语言指令转成 CARLA 仿真里可执行的交通场景代码。它生成的场景让不同 RL 自动驾驶车的碰撞率比现有最优基线高 15%，用这些场景微调后碰撞率再降 9%。",
    "cluster": "3189b851eff08dd8",
    "cluster_size": 1,
    "is_lead": true,
@@ -18953,7 +18957,8 @@
    "relevant": true,
    "topics": [
     "urban",
-    "world-env"
+    "framework",
+    "eval"
    ],
    "applied": false,
    "score1": 54,
@@ -23561,7 +23566,7 @@
    "cluster": "3c8e24170a0e4ee2",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.88,
+   "hot": 14.87,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -26256,8 +26261,8 @@
     "LLM智能体",
     "评估方法"
    ],
-   "title_zh": "综述：LLM 智能体驱动的社会仿真，从个体到社会三层分类",
-   "summary_zh": "这篇综述把 LLM 智能体仿真分为个体仿真、场景仿真和社会仿真三类，逐类讨论架构与关键组件、目标与场景分类以及评估方法，主张这条路线从精细个体建模走向大规模社会现象复现。发表于 2024 年 12 月，属于较早的系统梳理。",
+   "title_zh": "复旦团队综述大模型智能体社会仿真：从个体、场景到社会三层递进",
+   "summary_zh": "这是一篇由复旦大学团队完成的综述，梳理了用大语言模型驱动的智能体做社会仿真的研究进展。作者把仿真分成个体仿真、场景仿真和社会仿真三类，三者从精细的个体建模递进到大规模社会现象。综述讨论了每类仿真的架构、目标分类和评测方法，并汇总了常用数据集与基准。",
    "cluster": "425f390be1d1e120",
    "cluster_size": 1,
    "is_lead": true,
@@ -26675,7 +26680,7 @@
    "cluster": "436c3f3208323140",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.47
+   "hot": 8.87
   },
   "438f92da92ae0190": {
    "id": "438f92da92ae0190",
@@ -27599,14 +27604,13 @@
     "多智能体强化学习",
     "服药依从性"
    ],
-   "title_zh": "多智能体强化学习在真实临床数据构建的二元模拟环境中提升服药依从性约3%",
-   "summary_zh": "针对接受造血细胞移植的青少年和青年及其照护伙伴，作者提出多智能体强化学习框架，每个智能体负责一个干预组件，在基于真实临床数据构建的二元模拟环境中训练。与随机投放干预相比，服药依从性提升约3%，后续将进入试验验证。",
+   "title_zh": "用多智能体强化学习为移植青少年个性化推送服药干预，依从性提升约 3%",
+   "summary_zh": "作者针对造血细胞移植后青少年与年轻成人服药依从性差的问题，提出多智能体强化学习框架，为患者与照护伙伴组成的二元组个性化推送三组件数字干预。每个智能体负责一个干预组件，融入领域知识后比扁平化智能体学习更快。在基于真实临床数据构建的二元组仿真环境中评估，依从性比随机推送提高约 3%。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:11:04Z",
    "relevant": true,
    "topics": [
-    "health",
-    "org"
+    "health"
    ],
    "score1": 62,
    "score2": 60,
@@ -27739,8 +27743,8 @@
     "制造调度",
     "智能体协商"
    ],
-   "title_zh": "用大模型智能体替代固定规则谈判，管理多品种小批量车间调度",
-   "summary_zh": "作者提出一个基于 LLM 的多智能体制造系统，把车间里的机器、招标方、投标方、思考与决策拆成五类模块，由 LLM 的推理能力完成协商，减少人工干预。文中指出传统多智能体协商依赖预定义启发式规则，强化学习方案则需为每个车间单独建仿真器训练。",
+   "title_zh": "用大语言模型智能体管理车间：免预训练的多智能体制造系统在真实车间实验中表现更优",
+   "summary_zh": "作者提出一套基于大语言模型的多智能体制造系统，用于智能车间调度。智能体由机器服务、招标、投标、思考与决策五个模块组成，靠系统提示词预定义，无需预训练。在真实车间环境实验中，该系统在完工时间和稳定性上优于其他方法。",
    "cluster": "46b9121b183e20b5",
    "cluster_size": 1,
    "is_lead": true,
@@ -27755,7 +27759,7 @@
    "score1": 58,
    "score2": 65,
    "model2": "Qwen3.8-27B",
-   "applied": false
+   "applied": true
   },
   "46c90421401ec6c2": {
    "id": "46c90421401ec6c2",
@@ -29035,8 +29039,8 @@
     "综述",
     "多智能体"
    ],
-   "title_zh": "综述梳理 LLM 游戏智能体的统一架构：记忆、推理与感知行动接口",
-   "summary_zh": "这篇综述用统一参考架构整理 LLM 游戏智能体研究：单智能体层面按记忆、推理、感知行动接口三部分归纳，多智能体层面讨论通信协议与组织模型如何支撑协作和角色分工。作者还提出按六类游戏划分的挑战导向分类，把动作类低延迟控制与沙盒世界的开放式目标生成区分开。",
+   "title_zh": "基于大模型的游戏智能体综述：统一架构梳理记忆、推理与感知行动三大组件",
+   "summary_zh": "这篇综述用统一参考架构整理了基于大语言模型的游戏智能体（LLMGA）研究。单智能体层面围绕记忆、推理、感知行动接口三个组件展开，多智能体层面讨论通信协议与组织模型如何支撑协调与角色分化。作者还按六类游戏类型建立挑战分类法，并维护了一份论文清单。",
    "cluster": "4a9036644eac9d36",
    "cluster_size": 1,
    "is_lead": true,
@@ -29046,8 +29050,8 @@
    "relevant": true,
    "topics": [
     "game",
-    "world-env",
-    "generative-agents"
+    "generative-agents",
+    "framework"
    ],
    "score1": 62,
    "score2": 85,
@@ -29225,7 +29229,7 @@
    "cluster": "4b21b4815c9b2d5c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.86,
+   "hot": 11.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T04:57:25Z",
    "relevant": true,
@@ -29293,7 +29297,7 @@
    "cluster": "4b55c71e9cce2644",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.58,
+   "hot": 11.78,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -32279,8 +32283,8 @@
     "电网",
     "需求响应"
    ],
-   "title_zh": "AutoB2G：LLM 智能体自动搭建建筑与电网联合仿真流程",
-   "summary_zh": "AutoB2G 把 CityLearn V2 与 Pandapower、OpenDSS 集成为建筑与配电网联合仿真环境，用有向无环图编码模块依赖。LLM 智能体据此从自然语言描述中检索、组合、执行并修复仿真管线，在真实配电网算例上提高了复杂工作流的可执行性。",
+   "title_zh": "AutoB2G：用大模型智能体自动编排建筑-电网协同仿真流程",
+   "summary_zh": "作者提出了 AutoB2G，一个把 CityLearn V2 与 Pandapower、OpenDSS 集成的建筑-电网协同仿真环境，支持平衡与三相不平衡电网仿真。仿真组件被组织成有向无环图，LLM 智能体据此从自然语言任务描述自动检索、组装、执行、验证并修复仿真流程。实验显示复杂工作流的可靠性和可执行性得到提升。",
    "cluster": "5161e9f679ba8559",
    "cluster_size": 1,
    "is_lead": true,
@@ -32290,8 +32294,7 @@
    "relevant": true,
    "topics": [
     "world-env",
-    "framework",
-    "policy"
+    "framework"
    ],
    "score1": 55,
    "score2": 65,
@@ -33341,12 +33344,26 @@
    "domain_guess": "application",
    "added": "2026-11-28T21:13:27Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 46,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 20,
+   "tags": [
+    "智能体安全",
+    "评测基准",
+    "红队测试"
+   ],
+   "title_zh": "英国AI安全研究所：GPT-5.4监控智能体在优化攻击下漏检率升至23%",
+   "summary_zh": "英国AI安全研究所测试了一个基于GPT-5.4的监控器（原作者曾在OpenAI做监控），标准攻击下漏检有害行为仅0.2%至0.5%，换成优化后的攻击方法后漏检率接近23%。研究结论是模拟测试本身不能证明监控器在真实部署中可靠。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-11-29T02:20:50Z",
+   "relevant": false,
+   "topics": [
+    "eval"
+   ],
+   "score1": 58,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "5408406205e1731d": {
    "id": "5408406205e1731d",
@@ -34553,7 +34570,7 @@
    "cluster": "56532dce8567fc86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.33,
+   "hot": 12.48,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -34979,8 +34996,8 @@
     "因果LLM",
     "知识图谱"
    ],
-   "title_zh": "对抗网络想象：因果 LLM 加知识图谱在数字孪生里生成并推演电信故障",
-   "summary_zh": "作者提出闭环框架，由因果 LLM 依据知识图谱中的网络依赖生成结构化故障场景，在数字孪生中执行并测量性能退化，再根据仿真反馈迭代改进场景。目标是把电信运维从故障后排查转向提前做韧性分析。",
+   "title_zh": "用因果大模型加数字孪生主动推演电信网络故障",
+   "summary_zh": "作者提出 Adversarial Network Imagination 框架，把因果大模型、知识图谱和数字孪生组成闭环，主动生成光纤中断、流量过载、级联故障等对抗性故障场景。故障场景在数字孪生中执行，量化性能损失并评估缓解策略，再根据仿真反馈迭代改进场景，让网络运维从被动响应转向提前防御。",
    "cluster": "582494f7de74fffb",
    "cluster_size": 1,
    "is_lead": true,
@@ -34989,8 +35006,9 @@
    "triaged": "2026-11-20T02:29:20Z",
    "relevant": true,
    "topics": [
-    "world-env",
-    "wargame"
+    "urban",
+    "framework",
+    "world-env"
    ],
    "applied": false,
    "score1": 54,
@@ -35112,8 +35130,8 @@
     "评测框架",
     "LLM-as-a-Jud"
    ],
-   "title_zh": "RPA-Check：用四阶段流水线自动评测大模型角色扮演智能体",
-   "summary_zh": "论文提出 RPA-Check，把角色扮演智能体的行为要求拆成布尔清单指标，经语义过滤后用 LLM-as-a-Judge 带思维链打分，并在法律取证严肃游戏 LLM Court 的五个场景上验证，可识别角色保真度问题。",
+   "title_zh": "RPA-Check：多阶段自动评测框架，发现 8-9B 小模型角色扮演一致性反超大模型",
+   "summary_zh": "作者提出 RPA-Check，一个评测 LLM 角色扮演智能体的四阶段自动框架：定义行为维度、扩展为布尔检查项、语义过滤、再用 LLM-as-a-Judge 打分。他们在法庭训练严肃游戏 LLM Court 的五个法律场景上验证，发现参数规模与程序一致性呈负相关，8-9B 的指令微调小模型表现超过容易谄媚用户的大模型。",
    "cluster": "58b649a84f87fa06",
    "cluster_size": 1,
    "is_lead": true,
@@ -35123,7 +35141,7 @@
    "relevant": true,
    "topics": [
     "eval",
-    "generative-agents"
+    "game"
    ],
    "applied": false,
    "score1": 52,
@@ -35652,8 +35670,8 @@
     "智能体测试",
     "开源框架"
    ],
-   "title_zh": "用离散事件仿真测试 BDI 多智能体系统，JaKtA 与 Alchemist 已做开源对接",
-   "summary_zh": "作者讨论如何把 BDI 智能体的控制流映射到离散事件仿真，使开发者能在仿真中测试与部署完全相同的规格，不用替代表示，以缩小仿真与真实系统的差距。他们用 JaKtA 与 Alchemist 两个已有工具做出开源原型，验证了不同粒度下的集成可行。",
+   "title_zh": "把 BDI 智能体控制流映射到离散事件仿真，实现可部署规格的仿真测试",
+   "summary_zh": "作者提出把 BDI 认知智能体的控制流直接映射到离散事件仿真（DES）上，让开发者测试的仿真规格与最终部署的完全一致，无需替代表示。他们用 JaKtA 和 Alchemist 两个已有工具做了开源原型集成，并展示不同映射粒度会带来不同的仿真保真度。",
    "cluster": "5a34c13b59c80d74",
    "cluster_size": 1,
    "is_lead": true,
@@ -35663,7 +35681,7 @@
    "relevant": true,
    "topics": [
     "framework",
-    "eval"
+    "world-env"
    ],
    "score1": 55,
    "score2": 65,
@@ -40191,7 +40209,7 @@
    "cluster": "65a6177cefba9d11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.06,
+   "hot": 18.78,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -44700,8 +44718,8 @@
     "信息传播",
     "评测指标"
    ],
-   "title_zh": "Contagion Tensor：量化多智能体 LLM 系统输出分布的耦合与放大",
-   "summary_zh": "作者提出 Contagion Tensor 和耦合放大因子 CAF，衡量 LLM 输出分布跨模态、跨智能体、跨时间步的耦合。在 GPT-4o-mini 上，纯文本 CAF 约 1.02，接入真实视觉后升到 1.72；多样化人格则让输出趋于收敛（CAF=0.88）。",
+   "title_zh": "传染张量：量化多智能体 LLM 输出分布耦合的测量框架及其审计",
+   "summary_zh": "作者提出传染张量框架，用 CAF 比率指标量化 LLM 输出分布在模态、智能体和时间步之间的耦合。仿真消融发现图像条件的超线性效应（CAF=1.40）在关闭图像扰动模块后塌缩为 0.87，GPT-4o-mini 真实 API 实验验证了超线性图像条件预测（CAF=1.72）。",
    "cluster": "6faa3fc99118a25c",
    "cluster_size": 1,
    "is_lead": true,
@@ -44710,8 +44728,8 @@
    "triaged": "2026-11-21T01:38:59Z",
    "relevant": true,
    "topics": [
-    "social-sim",
-    "eval"
+    "eval",
+    "social-sim"
    ],
    "score1": 60,
    "score2": 82,
@@ -47453,8 +47471,8 @@
     "决策支持",
     "综述"
    ],
-   "title_zh": "综述 LLM 在国家安全中的应用：美国空军已用于兵棋推演与摘要",
-   "summary_zh": "文章梳理大模型在国家安全领域的应用与风险，包括幻觉、数据隐私和对抗攻击，并讨论把 LLM 与决策论、贝叶斯推理结合以支撑决策。文中列举美国国防部及美国空军用 LLM 做兵棋推演和自动摘要的现有实践。",
+   "title_zh": "美军视角下的大语言模型国家安全应用：从兵棋推演到辅助决策的潜力与风险",
+   "summary_zh": "两位美国作者梳理了大语言模型在国家安全领域的应用前景与风险。文章认为LLM结合决策理论与贝叶斯推理可加速从数据到决策的转化，美国空军已将其用于兵棋推演和自动摘要。作者判断LLM虽有通用智能的火花，但更适合辅助角色而非主导战略决策。",
    "cluster": "771fa7dbc7ff0f96",
    "cluster_size": 1,
    "is_lead": true,
@@ -47463,8 +47481,7 @@
    "triaged": "2026-11-20T14:14:59Z",
    "relevant": true,
    "topics": [
-    "wargame",
-    "policy"
+    "wargame"
    ],
    "score1": 62,
    "score2": 60,
@@ -50014,7 +50031,7 @@
    "cluster": "7db283e3aa9596cf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.99,
+   "hot": 6.54,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -50213,8 +50230,8 @@
     "对抗训练",
     "培训仿真"
    ],
-   "title_zh": "VicSim：用GAN式对抗训练提升受害者角色模拟的拟人度",
-   "summary_zh": "VicSim针对情景化培训中的受害者模拟，从信息忠实度、情绪动态和语言风格三个维度建模，把情景化受害者建模与GAN式训练流程、关键信息提示结合。人类评分者认为其拟人程度优于GPT-4。",
+   "title_zh": "VicSim：用GAN对抗训练让大模型模拟受害者，真人评分超过GPT-4",
+   "summary_zh": "作者提出VicSim，一个面向情景式培训的受害者模拟器。它把受害者建模与GAN式对抗训练和基于关键信息的提示结合起来，从信息忠实度、情绪动态和语言风格三个维度提升模拟真实感。人类评估者打分显示，VicSim在拟人度上超过了GPT-4。",
    "cluster": "7e4320adea834c32",
    "cluster_size": 1,
    "is_lead": true,
@@ -50223,8 +50240,7 @@
    "triaged": "2026-11-19T17:31:59Z",
    "relevant": true,
    "topics": [
-    "human-behavior",
-    "eval"
+    "human-behavior"
    ],
    "applied": false,
    "score1": 52,
@@ -51711,14 +51727,13 @@
     "多智能体强化学习",
     "图神经网络"
    ],
-   "title_zh": "GNN 加持的多智能体强化学习让 10% 联网车辆把交通激波传播削减最多 80%",
-   "summary_zh": "作者提出去中心化的多智能体强化学习框架，用图神经网络让车辆仅凭局部信息和邻车交互学习协同控制策略。在可扩展的高速公路仿真中，即使只有 10% 车辆联网，交通激波传播也能减少最多 80%。",
+   "title_zh": "用图神经网络多智能体强化学习抑制交通冲击波，仅10%车辆联网也能减少80%传播",
+   "summary_zh": "作者提出一个去中心化的多智能体强化学习框架，把图神经网络接入联网自动驾驶车辆的控制架构，让车辆只用本地信息和邻居交互学出协同控制策略。在真实高速公路交通条件的仿真中，即使只有10%的车辆联网，交通冲击波的传播也能减少最多80%。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:08:55Z",
    "relevant": true,
    "topics": [
-    "urban",
-    "world-env"
+    "urban"
    ],
    "applied": false,
    "cluster": "826ac7cc8f3c7938",
@@ -52671,7 +52686,7 @@
    "cluster": "84b21af4658669d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.33,
+   "hot": 9.67,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -53425,7 +53440,7 @@
    "cluster": "87097a060214af63",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.42,
+   "hot": 13.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -54060,8 +54075,8 @@
     "金融市场仿真",
     "信息透明度"
    ],
-   "title_zh": "把透明度定义为观测延迟：多智能体仿真显示部分透明时社会福利最高",
-   "summary_zh": "作者从智能体视角把透明度定义为智能体观测环境状态的延迟，用多智能体强化学习在模拟金融市场中比较受约束与不受约束两类智能体。结果显示延迟对两类智能体的结果影响方向相反，存在一个使社会福利最大的部分透明区间。",
+   "title_zh": "把透明度建模为观测延迟：多智能体仿真发现社会福利最高的部分透明区间",
+   "summary_zh": "作者把多智能体系统里的透明度定义为智能体观测环境状态的延迟，用多智能体强化学习在模拟金融市场中测试不同延迟的影响。结果显示，受限与不受限两类智能体的收益随延迟呈相反趋势，存在一个部分透明的区间使社会福利最大。透明度并非越高越好。",
    "cluster": "88d84db85dd4ea17",
    "cluster_size": 1,
    "is_lead": true,
@@ -54071,7 +54086,7 @@
    "relevant": true,
    "topics": [
     "economy",
-    "eval"
+    "social-sim"
    ],
    "score1": 58,
    "score2": 65,
@@ -58055,8 +58070,8 @@
     "一致性",
     "评测基准"
    ],
-   "title_zh": "20 问游戏测试发现 LLM 无法在多轮对话中保持隐含目标",
-   "summary_zh": "作者设计 20 问式谜题游戏，让 LLM 秘密选定一个目标并用是/否回答猜测。结果显示，除非把目标明确写进上下文，LLM 的隐含目标会随轮次漂移，难以维持人格驱动模拟所需的行为一致性。",
+   "title_zh": "姚期智团队用20问谜题游戏测试：大模型缺乏稳定的内在信念",
+   "summary_zh": "作者设计了一个20问风格的谜题游戏，让大模型暗中选定一个目标物，再用是/否回答用户的猜测，以此检验它能否在多轮对话中坚持未明说的目标。结果显示，除非把已选目标明确写进上下文，模型的隐含目标会随轮次漂移。这说明当前大模型缺少支撑人格化模拟所需的稳定内在表征。",
    "cluster": "91403e38602c1d0b",
    "cluster_size": 1,
    "is_lead": true,
@@ -60887,7 +60902,7 @@
    "cluster": "971375198b0419b1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.51,
+   "hot": 7.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -66292,12 +66307,17 @@
    "domain_guess": "game",
    "added": "2026-11-28T21:13:27Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 33,
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-11-29T02:20:50Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a25772d06d49613c": {
    "id": "a25772d06d49613c",
@@ -73238,8 +73258,8 @@
     "情绪建模",
     "端侧部署"
    ],
-   "title_zh": "EmoMAS：贝叶斯编排的情绪感知多智能体谈判系统，面向端侧高风险场景",
-   "summary_zh": "EmoMAS 用贝叶斯编排器协调博弈论、强化学习和心理一致性三个智能体，把情绪决策从被动反应变成策略选择，并按谈判反馈更新各智能体可靠性。作者在债务、医疗、应急和教育四个端侧谈判基准上做了智能体对智能体仿真，小模型和大模型接入后均超过基线。",
+   "title_zh": "EmoMAS：贝叶斯多智能体框架让小模型也能在高风险谈判中做情绪策略",
+   "summary_zh": "EmoMAS 用一个贝叶斯编排器协调博弈论、强化学习和心理一致性三个专用智能体，把情绪表达当作策略变量来优化，让小语言模型在端侧高风险谈判中也能稳定发挥。作者发布了债务、医疗、应急、教育四个谈判基准，实验显示装上 EmoMAS 的 SLM 和 LLM 都超过了所有基线。",
    "cluster": "b3021f1cba087037",
    "cluster_size": 1,
    "is_lead": true,
@@ -73249,7 +73269,8 @@
    "relevant": true,
    "topics": [
     "org",
-    "framework"
+    "framework",
+    "eval"
    ],
    "applied": false,
    "score1": 50,
@@ -73781,7 +73802,7 @@
    "cluster": "b4d1668269dc5edb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.02,
+   "hot": 11.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
@@ -76280,7 +76301,7 @@
    "cluster": "bcbc6e9ed72f9565",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.9,
+   "hot": 16.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -79863,7 +79884,7 @@
    "cluster": "c5a70dd0609bfa7e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.55
+   "hot": 18.3
   },
   "c5ea418997695a4e": {
    "id": "c5ea418997695a4e",
@@ -79965,7 +79986,7 @@
    "cluster": "c5fad41f7b61d2ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.78
+   "hot": 6.35
   },
   "c60558e98558e0e7": {
    "id": "c60558e98558e0e7",
@@ -80533,8 +80554,8 @@
     "电动车充电",
     "能源仿真"
    ],
-   "title_zh": "对比两种独立多智能体强化学习策略，优化大规模电动车队充电",
-   "summary_zh": "论文在含价格信号、荷电状态和时间约束的仿真环境中，比较上下文组合老虎机与策略梯度两类独立多智能体强化学习方法，用于分散式电动车充电协调。实验覆盖不同拥堵水平和异构智能体混合配置，电价由真实光伏发电数据推导。",
+   "title_zh": "用独立多智能体强化学习优化大规模电动车队智能充电",
+   "summary_zh": "电动车大规模接入给电网带来峰值负荷、电压波动和线路过载等压力。作者比较了两种独立多智能体强化学习方法，上下文组合老虎机和策略梯度算法，让每辆车基于本地信息自主决定充电时机。在基于真实光伏发电数据的动态电价仿真中，两种方法在不同拥堵程度和异构智能体混合策略下都得到了评估。",
    "cluster": "c77ec3d3bfed2f2f",
    "cluster_size": 1,
    "is_lead": true,
@@ -80543,13 +80564,13 @@
    "triaged": "2026-11-21T23:30:38Z",
    "relevant": true,
    "topics": [
-    "economy",
-    "world-env"
+    "world-env",
+    "urban"
    ],
    "score1": 55,
    "score2": 65,
    "model2": "Qwen3.8-27B",
-   "applied": false
+   "applied": true
   },
   "c77f3861f45a1958": {
    "id": "c77f3861f45a1958",
@@ -82354,7 +82375,7 @@
    "cluster": "ccf0e1c839b42618",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.76
+   "hot": 9.14
   },
   "ccf98a938b2cc8ad": {
    "id": "ccf98a938b2cc8ad",
@@ -86978,8 +86999,8 @@
     "人格建模",
     "强化学习"
    ],
-   "title_zh": "Cognitive User Simulator：用隐藏顾虑建模用户，训练主动推销型对话智能体",
-   "summary_zh": "论文发现让模型条件于用户的潜在顾虑能解锁主动对话能力，据此构建 Cognitive User Simulator，把每个用户建模为可观察外部特征加隐藏内部顾虑的分层人格，并逐轮输出说服进展状态。作者进一步提出 Simulator-Induced Asymmetric-View Policy Optimization，把模拟出的顾虑和状态转移转成训练目标。",
+   "title_zh": "用认知用户模拟器解锁任务型对话智能体的主动性",
+   "summary_zh": "作者针对外呼销售等主动式任务型对话，指出后训练大模型偏保守、GRPO 等奖励塑形 RL 只能重加权被动策略的采样。他们构建了认知用户模拟器，把用户建模为外部特征加隐藏顾虑的分层人设，并逐轮输出说服进度状态。在此基础上提出非对称视角策略优化，把顾虑信息蒸馏进只看对话的可用视图。",
    "cluster": "d6ca2118dda38265",
    "cluster_size": 1,
    "is_lead": true,
@@ -86989,7 +87010,7 @@
    "relevant": true,
    "topics": [
     "human-behavior",
-    "org"
+    "framework"
    ],
    "applied": false,
    "score1": 55,
@@ -87276,8 +87297,8 @@
     "事故报告",
     "仿真"
    ],
-   "title_zh": "SoVAR：用 LLM 从事故报告抽取信息，自动生成可跨路网复用的自动驾驶测试场景",
-   "summary_zh": "SoVAR 用带语言模式设计的提示词引导大模型从文本事故报告中抽取事故信息，再求解事故相关约束，在仿真地图上重建场景。目标是解决现有重建方法抽取精度不足、难以匹配不同道路环境的问题。",
+   "title_zh": "SoVAR：从真实事故报告自动生成可跨道路结构的自动驾驶测试场景，找出 Apollo 五类安全违规",
+   "summary_zh": "作者做了 SoVAR 工具，用大语言模型从 NHTSA 事故报告里抽取事故信息，结合约束求解生成事故轨迹，再在不同地图结构上重建场景并转成测试场景。用它测试百度 Apollo 自动驾驶系统，找出了 5 类导致碰撞的安全违规。",
    "cluster": "d78342506a69effe",
    "cluster_size": 1,
    "is_lead": true,
@@ -87287,12 +87308,12 @@
    "relevant": true,
    "topics": [
     "urban",
-    "world-env"
+    "eval"
    ],
    "score1": 58,
    "score2": 65,
    "model2": "Qwen3.8-27B",
-   "applied": false
+   "applied": true
   },
   "d7996abb7723d18d": {
    "id": "d7996abb7723d18d",
@@ -91097,7 +91118,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.95
+   "hot": 25.23
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -91153,8 +91174,8 @@
     "多智能体",
     "开源代码"
    ],
-   "title_zh": "LLM 多智能体自动为数字孪生仿真模型设定参数，代码已开源",
-   "summary_zh": "作者设计了一套多智能体框架，让分工为观察、推理、决策、总结的 LLM 智能体与数字孪生仿真交互，自主搜索能满足用户目标的可行参数组合。论文用案例研究演示效果，代码和可视化 demo 放在 GitHub 上。",
+   "title_zh": "斯图加特大学团队用多智能体 LLM 系统自动完成数字孪生仿真模型的参数化",
+   "summary_zh": "作者设计了一个多智能体框架，用大语言模型智能体自动探索数字孪生仿真模型的参数空间，找到能满足给定目标的可行参数配置。系统包含负责观察、推理、决策和总结的专用智能体，可动态与仿真交互。案例研究验证了功能，代码和演示已开源。",
    "cluster": "e1cc72e8f9ed637e",
    "cluster_size": 1,
    "is_lead": true,
@@ -91163,8 +91184,8 @@
    "triaged": "2026-11-20T14:13:49Z",
    "relevant": true,
    "topics": [
-    "world-env",
-    "framework"
+    "framework",
+    "world-env"
    ],
    "applied": false,
    "score1": 55,
@@ -93407,8 +93428,8 @@
     "基准",
     "仿真环境"
    ],
-   "title_zh": "SafeAgentBench 发布 750 个任务，评测具身 LLM 智能体任务规划中的安全隐患",
-   "summary_zh": "基准包含 750 个可执行任务，覆盖 10 类潜在危险与 3 种任务类型，并配套 SafeAgentEnv 环境，支持 17 个高层动作与多智能体执行。实验显示现有智能体在显性与隐性危险任务上的安全规划仍有明显缺口。",
+   "title_zh": "SafeAgentBench：首个评测具身 LLM 智能体安全任务规划的交互式仿真基准",
+   "summary_zh": "作者发布了 SafeAgentBench，这是首个在交互式仿真环境中评测具身 LLM 智能体安全任务规划的基准，包含 750 个任务、10 类潜在危害和 3 种任务类型。实验测了 9 个主流基线，结果不乐观：最注重安全的基线对详细描述的危险任务拒绝率也只有 10%，而且换用不同的 LLM 驱动智能体，安全意识也没有明显改善。",
    "cluster": "e79ace9f69852390",
    "cluster_size": 1,
    "is_lead": true,
@@ -94316,7 +94337,7 @@
    "cluster": "ea4ec8bb42c1fcbf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.49,
+   "hot": 7.02,
    "score1": 58,
    "score2": 75,
    "model2": "Qwen3.8-27B"
@@ -94761,7 +94782,7 @@
    "cluster": "eb23f0e3187b6aeb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.77,
+   "hot": 23.19,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T09:40:49Z",
    "relevant": true,
@@ -96272,8 +96293,8 @@
     "机器人协商",
     "开源代码"
    ],
-   "title_zh": "MARLIN：LLM 语言协商引导多智能体强化学习，早期训练表现优于标准 MARL",
-   "summary_zh": "MARLIN 让大模型在强化学习策略尚未学到有效行为前提供高层规划，机器人用语言模型协商动作并生成计划引导策略学习，训练中在 RL 与语言协商之间动态切换。在仿真和实体机器人上、本地与远程模型都做了评估，早期训练性能高于标准多智能体强化学习，最终性能受影响有限。代码已开源。",
+   "title_zh": "MARLIN：用大模型谈判引导多机器人强化学习，早期训练更安全高效",
+   "summary_zh": "MARLIN 在多智能体强化学习训练早期引入大语言模型，让机器人用语言谈判行动、生成计划来引导策略学习，并在训练过程中动态切换两种模式。仿真和实体机器人实验都显示，该混合方法在训练早期性能更高，对最终性能影响很小。",
    "cluster": "ee69fdf7a4e464c5",
    "cluster_size": 1,
    "is_lead": true,
@@ -96282,8 +96303,8 @@
    "triaged": "2026-11-21T09:59:56Z",
    "relevant": true,
    "topics": [
-    "org",
-    "framework"
+    "framework",
+    "org"
    ],
    "score1": 60,
    "score2": 65,
@@ -98118,7 +98139,7 @@
    "cluster": "f22c13987bf9ec77",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.26
+   "hot": 8.67
   },
   "f23f3f241ac47b98": {
    "id": "f23f3f241ac47b98",
@@ -98875,8 +98896,8 @@
     "网络仿真",
     "LLM 规划"
    ],
-   "title_zh": "AURA 用云端 LLM 做高层规划、基站作 MARL 智能体，仿真 6G 场景切换掉线请求减半",
-   "summary_zh": "AURA 把云端 LLM 的高层规划与基站侧多智能体强化学习的本地决策结合，LLM 生成目标和子目标，基站智能体在信任机制约束下自主执行，并用批量通信降低时延。仿真 6G 场景中正常和高流量下切换掉线请求减少一半以上，系统故障下降；智能体仅在不到 60% 的情况下采用 LLM 输入。",
+   "title_zh": "AURA：用云端 LLM 规划加基站 MARL 执行，6G 网络掉话请求减半",
+   "summary_zh": "作者提出 AURA 框架，把云端大模型负责高层规划、基站作为多智能体强化学习智能体做本地决策，并用信任机制平衡两者。在模拟 6G 场景中，正常和高流量下掉话请求减少一半以上，系统故障降低。智能体只有不到 60% 的情况采纳 LLM 输入，说明外部指导是补充而非替代本地学习。",
    "cluster": "f3b107b32a642876",
    "cluster_size": 1,
    "is_lead": true,
@@ -98885,8 +98906,8 @@
    "triaged": "2026-11-21T09:59:56Z",
    "relevant": true,
    "topics": [
-    "framework",
-    "eval"
+    "urban",
+    "framework"
    ],
    "score1": 55,
    "score2": 65,
@@ -99727,8 +99748,8 @@
     "推荐系统",
     "强化学习"
    ],
-   "title_zh": "面向推荐系统的 LLM 用户模拟器：逻辑模型加统计模型的集成方案",
-   "summary_zh": "作者提出用 LLM 显式分析物品特征并提炼用户情感，再设计逻辑模型模仿真实交互，并与统计模型集成为集成模型，以提升用户模拟的可靠性和可解释性，用于加速强化学习推荐系统的训练迭代。材料未给出具体实验数字。",
+   "title_zh": "用大模型构建用户模拟器，为强化学习推荐系统生成高保真训练数据",
+   "summary_zh": "作者提出了一个由大模型驱动的用户模拟器，用显式逻辑建模用户偏好，让大模型分析物品特征并提炼用户情感，再结合统计模型组成集成模型来模拟用户交互。在五个数据集上的定量和定性实验验证了模拟器在多种推荐场景下的有效性和稳定性。",
    "cluster": "f712dad26d4def88",
    "cluster_size": 1,
    "is_lead": true,
@@ -100115,17 +100136,17 @@
     "能源仿真",
     "多智能体"
    ],
-   "title_zh": "CityLearn v2：用美国建筑存量负荷数据生成虚拟社区，支持多智能体能源调度基准测试",
-   "summary_zh": "CityLearn v2 基于美国建筑存量终端用能负荷数据构建虚拟的电网互动社区，支持多智能体分布式能源控制和动态住户反馈。论文给出电池充放电、车网互动和热泵调峰时热舒适度的强化学习应用示例。",
+   "title_zh": "CityLearn v2：用真实建筑负荷数据构建电网互动社区仿真环境",
+   "summary_zh": "作者发布了 CityLearn v2，一个用于电网互动社区能源管理的仿真环境。它基于美国建筑存量端用负荷数据集构建虚拟社区，支持多智能体控制分布式能源资源，并引入住户动态反馈。文中用强化学习示例管理电池充放电、车辆到电网控制和热泵调节下的热舒适度。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:08:55Z",
    "relevant": true,
    "topics": [
+    "world-env",
     "framework",
-    "urban",
-    "world-env"
+    "urban"
    ],
-   "applied": false,
+   "applied": true,
    "cluster": "f7fcefcd7ee90b76",
    "cluster_size": 1,
    "is_lead": true,
@@ -100322,7 +100343,7 @@
    "cluster": "f88b32686a7aa762",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.41,
+   "hot": 13.49,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
