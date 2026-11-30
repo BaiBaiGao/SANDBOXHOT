@@ -18089,6 +18089,606 @@
    "completion": 269,
    "reasoning": 0,
    "credits": 0.27416
+  },
+  {
+   "at": "2026-11-30T02:02:49Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 2661,
+   "cached": 0,
+   "completion": 126,
+   "reasoning": 0,
+   "credits": 0.0633
+  },
+  {
+   "at": "2026-11-30T02:02:57Z",
+   "model": "GLM-5.3",
+   "purpose": "story",
+   "prompt": 2446,
+   "cached": 0,
+   "completion": 185,
+   "reasoning": 0,
+   "credits": 0.49496
+  },
+  {
+   "at": "2026-11-30T02:03:08Z",
+   "model": "GLM-5.3",
+   "purpose": "digest-brainstorm",
+   "prompt": 4679,
+   "cached": 0,
+   "completion": 737,
+   "reasoning": 12,
+   "credits": 1.16136
+  },
+  {
+   "at": "2026-11-30T02:03:17Z",
+   "model": "GLM-5.3",
+   "purpose": "digest-brainstorm",
+   "prompt": 4679,
+   "cached": 0,
+   "completion": 635,
+   "reasoning": 15,
+   "credits": 1.10424
+  },
+  {
+   "at": "2026-11-30T02:03:28Z",
+   "model": "GLM-5.3",
+   "purpose": "digest-brainstorm",
+   "prompt": 4864,
+   "cached": 0,
+   "completion": 842,
+   "reasoning": 0,
+   "credits": 1.24976
+  },
+  {
+   "at": "2026-11-30T02:03:34Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1564,
+   "cached": 1024,
+   "completion": 262,
+   "reasoning": 0,
+   "credits": 0.27408
+  },
+  {
+   "at": "2026-11-30T02:03:41Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1550,
+   "cached": 1024,
+   "completion": 290,
+   "reasoning": 0,
+   "credits": 0.28752
+  },
+  {
+   "at": "2026-11-30T02:03:49Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1797,
+   "cached": 1024,
+   "completion": 432,
+   "reasoning": 0,
+   "credits": 0.40656
+  },
+  {
+   "at": "2026-11-30T02:03:57Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1804,
+   "cached": 1024,
+   "completion": 454,
+   "reasoning": 0,
+   "credits": 0.42
+  },
+  {
+   "at": "2026-11-30T02:04:03Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1862,
+   "cached": 1024,
+   "completion": 476,
+   "reasoning": 0,
+   "credits": 0.4416
+  },
+  {
+   "at": "2026-11-30T02:04:09Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1791,
+   "cached": 1024,
+   "completion": 420,
+   "reasoning": 0,
+   "credits": 0.39888
+  },
+  {
+   "at": "2026-11-30T02:04:14Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1792,
+   "cached": 1024,
+   "completion": 418,
+   "reasoning": 0,
+   "credits": 0.39792
+  },
+  {
+   "at": "2026-11-30T02:04:20Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1856,
+   "cached": 1024,
+   "completion": 396,
+   "reasoning": 0,
+   "credits": 0.39584
+  },
+  {
+   "at": "2026-11-30T02:04:27Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1801,
+   "cached": 1024,
+   "completion": 436,
+   "reasoning": 0,
+   "credits": 0.40944
+  },
+  {
+   "at": "2026-11-30T02:04:33Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1831,
+   "cached": 1024,
+   "completion": 465,
+   "reasoning": 0,
+   "credits": 0.43048
+  },
+  {
+   "at": "2026-11-30T02:04:38Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1819,
+   "cached": 1024,
+   "completion": 390,
+   "reasoning": 0,
+   "credits": 0.38656
+  },
+  {
+   "at": "2026-11-30T02:04:43Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1752,
+   "cached": 1024,
+   "completion": 350,
+   "reasoning": 0,
+   "credits": 0.35344
+  },
+  {
+   "at": "2026-11-30T02:04:48Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1706,
+   "cached": 1024,
+   "completion": 383,
+   "reasoning": 0,
+   "credits": 0.36456
+  },
+  {
+   "at": "2026-11-30T02:04:54Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1789,
+   "cached": 1024,
+   "completion": 423,
+   "reasoning": 0,
+   "credits": 0.40024
+  },
+  {
+   "at": "2026-11-30T02:05:00Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1910,
+   "cached": 1024,
+   "completion": 560,
+   "reasoning": 0,
+   "credits": 0.49632
+  },
+  {
+   "at": "2026-11-30T02:05:05Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1702,
+   "cached": 1024,
+   "completion": 362,
+   "reasoning": 4,
+   "credits": 0.35216
+  },
+  {
+   "at": "2026-11-30T02:05:11Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1780,
+   "cached": 1024,
+   "completion": 401,
+   "reasoning": 6,
+   "credits": 0.38648
+  },
+  {
+   "at": "2026-11-30T02:05:17Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1817,
+   "cached": 1024,
+   "completion": 455,
+   "reasoning": 0,
+   "credits": 0.42264
+  },
+  {
+   "at": "2026-11-30T02:05:23Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1753,
+   "cached": 1024,
+   "completion": 405,
+   "reasoning": 0,
+   "credits": 0.3844
+  },
+  {
+   "at": "2026-11-30T02:05:30Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1866,
+   "cached": 1024,
+   "completion": 506,
+   "reasoning": 0,
+   "credits": 0.45904
+  },
+  {
+   "at": "2026-11-30T02:05:35Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1802,
+   "cached": 1024,
+   "completion": 411,
+   "reasoning": 0,
+   "credits": 0.3956
+  },
+  {
+   "at": "2026-11-30T02:05:41Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1862,
+   "cached": 1024,
+   "completion": 394,
+   "reasoning": 0,
+   "credits": 0.39568
+  },
+  {
+   "at": "2026-11-30T02:05:47Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1781,
+   "cached": 1024,
+   "completion": 408,
+   "reasoning": 0,
+   "credits": 0.39056
+  },
+  {
+   "at": "2026-11-30T02:05:52Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1792,
+   "cached": 1024,
+   "completion": 351,
+   "reasoning": 0,
+   "credits": 0.3604
+  },
+  {
+   "at": "2026-11-30T02:05:56Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1715,
+   "cached": 1024,
+   "completion": 329,
+   "reasoning": 0,
+   "credits": 0.33576
+  },
+  {
+   "at": "2026-11-30T02:06:03Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1819,
+   "cached": 1024,
+   "completion": 438,
+   "reasoning": 0,
+   "credits": 0.41344
+  },
+  {
+   "at": "2026-11-30T02:06:08Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1736,
+   "cached": 1024,
+   "completion": 350,
+   "reasoning": 0,
+   "credits": 0.35088
+  },
+  {
+   "at": "2026-11-30T02:06:15Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1868,
+   "cached": 1024,
+   "completion": 526,
+   "reasoning": 0,
+   "credits": 0.47056
+  },
+  {
+   "at": "2026-11-30T02:06:20Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1769,
+   "cached": 1024,
+   "completion": 407,
+   "reasoning": 0,
+   "credits": 0.38808
+  },
+  {
+   "at": "2026-11-30T02:06:27Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1836,
+   "cached": 1024,
+   "completion": 460,
+   "reasoning": 0,
+   "credits": 0.42848
+  },
+  {
+   "at": "2026-11-30T02:06:31Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1091,
+   "cached": 512,
+   "completion": 254,
+   "reasoning": 0,
+   "credits": 0.25536
+  },
+  {
+   "at": "2026-11-30T02:06:36Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1130,
+   "cached": 512,
+   "completion": 277,
+   "reasoning": 0,
+   "credits": 0.27448
+  },
+  {
+   "at": "2026-11-30T02:06:40Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1055,
+   "cached": 512,
+   "completion": 200,
+   "reasoning": 0,
+   "credits": 0.21936
+  },
+  {
+   "at": "2026-11-30T02:06:44Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1131,
+   "cached": 512,
+   "completion": 202,
+   "reasoning": 0,
+   "credits": 0.23264
+  },
+  {
+   "at": "2026-11-30T02:06:49Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1250,
+   "cached": 512,
+   "completion": 340,
+   "reasoning": 0,
+   "credits": 0.32896
+  },
+  {
+   "at": "2026-11-30T02:06:54Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1231,
+   "cached": 512,
+   "completion": 290,
+   "reasoning": 0,
+   "credits": 0.29792
+  },
+  {
+   "at": "2026-11-30T02:06:58Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1095,
+   "cached": 512,
+   "completion": 243,
+   "reasoning": 0,
+   "credits": 0.24984
+  },
+  {
+   "at": "2026-11-30T02:07:03Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1196,
+   "cached": 512,
+   "completion": 258,
+   "reasoning": 0,
+   "credits": 0.2744
+  },
+  {
+   "at": "2026-11-30T02:07:07Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1131,
+   "cached": 512,
+   "completion": 208,
+   "reasoning": 0,
+   "credits": 0.236
+  },
+  {
+   "at": "2026-11-30T02:07:12Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1153,
+   "cached": 512,
+   "completion": 348,
+   "reasoning": 0,
+   "credits": 0.31792
+  },
+  {
+   "at": "2026-11-30T02:07:16Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1048,
+   "cached": 512,
+   "completion": 208,
+   "reasoning": 0,
+   "credits": 0.22272
+  },
+  {
+   "at": "2026-11-30T02:07:21Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1033,
+   "cached": 512,
+   "completion": 231,
+   "reasoning": 0,
+   "credits": 0.2332
+  },
+  {
+   "at": "2026-11-30T02:07:26Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1216,
+   "cached": 512,
+   "completion": 352,
+   "reasoning": 0,
+   "credits": 0.33024
+  },
+  {
+   "at": "2026-11-30T02:07:31Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1088,
+   "cached": 512,
+   "completion": 265,
+   "reasoning": 0,
+   "credits": 0.26104
+  },
+  {
+   "at": "2026-11-30T02:07:35Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1144,
+   "cached": 512,
+   "completion": 286,
+   "reasoning": 0,
+   "credits": 0.28176
+  },
+  {
+   "at": "2026-11-30T02:07:40Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1179,
+   "cached": 512,
+   "completion": 322,
+   "reasoning": 0,
+   "credits": 0.30752
+  },
+  {
+   "at": "2026-11-30T02:07:45Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1043,
+   "cached": 512,
+   "completion": 246,
+   "reasoning": 0,
+   "credits": 0.2432
+  },
+  {
+   "at": "2026-11-30T02:07:50Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1214,
+   "cached": 512,
+   "completion": 369,
+   "reasoning": 0,
+   "credits": 0.33944
+  },
+  {
+   "at": "2026-11-30T02:07:55Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1128,
+   "cached": 512,
+   "completion": 262,
+   "reasoning": 0,
+   "credits": 0.26576
+  },
+  {
+   "at": "2026-11-30T02:07:59Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1156,
+   "cached": 512,
+   "completion": 299,
+   "reasoning": 0,
+   "credits": 0.29096
+  },
+  {
+   "at": "2026-11-30T02:08:03Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1133,
+   "cached": 512,
+   "completion": 204,
+   "reasoning": 0,
+   "credits": 0.23408
+  },
+  {
+   "at": "2026-11-30T02:08:07Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1209,
+   "cached": 512,
+   "completion": 210,
+   "reasoning": 0,
+   "credits": 0.2496
+  },
+  {
+   "at": "2026-11-30T02:08:13Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1194,
+   "cached": 512,
+   "completion": 395,
+   "reasoning": 0,
+   "credits": 0.3508
+  },
+  {
+   "at": "2026-11-30T02:08:18Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1196,
+   "cached": 512,
+   "completion": 305,
+   "reasoning": 0,
+   "credits": 0.30072
+  },
+  {
+   "at": "2026-11-30T02:08:22Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-backfill",
+   "prompt": 1115,
+   "cached": 512,
+   "completion": 251,
+   "reasoning": 0,
+   "credits": 0.25752
   }
  ]
 }
