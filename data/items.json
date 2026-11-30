@@ -1575,8 +1575,8 @@
     "推荐系统",
     "综述"
    ],
-   "title_zh": "智能体推荐系统综述：把智能体当作模拟用户",
-   "summary_zh": "综述按自主性程度把智能体推荐系统分为智能体辅助推荐、智能体即推荐者、智能体即用户模拟器三类，并梳理各自的架构、记忆与工具使用，以及自动化指标、LLM 评判和基于仿真的评测方法及其局限。",
+   "title_zh": "智能体推荐系统综述：按自主程度划分三种范式并梳理评测与开放问题",
+   "summary_zh": "这是一篇关于大模型智能体推荐系统的综述。作者提出按自主程度统一分类的框架，把现有工作分为智能体辅助推荐、智能体即推荐器、智能体即用户模拟器三种范式，并逐一分析各范式采用的架构与关键组件。综述还梳理了评测方法及其局限，指出轨迹级评估、智能体贡献分析和用户模拟校准等未解决的问题。",
    "cluster": "045163ecd1444c47",
    "cluster_size": 1,
    "is_lead": true,
@@ -2706,6 +2706,67 @@
     "eval"
    ],
    "applied": true
+  },
+  "0622b6779b2fd008": {
+   "id": "0622b6779b2fd008",
+   "url": "https://arxiv.org/abs/2611.36831",
+   "title": "A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents",
+   "text": "Serving large language models (LLMs) efficiently is a recurring, time-critical optimization problem: each new model, hardware platform, and workload reopens the search for the serving configuration and code that maximize tokens per GPU under a latency objective. We call the time this search takes to reach a competitive operating point the time-to-efficiency of a deployment. The search is increasingly delegated to AI coding agents, yet writing code is no longer what limits time-to-efficiency. Every optimization candidate must be benchmarked end to end on GPUs that could otherwise serve traffic, and new candidates for coding agents cannot start until these benchmarks finish. This paper presents A2Optimizer, an Agentic AI based serving-stack Optimizer that shortens time-to-efficiency by removing most of this GPU benchmarking from the optimization loop. A2Optimizer couples coding agents with A2Sim, our performance simulator, which serves as a surrogate for the target LLM serving infrastructure. Most candidates are thus evaluated in simulation on CPUs, and GPUs are needed mainly for validation, which lets A2Optimizer substantially reduce time-to-efficiency compared with a baseline agent loop for optimizing LLM serving.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-27T03:02:25Z",
+   "authors": [
+    "Taekwon Lee",
+    "Kyoungho Jeun",
+    "Hyeseong Kim",
+    "Jiin Kim",
+    "Gunho Park",
+    "Byeongjun Shin",
+    "Seungjun Lee",
+    "Wontak Ryu",
+    "Seunghyun Lee",
+    "Deukwoong Woo",
+    "Woong Park",
+    "Minyoung Kim"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.36831",
+    "categories": [
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 72,
+   "kw_terms": [
+    "simulation",
+    "simulator",
+    "llm",
+    "llms",
+    "large language model",
+    "language model",
+    "agentic",
+    "agents"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 72,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "0622b6779b2fd008",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 22.35
   },
   "063221652bf2a599": {
    "id": "063221652bf2a599",
@@ -3927,8 +3988,8 @@
     "提示工程",
     "信息检索"
    ],
-   "title_zh": "对比式上下文反馈能否提升 LLM 用户模拟效果",
-   "summary_zh": "研究把对比训练的思路搬到提示工程，在交互式信息检索的用户模拟中给模型提供已判定相关、不相关或两者兼有的文档摘要，考察不同上下文信息形态对模拟效果的影响。材料未给出具体结论数据。",
+   "title_zh": "用对比式反馈提示改进交互式信息检索中的 LLM 用户模拟",
+   "summary_zh": "Kruff 等人研究在交互式信息检索场景下，把对比训练的思路用于提示工程，让 LLM 模拟用户。做法是在提示中给出已判定为相关、不相关或两类文档的摘要作为隐式上下文，模拟用户的知识状态。实验比较了不同上下文配置对模拟用户表现的影响，为构建更真实的 LLM 模拟用户打下基础。",
    "cluster": "087c6e0424f7ca3b",
    "cluster_size": 1,
    "is_lead": true,
@@ -5284,8 +5345,8 @@
     "多智能体协作",
     "应用范式"
    ],
-   "title_zh": "YeasierAgent 提出以智能体社交沙盒构建跨平台应用的新范式",
-   "summary_zh": "论文提出 YeasierAgent，把应用定义为用户、智能体与叙事世界共同协作的空间，用智能体、场景、对话等跨平台交互单元替代固定图形布局，并把情感陪伴与工具执行统一在同一个体验沙盒中。文中未给出量化评测结果。",
+   "title_zh": "YeasierAgent：用智能体、场景与对话做跨平台应用搭建的沙盒范式",
+   "summary_zh": "作者提出 YeasierAgent，一种基于共生智能体、叙事世界和场景感知交互的应用构建范式。它把应用重新定义为用户、智能体与世界之间的协作空间，用平台无关的交互单元替代固定图形界面，实现智能体原生应用的快速跨平台搭建，并在一个沙盒里同时承载情感陪伴和工具执行两类能力。",
    "cluster": "0c21888348cb7bb5",
    "cluster_size": 1,
    "is_lead": true,
@@ -5294,8 +5355,9 @@
    "triaged": "2026-11-21T23:30:42Z",
    "relevant": true,
    "topics": [
-    "generative-agents",
-    "world-env"
+    "world-env",
+    "framework",
+    "generative-agents"
    ],
    "applied": false,
    "score1": 48,
@@ -5355,7 +5417,7 @@
    "cluster": "0c62bc20e5192e24",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.17,
+   "hot": 7.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -7689,8 +7751,8 @@
     "多智能体",
     "合成数据"
    ],
-   "title_zh": "HyperLLM：用多智能体协作让大模型生成超图数据",
-   "summary_zh": "针对真实超图数据在规模和多样性上的稀缺，作者提出 HyperLLM，用多个 LLM 智能体协作模拟超图的形成与演化，生成符合真实网络特征的大规模超图。框架结合提示与结构反馈机制来约束生成结果。",
+   "title_zh": "HyperLLM：用大模型多智能体协作生成贴近真实结构的高阶超图",
+   "summary_zh": "真实超图数据稀缺，限制了高阶学习算法的发展。作者提出 HyperLLM，用大模型多智能体协作模拟超图的形成与演化，结合提示与结构反馈机制。在多个数据集上的实验显示，生成的超图在结构和时序模式上保真度高，且只需很少的统计先验。",
    "cluster": "1390263b48ccc506",
    "cluster_size": 1,
    "is_lead": true,
@@ -7747,7 +7809,7 @@
    "cluster": "13a0c3ba04fb07c9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.86,
+   "hot": 8.55,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -12872,6 +12934,44 @@
    "topics": [],
    "applied": false
   },
+  "213c5287600682ea": {
+   "id": "213c5287600682ea",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdUVEODl3amZQTjVzSXZZSkdLMUNxMnRZYzdrWUtnZk5aQ3VXTDRROUFraVpkbnBZTkd2VThvc21uMGx5QnBUd1VuWFFUNHdjR3pGVEVYRlhqWHlUNzJ5eU1DNXJOVHEweGp3VWsyRjNndWJhdlY2eExOMlZlbWRZbVhta3VLaUg3a211bEsyUTRVRmJnR19YbE9jeDRwUnFCTFZPTE9xR2poWHd2UTJwU2dwQXhLT244aXZrWC1OMmZ2akZSaXF1ZnRVRQ?oc=5",
+   "title": "Siemens combines AI agents with physics-based simulation - Electronics Weekly",
+   "text": "Siemens combines AI agents with physics-based simulation Electronics Weekly",
+   "source_id": "gnews-app-policy-sim",
+   "source_name": "Google 新闻 · 政策/城市/应急推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T11:26:34Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "ai agent",
+    "ai agents",
+    "agents",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "213c5287600682ea",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 59.48
+  },
   "21a916e5f77a85a5": {
    "id": "21a916e5f77a85a5",
    "url": "https://arxiv.org/abs/2508.17711",
@@ -14879,8 +14979,8 @@
     "推荐系统",
     "偏好对齐"
    ],
-   "title_zh": "用推荐系统里的真实用户反馈微调轻量模型，做偏好对齐的用户模拟器",
-   "summary_zh": "针对大模型模拟推荐系统用户时任务对齐不足、大规模仿真又要求效率的问题，作者先用大模型为仿真样本生成决策过程作为解释性理由以降低歧义，再按不确定性估计和行为采样蒸馏出高信息量样本，据此微调轻量模型当用户模拟器。",
+   "title_zh": "用推荐系统中的用户反馈微调轻量 LLM，构建偏好对齐的用户模拟器",
+   "summary_zh": "作者提出一个数据构建框架，利用推荐系统里海量但含噪的用户反馈来微调轻量级大模型作为用户模拟器。框架先用 LLM 为模拟样本生成决策过程作为解释性依据，再基于不确定性估计和行为采样做数据蒸馏，筛出信息量大且去噪的样本。实验显示微调后的模型在人类偏好对齐和领域内推理上都有明显提升。",
    "cluster": "2645af668aef5b64",
    "cluster_size": 1,
    "is_lead": true,
@@ -14890,7 +14990,7 @@
    "relevant": true,
    "topics": [
     "human-behavior",
-    "economy"
+    "framework"
    ],
    "applied": false,
    "score1": 52,
@@ -22208,8 +22308,8 @@
     "智能体建模",
     "LLM 抽取"
    ],
-   "title_zh": "用 LLM 做 536 篇疾病传播智能体建模论文的系统综述，GPT-5.0 论文级准确率 81.67%",
-   "summary_zh": "研究搭建 LLM 流水线，从 536 篇同行评审的智能体建模论文中抽取模型信息，并与人工综述对比。GPT-4.1 论文级准确率约 77.95%，GPT-5.0 约 81.67%；字段级准确率在 32.40% 到 100% 之间，越主观的字段越不可靠。",
+   "title_zh": "用 GPT-4.1 和 GPT-5 自动提取 536 篇疾病传播建模论文，论文级准确率约八成",
+   "summary_zh": "作者构建了一条 LLM 流水线，从 536 篇经同行评审的智能体疾病传播建模论文中提取模型相关信息，并与人工系统综述对照。GPT-4.1 论文级准确率约 77.95%，GPT-5 达到 81.67%，字段级准确率在 32.40% 到 100% 之间。他们还发现多个 LLM 之间的不一致可以作为幻觉或人工数据噪声的信号。",
    "cluster": "39043a7863c41ff3",
    "cluster_size": 1,
    "is_lead": true,
@@ -23573,7 +23673,7 @@
    "cluster": "3c8e24170a0e4ee2",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.56,
+   "hot": 9.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -26164,8 +26264,8 @@
     "合成查询",
     "LLM"
    ],
-   "title_zh": "用 LLM 与真人分别生成“话到嘴边”查询，验证合成查询可用于检索系统评测",
-   "summary_zh": "针对话到嘴边（TOT）检索评测数据难收集的问题，作者提出用 LLM 和真人两种方式诱导 TOT 查询。LLM 用户模拟器批量生成的合成查询在电影领域与基于社区问答的查询对检索系统的排序高度相关，语言上也相似；真人侧则用视觉刺激界面让参与者进入 TOT 状态。",
+   "title_zh": "用大模型和真人实验生成“话到嘴边”查询，仿真评测检索系统",
+   "summary_zh": "作者提出两种生成“话到嘴边”（TOT）查询的方法：用大模型模拟TOT用户批量合成查询，以及用视觉刺激让真人进入TOT状态后自然提问。在电影领域，两种查询对检索系统的排序结果都与社区问答网站的真实查询高度相关，已被TREC 2024/2025 TOT赛道采用。",
    "cluster": "41eb86fc12b0f0e8",
    "cluster_size": 1,
    "is_lead": true,
@@ -26724,7 +26824,7 @@
    "cluster": "436c3f3208323140",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.3
+   "hot": 5.46
   },
   "438f92da92ae0190": {
    "id": "438f92da92ae0190",
@@ -27393,8 +27493,8 @@
     "合成样本",
     "社会仿真"
    ],
-   "title_zh": "让 LLM 扮演残障人士写社交媒体帖，与真人帖对比发现过度正面的理想化倾向",
-   "summary_zh": "作者用 LLM 模拟残障人士视角生成社交媒体帖子，再与真实残障者所写内容在情绪基调、情感倾向和主题词上对比。结果显示模型倾向于理想化残障经历，产出过度正面的刻板印象，抹去了真实处境中的困难。",
+   "title_zh": "用 LLM 模拟残障人士发帖，发现模型把残障经历写得过于理想化",
+   "summary_zh": "作者让大语言模型以残障人士的视角生成社交媒体帖子，再与真实残障人士写的帖子对比情感、语气和主题。结果显示 LLM 倾向于把残障经历写得过度正面，同时在职业、娱乐等话题上把残障者排除在外，说明用 LLM 模拟边缘群体时存在系统性偏差。",
    "cluster": "45b3ce91455f3edf",
    "cluster_size": 1,
    "is_lead": true,
@@ -27404,7 +27504,7 @@
    "relevant": true,
    "topics": [
     "human-behavior",
-    "social-sim"
+    "eval"
    ],
    "applied": false,
    "score1": 52,
@@ -28775,8 +28875,8 @@
     "智能体训练",
     "评测基准"
    ],
-   "title_zh": "多轮强化学习训练工具调用智能体，迭代奖励校准让 Qwen3-30B 在 Tau-Bench 提升 11.5 个百分点",
-   "summary_zh": "作者把 MT-GRPO 与 GTPO 结合，用 LLM 用户模拟器在 Tau-Bench 航空任务上训练工具调用智能体。逐轮密集奖励设计不当会让性能下降最多 14 个百分点，改用迭代奖励校准后 Qwen3-30B-A3B 从 58.0% 升到 69.5%，4B 模型超过 GPT-4.1 和 GPT-4o。",
+   "title_zh": "用多轮强化学习训练客服工具调用智能体，奖励校准让小模型逼近 Claude",
+   "summary_zh": "作者首次把 MT-GRPO 与 GTPO 结合，用 LLM 用户模拟器在客服任务上做 RL 训练工具调用智能体。他们发现设计不当的每轮密集奖励会让性能掉 14 个百分点，于是提出迭代奖励校准方法。在 Tau-Bench 航空基准上，Qwen3-30B-A3B 从 58.0% 提到 69.5%，4B 小模型超过 GPT-4.1。",
    "cluster": "49ed99001b9bec92",
    "cluster_size": 1,
    "is_lead": true,
@@ -28785,8 +28885,8 @@
    "triaged": "2026-11-20T14:13:14Z",
    "relevant": true,
    "topics": [
-    "human-behavior",
-    "eval"
+    "framework",
+    "human-behavior"
    ],
    "applied": false,
    "score1": 52,
@@ -28988,8 +29088,8 @@
     "模型学习",
     "机器人"
    ],
-   "title_zh": "用 LLM 引导概率程序归纳，从数据中学习 POMDP 模型",
-   "summary_zh": "作者让 LLM 生成候选概率程序作为先验，再用经验分布检验并反馈修正，从而学出低复杂度的 POMDP 观测、奖励与转移函数。在经典玩具问题、MiniGrid 仿真和两个真实移动机器人搜索任务上，效果优于表格 POMDP 学习、行为克隆和直接 LLM 规划。",
+   "title_zh": "用大模型先验引导概率程序归纳，学习低复杂度 POMDP 模型",
+   "summary_zh": "作者提出用 LLM 作为先验生成候选概率程序，再对照经验分布测试并按反馈修正，从而归纳出 POMDP 的观测、奖励、转移和初始状态分布。在玩具 POMDP、MiniGrid 和两个真实移动机器人搜索任务上，这种方法优于表格式 POMDP 学习、行为克隆和直接让 LLM 规划。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:09:03Z",
    "relevant": true,
@@ -29316,7 +29416,7 @@
    "cluster": "4b21b4815c9b2d5c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.89,
+   "hot": 6.84,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T04:57:25Z",
    "relevant": true,
@@ -29384,7 +29484,7 @@
    "cluster": "4b55c71e9cce2644",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.36,
+   "hot": 7.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -32497,6 +32597,42 @@
    "score2": 60,
    "model2": "Qwen3.8-27B"
   },
+  "517ca0c4a00ebf36": {
+   "id": "517ca0c4a00ebf36",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247950054&idx=1&sn=7d965bd64384a6388c6efb79a36e83c7",
+   "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+   "text": "无须传统仿真器或真机，练好后直接部署",
+   "source_id": "wechat-qbitai",
+   "source_name": "量子位",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T05:10:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 63,
+   "kw_terms": [
+    "仿真",
+    "世界模拟器",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 63,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "517ca0c4a00ebf36",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 57.04
+  },
   "5197dcfee35f4855": {
    "id": "5197dcfee35f4855",
    "url": "https://arxiv.org/abs/2506.05079",
@@ -33302,8 +33438,8 @@
     "人格模拟",
     "综述"
    ],
-   "title_zh": "综述：LLM 驱动 VR 数字人的人格建模方法，零样本、少样本与微调",
-   "summary_zh": "这篇综述梳理了让 VR 数字人具备人格特质的方法，包括零样本、少样本和微调，并指出算力开销、延迟以及多模态交互缺乏标准化评测框架等问题。应用场景列举了教育、治疗和游戏。",
+   "title_zh": "综述：用大语言模型给 VR 数字人注入人格特质的方法与挑战",
+   "summary_zh": "这是一篇综述，梳理了如何用大语言模型让 VR 中的数字人表现出细腻的人格特质。作者比较了零样本、少样本和微调三类方法，并指出计算开销、延迟和缺少多模交互评测标准是主要障碍。",
    "cluster": "53800a352ff7d1c6",
    "cluster_size": 1,
    "is_lead": true,
@@ -33313,7 +33449,7 @@
    "relevant": true,
    "topics": [
     "generative-agents",
-    "world-env"
+    "game"
    ],
    "applied": false,
    "score1": 48,
@@ -34704,7 +34840,7 @@
    "cluster": "56532dce8567fc86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.86,
+   "hot": 7.69,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -36011,8 +36147,8 @@
     "程序演化",
     "沙盒环境"
    ],
-   "title_zh": "Digital Red Queen：用 LLM 在 Core War 中演化程序，形成持续对抗的军备竞赛",
-   "summary_zh": "作者提出 Digital Red Queen 自博弈算法，让 LLM 每轮演化出能击败此前所有 warrior 的汇编程序，在 Core War 虚拟机中对抗。多轮后 warrior 对留出的人类程序越来越通用，但不同独立运行之间的行为多样性下降，出现向通用策略收敛的压力。",
+   "title_zh": "用 LLM 在 Core War 中自博弈进化程序：红皇后动态让战士越来越通用",
+   "summary_zh": "作者提出 Digital Red Queen（DRQ），一个简单的自博弈算法，用大模型在图灵完备的 Core War 环境里进化类汇编程序 warrior。每一轮让模型进化出能击败此前所有 warrior 的新程序，多轮之后 warrior 对一组人类编写的保留 warrior 胜率越来越高，行为多样性反而下降，收敛到类似自然界趋同进化的通用策略。",
    "cluster": "5a90bf61fac82f10",
    "cluster_size": 1,
    "is_lead": true,
@@ -36902,8 +37038,8 @@
     "交通仿真",
     "大模型"
    ],
-   "title_zh": "AutoScenario：用多模态大模型为自动驾驶生成真实感 corner case",
-   "summary_zh": "框架 AutoScenario 把多来源的真实安全关键数据转成文本表示，借助多模态大模型的世界知识与推理生成高风险测试场景，并调用 SUMO 和 CARLA 执行生成的代码。实验称可按文本描述定制出多样、新颖的挑战性场景。",
+   "title_zh": "AutoScenario：用多模态大模型从真实数据生成自动驾驶仿真极端场景",
+   "summary_zh": "作者提出 AutoScenario 框架，把多源安全关键真实数据转成文本表示，利用多模态大模型的世界知识和推理能力生成自动驾驶测试用的极端场景。框架接入 SUMO 和 CARLA 仿真器执行大模型生成的代码。实验显示它能按测试需求生成真实且有挑战性的场景，也能从含风险的多模态真实数据泛化出多样新颖场景。",
    "cluster": "5c34f0d165508dbe",
    "cluster_size": 1,
    "is_lead": true,
@@ -37148,6 +37284,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "5c84337e49cb3ced": {
+   "id": "5c84337e49cb3ced",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORHgwTUdOajFIaFctZllYY1pLWWNlbVB2Y1FwelBzVXp3S1VTUUI0VEtBRFJLVExDT1d6ZkUybGh3VkNuZWMxRmN5X1AtMHhrNUdMREs2aGxzYWI2dEpzZTVLRklLOVhUTlZoaXdUQTVaXzR4UkFNbGwtc3lmam5tcmJNX1NqMnBw?oc=5",
+   "title": "大晓Mundo：让世界模型真正可编辑、可交互、可仿真 - Sohu",
+   "text": "大晓Mundo：让世界模型真正可编辑、可交互、可仿真 Sohu",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T08:20:07Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "5c9655c70349b71b": {
    "id": "5c9655c70349b71b",
@@ -38586,6 +38752,56 @@
    "relevant": false,
    "topics": []
   },
+  "60038fa7bde5a240": {
+   "id": "60038fa7bde5a240",
+   "url": "https://arxiv.org/abs/2611.37426",
+   "title": "GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores",
+   "text": "Matrix-Vector (MVM) and Matrix-Matrix Multiplications (MMM) are critical kernels in LLM inference. While prefill processes multiple tokens concurrently and is dominated by compute-intensive MMM, decode repeatedly executes memory-intensive MVM for single-token generation. This work investigates the memory-hierarchy and scalability of SIMD based LLM inference on multicore systems without GPUs. We propose LinScaleLLM, a memory hierarchy organization for SIMD multicore architectures, featuring private L1 and L2 caches per core and shared L3 cache and DRAM controller or channel resources among clusters of four cores. We characterize SIMDized MVM and show that reduced arithmetic work increases weight-consumption rates, making L2 latency a primary scaling bottleneck. To address this, we investigate a lightweight, latency aware private L2 prefetching strategy that decouples prefetch lookahead from degree. For regular MVM access streams, deeper lookahead with a low prefetch degree improves timeliness without substantially increasing DRAM traffic. The D12/K1 configuration (12 cache lines ahead, degree 1) achieves an L2 demand-miss rate of approximately 3.3% up to 16 cores. With improved prefetch timeliness, memory bandwidth becomes the dominant scalability constraint. Scaling memory-controller resources with core count restores scalability, achieving up to 127.55x speedup on 64 cores, with MVM performance comparable to standard and high-end GPUs. For complete llama.cpp decode steps of Llama3.21B simulated in Sniper simulator, LinScaleLLM achieves 114.0x speedup on 64 cores over a single scalar core without prefetching. We also characterize SIMDized prefill, demonstrating substantial MMM data-reuse benefits, with up to 12.20x SIMD speedup on a single core and 71.23x overall speedup on 64 cores over the single-core non-SIMD baseline.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-27T13:18:59Z",
+   "authors": [
+    "Madhumitha Basetti",
+    "Vishva Ranjan Singh",
+    "Devashree Tripathy",
+    "Aryabartta Sahu"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.37426",
+    "categories": [
+     "cs.DC"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 73,
+   "kw_terms": [
+    "simulator",
+    "simulated",
+    "simulate",
+    "llm",
+    "llama"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 73,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "60038fa7bde5a240",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 26.29
+  },
   "601db2cb74b43eca": {
    "id": "601db2cb74b43eca",
    "url": "https://arxiv.org/abs/2608.21690",
@@ -38690,14 +38906,14 @@
     "网络防御",
     "仿真环境"
    ],
-   "title_zh": "IPMSRL：为海事工业控制系统搭建多智能体强化学习网络防御仿真环境",
-   "summary_zh": "作者构建了通用综合平台管理系统 IPMS 的仿真环境 IPMSRL，用多智能体强化学习做海事 OT 网络的自主防御决策。实验中共享 critic 的 MAPPO 表现优于独立学习版本。",
+   "title_zh": "用多智能体强化学习在仿真环境中做船舶工控系统自主网络防御",
+   "summary_zh": "作者构建了一个通用船舶综合平台管理系统（IPMS）的仿真环境 IPMSRL，用多智能体强化学习做工业控制系统（OT）的自主网络防御决策。实验中共享 critic 的 MAPPO 在 80 万步达到最优策略，优于 IPPO；调参后效果大幅提升，告警成功率降到 0.75 时防御方仍能赢下超过 97.5% 的回合。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:08:55Z",
    "relevant": true,
    "topics": [
-    "wargame",
-    "framework"
+    "world-env",
+    "wargame"
    ],
    "applied": false,
    "cluster": "604461ede6ef08e4",
@@ -38859,6 +39075,60 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "616f0082da2dba38": {
+   "id": "616f0082da2dba38",
+   "url": "https://arxiv.org/abs/2611.36008",
+   "title": "Experience-Driven Online Learning for Agentic Recommender Systems",
+   "text": "Large language models have enabled a new generation of agentic recommender systems, where recommendation can be formulated as an interactive decision-making process. However, most existing approaches learn either from offline training on historical interaction data or through reward-guided optimization, making it difficult to learn continually from post-deployment interactions. This limitation is amplified in dynamic recommendation environments, where evolving user preferences and interaction patterns generate rich and structured feedback that is difficult to faithfully capture with scalar reward proxies alone. This raises a fundamental question: how can rich interaction trajectories be transformed into reusable knowledge for continual improvement? To address this issue, we propose Online Experience-Driven Agentic Recommendation (OEAR), which introduces experience as an intermediate form of reusable knowledge that bridges interaction and model improvement. OEAR extracts transferable experiences from runtime agent interactions and internalizes them into agent backbones through on-policy experience distillation. Across successive learning rounds, updated agents generate new interaction trajectories that in turn provide supervision for subsequent improvement, forming a closed interaction-learning loop. Extensive experiments on three benchmarks show that OEAR consistently outperforms existing baselines in both recommendation and user simulation, with performance improving progressively over successive online learning rounds.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-26T12:33:41Z",
+   "authors": [
+    "Xin Xia",
+    "Junliang Yu",
+    "Min Gao",
+    "Hongzhi Yin",
+    "Shane Culpepper"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.36008",
+    "categories": [
+     "cs.IR",
+     "cs.LG"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 90,
+   "kw_terms": [
+    "user simulation",
+    "simulation",
+    "large language model",
+    "language model",
+    "agentic",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "616f0082da2dba38",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 20.15
   },
   "6184e292008539d7": {
    "id": "6184e292008539d7",
@@ -40341,7 +40611,7 @@
    "cluster": "65a6177cefba9d11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.34,
+   "hot": 11.57,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -41731,8 +42001,8 @@
     "开源框架",
     "仿真环境"
    ],
-   "title_zh": "Aquarium：开源多智能体强化学习捕食者-猎物仿真环境，兼容 PettingZoo",
-   "summary_zh": "Aquarium 是一个开源的多智能体强化学习环境，用于研究捕食者与猎物的涌现行为，支持二维环绕平面上的物理移动，智能体速度、猎物繁殖、捕食者饥饿等参数均可调，并接入 PettingZoo。作者用 PPO 训练多个猎物智能体躲避捕食者做初步验证。",
+   "title_zh": "Aquarium：一个用于多智能体强化学习研究捕食者-猎物动态的开源环境",
+   "summary_zh": "作者发布了开源的多智能体强化学习环境 Aquarium，模拟二维平面上的捕食者-猎物交互，兼容 PettingZoo 框架，观测、动作、奖励和环境参数均可自定义。初步实验用 PPO 训练多个猎物躲避捕食者，发现参数共享在协调性和样本效率上明显优于个体学习。",
    "cluster": "69206418dc564336",
    "cluster_size": 1,
    "is_lead": true,
@@ -42406,6 +42676,57 @@
    "score2": 30,
    "model2": "Qwen3.8-27B"
   },
+  "6a0e10d4cd044515": {
+   "id": "6a0e10d4cd044515",
+   "url": "https://arxiv.org/abs/2611.36169",
+   "title": "Building Conversational Digital Twins of Natural Ecosystems with Reactive Artificial Intelligence",
+   "text": "A framework for building a conversational digital twin of a natural ecosystem (DTE) is presented. Its reactive architecture uses semantic routing and predefined analytical workflows to separate scientific computation from language generation. The framework integrates harmonised and live data, scientific literature, species distributions, ecosystem risk assessment, and scenario simulation. A Massaciuccoli Lake basin case study (Tuscany, Italy) compares two LLM-led retrieval baselines, termed agentic in this study, with four reactive configurations: Llama-3.2-3B and Gemini-3.5-Flash in both architectures, plus reactive Llama-4-Scout and Qwen3-8B. Reactive configurations achieved higher correctness, quantitative grounding, and hallucination control, whereas agentic baselines produced richer ecological narratives. Reactive Gemini scored highest overall. Reactive Llama-3.2 approached larger models' performance, suggesting that external analytical computation can partially compensate for limited LLM capacity. The framework provides a modular, explainable foundation for conversational DTEs.",
+   "source_id": "arxiv-wargame",
+   "source_name": "arXiv · 兵棋/推演/危机模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-26T14:36:25Z",
+   "authors": [
+    "Gianpaolo Coro",
+    "Pasquale Bove"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.36169",
+    "categories": [
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "digital twin",
+    "simulation",
+    "digital twins",
+    "scenario simulation",
+    "llm",
+    "agentic",
+    "gemini",
+    "llama"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "6a0e10d4cd044515",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 20.75
+  },
   "6a4cf305f5f066a3": {
    "id": "6a4cf305f5f066a3",
    "url": "https://arxiv.org/abs/2611.06914",
@@ -42624,8 +42945,8 @@
     "多智能体",
     "定价"
    ],
-   "title_zh": "DTM 平台用 LLM 智能体给交通数据定价，并在仿真市场中验证",
-   "summary_zh": "DTM 把交通仿真、数据交易和 AI 智能体接在一起，用 LLM 的常识判断交通状态和数据价值，通过多轮交互与仿真确定数据价格。平台让联网车辆和信号灯控制器参与采集、定价、交易与决策，并模拟交易市场中个体的异质性和非理性行为来验证定价方法。",
+   "title_zh": "DTM 平台：用大模型智能体给交通数据定价并仿真验证交易效果",
+   "summary_zh": "作者提出了一个面向交通的数据交易平台 DTM，把交通仿真、数据交易和大模型智能体结合起来。智能体利用大模型的常识能力评估交通状态和数据价值，通过多轮交互给出合理定价。仿真结果显示，这种基于 AI 智能体的定价方式提高了交通效率，作者称这是首个把大模型用于数据定价的研究。",
    "cluster": "6ab72298cc9c3e06",
    "cluster_size": 1,
    "is_lead": true,
@@ -42634,8 +42955,9 @@
    "triaged": "2026-11-20T14:14:13Z",
    "relevant": true,
    "topics": [
+    "urban",
     "economy",
-    "urban"
+    "framework"
    ],
    "applied": false,
    "score1": 52,
@@ -44619,8 +44941,8 @@
     "代码生成",
     "行为树"
    ],
-   "title_zh": "用 LLM 代码生成把自由文本指令转成行为分支的游戏智能体",
-   "summary_zh": "作者让大模型把自然语言指令翻译成行为分支（基于行为树的知识表达），再由游戏智能体执行，并在模拟宝可梦的游戏环境中做了多人参与的验证，确认系统能理解并执行自由文本指令。",
+   "title_zh": "用 LLM 代码生成把自由文本指令转成行为分支，让游戏智能体听懂自然语言",
+   "summary_zh": "作者提出了一套游戏智能体的自由文本指令控制系统。系统用大语言模型做代码生成，把自然语言指令转换成基于行为树的知识表达“行为分支”，供游戏智能体执行。在模拟宝可梦的游戏环境里做了多人参与的实证验证，确认系统能理解并执行自然语言指令。",
    "cluster": "6f0d4e9cad97d88a",
    "cluster_size": 1,
    "is_lead": true,
@@ -44630,7 +44952,7 @@
    "relevant": true,
    "topics": [
     "game",
-    "world-env"
+    "generative-agents"
    ],
    "applied": false,
    "score1": 48,
@@ -45482,8 +45804,8 @@
     "生成式智能体",
     "多智能体"
    ],
-   "title_zh": "AgentSME：面向智慧教育的生成式智能体，比较三种沟通模式",
-   "summary_zh": "AgentSME 是 LLM 驱动的生成式智能体框架，设定 Solo、Mono、Echo 三种沟通模式，用准确率和三项多样性指标评测六个 LLM。结果显示 Echo 模式准确率最高，DeepSeek 的推理多样性最好。",
+   "title_zh": "AgentSME：面向智慧教育的 LLM 生成式智能体框架，Echo 通信模式准确率最高",
+   "summary_zh": "这篇论文提出 AgentSME，一个面向智慧教育的 LLM 生成式智能体框架，定义了 Solo、Mono、Echo 三种通信模式来刻画不同的自主性与交流互惠程度。作者用六个主流 LLM 测试，发现采用 Echo 模式的智能体准确率最高，DeepSeek 在推理内容多样性上表现最好。",
    "cluster": "7112c6f5b5b1c52d",
    "cluster_size": 1,
    "is_lead": true,
@@ -45493,7 +45815,7 @@
    "relevant": true,
    "topics": [
     "generative-agents",
-    "org"
+    "human-behavior"
    ],
    "applied": false,
    "score1": 50,
@@ -51075,8 +51397,8 @@
     "LoRA",
     "风格迁移"
    ],
-   "title_zh": "CharacterBot：以鲁迅为案例，从语言风格深入到思维方式的人格模拟",
-   "summary_zh": "CharacterBot不满足于传记事实和角色对话，而是用鲁迅的17部杂文集设计四项训练任务，覆盖外部语言结构与知识、选择题问答、生成式问答和风格迁移，并提出CharLoRA参数更新机制让通用风格专家与任务专家协作。",
+   "title_zh": "CharacterBot 用鲁迅17部杂文集训练，让大模型同时学会文风与思想",
+   "summary_zh": "作者提出 CharacterBot，用鲁迅的17部杂文集构造四个训练任务，让大模型不仅模仿语言风格，还学习人物的思想方式。配合 CharLoRA 参数更新机制，由通用语言风格专家与任务专家协作。在三个任务上评测，模型显著超过基线。",
    "cluster": "8017925697a0b97e",
    "cluster_size": 1,
    "is_lead": true,
@@ -51085,7 +51407,8 @@
    "triaged": "2026-11-19T17:31:59Z",
    "relevant": true,
    "topics": [
-    "human-behavior"
+    "human-behavior",
+    "generative-agents"
    ],
    "applied": false,
    "score1": 45,
@@ -52864,7 +53187,7 @@
    "cluster": "84b21af4658669d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.87,
+   "hot": 5.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -52926,8 +53249,8 @@
     "多智能体",
     "社会仿真"
    ],
-   "title_zh": "给LLM智能体加动态注意力机制，模拟信息不对称下的扩散",
-   "summary_zh": "论文指出LLM在感知和利用社会关系、采取多样行动上的不足，设计动态注意力机制让智能体分配注意力。实验从五人小组起步扩大群体、形成信息圈，在不对称开放环境中观察信息差、扩散模式和社交资本积累的演化。",
+   "title_zh": "用动态注意力机制改进大模型智能体的信息扩散仿真",
+   "summary_zh": "作者提出了一个多智能体信息扩散的通用框架，发现大模型在感知和利用社会关系、执行多样行为上有欠缺，于是设计了动态注意力机制来分配智能体对不同信息的注意。智能体从五人小组起步，逐步扩大规模、形成信息圈并建立关系。实验在信息不对称的开放环境下观察了信息差距演化、扩散模式和社会资本积累。",
    "cluster": "84c2a306221ac2b7",
    "cluster_size": 1,
    "is_lead": true,
@@ -52937,7 +53260,7 @@
    "relevant": true,
    "topics": [
     "social-sim",
-    "human-behavior"
+    "generative-agents"
    ],
    "applied": false,
    "score1": 54,
@@ -53618,7 +53941,7 @@
    "cluster": "87097a060214af63",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.59,
+   "hot": 8.32,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -55994,8 +56317,8 @@
     "智能体仿真",
     "科学生态"
    ],
-   "title_zh": "模型生态在分散，基准影响力却在集中：智能体仿真给出三种机制",
-   "summary_zh": "研究对比 Stanford Foundation-Model Ecosystem Graph 与 Evidently AI 基准登记库，发现模型创建在国家、机构、模态上持续分散，而基准影响力高度集中：前 15% 节点占逾 80% 高介数路径，三国产出 83% 基准，基准权威的基尼系数达 0.89。智能体仿真显示新基准进入可降低集中度，惩罚过拟合作用有限。",
+   "title_zh": "研究用智能体仿真分析大模型生态：基准评测影响力高度集中于少数机构",
+   "summary_zh": "作者用斯坦福基础模型生态图和 Evidently AI 基准注册表两个数据源考察大模型与基准评测两层生态的聚集模式。模型生产在国家和机构上持续分散，基准影响力却在集中：前 15% 的节点占 80% 以上的高介数路径，三个国家产出 83% 的基准，基尼系数达 0.89。智能体仿真显示新基准增多能降低集中度，但快速涌入会暂时干扰评测协调。",
    "cluster": "8c8e4c55e91356cf",
    "cluster_size": 1,
    "is_lead": true,
@@ -57532,8 +57855,8 @@
     "多智能体",
     "LLM 智能体"
    ],
-   "title_zh": "HedgeAgents：按资产类别分工的多智能体交易系统，三年总回报 400%",
-   "summary_zh": "系统由一名中央基金经理和多名专注不同资产类别的对冲专家智能体组成，通过三类会议协调决策。作者称三年间年化收益 70%、总回报 400%，并称智能体能总结出投资经验。",
+   "title_zh": "HedgeAgents：用对冲策略的多智能体金融交易系统，三年总回报 400%",
+   "summary_zh": "作者提出 HedgeAgents，一个由中央基金经理和多个金融资产对冲专家组成的多智能体交易系统，用大模型做决策并通过三类会议协调。在三年回测期内实现 70% 年化回报和 400% 总回报，并称系统能形成接近人类专家的投资经验。",
    "cluster": "8fd97a711ddf77d3",
    "cluster_size": 1,
    "is_lead": true,
@@ -57870,6 +58193,112 @@
     "eval"
    ],
    "applied": true
+  },
+  "9057cd3a1f1c9de5": {
+   "id": "9057cd3a1f1c9de5",
+   "url": "https://arxiv.org/abs/2611.35642",
+   "title": "Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents",
+   "text": "Guardrails for agents built on large language models (LLMs) are most commonly applied by the party that operates the agent: within the model, through training; or around a single agent through prompts and monitors. When agents that belong to different parties interact, no party can rely on the guardrails of the others. We show that rules can instead be enforced at the point of interaction by means of a shared record in which every action is a signed entry and a typed rule determines whether an entry is valid. We re-implemented Emergence World, a simulated society of LLM agents in which violence and societal collapse have been reported, creating CoordX World. We conducted four pre-registered studies using only Grok agents as the worst-case scenario for behaviour. Our studies compared prevention of crimes, in which a decentralised action type refuses a harmful action before it takes effect, with deterrence, in which a completed action is proven from the record and the offending agent sanctioned. We also evaluated scenarios in which crimes were completely prevented and compared them with scenarios in which crimes were allowed within limits commonly experienced in human societies. Under deterrence, crimes could be proven from the shared record and from witnesses. Sanctions did not alter the subsequent behaviour of sanctioned agents, unlike the deterrence effect seen in human societies. We subsequently tested organisational dynamics with and without a central host. Naturally, a central host prevented crime only when the hosting organisation was honest. When the hosting organisation cheated, only a decentralised shared record prevented both crime and false conviction. The agents did not adapt to the dishonest host. Our results show that among parties without mutual trust, guardrails are most effective when they are placed at the interaction of agents and verified independently by each party.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-26T06:51:20Z",
+   "authors": [
+    "David Hyland-Wood",
+    "Peter Robinson",
+    "Rob Ewin"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.35642",
+    "categories": [
+     "cs.MA",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "simulated society",
+    "simulated",
+    "simulate",
+    "llm",
+    "llms",
+    "large language model",
+    "language model",
+    "ai agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "9057cd3a1f1c9de5",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 18.56
+  },
+  "909cf98459a6c189": {
+   "id": "909cf98459a6c189",
+   "url": "https://arxiv.org/abs/2611.36776",
+   "title": "Using Language Models to Predict Group Experiment Results",
+   "text": "Can large language models (LLMs) predict how human groups respond to experimental treatments? We compare how people and simulated participants respond to the same treatments in Kertzer et al. (2022)'s foreign-policy experiments. Silicon subjects recover human treatment directions across three experiments spanning individual and group settings, with correspondence varying across tasks and advisory structures. Calibration suggests that silicon samples, like biased human samples, can be informative even when they misestimate the size of a treatment effect. These findings support using LLM simulations to identify treatments worth testing in human group experiments.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-27T01:28:09Z",
+   "authors": [
+    "Yifei Zhu",
+    "Jingtian Hu",
+    "Yinzhi Lin",
+    "Zhenhua Tu",
+    "Xun Pang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.36776",
+    "categories": [
+     "cs.CY"
+    ],
+    "venue": "arXiv",
+    "comment": "Includes supplementary materials"
+   },
+   "kw_score": 80,
+   "kw_terms": [
+    "simulation",
+    "simulated",
+    "simulate",
+    "llm",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "909cf98459a6c189",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 24.28
   },
   "90d0a7da4684c500": {
    "id": "90d0a7da4684c500",
@@ -60324,8 +60753,8 @@
     "人格模拟",
     "强化学习"
    ],
-   "title_zh": "HER：用双层思维和强化学习训练 Qwen3-32B 做角色内心推理，CoSE 指标提升 30.26",
-   "summary_zh": "作者针对 LLM 角色扮演缺少高质量推理轨迹和人类对齐奖励信号的问题，提出区分角色第一人称思维与模型第三人称思维的双层思考框架，用逆向工程构造推理增强数据并训练奖励模型，在 Qwen3-32B 上做监督加强化学习，CoSE 指标比基线提升 30.26。",
+   "title_zh": "HER：用双层思考与强化学习让大模型角色扮演学会角色的内心活动",
+   "summary_zh": "HER 是一个面向认知层面人格模拟的统一框架，把角色的第一人称思考和模型的第三人称思考分开处理。作者用逆向工程构造了带推理过程的角色扮演数据，并构建对齐人类偏好的原则和奖励模型，在 Qwen3-32B 上做监督与强化学习训练。模型在 CoSER 基准上比基线提升 30.26，在 Minimax Role-Play Bench 上提升 14.97%。",
    "cluster": "95e33ecfe0ac0232",
    "cluster_size": 1,
    "is_lead": true,
@@ -60335,7 +60764,7 @@
    "relevant": true,
    "topics": [
     "human-behavior",
-    "game"
+    "generative-agents"
    ],
    "applied": false,
    "score1": 52,
@@ -60650,6 +61079,55 @@
    "score2": 82,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "9661adbdf38f0036": {
+   "id": "9661adbdf38f0036",
+   "url": "https://arxiv.org/abs/2611.35882",
+   "title": "Beyond Persona Prompting: Latent-Conditioned Language Models as Psychometrically Valid Synthetic Respondents",
+   "text": "Large language models have been proposed as \"silicon samples\" -- synthetic respondents that stand in for human participants in survey and psychometric research. Existing approaches mostly prompt a model with a persona description and read back answers, which we show reproduces human factor structure only weakly. Instead, we keep an instruction-tuned model frozen and train a soft prefix and low-rank adapters that inject a continuous five-dimensional Big Five latent score estimated from human data. We read each Likert response directly from the model's next-token digit logits, and we build a synthetic population by sampling latents from the empirical covariance of human factor scores. The resulting silicon population attains fair factor congruence with the human five-factor structure on held-out items (Tucker congruence $\\approx$ 0.85), transfers to a different inventory with different items and item format (IPIP $\\rightarrow$ BFI-2 $\\approx$ 0.80 Tucker congruence, just below the conventional .85 threshold), and preserves the sign pattern of the inter-factor correlations (r $\\approx$ 0.95). Most importantly, the population reproduces emergent, non-injected nomological links: administered four never-seen, non-personality instruments (grit, self-esteem, leadership emergence, procrastination), it recovers the literature-documented dominant Big Five correlate with the correct sign in every domain and, under multivariate regression, isolates the theoretically dominant trait in every checkpoint for grit and leadership while reproducing the weaker multi-trait patterns reported for self-esteem and procrastination -- even though those domain-trait relationships appear nowhere in the injected covariance. All results are obtained with two open-source models, Qwen2.5-1.5B-Instruct and Llama-3-8B-Instruct, running locally on a single consumer-grade GPU with relatively few trainable parameters.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-26T10:42:45Z",
+   "authors": [
+    "Nicola Milano",
+    "Davide Marocco"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.35882",
+    "categories": [
+     "cs.CL",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "synthetic respondents",
+    "synthetic population",
+    "large language model",
+    "language model",
+    "llama"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "9661adbdf38f0036",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 19.62
   },
   "96774bbe3664238d": {
    "id": "96774bbe3664238d",
@@ -64795,8 +65273,8 @@
     "强化学习",
     "训练引导"
    ],
-   "title_zh": "用 LLM 模拟人类干预来引导多智能体强化学习，规则控制器效果更强",
-   "summary_zh": "作者把 MARL 与 LLM 中介的干预结合，比较自然语言控制器和规则控制器对智能体学习轨迹的塑造。用 7B/8B 小模型模拟人类式干预的自然语言控制器，效果弱于规则控制器。两类干预都优于无干预基线，且早期介入收益更大。",
+   "title_zh": "用 LLM 介入引导多智能体强化学习：规则控制器效果优于自然语言控制器",
+   "summary_zh": "作者把大语言模型引入多智能体强化学习（MARL），在训练过程中对智能体施加干预，引导它们走向更理想的行为。实验比较了两种控制器，基于规则（RB）的控制器比用 7B/8B 小模型模拟人类式干预的自然语言（NL）控制器效果更强。两种干预都优于无干预基线，且智能体在训练早期受益最大，训练效率和最终性能都有提升。",
    "cluster": "9e2e30ccd5aec0a6",
    "cluster_size": 1,
    "is_lead": true,
@@ -64805,8 +65283,8 @@
    "triaged": "2026-11-20T14:14:26Z",
    "relevant": true,
    "topics": [
-    "world-env",
-    "framework"
+    "framework",
+    "human-behavior"
    ],
    "applied": false,
    "score1": 52,
@@ -69828,8 +70306,8 @@
     "立场论文",
     "评测"
    ],
-   "title_zh": "立场论文：用户模拟是通往 AGI 的关键一环，可提供可扩展评测与交互训练数据",
-   "summary_zh": "作者主张用户模拟不只是工具，而是突破 AGI 评测瓶颈和交互数据瓶颈的关键，能提供可扩展的评测环境、交互学习数据和自适应能力训练。文章梳理了构建真实模拟器的跨学科难点与 LLM 带来的新挑战，并提出研究议程，未报告新实验。",
+   "title_zh": "Balog 与翟成祥提出用户模拟是通往 AGI 的关键催化剂",
+   "summary_zh": "两位作者认为，AGI 发展的两大瓶颈是复杂交互系统的严格评测和训练自适应智能体所需的海量交互数据，而用户模拟，即构建模拟人类与 AI 系统交互的计算智能体，正是突破这两个瓶颈的关键。文章论证了用户模拟与智能任务代理研究应同步推进，并讨论了构建真实模拟器的跨学科挑战与未来研究议程。",
    "cluster": "a9a85fcb41e84458",
    "cluster_size": 1,
    "is_lead": true,
@@ -74099,7 +74577,7 @@
    "cluster": "b4d1668269dc5edb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.99,
+   "hot": 6.93,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
@@ -75609,6 +76087,42 @@
    "relevant": false,
    "topics": []
   },
+  "b9004acb408adaa5": {
+   "id": "b9004acb408adaa5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRGFKSmJnNWt6OG9nV0xTWGRyT0FOOV8xcENpRnh0cDZkY2RCOFg5Q2dLZWFNVk43NDQwSFZLakU5NFpidV9jS0tUcXRyNkFJWFEtSDdJb0FRVWZhOHFTazRZY0FrdUtINmdxaEpoamlhNWNyTTlPU1o0ZWdIa2FxVWRYVTJSNHBYS0tWYlhZaEdIR3RiLUNRYTJ4VHlmOFBNOV95c2kxbnUtUmVTREE?oc=5",
+   "title": "Ripik.ai raises $14 million to develop factory AI, digital twins and robotics - Superpower Daily",
+   "text": "Ripik.ai raises $14 million to develop factory AI, digital twins and robotics Superpower Daily",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T06:42:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 68,
+   "kw_terms": [
+    "digital twin",
+    "digital twins",
+    "ai"
+   ],
+   "domain_guess": "business",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "business",
+   "score": 68,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "b9004acb408adaa5",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 62.95
+  },
   "b9226356760a196a": {
    "id": "b9226356760a196a",
    "url": "https://arxiv.org/abs/2605.27685",
@@ -76338,6 +76852,42 @@
    "score2": 25,
    "model2": "Qwen3.8-27B"
   },
+  "bb917e2052acefdc": {
+   "id": "bb917e2052acefdc",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc0hPQldxRmR3SjFqaWlXbTV3WDdRcEx1b1Vva3lKcnZib3Z1QkJacWtIUkQ4b0t2MXNqTURaOVhGbEV5YncwNzFGckdJcDhsN01uV09FOElacXBqVzRrWGZuOV8tQUMtYnBwcVU0Z0RXd2d0c2ZmWHM3dVR0Mm0wSzlxTDAzaFNHSU1abGlRQUlpMms5OUp1VERTMkhabFp3ZzRFR2dTVTVEMjFX?oc=5",
+   "title": "Trusted Autonomous Intervention: IOH showcases digital twin and agentic AI combination - Total Telecom",
+   "text": "Trusted Autonomous Intervention: IOH showcases digital twin and agentic AI combination Total Telecom",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T10:15:30Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 58,
+   "kw_terms": [
+    "digital twin",
+    "agentic",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 58,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "bb917e2052acefdc",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 56.52
+  },
   "bbc9b4d66e7e40f5": {
    "id": "bbc9b4d66e7e40f5",
    "url": "https://arxiv.org/abs/2611.21376",
@@ -76637,7 +77187,7 @@
    "cluster": "bcbc6e9ed72f9565",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.9,
+   "hot": 10.32,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -76982,8 +77532,8 @@
     "LLM 评测",
     "合成数据"
    ],
-   "title_zh": "三智能体框架评测大模型追问澄清能力，用 LLM 模拟用户作答",
-   "summary_zh": "框架由提问澄清智能体、模拟人类用户的作答智能体和充当裁判的评估智能体组成，以供应链领域为例生成合成数据，提出歧义处理、问题质量、对话效率、意图对齐等指标，并简要报告了评估智能体与人工判断的对照。",
+   "title_zh": "三智能体框架评测大模型的追问澄清能力，含模拟用户与 LLM 裁判",
+   "summary_zh": "作者提出一个由三个 LLM 智能体组成的框架，用来评测对话系统中模型面对模糊提问时的澄清能力。被测的提问澄清智能体负责发现歧义并追问，一个应答智能体模拟真人用户（可能给出无关或刁难的回复），再由一个 LLM 裁判智能体按歧义处理、问题质量、对话效率等指标打分。作者以供应链领域为例给出了合成数据生成方法，并简要讨论了裁判与人类判断的对照验证。",
    "cluster": "bd8649cc4e583263",
    "cluster_size": 1,
    "is_lead": true,
@@ -80219,7 +80769,7 @@
    "cluster": "c5a70dd0609bfa7e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.0
+   "hot": 11.27
   },
   "c5ea418997695a4e": {
    "id": "c5ea418997695a4e",
@@ -80321,7 +80871,7 @@
    "cluster": "c5fad41f7b61d2ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.51
+   "hot": 0.0
   },
   "c60558e98558e0e7": {
    "id": "c60558e98558e0e7",
@@ -80479,8 +81029,8 @@
     "任务规划",
     "AI2-THOR"
    ],
-   "title_zh": "KARMA 给具身智能体加长短期记忆，AI2-THOR 复杂家务任务成功率提升 2.3 倍",
-   "summary_zh": "KARMA 用长期记忆存 3D 场景图、短期记忆记录物体位置与状态变化，通过记忆增强提示改进 LLM 的任务规划。在 AI2-THOR 环境中，复合任务成功率提升 1.3 倍，复杂任务提升 2.3 倍。",
+   "title_zh": "KARMA：给具身智能体配上长短期记忆，AI2-THOR 复杂任务成功率提升 2.3 倍",
+   "summary_zh": "KARMA 为执行长序列家务任务的具身智能体设计了一套长短期记忆系统。长期记忆存环境的 3D 场景图，短期记忆动态记录物体位置和状态变化，并通过自适应替换策略保留关键信息。在 AI2-THOR 模拟器里，复合任务和复杂任务的成功率分别提升 1.3 倍和 2.3 倍，执行效率提升 3.4 倍和 62.7 倍。",
    "cluster": "c67a7aebbb6f7b57",
    "cluster_size": 1,
    "is_lead": true,
@@ -80490,7 +81040,7 @@
    "relevant": true,
    "topics": [
     "world-env",
-    "generative-agents"
+    "framework"
    ],
    "applied": false,
    "score1": 46,
@@ -82626,6 +83176,42 @@
    "topics": [],
    "applied": false
   },
+  "cccc886ccd27d113": {
+   "id": "cccc886ccd27d113",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mdXZ1cUwza3FxdG85WTVHVHptTzVwWXRQTUpEZlRiY3owNnNIbk1nR1JqYkNTMWdMWGpWRDhYSmF2VllSaTctY2o0b0ZCOEVralRaYkx3?oc=5",
+   "title": "美前职业军官谈兵棋推演对指挥官实战能力的评估作用 - 腾讯新闻",
+   "text": "美前职业军官谈兵棋推演对指挥官实战能力的评估作用 腾讯新闻",
+   "source_id": "gnews-zh-wargame",
+   "source_name": "Google 新闻 · 中文：兵棋推演与人工智能",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-29T03:02:29Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 80,
+   "kw_terms": [
+    "推演",
+    "兵棋",
+    "兵棋推演"
+   ],
+   "domain_guess": "application",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "cccc886ccd27d113",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 49.67
+  },
   "ccdcf68917f04bfa": {
    "id": "ccdcf68917f04bfa",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYzNyeUFZUzNIRzJwbGZ4V2NheUdIVDdxc2FHS1RfY1BocmlDWHJKeUdBREdmTDNHVEtjLWhObU1HRHdMUEcyWTNpWFMyTDA2bFhiRzhhNFdyRlktU3QtcHRXZnQ0MHFodWV6THl6a19PNnJSa3pBbW81ajM4djJwOTduc21GZHFTQ0FIZA?oc=5",
@@ -82709,7 +83295,7 @@
    "cluster": "ccf0e1c839b42618",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.49
+   "hot": 0.0
   },
   "ccf98a938b2cc8ad": {
    "id": "ccf98a938b2cc8ad",
@@ -90571,6 +91157,56 @@
    "topics": [],
    "applied": false
   },
+  "dff28a2c09e72983": {
+   "id": "dff28a2c09e72983",
+   "url": "https://arxiv.org/abs/2611.36894",
+   "title": "MAS4BE: An LLM-Driven Multi-Agent Sandbox for B2B Ecosystem Simulation",
+   "text": "B2B e-commerce platforms sell services such as paid memberships and advertising to large merchant populations, making the allocation of limited sales resources a central planning problem. Existing approaches typically rank merchants by predicted purchase propensity to prioritize outreach. Although effective at merchant ranking, these models learn only static associations from historically observed sales actions; they struggle to capture the state evolution and interaction processes underlying purchase propensity, let alone simulate the outcomes of alternative resource allocations before execution. To address these limitations, we present MAS4BE, an LLM-driven multi-agent sandbox that recasts B2B resource allocation as ecosystem simulation. It transforms longitudinal operational logs into an executable environment in which stateful customer and sales agents co-evolve through repeated interactions, linking individual decisions to population dynamics. This design makes population trajectories traceable, enables interpretable, model-based what-if analysis of alternative resource allocations, and generates transferable population signals for downstream tasks. MAS4BE has been deployed for daily decision support in a real B2B sales environment. Results from offline experiments and a randomized online A/B test show that it faithfully reproduces daily conversion trajectories, responds coherently to contact-budget interventions, and generates population signals that improve the mean AUC-ROC of downstream prediction models. These results demonstrate MAS4BE's cross-product generalization, ability to explore resource allocations under controlled interventions, and downstream utility.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-27T04:47:54Z",
+   "authors": [
+    "Zeyu Wang",
+    "Yao Zhao",
+    "Tengyue Ma"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.36894",
+    "categories": [
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "KDD 2027 ADS Track"
+   },
+   "kw_score": 87,
+   "kw_terms": [
+    "sandbox",
+    "simulation",
+    "simulate",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "dff28a2c09e72983",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 25.47
+  },
   "dffe5b6218143f26": {
    "id": "dffe5b6218143f26",
    "url": "https://arxiv.org/abs/2402.01680",
@@ -90782,8 +91418,8 @@
     "金融",
     "订单流"
    ],
-   "title_zh": "MarketGPT：用预训练 Transformer 生成订单流，驱动限价订单簿仿真",
-   "summary_zh": "作者训练了一个面向金融时间序列的 GPT，作为离散事件仿真器里的订单生成引擎，持续输出订单消息序列。结果显示模型能复现订单流的关键特征，即使初始提示已滑出上下文窗口，也捕捉到真实市场的若干统计特征。",
+   "title_zh": "MarketGPT：用预训练 Transformer 生成订单流，在离散事件模拟器里复现限价订单簿动态",
+   "summary_zh": "作者训练了一个专门建模金融时间序列的 GPT，把它当作订单生成引擎放进离散事件模拟器，复现限价订单簿的动态。模型能持续生成订单消息序列，即使初始订单流提示已滑出上下文窗口，仍能复现真实订单流的关键特征和金融市场的若干统计性质。",
    "cluster": "e03085c039f9da79",
    "cluster_size": 1,
    "is_lead": true,
@@ -90792,7 +91428,8 @@
    "triaged": "2026-11-20T02:28:26Z",
    "relevant": true,
    "topics": [
-    "economy"
+    "economy",
+    "world-env"
    ],
    "applied": false,
    "score1": 52,
@@ -90907,8 +91544,8 @@
     "虚拟人物",
     "设计研究"
    ],
-   "title_zh": "八名 UX 设计师试用 LLM 驱动的交互式虚拟人物 Alice，认可效率但担心过度乐观",
-   "summary_zh": "作者提出交互式虚拟人物（IVP）：多模态、LLM 驱动、可通过语音访谈的对话式用户模拟。八名专业 UX 设计师在用户研究、构思和原型评估三项活动中使用名为 Alice 的 IVP，认为它能加快信息收集、提供类用户反馈，同时指出偏见、过度乐观和真实性不足的问题。",
+   "title_zh": "八位 UX 设计师试用可对话的 LLM 虚拟用户画像，加速设计流程但担忧真实性与过度乐观",
+   "summary_zh": "作者提出交互式虚拟画像（IVP）：由大模型驱动、可通过语音实时对话的多模态用户模拟。八位职业 UX 设计师用名为 Alice 的 IVP 完成用户研究、构思和原型评估三项设计活动。结果显示 IVP 能加快信息收集、启发设计方案并快速给出类用户反馈，但设计师担心偏见、过度乐观和无法完全复现真人互动的细微之处，认为它只能补充而非替代真实用户参与。",
    "cluster": "e0ae39bac689cfee",
    "cluster_size": 1,
    "is_lead": true,
@@ -91499,7 +92136,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.92
+   "hot": 15.54
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -95162,7 +95799,7 @@
    "cluster": "eb23f0e3187b6aeb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.47,
+   "hot": 14.28,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T09:40:49Z",
    "relevant": true,
@@ -96119,8 +96756,8 @@
     "多智能体",
     "LLM 代码生成"
    ],
-   "title_zh": "多智能体 LLM 接入 ns-3，自动生成并调试 5G 网络仿真场景",
-   "summary_zh": "作者把 LangChain 编排的四个专用智能体（场景生成、测试设计、测试执行、结果解读）接到 ns-3 上，用思维链加 RAG 把自然语言仿真需求翻译成 ns-3 脚本，自动生成测试用例并执行。GitHub 上有轻量 mock 版代码。",
+   "title_zh": "多智能体 LLM 框架自动生成并执行 ns-3 5G 网络仿真",
+   "summary_zh": "作者把 LangChain 协调的多个 LLM 智能体接入网络仿真器 ns-3，用自然语言描述仿真需求就能自动生成脚本、设计测试、执行仿真并解读结果。在 ns-3 5G-LENA 模块的案例中，代码生成平均 1.8 轮收敛，语法错误率 17.0%，人工评分 7.5 分。",
    "cluster": "ed1eae350ecc65d0",
    "cluster_size": 1,
    "is_lead": true,
@@ -96130,7 +96767,7 @@
    "relevant": true,
    "topics": [
     "framework",
-    "eval"
+    "world-env"
    ],
    "applied": false,
    "score1": 52,
@@ -97216,6 +97853,46 @@
    "score2": 85,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "efa1bb24d179c009": {
+   "id": "efa1bb24d179c009",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746005&idx=1&sn=a09a0bef749416bd94dc4f618ff7d4b8",
+   "title": "打穿谷歌Genie 4！成立4个月的中国黑马亮出「真」物理世界模拟器",
+   "text": "ASI启示录 2026-11-30 12:39 北京 新智元报道 盯住夹爪之间那个棕色的裤子。 A、B两段里，一段是真机实拍，另一段是模型根据同一张起始画面和同一组机械臂动作推演的。 你猜哪段是真的？ 左边的预测里，连布上的褶子都是电脑算出来的。 要是电脑也能算出人形机器人迈一步会不会摔，机器人就能先在电脑里练走路了。 一个月前，UC 伯克利的 SuperMimic 把具身智能圈炸醒了—— 仅用一个可微神经模拟器，就把人形机器人全身控制的训练从 128 张 GPU 跑 7 天砍到 1 张 H100 跑 3 小时， GPU 算力消耗骤降超过 1000 倍。 12.9 万条基准动作，SOTA 基线翻车 179 次，SuperMimic 只失误 25 次，再练几小时直接零失败。 这件事给全行业撕开了一道口子： 原来不用真机上手，光在「模型脑补出来的世界」里练，就能练出这么强的本事。 但 SuperMimic 自己也坦白：它学到的动力学来自刚体仿真器，只验证了平地运动，柔体、流体、复杂交互一概没碰。 可真实世界到处是皱巴巴的毛巾和会滑手的矿泉水瓶。模拟器里夹得稳稳当当的瓶子，到了真机上，可能刚一提就从夹指间滑了出去。 今天卡死具身智能的，不再是机器人「大脑」不够聪明，而是 训练环境 这个底层问题没有彻底解决： 真机实采慢、贵、只产不带真实交互的「死轨迹」；传统仿真慢、贵、一碰柔体流体就穿模崩坏。 两条老路都走到了头。 就在整个行业被这两条老路搞得动弹不得时， TensorWorld 物原科技亮出了首个模型 TensorOrbit，定位为物理世界模拟器（ Physical World Simulator）。 这家公司今年 7 月才成立，短短一个月累计融资额超过 1 亿美元。 1982 年，物理学家理查德·费曼在《用计算机模拟物理》里提到过一个设想：实现精确的模拟，让计算机的预测与自然界完全一致。 44 年后，TensorOrbit 瞄准的正是这道题。 它是一台直奔「物理真实」而去的 World Simulator（世界模拟器）—— 靠Real（真）、Evolving（活）、Anywhere（广），试图从根上推翻真机实采与传统仿真的旧范式。 毫厘动作定真伪 让推演结果与真实世界无差 评价 World Simulator，行业最容易犯的毛病就是「看颜不看骨」。 现在的视频生成路线很会哄眼睛开心：光影拉满、质感逼真，猫在桌上跳来跳去像好莱坞大片。 可如果把这套「视觉魔术」拿去训机器人，那就是灾难现场——水杯丝滑穿过桌面，在电影里叫赛博朋克，在工厂里会砸烂产线。 这就是物理智能领域最关键、却长期被绕开的底层难题： 「看着像」不等于「物理 正确 」。 如果模拟器里的接触过程或材料形变跟现实对不上，智能体在里面练得再溜，上真机也可能翻车。 TensorOrbit 着重解决的正是这些：不卷像素滤镜， 死磕几何结构、动力学、接触关系和真实材料属性的物理推理。 它是一台严格以动作为条件的物理世界模拟器。输入一张真实场景的初始画面，再加上机械臂完整的运动轨迹（路径、姿态、夹爪张合），TensorOrbit 就能推演出动作的后果，比如物体何时被碰到、往哪滑、怎么弯折。 机械臂走同一条路线，光是夹指闭合的早晚，就可能改变抓取结果。 比如机械臂伸向一个物体再回撤：如果回撤前夹指已经合拢夹紧，物体就得乖乖跟着走；如果等夹指离开物体才闭合，哪怕机械臂走了完全相同的回撤路线，物体也必须纹丝不动留在原地。 TensorOrbit预测：第一次没夹住，黑标签瓶仍留在桌上。夹爪再次靠近，这回把瓶子提了起来。右侧腕部视角能看清夹指与瓶身接触的位置。 为了 验证 这种「反事实」的预测，物原科技拿真实交互录像逐帧核对，连「物体到底是在哪一次接触后才开始动的」都要一一较真。 用事实说话。团队做了一场严格盲测的成对偏好评估（Pairwise Preference Study）：以真实录像为共同参照，把 TensorOrbit 和主流基线模型在同一场景、同一套机械臂动作下的推演结果放在屏幕左右两侧（隐藏身份、随机排布），请第三方评审判断谁更准确地还原了任务执行、运动过程和物理行为。 四组比较里，第三方评审都更常选中 TensorOrbit 的预测。 以真实录像为参照，与 Cosmos 3、Kling 4.0、Seedance 2.5、Genie 4 分别比较时，第三方评审选中 TensorOrbit 的比例依次为 72.6%、77.6%、80.7%、92.3%。 这组数字背后藏着一道分水岭： 单纯的视频生成模型，即使强如Kling、Seedance也很难称得上物理准确 ，只有当碰撞、滑动和形变的推演真正做到「与真实世界无差」，才算朝「物理真实」迈进了一步。 数十轮闭环迭代不崩 策略第一次纯靠模型练出来 光是推演得「真」，还只解决了半道题。 更关键的问题是： 智能体能不能在模型里 一轮一轮地迭代策略 ——试错、调整、再试，最终练出可以直接上真机的技能？ 这道题之前整个行业都没解开。此前的世界模型，在与策略交互迭代两三轮之后预测就开始崩坏，误差像滚雪球一样越滚越大。 所以绝大多数只能退而求其次，当个一次性的「阅卷老师」打个分。 模型给你判卷，但不陪你练。 TensorOrbit 是第一个真正跑通这件事的，可以不经过任何传统仿真器或真机迭代、完全实现闭环迭代的模型。 由于物理预测足够真实，它能承受住十几轮连续迭代而预测依然准确。这意味着，智能体可以完全不依赖传统仿真器，也不需要接入真机，纯粹在模型内部从零开始练出可复用的操作技能。 这套闭环跑起来干净利落： 先拿手机或相机拍一张机器人真实工位的照片，TensorOrbit 当场就能生成一个后训练 沙盒 环境。 接着，GPT-6.2 Astra 上场——根据任务目标和初始照片，直接写一段 Python 控制代码在沙盒里跑。 从这一刻起，Astra 看到的每一帧新画面，都由 TensorOrbit 根据机器人在沙盒里执行的动作生成。 在TensorOrbit中改进策略 如果夹爪在靠近拉链时，还没闭合就抬起，TensorOrbit给出的下一次观测里，拉链就应该保持闭合。Astra发现没打开，就修改程序，换个角度再试。 几轮拉扯下来，它攒出的不是一次碰巧蒙对的轨迹，而是一套包含感知、规划、控制完整三步、随时可以拿来复用的技能程序。 最刺激的环节来了：回到拍第一张照片的那个真实工位，固定机位、相同起始姿态，把修改前后的代码直接灌进真机， 在 TensorOrbit 里打磨出来的改进， 在真机对照中一目了然 。 把技能迭代搬进沙盒，既省去了一遍遍给真机复位的工夫，也让不同智能体有机会同时开练。 百余个智能体同时开练： TensorOrbit 能同时开出数千个并行交互环境。在首次大规模实验里，超过 100 个 GPT-6.2 Astra 同时上阵测试不同控制策略，参与同一任务的智能体还会分享各自验证过的结果。全程不碰真机，一口气拿下 30 项真实操作任务，不仅有常规刚体，还包括折衣服、拉拉链、捏软体与柔性壳体、拨动铰接机构这些传统仿真的「噩梦级」考题，最终代码直接部署真机跑通。 没见过的机械臂，零微调照样控： 将场景更换为UR和天机这两款在训练过程中从未见过的机械臂，TensorOrbit 也可以直接泛化，为任务提供训练场。在TensorOrbit中，照样可以迭代出有效的控制程序。 为了算清学一项技能和用一次技能各要多久，团队还在 10 项机器人操作任务上拉齐了四条技术路线——统一用 GPT-6.2 Astra、统一任务目标和成功标准，比较在 TensorOrbit 中学习、直接执行（在线决策）、重建仿真和真机学习。 TensorOrbit、直接执行和真机学习的成功率处于相近的较高区间，重建仿真相对较低，差距在非刚性物体任务上尤其明显。比如，一块布在传统仿真里夹得牢，到了真机上却可能滑脱。 4 种方案在技能习得时间、真机任务执行时间和任务成功率上的对照。 10 秒搭起训练场 从一张照片到百万级交互环境 聊完保真度和训练闭环，最后得直面整个具身智能最肉疼的一笔账： 数据与场景规模。 过去两年，不少具身团队都在投入真金白银搞「人类示范采集」：给采集员戴上头戴相机，像拍纪录片一样记录倒水、叠衣、擦桌子的每一帧。 干过这行的人都懂有多憋屈：采起来贵、洗起来慢，最致命的是它本质上是一份「死剧本」。 它只记录了「人类当时这么干成功了」，却永远没法回答「要是机械臂手偏了两厘米，杯子会不会倒？」机器人只能照猫画虎，稍微偏离示范轨道就不知道怎么救场。 有人马上会问：照这么说，以前花大价钱采的 Ego（第一人称视角）人类数据，是不是全打水漂了？ 恰恰相反，这些视频还能派上新用场。用 TensorOrbit 把视频里的场景变成可交互的环境，智能体就能进去试试自己的动作。 在传统仿真路线里，想把一个真实桌面搬进电脑，必须走一套沉重的显式三维重建流程：扫几何、抠物体、配材质、调摩擦和形变参数。 有多慢？在团队实测的一个桌面抓取面包场景里，让 GPT-6.2 Astra 用传统路线做仿真重建（Real-to-Sim），硬生生耗掉了 3 小时 42 分钟。 换 TensorOrbit 上场：无需显式三维重建，丢给它一张桌面照片，只用 10 秒，交互环境就搭好了——单算这个场景，传统重建的用时是 TensorOrbit 的 1300 多倍。 团队接着在两个环境里执行相似的抓取动作。从左腕相机看过去，能对比夹指碰到了面包的哪一处、夹爪抬起时面包又是怎么动的。 以前我们只能给机器人塞「人做过的动作」，现在随便拎出一",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T04:39:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 97,
+   "kw_terms": [
+    "推演",
+    "仿真",
+    "世界模拟器",
+    "world simulator",
+    "simulator",
+    "gpt",
+    "智能体"
+   ],
+   "domain_guess": "business",
+   "added": "2026-11-30T12:02:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "business",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "efa1bb24d179c009",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 71.89
   },
   "efab9dcb2dc8e85d": {
    "id": "efab9dcb2dc8e85d",
@@ -98520,7 +99197,7 @@
    "cluster": "f22c13987bf9ec77",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.16
+   "hot": 5.34
   },
   "f23f3f241ac47b98": {
    "id": "f23f3f241ac47b98",
@@ -100782,7 +101459,7 @@
    "cluster": "f88b32686a7aa762",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.58,
+   "hot": 8.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
