@@ -44,8 +44,8 @@
     "多智能体",
     "对抗学习"
    ],
-   "title_zh": "SALF：用生成与检测智能体对抗演化假新闻，靠自然语言而非梯度更新",
-   "summary_zh": "作者提出符号对抗学习框架 SALF，生成智能体编造假新闻，检测智能体用结构化辩论找逻辑与事实漏洞，双方通过对抗交互迭代改进。智能体的可学习权重由提示词表示，用自然语言模拟反向传播和梯度下降。在两个多语言基准上，SALF 生成的假新闻能拉低现有检测器的表现。",
+   "title_zh": "SALF 用符号对抗训练让生成与检测智能体互相进化，最强检测器性能最多下降 53.4%",
+   "summary_zh": "作者提出符号对抗学习框架 SALF，让生成智能体编造假新闻、检测智能体通过结构化辩论找漏洞，双方迭代对抗。在两个多语言基准上，进化后的假新闻使最先进检测性能在中文上平均下降 53.4%、英文下降 34.2%，同时检测器对这类内容的能力提升最多 7.7%。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:08:31Z",
    "relevant": true,
@@ -4297,8 +4297,8 @@
     "世界模型",
     "综述"
    ],
-   "title_zh": "综述：大模型与基础模型在自动驾驶中的应用，含仿真与世界模型方向",
-   "summary_zh": "这篇综述梳理基础模型和 LLM 用于自动驾驶的技术路线，按仿真、世界模型、数据标注、规划与端到端方案分类。文章 2023 年 11 月发布，内容偏早期概览，未给出实验或量化结果。",
+   "title_zh": "基础模型与大语言模型在自动驾驶中的应用综述：仿真、世界模型与规划",
+   "summary_zh": "这篇综述梳理了基础模型和大语言模型用于改造自动驾驶的思路。作者认为 LLM 带来的人类知识、常识和推理能力，有望把自动驾驶系统从长尾困境中重建出来。文章按仿真、世界模型、数据标注和规划或端到端方案等类别整理了相关技术。",
    "cluster": "097be1c351b00ee3",
    "cluster_size": 1,
    "is_lead": true,
@@ -4307,8 +4307,8 @@
    "triaged": "2026-11-21T01:38:43Z",
    "relevant": true,
    "topics": [
-    "world-env",
-    "urban"
+    "urban",
+    "world-env"
    ],
    "applied": false,
    "score1": 45,
@@ -5355,7 +5355,7 @@
    "cluster": "0c62bc20e5192e24",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.34,
+   "hot": 9.17,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -5782,8 +5782,8 @@
     "对话系统",
     "偏好对齐"
    ],
-   "title_zh": "用用户模拟器和 i×MCTS 搜索对话路径，对齐社交对话中的用户参与度",
-   "summary_zh": "作者构建用户模拟器与目标对话模型交互，用 i×MCTS 在交互树中搜索，以对话意图相关的用户反应作为奖励信号，收集高质量与低质量体验对，再用 DPO 对齐模型。",
+   "title_zh": "用用户模拟器和MCTS探索对话未来，DPO对齐LLM提升社交对话中的用户参与度",
+   "summary_zh": "作者提出用对话未来发展的信号来对齐交互式大模型，以用户在互动后与对话意图相关的反应作为用户参与度的直接指标和奖励。他们构建用户模拟器与目标模型交互，用i×MCTS探索交互并收集高低质量对话对，再用DPO训练。在情感支持对话和公益说服两个场景的实验中，该方法有效提升了用户参与度。",
    "cluster": "0e9de469b0948ab1",
    "cluster_size": 1,
    "is_lead": true,
@@ -5792,8 +5792,7 @@
    "triaged": "2026-11-20T14:12:38Z",
    "relevant": true,
    "topics": [
-    "human-behavior",
-    "org"
+    "human-behavior"
    ],
    "applied": false,
    "score1": 52,
@@ -7534,8 +7533,8 @@
     "军事AI",
     "采购政策"
    ],
-   "title_zh": "五角大楼要求以企业级采购策略统一推进 AI 兵棋与仿真工具",
-   "summary_zh": "据 OrangeSlices AI 报道，美国国防部发布指令，要求以企业级采购策略推进 AI 兵棋推演与仿真工具的获取。材料仅有标题，未见具体预算、时间表或工具清单。",
+   "title_zh": "五角大楼指示为企业级 AI 兵棋推演与仿真工具制定统一采购战略",
+   "summary_zh": "据 OrangeSlices AI 报道，五角大楼已指示为 AI 兵棋推演与仿真工具制定企业级采购战略。报道只有标题，未披露具体内容、时间表或执行机构。",
    "cluster": "13064bc157903fe6",
    "cluster_size": 1,
    "is_lead": true,
@@ -7748,7 +7747,7 @@
    "cluster": "13a0c3ba04fb07c9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.04,
+   "hot": 9.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -9433,8 +9432,8 @@
     "开放世界",
     "语言智能体"
    ],
-   "title_zh": "LARP 为开放世界游戏设计语言智能体角色扮演框架，含记忆处理与可学习动作空间",
-   "summary_zh": "LARP 包含记忆处理与决策辅助的认知架构、带反馈驱动可学习动作空间的环境交互模块，以及对齐不同人格的后处理方法。智能体预置背景与人格，用于开放世界游戏中与用户交互。",
+   "title_zh": "LARP：让语言智能体在开放世界游戏中长期角色扮演的框架",
+   "summary_zh": "作者提出 LARP 框架，把语言智能体接入开放世界游戏。框架包含带记忆处理和决策辅助的认知架构、带反馈驱动可学习动作空间的环境交互模块，以及促进多种性格对齐的后处理方法。目标是让有预设背景和性格的智能体在复杂环境中保持长期记忆、行动连贯，提升游戏体验。",
    "cluster": "187e7616f25666c9",
    "cluster_size": 1,
    "is_lead": true,
@@ -9443,8 +9442,9 @@
    "triaged": "2026-11-21T01:37:47Z",
    "relevant": true,
    "topics": [
+    "generative-agents",
     "game",
-    "generative-agents"
+    "framework"
    ],
    "score1": 55,
    "score2": 88,
@@ -10107,8 +10107,8 @@
     "强化学习",
     "仿真测试"
    ],
-   "title_zh": "CRITICAL 闭环框架为自动驾驶 RL 智能体生成关键场景，可选接入 LLM 分析",
-   "summary_zh": "框架把真实交通流、驾驶行为分析、替代安全指标与可选的 LLM 组件串成闭环，针对 RL 智能体的具体能力缺口生成关键驾驶场景。在 HighwayEnv 上用 PPO 验证，加入关键场景生成与 LLM 分析后训练速度和整体性能均有提升。",
+   "title_zh": "CRITICAL 框架：用大模型生成关键驾驶场景，闭环训练自动驾驶强化学习智能体",
+   "summary_zh": "作者提出 CRITICAL 闭环框架，把真实交通动态、驾驶行为分析、替代安全指标和可选的大语言模型组件接进自动驾驶智能体的训练流程。框架针对强化学习智能体暴露出的学习与性能缺口生成关键驾驶场景。在 HighwayEnv 环境里用 PPO 训练，加入关键场景生成和 LLM 分析后性能有明显提升。",
    "cluster": "19f4af6180e2c5ae",
    "cluster_size": 1,
    "is_lead": true,
@@ -10117,8 +10117,8 @@
    "triaged": "2026-11-21T01:37:53Z",
    "relevant": true,
    "topics": [
-    "world-env",
-    "urban"
+    "urban",
+    "framework"
    ],
    "applied": false,
    "score1": 48,
@@ -18491,8 +18491,8 @@
     "技术演化",
     "LLM影响"
    ],
-   "title_zh": "用智能体建模研究软件生态演化，并讨论 LLM 开发工具带来的文化停滞风险",
-   "summary_zh": "这篇章节把软件生态当作演化系统，用基于智能体的建模加案例研究，分析约束、模仿与频率依赖选择如何塑造编程语言和开发者实践。作者认为 LLM 开发工具带来新的演化压力，可能像过去软件生态多样性下降那样导致文化停滞。",
+   "title_zh": "软件的演化生态学：约束、创新与 AI 带来的扰动",
+   "summary_zh": "本章用基于智能体的建模和案例研究分析软件的演化生态，认为约束、修补和频率依赖选择共同驱动软件这类社会技术系统的演化轨迹。作者以编程语言的演化为例，说明技术物与开发者实践、社会规范共同演化。他们提出，LLM 驱动的开发工具普及会带来新的演化压力，可能像过去软件生态多样性衰退那样导致文化停滞。",
    "cluster": "2f935ee65b1d2717",
    "cluster_size": 1,
    "is_lead": true,
@@ -18501,7 +18501,8 @@
    "triaged": "2026-11-19T17:31:05Z",
    "relevant": true,
    "topics": [
-    "social-sim"
+    "social-sim",
+    "framework"
    ],
    "applied": false,
    "score1": 52,
@@ -20519,8 +20520,8 @@
     "协作仿真",
     "沙盒环境"
    ],
-   "title_zh": "arXiv 论文把多智能体协作放进同一仿真世界，测试合租公寓与编程任务",
-   "summary_zh": "作者把多智能体交互与模拟环境结合，搭了两个场景：两名室友共处一间公寓，以及多个智能体协作完成编程任务，考察 LLM 群体能否复现人类协作的协同效应。论文给出多智能体框架并讨论各场景表现。",
+   "title_zh": "用 LLM 多智能体模拟人类协作：室友合租与结对编程两个仿真实验",
+   "summary_zh": "作者把多智能体系统与世界环境交互整合进同一套仿真，测试 LLM 智能体能否像人类群体那样协作解决问题。他们做了两个实验：两个智能体在模拟单身公寓里当室友，以及多个智能体合作完成编程任务，并给出了一个多智能体框架和各实验的性能讨论。",
    "cluster": "34fef4aca9be81e9",
    "cluster_size": 1,
    "is_lead": true,
@@ -20529,8 +20530,9 @@
    "triaged": "2026-11-19T17:30:23Z",
    "relevant": true,
    "topics": [
-    "org",
-    "world-env"
+    "generative-agents",
+    "world-env",
+    "framework"
    ],
    "applied": false,
    "score1": 52,
@@ -23380,8 +23382,8 @@
     "多智能体",
     "评测对齐"
    ],
-   "title_zh": "MAJ-EVAL：从论文等文档自动生成多维度评审人格，用多智能体辩论对齐人类评分",
-   "summary_zh": "MAJ-EVAL 从相关文本中自动构造多个不同维度的评审者人格，实例化 LLM 智能体并组织组内辩论，产出多维反馈。在教育和医疗两个领域的实验中，其结果与人类专家评分的对齐程度高于传统自动指标和现有 LLM-as-a-judge 方法。",
+   "title_zh": "MAJ-EVAL：多智能体评审框架让 LLM 评估更贴近多维度人类专家打分",
+   "summary_zh": "作者提出 MAJ-EVAL，一个多智能体评审框架。它从相关文本（如论文）中自动构建多个不同维度的评审者画像，用这些画像实例化 LLM 智能体，再让智能体组内辩论生成多维度反馈。在教育和医疗领域的实验里，MAJ-EVAL 的评估结果比传统自动指标和现有 LLM-as-a-judge 方法更接近人类专家的打分。",
    "cluster": "3c32ca0a17b73697",
    "cluster_size": 1,
    "is_lead": true,
@@ -23390,8 +23392,8 @@
    "triaged": "2026-11-21T01:37:42Z",
    "relevant": true,
    "topics": [
-    "human-behavior",
-    "eval"
+    "eval",
+    "human-behavior"
    ],
    "score1": 58,
    "score2": 55,
@@ -23571,7 +23573,7 @@
    "cluster": "3c8e24170a0e4ee2",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.75,
+   "hot": 10.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -23888,12 +23890,17 @@
    "domain_guess": "game",
    "added": "2026-11-29T19:35:40Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 5,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-11-30T02:02:49Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -24444,8 +24451,8 @@
     "博弈论",
     "贸易网络"
    ],
-   "title_zh": "机器学习加博弈论重建国际石油贸易网络并做冲击推演",
-   "summary_zh": "作者结合机器学习优化、博弈论和效用理论，学习各经济体的石油贸易决策模型，重建了国际石油贸易网络的度、聚类系数和接近中心性。政策仿真显示出口型经济体受外部冲击影响更大，贸易摩擦成本升降的影响不对称。",
+   "title_zh": "机器学习结合博弈论建模国际石油贸易网络，外部冲击下出口型经济体更脆弱",
+   "summary_zh": "作者把机器学习优化、博弈论和效用理论结合起来，学出一个包含经济体收益禀赋和成本禀赋的国际石油贸易决策模型。模型较好重构了网络的度、聚类系数和接近度。基于博弈论和智能体的政策仿真发现，外部冲击下出口型经济体比进口型更易受影响，贸易摩擦成本升降的影响不对称。",
    "cluster": "3ebf84039b161b9e",
    "cluster_size": 1,
    "is_lead": true,
@@ -24454,9 +24461,10 @@
    "triaged": "2026-11-20T14:13:42Z",
    "relevant": true,
    "topics": [
-    "economy"
+    "economy",
+    "wargame"
    ],
-   "applied": false,
+   "applied": true,
    "score1": 50,
    "score2": 60,
    "model2": "Qwen3.8-27B"
@@ -26716,7 +26724,7 @@
    "cluster": "436c3f3208323140",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.41
+   "hot": 6.3
   },
   "438f92da92ae0190": {
    "id": "438f92da92ae0190",
@@ -29308,7 +29316,7 @@
    "cluster": "4b21b4815c9b2d5c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.03,
+   "hot": 7.89,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T04:57:25Z",
    "relevant": true,
@@ -29376,7 +29384,7 @@
    "cluster": "4b55c71e9cce2644",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.52,
+   "hot": 8.36,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -31586,8 +31594,8 @@
     "多智能体",
     "推荐系统"
    ],
-   "title_zh": "RecPilot 把推荐系统改成多智能体深度调研，用轨迹模拟智能体探索物品空间",
-   "summary_zh": "论文提出用面向用户的综合报告替代传统推荐列表，并实现 RecPilot：一个用户轨迹模拟智能体自主探索物品空间，一个自进化报告生成智能体把结果综合成可读报告。公开数据集实验显示其效果优于基线。",
+   "title_zh": "RecPilot：用多智能体把推荐系统从物品列表改成深度研究报告",
+   "summary_zh": "作者认为传统推荐系统只给用户一份物品列表，探索、比较和综合的负担全压在用户身上。他们提出面向推荐的深度研究范式，并实现为多智能体框架 RecPilot，包含用户轨迹模拟智能体和自进化报告生成智能体。在公开数据集上的实验显示，RecPilot 既能较好建模用户行为，生成的报告也能明显降低用户评估物品的成本。",
    "cluster": "4ffb0b30102d6038",
    "cluster_size": 1,
    "is_lead": true,
@@ -32279,8 +32287,8 @@
     "强化学习",
     "销售智能体"
    ],
-   "title_zh": "DuCA 分离轮级与会话级奖励，工业销售智能体转化率相对提升 6.82%",
-   "summary_zh": "作者提出 Dual-Horizon Credit Assignment，用 Horizon-Independent Advantage Normalization 分别归一化轮级和会话级优势再融合，避免长周期商业奖励压过语言约束。在高保真用户模拟器上，转化率相对提升 6.82%，句间重复减少 82.28%。",
+   "title_zh": "DuCA 双视野信用分配：多轮强化学习让工业销售智能体转化率提升 6.82%",
+   "summary_zh": "作者提出 DuCA 框架，把多轮强化学习中句级与回合级两类奖励分开归一化再融合，避免高量级的会话级奖励淹没细粒度语言信号。在高保真用户模拟器上对比 GRPO，转化率相对提升 6.82%，句间重复下降 82.28%，身份识别率降低 27.35%。",
    "cluster": "5104910e7432bbd9",
    "cluster_size": 1,
    "is_lead": true,
@@ -32289,8 +32297,7 @@
    "triaged": "2026-11-20T14:13:14Z",
    "relevant": true,
    "topics": [
-    "human-behavior",
-    "org"
+    "human-behavior"
    ],
    "applied": false,
    "score1": 48,
@@ -32472,8 +32479,8 @@
     "RAG",
     "路线推荐"
    ],
-   "title_zh": "RAG-LLM 驱动的共享电动出行仿真平台与路线推荐",
-   "summary_zh": "论文给出一个云端大模型驱动的共享电动出行平台，接入手机应用做个性化路线推荐，优化模块按出行时间和成本在不同交通场景下评估。RAG 框架在系统运营者查询上平均执行准确率 0.81，用户查询上 0.98。",
+   "title_zh": "都柏林团队用 RAG 大模型搭建云端共享电出行平台，用户查询执行准确率达 0.98",
+   "summary_zh": "作者提出了一个云端、由大模型驱动的共享电出行平台，配手机应用做个性化路线推荐，并用 RAG 框架处理系统运营方和普通用户的查询。优化模块按不同交通场景评估了出行时间与成本。在 schema 级 RAG 评测中，XiYanSQL 对运营方查询的平均执行准确率为 0.81，对用户查询达到 0.98。",
    "cluster": "517ae3531f8bcfa7",
    "cluster_size": 1,
    "is_lead": true,
@@ -32482,7 +32489,8 @@
    "triaged": "2026-11-20T14:14:04Z",
    "relevant": true,
    "topics": [
-    "urban"
+    "urban",
+    "framework"
    ],
    "applied": false,
    "score1": 50,
@@ -34696,7 +34704,7 @@
    "cluster": "56532dce8567fc86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.03,
+   "hot": 8.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -36301,8 +36309,8 @@
     "评测基准",
     "闭环仿真"
    ],
-   "title_zh": "Bench4Merge：密集车流汇入场景的闭环评测基准，用 LLM 打分",
-   "summary_zh": "作者针对自动驾驶车辆汇入密集车流提出闭环评测基准，其他车辆用大规模数据集训练出微观行为特征，替代规则控制以增加多样性，并用 LLM 评估每辆车的汇入表现。论文称已做实验和实车部署验证。",
+   "title_zh": "Bench4Merge：用微观交互车辆和 LLM 评审构建密集交通汇入闭环评测基准",
+   "summary_zh": "作者针对自动驾驶汇入密集车流难评测的问题，发布了一个闭环评测基准 Bench4Merge。背景车不再用规则控制，而是在大规模数据集上训练出具有微观行为特征的模型，交互更复杂多样。评测机制也做了重构，用大语言模型逐次评估汇入行为。大量实验和实车部署验证了该基准，并找出了现有方法的共性问题。",
    "cluster": "5ad6896e2d8662aa",
    "cluster_size": 1,
    "is_lead": true,
@@ -36314,7 +36322,7 @@
     "urban",
     "eval"
    ],
-   "applied": false,
+   "applied": true,
    "score1": 48,
    "score2": 65,
    "model2": "Qwen3.8-27B"
@@ -40333,7 +40341,7 @@
    "cluster": "65a6177cefba9d11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.58,
+   "hot": 13.34,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -42728,13 +42736,14 @@
     "多智能体强化学习",
     "灾害仿真"
    ],
-   "title_zh": "WARP-CA 用元胞自动机加多智能体强化学习模拟野火蔓延与无人机灭火",
-   "summary_zh": "作者用 Perlin 噪声生成地形，结合元胞自动机模拟野火蔓延，再让 UAV、UGV 等自主智能体在 MARL 框架下协同灭火，观察风场与地形影响下的涌现行为。属于仿真环境内的智能体训练，未涉及社会或决策推演。",
+   "title_zh": "WARP-CA：用元胞自动机与多智能体强化学习模拟和应对野火蔓延",
+   "summary_zh": "作者提出 WARP-CA 模型，用 Perlin 噪声生成地形，结合元胞自动机模拟野火蔓延，并引入多智能体强化学习让无人机和无人车等自主智能体协作灭火。模型考虑了风向和地形等关键环境因素，研究了 MARL 中涌现的灭火行为。",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-22T07:09:08Z",
    "relevant": true,
    "topics": [
-    "world-env"
+    "world-env",
+    "framework"
    ],
    "applied": false,
    "cluster": "6b987741a5287104",
@@ -47171,8 +47180,8 @@
     "SUMO",
     "LLM 智能体"
    ],
-   "title_zh": "ChatSUMO：用 LLM 智能体自动生成 SUMO 交通仿真场景",
-   "summary_zh": "ChatSUMO 把自然语言输入转成关键词和 Python 脚本，自动完成区域坐标转换、从 OpenStreetMap 拉取路网、运行 SUMO 仿真，并由 LLM 解读结果做对比总结，让没有交通仿真经验的用户也能生成定制场景。",
+   "title_zh": "ChatSUMO：用大模型智能体在 SUMO 中自动生成真实城市交通仿真场景",
+   "summary_zh": "作者做了 ChatSUMO，一个接入交通仿真器 SUMO 的大模型智能体。用户用自然语言描述需求，智能体调用脚本从 OpenStreetMap 取路网数据、生成仿真并解读结果，不需要交通仿真经验。他们为美国 Albany 市生成了真实仿真，准确率 96%，还支持编辑路段、优化信号灯和修改车辆。",
    "cluster": "765bdccb9324ca7b",
    "cluster_size": 1,
    "is_lead": true,
@@ -47187,7 +47196,7 @@
    "score1": 55,
    "score2": 55,
    "model2": "Qwen3.8-27B",
-   "applied": false
+   "applied": true
   },
   "7661da151fbd92d0": {
    "id": "7661da151fbd92d0",
@@ -49012,8 +49021,8 @@
     "多智能体",
     "情绪建模"
    ],
-   "title_zh": "EQ-Negotiator：用情绪人格让 7B 小模型在催收谈判中对抗欺骗与威胁",
-   "summary_zh": "作者提出 EQ-Negotiator，把博弈论与隐马尔可夫模型结合，在线跟踪债务人情绪状态，无需预训练，让 7B 小模型在催收谈判中识别欺骗、威胁、装受害者等策略并降低冲突。验证方式是智能体对智能体的多场景模拟。",
+   "title_zh": "EQ-Negotiator：用动态情绪人格让 7B 小模型在信贷谈判中胜过十倍大的大模型",
+   "summary_zh": "作者提出 EQ-Negotiator 框架，给小语言模型装上动态情绪人格来做信贷催收谈判。核心是把博弈论和隐马尔可夫模型结合，在线追踪债务人的情绪状态，无需预训练。在多种对抗性谈判场景的智能体对智能体仿真中，7B 模型的债务回收率和谈判效率超过了比它大十倍以上的基线大模型。",
    "cluster": "7ad2c2e21e504cb5",
    "cluster_size": 1,
    "is_lead": true,
@@ -49140,8 +49149,8 @@
     "道德学习",
     "社会仿真"
    ],
-   "title_zh": "多智能体仿真显示榜样能快速拉平群体道德取向",
-   "summary_zh": "作者构建大模型驱动的多智能体仿真，智能体带合作到竞争的不同内在动机，按“计划-行动-观察-反思”四阶段循环互动，并设计 Alignment、Collapse、Conflict、Construction 四个实验游戏。结果显示身份驱动的从众会压过初始倾向，智能体向被视为成功的榜样快速收敛价值观。",
+   "title_zh": "LLM 多智能体仿真发现：榜样驱动身份认同可压倒初始动机并促成价值快速趋同",
+   "summary_zh": "作者用大模型驱动多智能体仿真研究榜样如何塑造集体道德。智能体带有从合作到竞争的多样内在动机，通过计划、行动、观察、反思四阶段认知循环互动。实验表明身份驱动的从众能压倒初始倾向，智能体会向被感知为成功的榜样对齐，价值迅速趋同。",
    "cluster": "7b50db49d854035f",
    "cluster_size": 1,
    "is_lead": true,
@@ -52855,7 +52864,7 @@
    "cluster": "84b21af4658669d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.99,
+   "hot": 6.87,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:24:57Z",
    "relevant": true,
@@ -53609,7 +53618,7 @@
    "cluster": "87097a060214af63",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.77,
+   "hot": 9.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -63493,8 +63502,8 @@
     "具身决策",
     "仿真评测"
    ],
-   "title_zh": "SurrealDriver 用真人驾驶思考数据做示范，LLM 驾驶智能体碰撞率降 81%、拟人度升 50%",
-   "summary_zh": "研究在城市驾驶实验中记录司机的口头思考，作为思维链提示和示范数据喂给 LLM 驾驶智能体。仿真与人工评估显示，相比基线 LLM 智能体碰撞率下降 81.04%，拟人度提升 50%，驾驶思考数据集已公开。",
+   "title_zh": "SurrealDriver：用人类司机驾驶思维数据训练 LLM 驾驶智能体，碰撞率降八成",
+   "summary_zh": "清华团队收集城市驾驶中司机口述的驾驶思维数据，用它作为思维链提示和示范样本，构建 LLM 驱动的生成式驾驶智能体。仿真和人工评估显示，相比基线 LLM 智能体，加入专家示范数据后碰撞率下降 81.04%，人类相似度提升 50%。",
    "cluster": "9b9aa1de09332d39",
    "cluster_size": 1,
    "is_lead": true,
@@ -63504,7 +63513,7 @@
    "relevant": true,
    "topics": [
     "urban",
-    "world-env"
+    "human-behavior"
    ],
    "applied": true,
    "score1": 55,
@@ -63560,8 +63569,8 @@
     "多智能体",
     "电商"
    ],
-   "title_zh": "OptAgent 让多个 LLM 智能体扮演购物顾客，为电商查询改写提供动态奖励信号",
-   "summary_zh": "OptAgent 把多智能体模拟与遗传算法结合，让多个 LLM 智能体扮演模拟购物顾客，用它们的平均打分作为适应度函数迭代优化用户查询。在 1000 条真实电商查询上平均比原始查询提升 21.98%，比 Best-of-N 改写基线高 3.36%。",
+   "title_zh": "OptAgent 用多智能体模拟购物顾客优化电商查询改写，比原始查询提升约 22%",
+   "summary_zh": "电商查询改写没有唯一正确答案，难以算法评估。作者提出 OptAgent，用多个 LLM 智能体扮演模拟购物顾客打分，平均分作为遗传算法的适应度函数，迭代改写用户查询。在 1000 条真实电商查询上，比原始查询平均提升 21.98%，比 Best-of-N 基线提升 3.36%。",
    "cluster": "9b9ac735c0520de6",
    "cluster_size": 1,
    "is_lead": true,
@@ -63573,7 +63582,7 @@
     "economy",
     "human-behavior"
    ],
-   "applied": false,
+   "applied": true,
    "score1": 52,
    "score2": 60,
    "model2": "Qwen3.8-27B"
@@ -68468,8 +68477,8 @@
     "多模态大模型",
     "闭环评测"
    ],
-   "title_zh": "GPT-4o 多模态智能体在 CARLA 恶劣天气下做闭环自动驾驶评测",
-   "summary_zh": "作者在 LimSim++ 框架里接入 CARLA 驾驶模拟器，用 GPT-4o 构建 MLLM-AD-4o 智能体，测试其在雨雾、低能见度和复杂交通场景下的决策、感知与控制表现。结果显示该智能体在挑战性环境下仍维持较高的安全与效率水平。",
+   "title_zh": "用 GPT-4o 做多模态自动驾驶智能体，在恶劣天气下测试其决策与感知能力",
+   "summary_zh": "作者在 LimSim++ 框架里接入 CARLA 仿真器，构建了基于 GPT-4o 的多模态自动驾驶智能体 MLLM-AD-4o，考察它在坏天气、低能见度和复杂交通场景下的决策、感知与控制。结果显示该智能体在恶劣环境下仍能保持较高的安全性和效率。作者还对比了只用前摄像头、前后摄像头、以及加 LiDAR 等不同感知配置下的表现。",
    "cluster": "a6acde491415dbcd",
    "cluster_size": 1,
    "is_lead": true,
@@ -68478,6 +68487,7 @@
    "triaged": "2026-11-21T17:40:27Z",
    "relevant": true,
    "topics": [
+    "urban",
     "world-env",
     "eval"
    ],
@@ -68796,12 +68806,17 @@
    "domain_guess": "game",
    "added": "2026-11-29T21:38:36Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 33,
+   "score": 8,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-11-30T02:02:49Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a6fdcc4a5b8eaaa4": {
    "id": "a6fdcc4a5b8eaaa4",
@@ -71569,8 +71584,8 @@
     "轨迹规划",
     "LLM 决策"
    ],
-   "title_zh": "LLM 交互式决策框架：理解周边车辆意图，优化混行交通中的变道轨迹",
-   "summary_zh": "作者用 Object-Process Methodology 把多车场景抽象成对象、过程和关系，让 LLM 解析周围车辆的显式与隐式意图，在安全与效率约束下选动作，再用蒙特卡洛采样生成并筛选轨迹。",
+   "title_zh": "用大模型做自动驾驶交互决策：语义场景建模加意图推理，在混合交通仿真中超越传统基线",
+   "summary_zh": "作者提出一个基于大语言模型的自动驾驶交互决策框架，用对象过程方法对多车场景做语义建模，让大模型解析周围车辆的显隐意图并选择机动动作，再把决策翻译成自然语言通过人机接口广播。在集群驾驶仿真器中，该方法在安全、舒适和效率指标上超过传统基线，图灵测试式评估显示其决策的人类相似度较高。",
    "cluster": "af03b7ee48b990ca",
    "cluster_size": 1,
    "is_lead": true,
@@ -73804,8 +73819,8 @@
     "公平性",
     "奖励塑形"
    ],
-   "title_zh": "FairMarket-RL 让 LLM 当公平裁判，为 P2P 微电网交易智能体做奖励塑形",
-   "summary_zh": "在含多个卖方买方的模拟 P2P 微电网中，LLM 实时按买方公平（FTB）和卖方间公平（FBS）两项指标给每轮交易打分，分数经 λ 系数进入奖励。用 IPPO 训练的智能体满足超 90% 买方需求，FTB 与 FBS 均高于 0.80。",
+   "title_zh": "FairMarket-RL：用大模型做公平性评论家，引导多智能体强化学习实现点对点市场公平交易",
+   "summary_zh": "作者提出 FairMarket-RL 框架，把大语言模型作为实时公平性评论家，用买家公平度（FTB）和卖家间公平度（FBS）两个指标给交易回合打分，再通过 λ 系数融入智能体奖励。在模拟的 P2P 微电网中，IPPO 训练的智能体满足了超过 90% 的买家需求，FTB 和 FBS 分数稳定在 0.80 以上。",
    "cluster": "b389fda76506769e",
    "cluster_size": 1,
    "is_lead": true,
@@ -73815,7 +73830,7 @@
    "relevant": true,
    "topics": [
     "economy",
-    "org"
+    "framework"
    ],
    "score1": 55,
    "score2": 78,
@@ -74084,7 +74099,7 @@
    "cluster": "b4d1668269dc5edb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.14,
+   "hot": 7.99,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
@@ -76128,12 +76143,17 @@
    "domain_guess": "game",
    "added": "2026-11-30T00:55:00Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 50,
+   "llm": true,
+   "domain": "business",
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-11-30T02:02:49Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "bae246750698a18e": {
    "id": "bae246750698a18e",
@@ -76617,7 +76637,7 @@
    "cluster": "bcbc6e9ed72f9565",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.12,
+   "hot": 11.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -77376,8 +77396,8 @@
     "融资",
     "平台"
    ],
-   "title_zh": "Plurai 获 1,300 万美元种子轮，推出 AI 智能体仿真平台",
-   "summary_zh": "Plurai 完成 1,300 万美元种子轮融资，同时发布 AI 智能体仿真平台。材料未说明平台的技术路线、客户和仿真场景。",
+   "title_zh": "Plurai 获 1,300 万美元种子轮融资，推出 AI 智能体仿真平台",
+   "summary_zh": "Plurai 完成了 1,300 万美元的种子轮融资，同时推出其 AI 智能体仿真平台。目前公开信息只有融资与产品发布本身，平台的具体功能、技术细节和验证情况均未披露。",
    "cluster": "bf27d5d9f81b7f18",
    "cluster_size": 1,
    "is_lead": true,
@@ -77386,8 +77406,7 @@
    "triaged": "2026-11-22T07:08:09Z",
    "relevant": true,
    "topics": [
-    "framework",
-    "eval"
+    "framework"
    ],
    "score1": 58,
    "score2": 65,
@@ -79778,8 +79797,8 @@
     "教育模拟",
     "多角色协作"
    ],
-   "title_zh": "EZYer：用教师、助手、优等生、后进生四个生成式智能体搭出高中课堂模拟",
-   "summary_zh": "EZYer 面向高中数学，教师模块自动生成结构化教材和 LaTeX Beamer 课件，学生模块由教师、助手、优等生、后进生四个角色协作，笔记员汇总生成学习笔记，控制器用关键词过滤、内容打分和角色互验把关。论文用内容准确性、知识覆盖、可用性等五个维度评估。",
+   "title_zh": "EZYer：用生成式智能体搭建高中数学教学沙盘，自动生成课件与笔记",
+   "summary_zh": "作者提出了 EZYer，一个由生成式智能体组成的高中教学模拟系统。它包含教师、学生和控制器三个模块，能自动生成符合高中数学大纲的 LaTeX Beamer 课件和学习笔记，并用关键词过滤、内容打分、角色共同校验和动态内容修正来保证内容质量。五个大模型按五个维度给 100 份生成材料打分，结果显示质量优秀。",
    "cluster": "c414ddb8acf55525",
    "cluster_size": 1,
    "is_lead": true,
@@ -79789,7 +79808,7 @@
    "relevant": true,
    "topics": [
     "generative-agents",
-    "org"
+    "eval"
    ],
    "applied": false,
    "score1": 48,
@@ -80200,7 +80219,7 @@
    "cluster": "c5a70dd0609bfa7e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.24
+   "hot": 13.0
   },
   "c5ea418997695a4e": {
    "id": "c5ea418997695a4e",
@@ -80302,7 +80321,7 @@
    "cluster": "c5fad41f7b61d2ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.59
+   "hot": 4.51
   },
   "c60558e98558e0e7": {
    "id": "c60558e98558e0e7",
@@ -81640,8 +81659,8 @@
     "评测基准",
     "可验证奖励"
    ],
-   "title_zh": "ScaleWoB 用编码智能体大规模合成 GUI 环境，训练与评测界面智能体",
-   "summary_zh": "ScaleWoB 让编码智能体批量生成跨平台的高保真交互环境，以无后端的网页形式通过 URL 访问，带可验证奖励，几乎零配置、资源开销低，覆盖移动、桌面与车载界面，可用于大规模评测和下游智能体训练。",
+   "title_zh": "ScaleWoB：用编码智能体大规模合成 GUI 环境，五个手机智能体平均成功率仅 27.92%",
+   "summary_zh": "作者提出 ScaleWoB 框架，用编码智能体合成高保真、可交互的 GUI 环境，覆盖移动、桌面和车载界面共 100 多个环境、1000 多个可验证任务。在发布的 120 个手机任务基准上，五个最先进的手机 GUI 智能体平均成功率只有 27.92%，长程任务降到 17.82%，而人类达到 92.08%。与真实应用样本任务的对比显示，合成环境上的评估结果能推广到真实应用。",
    "cluster": "c9b413341b8399d5",
    "cluster_size": 1,
    "is_lead": true,
@@ -81651,8 +81670,8 @@
    "relevant": true,
    "topics": [
     "world-env",
-    "framework",
-    "eval"
+    "eval",
+    "framework"
    ],
    "applied": false,
    "score1": 50,
@@ -82690,7 +82709,7 @@
    "cluster": "ccf0e1c839b42618",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.61
+   "hot": 6.49
   },
   "ccf98a938b2cc8ad": {
    "id": "ccf98a938b2cc8ad",
@@ -87779,8 +87798,8 @@
     "开放式生成",
     "评测方法"
    ],
-   "title_zh": "立场论文：LLM 社会仿真应放开开放式回答，别只做选择题",
-   "summary_zh": "这篇立场论文认为，当前多数 LLM 舆论与社会仿真被限制在多选或短答格式，便于打分却丢掉了模型的生成性。作者主张用自由文本捕捉议题、观点和推理过程，以减少研究者预设的方向性偏差，并呼吁建立配套的评测框架。",
+   "title_zh": "立场论文：LLM 社会仿真应拥抱开放式生成而非封闭选择题",
+   "summary_zh": "这是一篇立场论文，作者主张 LLM 社会仿真不应局限于选择题或短答案等封闭格式，而应使用自由文本来捕捉话题、观点和推理过程。开放式生成能改进测量与设计、探索意料之外的观点、减少研究者强加的引导偏差。作者呼吁建立新的实践与评测框架，连接 NLP 与社会科学。",
    "cluster": "d7e85a3c38702b15",
    "cluster_size": 1,
    "is_lead": true,
@@ -87790,6 +87809,7 @@
    "relevant": true,
    "topics": [
     "social-sim",
+    "human-behavior",
     "eval"
    ],
    "applied": false,
@@ -89014,8 +89034,8 @@
     "任务规划",
     "LLM 智能体"
    ],
-   "title_zh": "LLM 坐进兵棋决策中心：双层智能体任务规划在对抗仿真中胜过强化学习 AI",
-   "summary_zh": "作者把大模型放在决策中心，构建以 LLM 为核心的智能体架构，提出双层任务规划，通过自然语言下达并执行决策命令，在兵棋仿真环境中做对抗实验。结果显示其决策能力明显强于常用的强化学习 AI 和规则 AI，且智能程度与提示词密切相关。",
+   "title_zh": "用大模型做兵棋决策：双层智能体任务规划在推演中胜过强化学习与规则 AI",
+   "summary_zh": "作者把大语言模型放在决策中心，构建双层智能体任务规划架构，用自然语言下达和执行决策指令，在兵棋仿真环境中做对抗实验。结果显示大模型的智能决策能力明显强于常用的强化学习 AI 和规则 AI，且智能水平与提示词密切相关。",
    "cluster": "db83adb19c3dac72",
    "cluster_size": 1,
    "is_lead": true,
@@ -89024,7 +89044,8 @@
    "triaged": "2026-11-20T02:28:18Z",
    "relevant": true,
    "topics": [
-    "wargame"
+    "wargame",
+    "framework"
    ],
    "applied": false,
    "score1": 55,
@@ -91478,7 +91499,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.25
+   "hot": 17.92
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -91887,8 +91908,8 @@
     "本体构建",
     "多式联运"
    ],
-   "title_zh": "用 ChatGPT 从文献与手册自动构建城市仿真本体，支撑多式联运货运决策",
-   "summary_zh": "作者以 ChatGPT API 为推理核心，结合自然语言处理、methontology 提示调优和 transformer，从城市数据集与仿真相关文献、技术手册中自动生成场景化本体，输出 OWL、RDF、SPARQL 知识图谱。案例用于优化多式联运货运，目标是支撑多领域仿真模型耦合与决策指标构建。",
+   "title_zh": "用 ChatGPT 自动构建城市科学本体：多式联运货运优化案例验证",
+   "summary_zh": "作者提出一个以 ChatGPT API 为推理核心的工作流，从研究论文和技术手册中自动生成场景本体和知识图谱（OWL/RDF/SPARQL），用于支撑城市决策支持系统。方法与经典 Pizza Ontology 做了对比评估，并在多式联运货运优化上做了真实案例研究。",
    "cluster": "e2a7006ff05d8867",
    "cluster_size": 1,
    "is_lead": true,
@@ -91898,13 +91919,12 @@
    "relevant": true,
    "topics": [
     "urban",
-    "policy",
     "framework"
    ],
    "score1": 55,
    "score2": 55,
    "model2": "Qwen3.8-27B",
-   "applied": false
+   "applied": true
   },
   "e2acc0a0432d6c55": {
    "id": "e2acc0a0432d6c55",
@@ -92059,8 +92079,8 @@
     "多智能体",
     "智慧城市"
    ],
-   "title_zh": "面向可扩展 SoS 的 LLM 增强 holonic 架构，以智慧城市交通 3D 出行案例演示",
-   "summary_zh": "作者提出分层 holon 架构，包含推理、通信和能力三层，并引入 supervisor、planner、task、resource 四类专用 holon，在推理层调用大模型做决策。通过智慧城市交通的 3D 出行案例展示该架构管理多模态系统之系统的能力。",
+   "title_zh": "用大模型增强合子架构，让智慧城市交通这类临时组建的体系之体系可扩展重构",
+   "summary_zh": "作者提出一种分层合子架构，把推理、通信和能力分成三层，并借鉴智能制造引入监督、规划、任务、资源四类专用合子，推理层用大语言模型支持决策。他们用一个面向智慧城市交通的 3D 出行案例做了演示，并给出了评估效率与可扩展性的方法，为后续仿真和真实环境验证打底。",
    "cluster": "e2ecdb4e5637ae84",
    "cluster_size": 1,
    "is_lead": true,
@@ -92069,9 +92089,9 @@
    "triaged": "2026-11-21T17:40:34Z",
    "relevant": true,
    "topics": [
-    "org",
     "urban",
-    "framework"
+    "framework",
+    "world-env"
    ],
    "applied": false,
    "score1": 48,
@@ -95142,7 +95162,7 @@
    "cluster": "eb23f0e3187b6aeb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.77,
+   "hot": 16.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T09:40:49Z",
    "relevant": true,
@@ -98500,7 +98520,7 @@
    "cluster": "f22c13987bf9ec77",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.27
+   "hot": 6.16
   },
   "f23f3f241ac47b98": {
    "id": "f23f3f241ac47b98",
@@ -100762,7 +100782,7 @@
    "cluster": "f88b32686a7aa762",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.76,
+   "hot": 9.58,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
