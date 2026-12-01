@@ -252,6 +252,59 @@
    "topics": [],
    "applied": false
   },
+  "005659fa6599b1f6": {
+   "id": "005659fa6599b1f6",
+   "url": "https://arxiv.org/abs/2611.39889",
+   "title": "DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City",
+   "text": "LLM driving agents manage a user's driving day: when to leave, how to route, where to park or charge, and how to adapt. Existing benchmarks judge them like navigators, checking static plans or trip-by-trip completion. Yet users care how the whole day goes as the city changes. We introduce DynaDrive-Bench on LivingCity, a data-calibrated, minute-level simulator over real urban road networks. Traffic, crashes, parking and charger queues, energy, and user requests evolve independently and respond to the agent under driver-level partial observability. Each stressed bilingual day is scored directly from execution, with no LLM judge. Completion is only the floor; the score prices time, lateness, and money against a same-day full-information reference. Evaluating eight LLM agents shows that static plans break down in execution, while high completion masks poor user experience. Agents finish errands but waste user time, reroute unproductively, and most often fail on tomorrow's energy. Guided by these findings, we propose SimAct, a simulate-before-acting baseline that consistently improves performance. Together, LivingCity, DynaDrive-Bench, and SimAct offer a reproducible testbed and direction for user-centered driving agents in changing cities.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-29T17:10:58Z",
+   "authors": [
+    "Jingjie Hu",
+    "Lei Li",
+    "Jiayi Su",
+    "Runmin Cong",
+    "Cong Zhang",
+    "Wencheng Han"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.39889",
+    "categories": [
+     "cs.CL",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "20 pages, 10 figures, 11 tables"
+   },
+   "kw_score": 69,
+   "kw_terms": [
+    "simulator",
+    "simulate",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-01T05:14:56Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 69,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "005659fa6599b1f6",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 40.99
+  },
   "0073f7aaf98ffa6d": {
    "id": "0073f7aaf98ffa6d",
    "url": "https://arxiv.org/abs/2611.24517",
@@ -7825,7 +7878,7 @@
    "cluster": "13a0c3ba04fb07c9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.91,
+   "hot": 6.67,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -23738,7 +23791,7 @@
    "cluster": "3c8e24170a0e4ee2",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.4,
+   "hot": 7.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -28651,6 +28704,61 @@
    ],
    "applied": true
   },
+  "48a877f02d199009": {
+   "id": "48a877f02d199009",
+   "url": "https://arxiv.org/abs/2611.39340",
+   "title": "PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents",
+   "text": "Traditional political science analyzed political decision making processes, including voters' electoral choices, legislative deliberation by selected representatives in parliament, and institutional interaction between parliament and other actors such as the bureaucracy and interest group, by modeling economically rational individuals who act to maximize their utility. These political theories are grounded in mathematically rigorous economic theories such as game theory, neglecting individual's diversity and social interactions, lacking controlled experiments because randomized intervention in real societies is almost impossible. Advances in artificial intelligence have made it possible to reproduce patterns of human interaction that mathematical theory alone could not capture by using Agent-Based Modeling. However, it remains unclear to what extent LLMs can comprehend complex political institutions and replicate human political behavior, and prior work didn't provide a simulation environment for controlled experiments that enable or disable individual mechanisms while holding other conditions constant. In this study, we propose PoliticalSim, a novel framework for simulating the political activities of voters, parliament representatives, and institutional interactions, enabling controlled experiments that enable and disable individual political factors while holding other conditions constant. By this framework, we show that LLMs can reproduce some important phenomena observed in political science in both hypothetical and real world grounded settings, and we experimentally identify which factors affect the final outcomes.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-29T04:59:15Z",
+   "authors": [
+    "Eri Onami",
+    "Takehiro Takayanagi",
+    "Ryutaro Mori",
+    "Ryuji Hashimoto",
+    "Kyung-Gu Lee",
+    "Naoaki Okazaki"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.39340",
+    "categories": [
+     "cs.CL"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "agent-based model",
+    "agent-based modeling",
+    "simulation environment",
+    "simulation",
+    "llm",
+    "llms",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-01T05:14:56Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "48a877f02d199009",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 39.85
+  },
   "48c9bb8e1b63877f": {
    "id": "48c9bb8e1b63877f",
    "url": "https://arxiv.org/abs/2602.01465",
@@ -29512,7 +29620,7 @@
    "cluster": "4b21b4815c9b2d5c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.52,
+   "hot": 5.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T04:57:25Z",
    "relevant": true,
@@ -29839,6 +29947,36 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "4be533dc2de8fb72": {
+   "id": "4be533dc2de8fb72",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcXIzTnBlZklXYjVSTWJOVDA1Q1I3TnBSbFF6X0pzbFc1WksxOGstc3ZXcXpaZTlqNDk4YU9lMy1lSUhuejVwNXlhSVpvNzNjNDJUMDMyTFpkVlBpaHkxdV9BamZ1THJFclR4V0N6OE11TjFGSTBmUV9rVER1ZHBMbzZqS1VxZTd4NUlBTEluZGlTX3luRFZQMg?oc=5",
+   "title": "Kratos Will Lead Next God of War Game! ‘Laufey’ Release Date Confirmed - TechJuice",
+   "text": "Kratos Will Lead Next God of War Game! ‘Laufey’ Release Date Confirmed TechJuice",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T17:55:09Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-01T05:14:56Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "4c06807679c6fc67": {
    "id": "4c06807679c6fc67",
@@ -34572,6 +34710,59 @@
    ],
    "applied": false
   },
+  "551be236eade1655": {
+   "id": "551be236eade1655",
+   "url": "https://arxiv.org/abs/2611.40049",
+   "title": "AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites",
+   "text": "As the power demand of large language models (LLMs) surges, data centers are moving into space to harness abundant solar power. However, serving multi-turn LLM conversations in orbit breaks a foundational assumption of terrestrial serving systems, which rely on stationary servers to reuse each session's key-value (KV) cache. In space, the satellite holding a session's KV cache continuously drifts away between user turns, becoming a drifting holder. Although this drift adds only minor latency to a single turn, naive scheduling decisions severely overload scarce onboard GPUs and congest inter-satellite links, degrading performance for later requests. We present AstraLLM, the first scheduler designed for multi-turn LLM serving across orbital data centers. AstraLLM jointly selects the serving satellite and KV-cache action for each turn by pricing the congestion its GPU work and cache transfers impose on subsequent requests, while probabilistically spreading traffic across independent gateways. In a packet-level ns-3 simulation built from real Starlink orbits and production LLM traces, AstraLLM reduces mean time to first token (TTFT) by 2.5x compared with the strongest serving system, and serves 1.7x and 2.3x more requests per second than SGLang and Mooncake.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-29T20:28:10Z",
+   "authors": [
+    "Hung-chun Lin",
+    "Ting-Wei Hsu",
+    "Ching-Lun Tai",
+    "Karthikeyan Sundaresan",
+    "Raghupathy Sivakumar"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.40049",
+    "categories": [
+     "cs.NI",
+     "cs.AI",
+     "cs.DC"
+    ],
+    "venue": "arXiv",
+    "comment": "10 pages, 6 figures, 1 table"
+   },
+   "kw_score": 57,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-01T05:14:56Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 57,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "551be236eade1655",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 35.51
+  },
   "5534ab33eb497186": {
    "id": "5534ab33eb497186",
    "url": "https://arxiv.org/abs/2603.13404",
@@ -34952,7 +35143,7 @@
    "cluster": "56532dce8567fc86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.21,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -40746,7 +40937,7 @@
    "cluster": "65a6177cefba9d11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.34,
+   "hot": 9.02,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -42864,7 +43055,7 @@
    "cluster": "6a0e10d4cd044515",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.15,
+   "hot": 11.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -58399,7 +58590,7 @@
    "cluster": "9057cd3a1f1c9de5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.49,
+   "hot": 13.03,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -58464,7 +58655,7 @@
    "cluster": "909cf98459a6c189",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.67,
+   "hot": 16.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -60870,6 +61061,59 @@
    ],
    "applied": false
   },
+  "95b359272787579c": {
+   "id": "95b359272787579c",
+   "url": "https://arxiv.org/abs/2611.39597",
+   "title": "GUIDER 2.0: Switch-Aware Human Intent Inference for Mobile Manipulation",
+   "text": "Shared autonomy for mobile manipulation requires the robot to infer the operator goal during motion. A common challenge arises when the operator switches from one map region, target object, or grasp approach to another mid-trajectory. This paper advances Global User Intent Dual-phase Estimation for Robots (GUIDER) by making it switch-aware. GUIDER 2.0 uses a neural detector to estimate when the operator intent changes and incorporates that evidence into its probabilistic belief update The same network architecture detects changes in navigation intent (which region the operator is moving toward) and manipulation intent (which object the operator is reaching for). A temporal convolutional network (TCN) and a gated recurrent unit (GRU) encode the previous three seconds of motion. An event-level multilayer perceptron (MLP) combines recent scores and motion summaries to detect intent switches. We generated the training data in simulation. At each decision, a large language model (LLM) selected from navigation targets or grasp options supplied by the simulator and provided a justification based on the episode context. The resulting datasets contain 100000 mobile-base trajectories and 75000 manipulator trajectories. On test data the detector identifies 96.9% of navigation intent switches and 99.11% of manipulation intent switches within 0.5s of onset. On the original GUIDER dataset, GUIDER 2.0 correctly predicts the final target region in 100/100 trials. Its object and grasping modes each rank the correct target first at contact in 100/100 trials, compared with 99/100 for each original mode. Both pooled paired comparisons show significantly earlier sustained correct predictions. In 65% of 20 recorded real-robot manipulation episodes, the grasping mode of GUIDER 2.0 reaches a sustained correct prediction earlier than the original GUIDER, with a mean improvement of 1.73s across all episodes",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-29T12:06:05Z",
+   "authors": [
+    "Cesar Alan Contreras",
+    "Manolis Chiou",
+    "Alireza Rastegarpanah",
+    "Michal Szulik",
+    "Rustam Stolkin"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.39597",
+    "categories": [
+     "cs.RO",
+     "cs.AI",
+     "cs.LG"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 75,
+   "kw_terms": [
+    "simulation",
+    "simulator",
+    "llm",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-01T05:14:56Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 75,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "95b359272787579c",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 41.4
+  },
   "95e33ecfe0ac0232": {
    "id": "95e33ecfe0ac0232",
    "url": "https://arxiv.org/abs/2601.21459",
@@ -61305,7 +61549,7 @@
    "cluster": "9661adbdf38f0036",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.06,
+   "hot": 14.54,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -62301,7 +62545,7 @@
    "cluster": "979b0111a3cd4e96",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 68.5
+   "hot": 66.14
   },
   "97d20f0e1995d57f": {
    "id": "97d20f0e1995d57f",
@@ -64351,6 +64595,36 @@
     "economy"
    ],
    "applied": true
+  },
+  "9bc5db8852ae595c": {
+   "id": "9bc5db8852ae595c",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeWdKUE5teHBId2ptQkh6UmdMQWpIaExkbzczQlJHd1JpbjN6SU1XQ2pvWVJlTDdyS2RpM2R3bWdidzd0M3FEVVVOaGhOalpkREZBRzQ5TG14QzNqUmxGZGxMMVE4YTlLQUdUdWp4QzVPN0VPMVRjbUdEWGZQd3ZHb2Flc3JGODcySFBpV09EcmM?oc=5",
+   "title": "Europe is wargaming ‘unimaginable’ climate disaster - POLITICO.eu",
+   "text": "Europe is wargaming ‘unimaginable’ climate disaster POLITICO.eu",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-27T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargaming"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-01T05:14:56Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "9be077a5f9145b4f": {
    "id": "9be077a5f9145b4f",
@@ -67659,7 +67933,7 @@
    "cluster": "a2b05083dda192cb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.74
+   "hot": 18.09
   },
   "a2b9ef93c44bf432": {
    "id": "a2b9ef93c44bf432",
@@ -73273,7 +73547,7 @@
    "cluster": "b0915a72ede31f7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.39
+   "hot": 24.52
   },
   "b0967f50dbab2915": {
    "id": "b0967f50dbab2915",
@@ -74977,7 +75251,7 @@
    "cluster": "b4d1668269dc5edb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.6,
+   "hot": 5.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
@@ -77612,7 +77886,7 @@
    "cluster": "bcbc6e9ed72f9565",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.34,
+   "hot": 8.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -81194,7 +81468,7 @@
    "cluster": "c5a70dd0609bfa7e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.11
+   "hot": 8.79
   },
   "c5ea418997695a4e": {
    "id": "c5ea418997695a4e",
@@ -91669,7 +91943,7 @@
    "cluster": "dff28a2c09e72983",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.03,
+   "hot": 18.38,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -92608,7 +92882,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.55
+   "hot": 12.12
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -96271,7 +96545,7 @@
    "cluster": "eb23f0e3187b6aeb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.54,
+   "hot": 11.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T09:40:49Z",
    "relevant": true,
@@ -101279,7 +101553,7 @@
    "cluster": "f6a3f0a7e259b443",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.65
+   "hot": 9.31
   },
   "f7045ddacae448fb": {
    "id": "f7045ddacae448fb",
@@ -101980,7 +102254,7 @@
    "cluster": "f88b32686a7aa762",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.71,
+   "hot": 6.48,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
