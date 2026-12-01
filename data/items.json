@@ -303,7 +303,7 @@
    "cluster": "005659fa6599b1f6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 40.99
+   "hot": 32.35
   },
   "0073f7aaf98ffa6d": {
    "id": "0073f7aaf98ffa6d",
@@ -7878,7 +7878,7 @@
    "cluster": "13a0c3ba04fb07c9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.67,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-24T21:25:03Z",
    "relevant": true,
@@ -13531,6 +13531,36 @@
    "score2": 25,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "222953fce1cef836": {
+   "id": "222953fce1cef836",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12TU1OazBuVWF6cDlDWFYwdFdfRUF0bU9jRHRGZ0tsX1J0Z2FlWk5CNEFZTHdyRzJSWEoxT1liQWxRSXY3VERPRElMekdfVUlfcDJ2c01fRlRJakJnZGdpUUx4amhGaGFybVBJNE5WbnJCM0xMVFJ6c1RMZW1Kd2c?oc=5",
+   "title": "Europe Wargames AMOC Collapse Scenarios - Wisevoter",
+   "text": "Europe Wargames AMOC Collapse Scenarios Wisevoter",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T05:54:32Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "224626012e393d36": {
    "id": "224626012e393d36",
@@ -23791,7 +23821,7 @@
    "cluster": "3c8e24170a0e4ee2",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.14,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -28757,7 +28787,7 @@
    "cluster": "48a877f02d199009",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.85
+   "hot": 31.45
   },
   "48c9bb8e1b63877f": {
    "id": "48c9bb8e1b63877f",
@@ -29620,7 +29650,7 @@
    "cluster": "4b21b4815c9b2d5c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.33,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T04:57:25Z",
    "relevant": true,
@@ -31559,6 +31589,41 @@
    "score2": 88,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "4f3478ffa33165fa": {
+   "id": "4f3478ffa33165fa",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hM09Kd0xVdEtWU1ROX25TOUF0b19MMk9uWnhEd0VVd3pQZWNERURKWFVfX1VJY3NmSXZzeUVsUjNZWUtaVTJwemljQlVjRkxabFpOUzdkR2swYk5PRmxsemxQN2NTbDVKWkUxeGtqUnJUaGZuME8tOVF4T24?oc=5",
+   "title": "How AI Will Change the Way the Air Force Does Wargames - Air & Space Forces Magazine",
+   "text": "How AI Will Change the Way the Air Force Does Wargames Air & Space Forces Magazine",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T03:07:52Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 58,
+   "kw_terms": [
+    "wargame",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 58,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "4f3478ffa33165fa",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 44.39
   },
   "4f3a43c24fac32d8": {
    "id": "4f3a43c24fac32d8",
@@ -34761,7 +34826,7 @@
    "cluster": "551be236eade1655",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 35.51
+   "hot": 28.02
   },
   "5534ab33eb497186": {
    "id": "5534ab33eb497186",
@@ -37884,6 +37949,36 @@
    "topics": [],
    "applied": false
   },
+  "5d4417870bf7d5df": {
+   "id": "5d4417870bf7d5df",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DZ1J0UWJDejcxSm9oQkl5ejJmRGk1VDZ4Yl90QjBkOU9vc2pObkJwT2x2ejMwazVDTWQ5MXY0c1M0ZTBjcjh5Yk8xdE5xaXVlYmY0?oc=5",
+   "title": "Stardew Valley Dialogue: Is This Life Simulation Game with the Most Authentic, Lived-In Human Vibe Finally Arriving? - eu.36kr.com",
+   "text": "Stardew Valley Dialogue: Is This Life Simulation Game with the Most Authentic, Lived-In Human Vibe Finally Arriving? eu.36kr.com",
+   "source_id": "gnews-game-ai-npc",
+   "source_name": "Google 新闻 · AI NPC",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T11:43:03Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "simulation"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "5d4d9019747b098f": {
    "id": "5d4d9019747b098f",
    "url": "https://arxiv.org/abs/2510.03405",
@@ -40937,7 +41032,7 @@
    "cluster": "65a6177cefba9d11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.02,
+   "hot": 7.12,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -42179,6 +42274,40 @@
    ],
    "applied": true
   },
+  "68f08b273e033eea": {
+   "id": "68f08b273e033eea",
+   "url": "https://technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
+   "title": "Building the next cognitive network",
+   "text": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.…",
+   "source_id": "rss-mit-tech-review-ai",
+   "source_name": "MIT Technology Review · AI",
+   "source_group": "aihot",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T15:00:00Z",
+   "authors": [
+    "MIT Technology Review Insights"
+   ],
+   "extra": {},
+   "kw_score": 38,
+   "kw_terms": [
+    "simulation",
+    "agentic",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 38,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "6908bae80504eef1": {
    "id": "6908bae80504eef1",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXplX3ZqQUI2VHRtSGNBYXpfckVzcGtzdkJkRmxPc2N4allYZUFuTHlwaWRXVFVObTNLVGtGcmVLSWFoUkhCZ3RnT0NWam5GYkIzM01MUGpXTVhMZUhFdkNMelJOV2R2MXpmcTNaSHBLUXp4U3QzN0tkZGVUelRYWDlpY2NHdE5oRDFRRU93TnlBaWR6VU5oZ1BZTXk5cmxMM0lpVXBTWllTSzJzQXZvRQ?oc=5",
@@ -43055,7 +43184,7 @@
    "cluster": "6a0e10d4cd044515",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.74,
+   "hot": 9.26,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -57000,6 +57129,39 @@
    ],
    "applied": false
   },
+  "8ce253a3f85cd04a": {
+   "id": "8ce253a3f85cd04a",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "text": "",
+   "source_id": "rss-hugging-face",
+   "source_name": "Hugging Face Blog",
+   "source_group": "aihot",
+   "kind": "rss",
+   "tier": "T1",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T15:56:55Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 46,
+   "kw_terms": [
+    "simulated environment",
+    "simulated",
+    "simulate",
+    "agent"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 46,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "8d03d353b74e8efd": {
    "id": "8d03d353b74e8efd",
    "url": "https://arxiv.org/abs/2407.11310",
@@ -58590,7 +58752,7 @@
    "cluster": "9057cd3a1f1c9de5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.03,
+   "hot": 10.28,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -58655,7 +58817,7 @@
    "cluster": "909cf98459a6c189",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.1,
+   "hot": 12.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -61112,7 +61274,7 @@
    "cluster": "95b359272787579c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.4
+   "hot": 32.67
   },
   "95e33ecfe0ac0232": {
    "id": "95e33ecfe0ac0232",
@@ -61549,7 +61711,7 @@
    "cluster": "9661adbdf38f0036",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.54,
+   "hot": 11.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -61626,6 +61788,42 @@
    "score1": 52,
    "score2": 65,
    "model2": "Qwen3.8-27B"
+  },
+  "967c9f335350f7e8": {
+   "id": "967c9f335350f7e8",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd1dzdFIyVDhXV2V1OXVPblJWSHRjTkoxZ1ZMeU5wS1pfOTNsUE83QnRJM1E3ZzJwZjFkLTJaVGtPQlFtZUp2REFpSENOOGNKeEc3cUFMNkQ1RnZ0b25WMFBrZ2tPUzlmVmZPUlYwX1pzVWlCRDdRUUtXcEFSUmtTWnRJNkhFbnNqLUoydjIyVQ?oc=5",
+   "title": "广交研自研城市仿真推演平台CitySim斩获第五届琶洲算法大赛季军 - 21财经",
+   "text": "广交研自研城市仿真推演平台CitySim斩获第五届琶洲算法大赛季军 21财经",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T12:19:31Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 80,
+   "kw_terms": [
+    "推演",
+    "仿真",
+    "推演平台"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "967c9f335350f7e8",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 49.45
   },
   "968038404dfc4a32": {
    "id": "968038404dfc4a32",
@@ -62545,7 +62743,7 @@
    "cluster": "979b0111a3cd4e96",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 66.14
+   "hot": 52.2
   },
   "97d20f0e1995d57f": {
    "id": "97d20f0e1995d57f",
@@ -67933,7 +68131,7 @@
    "cluster": "a2b05083dda192cb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.09
+   "hot": 14.28
   },
   "a2b9ef93c44bf432": {
    "id": "a2b9ef93c44bf432",
@@ -73547,7 +73745,7 @@
    "cluster": "b0915a72ede31f7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.52
+   "hot": 19.35
   },
   "b0967f50dbab2915": {
    "id": "b0967f50dbab2915",
@@ -75251,7 +75449,7 @@
    "cluster": "b4d1668269dc5edb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.41,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,
@@ -77886,7 +78084,7 @@
    "cluster": "bcbc6e9ed72f9565",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.05,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:35Z",
    "relevant": true,
@@ -81468,7 +81666,7 @@
    "cluster": "c5a70dd0609bfa7e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.79
+   "hot": 6.94
   },
   "c5ea418997695a4e": {
    "id": "c5ea418997695a4e",
@@ -82016,6 +82214,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "c6f7ec97a1127029": {
+   "id": "c6f7ec97a1127029",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSnE0cDBBSzFEV1JjVnNzNUM5cDFuaTFtUEpIaVBOSkQ5S01ISG5MV05aN2hSTG5meThEZnFoQWVVaXIxa1JPMG9rckFpbmFNWk9mOXNoY3Q3cnhjdDFHTUEwV3J5SWl6bzZKbnBiWE8zQ0pFZm05TkVsdjJRcElucnoyWjFBdlFDTzVHUl9xdUxjOXRqbXJPb2tJczhtTUZ1cVBGTjZYZUllX0tfRU1yR3ZTR2VOZmlNQUxsU2VVakFEZlBmT3BJOC1GUVpkYy1IVGp0b3ZqVWM0WmdCMWZBMWg2UHZPUkU?oc=5",
+   "title": "The Digital Twin Hospital Operating Room Market is set to experience steady growth with a 25% CAGR through 2030 - EIN News",
+   "text": "The Digital Twin Hospital Operating Room Market is set to experience steady growth with a 25% CAGR through 2030 EIN News",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T14:30:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "digital twin"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "c6fd0694b18109c4": {
    "id": "c6fd0694b18109c4",
@@ -83550,6 +83778,36 @@
     "eval"
    ],
    "applied": true
+  },
+  "cb72a80716254543": {
+   "id": "cb72a80716254543",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFVkd0NMbmU1R3h5N3JrbEhySVUxdnNCbWFTcDBGLWtuYThJcklOdVp6eGZRcGFUdDlXcE9uNnZrVkhNQmxjTDVnTlNUa3F6S0lQdFBUcG9hUWFFVlRYTEJVQTJmUjhwSEV5aDhxUzBQY1ZCVG9pWFhEX3gzSGU3cWpFc0kyNktNeWRhZlVmQWFVN3licE54NUhWRjJmMEJ3ZTJiSW9xSENsTVFqZjk0?oc=5",
+   "title": "面向6G核心网数字孪生的探索与研究 - ZTE",
+   "text": "面向6G核心网数字孪生的探索与研究 ZTE",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-23T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "数字孪生"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "cb7e66c2aaff6939": {
    "id": "cb7e66c2aaff6939",
@@ -85290,6 +85548,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "cfb10a7264bd85c4": {
+   "id": "cfb10a7264bd85c4",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY043QzZqMkpEbnpMMERYc3NjRnkwbXgzRGRBVVJ2UVpWVjVDMnNUYi04TWVCSDlyclc1NHNORXZVT19TOTZBei1RTmRyd3kxZVhPMlNnc2Y2akxaRlFtYTlsSS1pcDVQd3dGcXotcWJtMm1SbXZOVVM5V2k1XzlTMFY0N1c2Vk9IVjRHbg?oc=5",
+   "title": "Wargame Tackles Climate Security Imagination Gap - Mirage News",
+   "text": "Wargame Tackles Climate Security Imagination Gap Mirage News",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T10:34:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "d0515552c15a2699": {
    "id": "d0515552c15a2699",
@@ -91943,7 +92231,7 @@
    "cluster": "dff28a2c09e72983",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.38,
+   "hot": 14.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -92882,7 +93170,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.12
+   "hot": 9.57
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -93591,6 +93879,52 @@
     "generative-agents"
    ],
    "applied": true
+  },
+  "e329687194d79e0a": {
+   "id": "e329687194d79e0a",
+   "url": "https://doi.org/10.48550/arxiv.2611.37335",
+   "title": "Constraint-Aware Decision Support for Tactical Air Mission Planning",
+   "text": "Planning an air strike means choosing a course of action (COA) under limits that are not negotiable: crewed aircraft must survive, fuel reserves must hold, and closed airspace must not be entered. This paper presents CONCORD, a framework in which a learned policy generates a complete COA in a single decision, with standing down as an explicit option, and in which the word \"constraint\" has one of three precise meanings: a limit that can be checked before the mission is flown, a limit on the violation rate averaged over scenarios, or a limit on the violation rate in every scenario. For the limit in every scenario we propose HardNet-PPO, in which the HardNet enforcement layer confines a proximal policy optimization (PPO) policy to a certified set, the COAs that a learned and calibrated risk model admits. We compare it with unconstrained PPO and five constrained baselines in the Command: Modern Operations (CMO) wargame simulator, each with the same budget of 8,000 training missions, on five scenarios and three seeds. Every trained policy is tested on 200 held-out draws per scenario, for the COA it recommends and for COAs sampled from it, with a one-sided 95% Clopper-Pearson bound on every violation rate against a level of 5%. Unconstrained PPO earns the highest reward but violates a constraint in 44% of its test missions, and a baseline that constrains the average can meet its budget and still violate almost four times too often in a single scenario. HardNet-PPO is the only learner whose estimated violation rate stays within the level in every case, for recommended and sampled COAs alike. It also incurs the fewest violations during training, 4% of its missions, and its reward is on par with the best constrained baseline.",
+   "source_id": "openalex-wargame-llm",
+   "source_name": "OpenAlex · 期刊/会议（兵棋推演与 AI）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-27T00:00:00Z",
+   "authors": [
+    "Hasan Taha Bagci",
+    "Fatma Elif Yalçındağ",
+    "Emre Koyuncu",
+    "Nazım Kemal Üre"
+   ],
+   "extra": {
+    "venue": "arXiv",
+    "pdf": "https://arxiv.org/pdf/2611.37335",
+    "doi": "https://doi.org/10.48550/arxiv.2611.37335",
+    "cited_by": 0,
+    "type": "preprint"
+   },
+   "kw_score": 65,
+   "kw_terms": [
+    "wargame",
+    "simulator"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-01T21:38:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 65,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "e329687194d79e0a",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 11.89
   },
   "e330d7ac8c0ab8d0": {
    "id": "e330d7ac8c0ab8d0",
@@ -96545,7 +96879,7 @@
    "cluster": "eb23f0e3187b6aeb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.14,
+   "hot": 8.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T09:40:49Z",
    "relevant": true,
@@ -101553,7 +101887,7 @@
    "cluster": "f6a3f0a7e259b443",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.31
+   "hot": 7.35
   },
   "f7045ddacae448fb": {
    "id": "f7045ddacae448fb",
@@ -102254,7 +102588,7 @@
    "cluster": "f88b32686a7aa762",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.48,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-25T15:48:42Z",
    "relevant": true,

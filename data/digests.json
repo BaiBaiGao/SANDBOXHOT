@@ -1,6 +1,24 @@
 {
  "daily": [
   {
+   "key": "2026-12-01",
+   "label": "12 月 1 日日报",
+   "markdown": "## 12 月 1 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents [来源](https://arxiv.org/abs/2611.39340)\n- Agentic Construction of Aqueous Transition States [来源](https://arxiv.org/abs/2611.38099)\n- GUIDER 2.0: Switch-Aware Human Intent Inference for Mobile Manipulation [来源](https://arxiv.org/abs/2611.39597)\n- Synthesizing Fast and Accurate Immediate-Response DRAM Latency Models with Agents [来源](https://arxiv.org/abs/2611.38375)\n- DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City [来源](https://arxiv.org/abs/2611.39889)\n- AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites [来源](https://arxiv.org/abs/2611.40049)\n\n### 落地应用\n- Nato wargame trains army of AI agents to counter Russian aggression at incredible speed - Forces News [来源](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0ZDVElva2ZXQ1NfcWVWUUtNcGRuOEI4UVRndTB5VWhZbWE2SEFienVHRERXNDVOTVJKSkhWODNCcjNWZnNPUXhiOEZmV2NYc014Rm9pOVdyNXVaYVlEREZJX0J1QzZ5UWJCQTRoRGxRZ1JvV2R3NTZrdmxPcHlMUjJDdWdrUlZOb3pFVUdoT1plSkU4aU1RV0RqZ3h6OVZ4SUNxYjhYaHk3OW9WMEVj?oc=5)\n- AMERICAN SYSTEMS awarded $23M Joint Staff J-8 Wargaming, Analytic and Technical Support Services IV contract - OrangeSlices AI [来源](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjB1WFl6SjUzY1R5TnRaTHAyU0xxWFhsQVdxVHl5Xy0wb0x4dzFpTmFwYnVuamVmSHBkd2k0X3gzRjN2R2FmNmwwWHhpUGR5ampQbUdtNFlKaDN5U29Ia2hROWpHZUdSUWc4dnlnb2g1NUdIOGo4dDRXa1pWOWo4c01ZaGdGa3JYczljai1QVlJ4dE5HaWFrYTdnRGkwWWRxd3Z4bk85Z0lLaUw4RExxdS0xWXdyMjY1d1dOMDdZZXR0MzVSUlNOZnpxSmUyUQ?oc=5)",
+   "ai": false,
+   "model": null,
+   "item_ids": [
+    "48a877f02d199009",
+    "979b0111a3cd4e96",
+    "a2b05083dda192cb",
+    "95b359272787579c",
+    "b0915a72ede31f7a",
+    "005659fa6599b1f6",
+    "f6a3f0a7e259b443",
+    "551be236eade1655"
+   ],
+   "created": "2026-12-01T21:38:43Z"
+  },
+  {
    "key": "2026-11-30",
    "label": "11 月 30 日日报",
    "markdown": "## 合成受访者有了心理测量学上的可靠做法，LLM 沙盒也进了真实 B2B 环境\n\n这期五条全部来自 arXiv，主题集中在两件事：怎么让语言模型生成可信的合成人群，以及怎么在多智能体仿真里执行规则、控制幻觉。有两条已经和真实环境或真实实验数据对上了。\n\n### 今日必读\n\n- 作者放弃给人格提示词的做法，改为冻结指令微调模型，训练软前缀和低秩适配器注入从人类数据估计的大五人格连续潜变量，直接从下一 token 的数字 logits 读出李克特回答。合成人群在留出题目上与人类五因子结构达到约 0.85 的 Tucker 一致性，还复现了从未注入的 grit、自尊等量表与人格的理论关联。小模型单卡可复现，是合成人群仿真可直接走的技术路线。[来源](https://arxiv.org/abs/2611.35882)\n- MAS4BE 把 B2B 电商平台的销售资源分配改写成生态仿真，用大模型驱动的客户与销售智能体在可执行环境里反复交互，把运营日志变成沙盒。离线实验和随机在线 A/B 测试显示它能复现每日转化轨迹，对触达预算干预做出合理响应，并提升下游预测模型的 AUC-ROC。这是少数通过在线 A/B 验证并已上线的 LLM 多智能体沙盒工作。[来源](https://arxiv.org/abs/2611.36894)\n- 作者重新实现了曾报告出现暴力与社会崩溃的 Emergence World，构建 CoordX World，用四项预注册实验测试在智能体交互处通过共享签名记录执行规则。两个反直觉结果：制裁不改变被制裁智能体的后续行为；只有去中心化共享记录能在主机组织作弊时同时防止犯罪和误判。对多智能体系统的治理设计有直接参考价值。[来源](https://arxiv.org/abs/2611.35642)\n\n### 学术前沿\n\n- 作者让大模型模拟被试，接受 Kertzer 等人 2022 年外交政策实验中的相同处理，硅基被试在三个覆盖个体与群体情境的实验里都复现了真人处理效应的方向，但对应程度随任务和顾问结构变化。校准分析显示即使效应大小估计有偏差，硅基样本仍能提供信息，可以用来筛选值得在真人群体实验中检验的处理。[来源](https://arxiv.org/abs/2611.36776)\n- 作者提出构建自然生态系统对话式数字孪生的框架，用语义路由和预定义分析流程把科学计算与语言生成分开。在意大利马萨丘科利湖盆地的案例中，反应式配置在正确性、量化依据和幻觉控制上优于两种 LLM 检索基线，反应式 Gemini 得分最高。计算交给预定义工作流、模型只负责语言层，是环境推演系统控制幻觉的一条可行路线。[来源](https://arxiv.org/abs/2611.36169)\n\n### 方法动向\n\n- 人格注入从提示词转向潜变量注入。大五人格那篇用软前缀和 LoRA 注入连续潜变量，比人设提示更可靠地复现人类因子结构，看起来会成为合成受访者的标准做法。\n- 规则执行的位置从模型内部移到交互处。CoordX World 的结果表明，在智能体交互处用共享签名记录执行规则，比依赖模型自身行为约束更有效，且需要去中心化记录来对抗作弊主机。\n- 在线验证开始出现。MAS4BE 用随机在线 A/B 测试验证沙盒仿真，不再只停留在离线复现，这对真实业务里的 what-if 推演是关键一步。\n\n### 可复用资源\n\n- 大五人格潜变量注入的论文与代码路径：[arXiv 2611.35882](https://arxiv.org/pdf/2611.35882)\n- MAS4BE 论文：[arXiv 2611.36894](https://arxiv.org/pdf/2611.36894)\n- CoordX World 论文：[arXiv 2611.35642](https://arxiv.org/pdf/2611.35642)",
