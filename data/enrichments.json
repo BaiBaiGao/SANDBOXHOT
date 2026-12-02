@@ -84,6 +84,27 @@
    "topics": [],
    "applied": false
   },
+  "005659fa6599b1f6": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "domain": "academic",
+   "score": 80,
+   "relevant": true,
+   "title_zh": "DynaDrive-Bench：在动态城市仿真中评测 LLM 驾驶智能体的全天用户体验",
+   "summary_zh": "作者在真实路网数据校准的分钟级仿真器 LivingCity 上构建了 DynaDrive-Bench，考察 LLM 驾驶智能体管理用户一整天的出行表现。八个智能体的评测显示，高完成率掩盖了糟糕的用户体验，多数智能体在次日能量补给上失败。作者据此提出先仿真再行动的 SimAct 基线，稳定提升性能。",
+   "tags": [
+    "驾驶智能体",
+    "评测基准",
+    "城市模拟器"
+   ],
+   "status": "selected",
+   "topics": [
+    "urban",
+    "eval"
+   ],
+   "applied": true
+  },
   "0073f7aaf98ffa6d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -4164,6 +4185,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "201dfa265061782f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:47Z",
+   "domain": "platform",
+   "score": 56,
+   "relevant": true,
+   "title_zh": "Mesa 4.0 alpha 1 发布：统一事件与动作生命周期，实验性替代 batch_run",
+   "summary_zh": "多智能体仿真框架 Mesa 发布 4.0 首个 alpha 版，把事件和动作统一到同一套生命周期词汇上，并带来多项破坏性清理：网格改用共享坐标系、移除旧绘图 API、VoronoiGrid 改用 scipy。实验性新增动作 mixin、可并行可断点续跑的场景式实验运行器，替代 batch_run。",
+   "tags": [
+    "开源框架",
+    "智能体仿真",
+    "Mesa"
+   ],
+   "status": "selected",
+   "topics": [
+    "framework"
+   ],
+   "score1": 52,
+   "score2": 60,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "2033c825a48f99e3": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -4501,6 +4545,30 @@
    "score2": 25,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "222953fce1cef836": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "domain": "application",
+   "score": 30,
+   "relevant": false,
+   "title_zh": "欧洲以兵棋推演推演 AMOC 崩溃情景",
+   "summary_zh": "Wisevoter 报道欧洲就大西洋经向翻转环流（AMOC）崩溃情景开展兵棋推演。材料只有标题，未披露参与方、推演方法与是否使用 AI。",
+   "tags": [
+    "兵棋推演",
+    "气候风险",
+    "情景推演"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "score1": 48,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "224626012e393d36": {
    "llm": true,
@@ -8194,6 +8262,24 @@
    ],
    "applied": true
   },
+  "3f00652a789380bc": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "domain": "business",
+   "score": 30,
+   "relevant": true,
+   "title_zh": "一家AI仿真创业公司在联合广场附近转租办公空间，计划扩大纽约业务",
+   "summary_zh": "CoStar 报道，一家 AI 仿真创业公司在联合广场附近签下转租办公空间，计划在纽约大幅扩张。材料没有公司名、融资额或产品信息。",
+   "tags": [
+    "AI仿真",
+    "创业公司",
+    "商业地产"
+   ],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "3f083f34c35b5a38": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -9456,6 +9542,27 @@
    ],
    "applied": true
   },
+  "48a877f02d199009": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "domain": "academic",
+   "score": 78,
+   "relevant": true,
+   "title_zh": "PoliticalSim：用大模型智能体分层模拟选民、议会与制度互动的政治动态",
+   "summary_zh": "作者提出 PoliticalSim 框架，用大模型智能体模拟选民投票、议会审议以及议会与官僚、利益集团之间的制度互动。框架支持受控实验，可以单独开关某个政治因素、保持其他条件不变。实验显示大模型能在假设和真实场景中复现政治学里的若干重要现象，并识别出影响最终结果的因素。",
+   "tags": [
+    "政治仿真",
+    "多智能体",
+    "受控实验"
+   ],
+   "status": "selected",
+   "topics": [
+    "social-sim",
+    "policy"
+   ],
+   "applied": true
+  },
   "48c9bb8e1b63877f": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -9849,6 +9956,20 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "4be533dc2de8fb72": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "domain": "game",
+   "score": 8,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "4c06807679c6fc67": {
    "llm": true,
@@ -10394,6 +10515,29 @@
    ],
    "score1": 64,
    "score2": 88,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "4f3478ffa33165fa": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "domain": "application",
+   "score": 52,
+   "relevant": true,
+   "title_zh": "Air & Space Forces Magazine：AI 将改变美国空军兵棋推演的方式",
+   "summary_zh": "Air & Space Forces Magazine 发表文章，讨论人工智能将如何改变美国空军的兵棋推演方式。原文仅提供标题，正文内容未随材料给出，具体方法与结论无法从现有信息中确认。",
+   "tags": [
+    "兵棋推演",
+    "军事AI",
+    "空军"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 80,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -11467,6 +11611,20 @@
    ],
    "applied": false
   },
+  "551be236eade1655": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "5534ab33eb497186": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -12522,6 +12680,26 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "5d4417870bf7d5df": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "domain": "game",
+   "score": 35,
+   "relevant": true,
+   "title_zh": "36氪讨论生活模拟游戏能否做出最真实、有人味的生活感",
+   "summary_zh": "36氪欧洲站发文讨论生活模拟游戏，问这类游戏是否终于能做到最真实、最有生活气息的人味。材料只有标题，没有提到 AI 驱动角色或具体技术方案。",
+   "tags": [
+    "生活模拟",
+    "游戏",
+    "AI NPC"
+   ],
+   "status": "filtered",
+   "topics": [
+    "game"
+   ],
    "applied": false
   },
   "5d4d9019747b098f": {
@@ -13905,6 +14083,20 @@
     "economy"
    ],
    "applied": true
+  },
+  "68f08b273e033eea": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "6908bae80504eef1": {
    "llm": true,
@@ -18872,6 +19064,30 @@
    ],
    "applied": false
   },
+  "8ce253a3f85cd04a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "domain": "platform",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "Allen AI 发布 DR Tulu 2：在多样模拟环境中训练的开放深度研究智能体",
+   "summary_zh": "Hugging Face 博客介绍 DR Tulu 2，一个在多种模拟环境中训练的开放深度研究智能体。材料正文为空，训练环境的具体构成、规模与评测结果均未披露。",
+   "tags": [
+    "深度研究智能体",
+    "模拟环境",
+    "开源模型"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 58,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "8d03d353b74e8efd": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -20181,6 +20397,20 @@
    ],
    "applied": false
   },
+  "95b359272787579c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "95e33ecfe0ac0232": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -20354,6 +20584,29 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "967c9f335350f7e8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "domain": "application",
+   "score": 65,
+   "relevant": true,
+   "title_zh": "广交研自研城市仿真推演平台 CitySim 获第五届琶洲算法大赛季军",
+   "summary_zh": "广州交通研究机构自研的城市仿真推演平台 CitySim 在第五届琶洲算法大赛中获得季军。材料只有这一条新闻标题，没有平台功能、比赛细节或结果数据。",
+   "tags": [
+    "城市仿真",
+    "推演平台",
+    "交通"
+   ],
+   "status": "selected",
+   "topics": [
+    "urban"
+   ],
+   "score1": 55,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "968038404dfc4a32": {
    "llm": true,
@@ -20648,6 +20901,29 @@
    "status": "filtered",
    "topics": [],
    "applied": false
+  },
+  "979b0111a3cd4e96": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "domain": "application",
+   "score": 62,
+   "relevant": true,
+   "title_zh": "北约兵棋推演用 AI 智能体集群高速应对俄罗斯威胁",
+   "summary_zh": "Forces News 报道，北约在一次兵棋推演中训练 AI 智能体集群，用于高速应对俄罗斯的侵略行动。材料只有标题，没有推演细节、参与方和结果数据。",
+   "tags": [
+    "兵棋推演",
+    "军事AI",
+    "北约"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 62,
+   "score2": 85,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "97d20f0e1995d57f": {
    "llm": true,
@@ -21332,6 +21608,30 @@
     "human-behavior",
     "economy"
    ],
+   "applied": true
+  },
+  "9bc5db8852ae595c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "domain": "application",
+   "score": 30,
+   "relevant": false,
+   "title_zh": "POLITICO 报道欧洲就“难以想象”的气候灾难开展兵棋推演",
+   "summary_zh": "POLITICO.eu 报道欧洲正在用兵棋推演模拟极端气候灾难情景。材料只有标题，未给出推演规模、组织方或是否引入 AI 智能体。",
+   "tags": [
+    "兵棋推演",
+    "气候风险",
+    "欧洲"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "score1": 50,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
    "applied": true
   },
   "9be077a5f9145b4f": {
@@ -22387,6 +22687,20 @@
    ],
    "applied": false
   },
+  "a2b05083dda192cb": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "a2b9ef93c44bf432": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -22622,6 +22936,20 @@
     "framework",
     "policy"
    ],
+   "applied": false
+  },
+  "a42000227a80cd29": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "a42c4529295669b4": {
@@ -24236,6 +24564,20 @@
    "topics": [],
    "applied": false
   },
+  "b0915a72ede31f7a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "domain": "academic",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "b0967f50dbab2915": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -24610,6 +24952,26 @@
     "social-sim",
     "framework",
     "eval"
+   ],
+   "applied": false
+  },
+  "b2c8239b13556c83": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "domain": "business",
+   "score": 32,
+   "relevant": true,
+   "title_zh": "Probotics将在CES 2027展出基于CCTV的数字孪生监控平台POS",
+   "summary_zh": "Probotics 宣布将在 CES 2027 展出 POS，一个基于闭路电视画面的数字孪生监控平台。材料只有标题，没有说明是否涉及智能体或推演能力。",
+   "tags": [
+    "数字孪生",
+    "视频监控",
+    "产品发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "urban"
    ],
    "applied": false
   },
@@ -27141,6 +27503,26 @@
    "topics": [],
    "applied": false
   },
+  "c6f7ec97a1127029": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "数字孪生手术室市场预计到2030年保持25%年复合增长",
+   "summary_zh": "EIN News 报道，数字孪生医院手术室市场预计到 2030 年以 25% 的年复合增长率稳步增长。材料只有标题，没有厂商、规模或技术细节。",
+   "tags": [
+    "数字孪生",
+    "医疗仿真",
+    "市场分析"
+   ],
+   "status": "filtered",
+   "topics": [
+    "health"
+   ],
+   "applied": false
+  },
   "c6fd0694b18109c4": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -27686,6 +28068,29 @@
     "eval"
    ],
    "applied": true
+  },
+  "cb72a80716254543": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "domain": "academic",
+   "score": 30,
+   "relevant": false,
+   "title_zh": "中兴发表面向6G核心网数字孪生的探索研究",
+   "summary_zh": "中兴发布《面向6G核心网数字孪生的探索与研究》，讨论用数字孪生建模 6G 核心网。材料只有标题，没有给出方法、数据或验证结果。",
+   "tags": [
+    "数字孪生",
+    "网络仿真",
+    "6G"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 42,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "cb7e66c2aaff6939": {
    "llm": true,
@@ -28287,6 +28692,30 @@
    "status": "filtered",
    "topics": [],
    "applied": false
+  },
+  "cfb10a7264bd85c4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "domain": "application",
+   "score": 30,
+   "relevant": false,
+   "title_zh": "兵棋推演尝试弥补气候安全议题的想象缺口",
+   "summary_zh": "Mirage News 报道一场针对气候安全“想象缺口”的兵棋推演。材料仅有标题，未说明推演设计、参与机构与 AI 的使用情况。",
+   "tags": [
+    "兵棋推演",
+    "气候安全",
+    "情景推演"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "score1": 48,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "d0515552c15a2699": {
    "llm": true,
@@ -28999,6 +29428,29 @@
    "status": "filtered",
    "topics": [],
    "applied": false
+  },
+  "d42fa071d2f47696": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "domain": "application",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "佛山电信建虚拟训练场与双万兆算力底座，用样机和仿真做训练",
+   "summary_zh": "佛山电信搭建虚拟训练场，配套双万兆算力底座，用样机加仿真的方式做训练。报道来自佛山新闻传媒中心，材料只有标题，没有说明仿真对象、智能体或效果数据。",
+   "tags": [
+    "虚拟训练场",
+    "算力底座",
+    "电信"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework"
+   ],
+   "score1": 45,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "d44c0b7ad257769c": {
    "llm": true,
@@ -31052,6 +31504,28 @@
     "generative-agents"
    ],
    "applied": true
+  },
+  "e329687194d79e0a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "domain": "academic",
+   "score": 72,
+   "relevant": true,
+   "title_zh": "CONCORD 框架用 HardNet-PPO 在 CMO 兵棋中生成满足硬约束的空袭方案",
+   "summary_zh": "作者提出 CONCORD 决策支持框架，用强化学习在单次决策中生成完整空袭行动方案，把约束分为可预检、平均违反率和逐场景违反率三类。在 Command: Modern Operations 兵棋模拟器上，HardNet-PPO 是唯一在所有场景下违反率都控制在 5% 水平以内的方法，训练期违反仅占 4%，奖励与最好的受约束基线相当。",
+   "tags": [
+    "兵棋推演",
+    "强化学习",
+    "约束策略"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame",
+    "eval"
+   ],
+   "brief_fail": 1,
+   "applied": false
   },
   "e330d7ac8c0ab8d0": {
    "llm": true,
@@ -33721,6 +34195,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "f6a3f0a7e259b443": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "domain": "business",
+   "score": 35,
+   "relevant": false,
+   "title_zh": "AMERICAN SYSTEMS 获 2300 万美元合同，为参联会 J-8 提供兵棋推演与分析支持",
+   "summary_zh": "AMERICAN SYSTEMS 拿下参联会 J-8 的 Wargaming, Analytic and Technical Support Services IV 合同，金额 2300 万美元，为兵棋推演与分析工作提供技术支持。材料未说明其中 AI 的具体角色。",
+   "tags": [
+    "兵棋推演",
+    "国防合同",
+    "军事AI"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 45,
+   "score2": 35,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "f7045ddacae448fb": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -34883,6 +35380,27 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-24T11:12:10Z"
+  },
+  "005659fa6599b1f6": {
+   "title_zh": "DynaDrive-Bench：在动态城市仿真中评测 LLM 驾驶智能体的全天用户体验",
+   "summary_zh": "作者在真实路网数据校准的分钟级仿真器 LivingCity 上构建了 DynaDrive-Bench，考察 LLM 驾驶智能体管理用户一整天的出行表现。八个智能体的评测显示，高完成率掩盖了糟糕的用户体验，多数智能体在次日能量补给上失败。作者据此提出先仿真再行动的 SimAct 基线，稳定提升性能。",
+   "abstract_zh": "LLM 驾驶智能体负责管理用户一天的驾驶事务：何时出发、怎么选路线、在哪停车或充电、如何应对变化。现有基准把它们当导航仪来考，只检查静态规划或单次行程的完成情况，但用户在意的是城市不断变化时一整天过得怎么样。作者在 LivingCity 上构建了 DynaDrive-Bench，这是一个基于真实城市路网、经数据校准的分钟级仿真器。交通、事故、停车与充电排队、能量以及用户请求各自独立演化，并会对智能体的行为做出反应，智能体只能获得驾驶员级别的部分可观测信息。每个高压力的双语日程直接按执行结果打分，不依赖 LLM 裁判。完成率只是底线，分数会对照同日全信息参考，把时间、迟到和金钱成本都计入。评测八个 LLM 智能体后发现，静态规划在执行中会失效，高完成率掩盖了差的用户体验：智能体能办完差事，却浪费用户时间、无效改道，最常见的是在第二天的能量补给上失败。基于这些发现，作者提出 SimAct，一个先仿真再行动的基线方法，能稳定提升表现。LivingCity、DynaDrive-Bench 和 SimAct 共同构成一个可复现的测试平台，为变化城市中以用户为中心的驾驶智能体指明方向。",
+   "why": "它把驾驶智能体的评测从单次导航拉长到动态城市里的一整天，用执行结果而非 LLM 裁判打分，发现的“高完成率掩盖差体验”对做出行仿真和智能体评测的人都是直接的警示；仿真器和基准可复用。",
+   "topics": [
+    "urban",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "benchmark",
+     "name": "DynaDrive-Bench / LivingCity",
+     "url": "https://arxiv.org/pdf/2611.39889"
+    }
+   ],
+   "validation": "real_data",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-02T17:39:01Z"
   },
   "0073f7aaf98ffa6d": {
    "title_zh": "ABSClaw：把自然语言编译成基于真实数据的社会仿真，并配套 193 项任务基准 ABSBench",
@@ -37055,6 +37573,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-26T00:33:06Z"
+  },
+  "201dfa265061782f": {
+   "title_zh": "Mesa 4.0 alpha 1 发布：统一事件与动作生命周期，实验性替代 batch_run",
+   "summary_zh": "多智能体仿真框架 Mesa 发布 4.0 首个 alpha 版，把事件和动作统一到同一套生命周期词汇上，并带来多项破坏性清理：网格改用共享坐标系、移除旧绘图 API、VoronoiGrid 改用 scipy。实验性新增动作 mixin、可并行可断点续跑的场景式实验运行器，替代 batch_run。",
+   "abstract_zh": "Mesa 4.0 alpha 1 是 4.0 的第二个预发布版，定位是早期测试，官方明说会有粗糙之处和更多破坏性变更，可用 pip install -U --pre mesa 安装。此前该分支的大量修复已随 3.5.1 到 3.5.4 发布，不在此重复。\n\n破坏性变更方面，网格改用共享坐标系：正交网格的 cell.position 现在报告单元格中心，cell (5,5) 返回 [5.5, 5.5]，网格接受 cell_size 和 origin 参数，与其他空间对齐。EventGenerator 生命周期重构，cancel() 永久结束生成器，pause() 和 resume() 暂停与继续，三者都返回是否生效，stop() 被移除。旧的空间绘图 API（make_space_component、draw_space 等）全部移除，改用 SpaceRenderer。正交和六边形网格不再支持 add_cell 和 remove_cell，需要动态增删单元格的模型应改用 Network 或 VoronoiGrid。VoronoiGrid 改用 scipy.spatial.Delaunay 做三角剖分，邻居顺序变化导致固定种子的运行结果与旧版不同。此外，create_agents() 和 AgentSet.set() 会把任意长度的有序序列摊到各智能体上，长度不匹配时报错而非广播。\n\n实验性功能方面，定时动作从核心 Agent 移到 HasActions mixin，模型按需引入；动作可声明 requirements 和 completion_requirements，失败时进入 FAILED 状态并触发 on_fail() 钩子；Action.priority 通过 Agent.should_interrupt() 决定抢占。动作生命周期与事件使用同一套词汇：cancel() 终态、interrupt() 与 resume() 分离、on_progress(delta) 和 on_stop() 钩子，删除智能体会取消其动作。batch_run 的替代品在 mesa.experimental.scenarios 中成形：RunConfiguration 描述一次模型运行的构建、执行与读出，run_scenarios 可用 ProcessPoolExecutor 或 MPIPoolExecutor 并行运行一组场景，DiskStore 把结果落盘以支持中断后续跑，场景可带随机状态存取重载，rescale_samples 把 [0,1] 采样映射到参数范围。另有连续时间状态（ContinuousState 和 Threshold，在阈值跨越时精确触发回调而无需步进）和 Locations 等实验特性。",
+   "why": "对用 Mesa 做仿真推演的研究者，这个版本决定了迁移成本和可复现性：网格坐标、邻居顺序和绘图 API 都变了，固定种子的旧结果跑出来会不一样；而新的场景式实验运行器支持并行和断点续跑，是批量参数扫描的实用改进。",
+   "topics": [
+    "framework"
+   ],
+   "resources": [],
+   "validation": "none",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-02T17:39:31Z"
   },
   "2033c825a48f99e3": {
    "title_zh": "把提示词当动作：无需训练即可调控 LLM 多智能体对话的轻量策略框架",
@@ -39856,6 +40388,27 @@
    "model": "GLM-5.3",
    "at": "2026-11-19T19:21:07Z"
   },
+  "48a877f02d199009": {
+   "title_zh": "PoliticalSim：用大模型智能体分层模拟选民、议会与制度互动的政治动态",
+   "summary_zh": "作者提出 PoliticalSim 框架，用大模型智能体模拟选民投票、议会审议以及议会与官僚、利益集团之间的制度互动。框架支持受控实验，可以单独开关某个政治因素、保持其他条件不变。实验显示大模型能在假设和真实场景中复现政治学里的若干重要现象，并识别出影响最终结果的因素。",
+   "abstract_zh": "传统政治学用经济学理性人假设研究政治决策，包括选民的投票选择、议会代表的立法审议，以及议会与官僚机构、利益集团等主体之间的制度互动。这些理论建立在博弈论等数学化经济理论之上，忽略了个体多样性和社会互动，而且由于无法在真实社会中做随机干预，缺乏受控实验。AI 的进展让基于智能体的建模（ABM）能够复现数学理论难以刻画的人类互动模式，但大模型能在多大程度上理解复杂政治制度、复现人类政治行为仍不清楚，此前的工作也没有提供一个可以在保持其他条件不变的前提下单独启用或禁用某个机制的仿真环境。作者提出 PoliticalSim，一个模拟选民、议会代表及制度互动政治活动的框架，支持受控实验，可以单独开关各个政治因素。借助这个框架，作者展示了 LLM 能在假设场景和基于真实世界的场景中复现政治学观察到的一些重要现象，并通过实验识别出哪些因素会影响最终结果。",
+   "why": "它给政治仿真提供了一个可做受控实验的分层环境，能单独开关机制来检验因果因素，这是以往 LLM 政治行为模拟工作里缺的一块。",
+   "topics": [
+    "social-sim",
+    "policy"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "PoliticalSim 论文",
+     "url": "https://arxiv.org/pdf/2611.39340"
+    }
+   ],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-02T17:39:07Z"
+  },
   "49cd6dfdad394a02": {
    "title_zh": "LLM 智能体人格塌缩：八个模型在人格、道德与自我介绍任务上的多样性普遍不足",
    "summary_zh": "作者把 LLM 智能体人口多样性不足的问题形式化为“人格塌缩”，用 Coverage、Uniformity、Complexity 三个指标量化。八个模型在 BFI-44 人格、道德推理和自我介绍任务上普遍塌缩，且与任务相关。多采样人格不能缓解，人格微调反而让人口更窄。",
@@ -40392,6 +40945,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-28T04:03:26Z"
+  },
+  "4f3478ffa33165fa": {
+   "title_zh": "Air & Space Forces Magazine：AI 将改变美国空军兵棋推演的方式",
+   "summary_zh": "Air & Space Forces Magazine 发表文章，讨论人工智能将如何改变美国空军的兵棋推演方式。原文仅提供标题，正文内容未随材料给出，具体方法与结论无法从现有信息中确认。",
+   "abstract_zh": "材料是 Air & Space Forces Magazine 的一篇报道标题，主题是人工智能对美国空军兵棋推演方式的影响。材料中只有标题和来源信息，没有正文，无法确认文章具体讨论了哪些 AI 工具、推演场景或结论。从标题看，文章关注的是 AI 在军事推演流程中的应用前景，属于新闻评论类内容而非研究论文。",
+   "why": "标题指向 AI 与空军兵棋推演结合这一方向，对关注军事仿真的读者有提示价值，但材料只有标题，需要找到原文才能判断内容是否值得深入阅读。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-02T17:39:36Z"
   },
   "4f3f0ec482f63826": {
    "title_zh": "Shop-R1：用强化学习提升大模型模拟网购人类行为，相对基线提升超 65%",
@@ -45891,6 +46458,20 @@
    "model": "GLM-5.3",
    "at": "2026-11-29T19:30:25Z"
   },
+  "967c9f335350f7e8": {
+   "title_zh": "广交研自研城市仿真推演平台 CitySim 获第五届琶洲算法大赛季军",
+   "summary_zh": "广州交通研究机构自研的城市仿真推演平台 CitySim 在第五届琶洲算法大赛中获得季军。材料只有这一条新闻标题，没有平台功能、比赛细节或结果数据。",
+   "abstract_zh": "据 21 财经报道，广州交通研究的自研城市仿真推演平台 CitySim 在第五届琶洲算法大赛中夺得季军。材料仅为此新闻标题，未提供平台的技术方案、仿真范围、参赛队伍数量或评审标准等细节，无法进一步展开。",
+   "why": "提示中文城市仿真推演方向有新的自研平台和赛事动态，但材料信息量太少，需要找原始报道确认细节。",
+   "topics": [
+    "urban"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-02T17:39:19Z"
+  },
   "968038404dfc4a32": {
    "title_zh": "PANGeA：用大模型按设计师设定为回合制 RPG 生成叙事与 NPC",
    "summary_zh": "PANGeA 提出了一套结构化方法，让大模型在游戏设计师的高层设定约束下，为回合制 RPG 生成关卡数据、关键道具和 NPC，并支持玩家与环境的自由文本互动。NPC 的回复带 Big 5 人格偏向。作者用浏览器版 GPT demo 和 Unity demo 两个版本做了实证研究和消融测试，结果显示即使玩家输入多变且不可预测，生成内容仍能保持与程序化叙事一致。",
@@ -46029,6 +46610,20 @@
    "applied": true,
    "model": "GLM-5.3",
    "at": "2026-11-22T07:13:03Z"
+  },
+  "979b0111a3cd4e96": {
+   "title_zh": "北约兵棋推演用 AI 智能体集群高速应对俄罗斯威胁",
+   "summary_zh": "Forces News 报道，北约在一次兵棋推演中训练 AI 智能体集群，用于高速应对俄罗斯的侵略行动。材料只有标题，没有推演细节、参与方和结果数据。",
+   "abstract_zh": "材料是一条新闻标题，来自 Forces News，报道北约在一次兵棋推演中训练一支 AI 智能体集群，以极快速度应对俄罗斯的侵略。标题之外材料没有给出任何正文内容，推演的时间、地点、参与的智能体规模、所用系统、对抗想定和结果都无从得知。材料里也没有出现可引用的链接或资源。",
+   "why": "它提示北约正在把 AI 智能体集群用于兵棋推演这类军事应用，但只有标题，具体做法和效果需要找到原文报道才能判断。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-02T17:39:22Z"
   },
   "97d20f0e1995d57f": {
    "title_zh": "CrowdDirector：用 LLM 按需解析自然语言指令、GNN 逐帧执行的人群仿真编排框架",
@@ -51992,6 +52587,27 @@
    "model": "GLM-5.3",
    "at": "2026-11-21T17:45:32Z"
   },
+  "e329687194d79e0a": {
+   "title_zh": "CONCORD 框架用 HardNet-PPO 在 CMO 兵棋中生成满足硬约束的空袭方案",
+   "summary_zh": "作者提出 CONCORD 决策支持框架，用强化学习在单次决策中生成完整空袭行动方案，把约束分为可预检、平均违反率和逐场景违反率三类。在 Command: Modern Operations 兵棋模拟器上，HardNet-PPO 是唯一在所有场景下违反率都控制在 5% 水平以内的方法，训练期违反仅占 4%，奖励与最好的受约束基线相当。",
+   "abstract_zh": "空袭任务规划要求在不可协商的限制下选择行动方案（COA）：有人机必须存活、燃油储备必须够用、禁飞空域不能进入。作者提出 CONCORD 框架，让一个学习到的策略在单次决策中生成完整 COA，把“按兵不动”也作为显式选项，并把约束定义为三种精确含义之一：任务执行前可检查的硬限制、跨场景平均违反率的限制、或每个场景违反率的限制。\n\n针对逐场景限制，作者提出 HardNet-PPO：HardNet 执行层把 PPO 策略限制在一个经认证的集合内，即一个学习并校准过的风险模型所允许的 COA。作者在 Command: Modern Operations（CMO）兵棋模拟器中，把它与无约束 PPO 和五个受约束基线比较，每个方法用同样的 8000 次训练任务预算，在五个场景、三个随机种子上训练。\n\n每个训练好的策略在每个场景的 200 个留出测试样本上评测，既测它推荐的 COA，也测从它采样的 COA，对每个违反率用单侧 95% Clopper-Pearson 置信界对照 5% 水平。无约束 PPO 拿到最高奖励，但 44% 的测试任务违反了约束；一个只约束平均违反率的基线能满足预算，却在单个场景里违反频率接近允许水平的四倍。HardNet-PPO 是唯一一个估计违反率在所有情况下都保持在水平以内的学习器，无论推荐还是采样的 COA。它训练期违反也最少，只占 4% 的任务，奖励与最好的受约束基线相当。",
+   "why": "它给出了在兵棋推演里做硬约束强化学习的完整做法：把约束分三类、用校准风险模型加 HardNet 执行层保证逐场景违反率，评测协议（留出样本加 Clopper-Pearson 界）也可直接复用到其他危机推演任务。",
+   "topics": [
+    "wargame",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "model",
+     "name": "CONCORD / HardNet-PPO（论文）",
+     "url": "https://arxiv.org/pdf/2611.37335"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-02T17:39:15Z"
+  },
   "e330d7ac8c0ab8d0": {
    "title_zh": "RosettaSim 用冻结 LLM 做长时程交通仿真，WOSAC 上短长期均达最优",
    "summary_zh": "作者提出 RosettaSim，把场景拓扑、智能体状态和生成意图投影成变长结构化自回归序列，用小规模重冻结的 LLM 做交通仿真，在 Waymo WOSAC 上短长期均取得最优。针对长时程评估中智能体一一对应失效的问题，提出检索式交通评估 RTE，与标准指标相关性从 0.74 提高到 0.83。",
@@ -54235,6 +54851,15 @@
   }
  },
  "briefs": {
+  "003a2f82749b2679": {
+   "question": "解决强化学习训练自动驾驶策略时奖励函数需要人工设计、复杂环境下样本效率低的问题。",
+   "setup": "在 CARLA 高保真模拟器中做城市驾驶任务，用多个 LLM 智能体协作贯穿 RL 训练全程。具体智能体数量、环境规模和时间尺度未说明。",
+   "method": "LearningFlow 包含课程序列生成和奖励函数生成两个流程，各配一个分析智能体评估训练进度并向生成智能体提供反馈，自动产出定制训练课程和奖励函数。",
+   "findings": "LearningFlow 在奖励和课程生成上表现好，在多个驾驶任务上性能和泛化优于对比方法，且能适配不同 RL 算法。具体数字未说明。",
+   "validation": "在 CARLA 模拟器中与其他现有方法做了对比实验，验证了性能、泛化和对 RL 算法的适配性。对比基准名称和量化结果未说明。",
+   "limits": "未说明。",
+   "reuse": "LearningFlow 的自动化课程生成加奖励生成工作流，以及分析智能体加生成智能体的协作机制，可直接借鉴到其他 RL 训练场景。代码是否开源未说明。"
+  },
   "004bccf67d196e4f": {
    "question": "LLM 模拟跨文化调查时难以复现不同国家人群的回应分布，persona 方法只用社会人口学或人格特质，这些只是塑造人类回应的价值观的间接代理。作者要解决如何让 LLM 仿真更贴近各文化人群的真实调查回应。",
    "setup": "未说明具体智能体数量、环境与时间尺度。方法基于 LLM，从调查回应中提取文化价值观维度的文本描述符，按目标人群的价值观分布采样 value profile 构造 persona。",
@@ -54243,6 +54868,15 @@
    "validation": "与人群层面真实调查回应对比，显示误差降低、分布匹配人类多样性，但未说明具体数据集、误差数值或消融实验。",
    "limits": "未说明。",
    "reuse": "value-based persona 构造方法、按目标人群价值观分布采样并聚合回应的流程、以及提高多样性的校准流程，均可借鉴；未说明是否开源代码或数据。"
+  },
+  "005659fa6599b1f6": {
+   "question": "评估 LLM 驾驶智能体在动态城市中管理用户一整天的出行体验（何时出发、如何选路、停车或充电、如何应变），而非只看导航式的静态规划或单次行程完成率。",
+   "setup": "在 LivingCity 上运行，这是一个基于真实城市路网、分钟级、经数据校准的仿真器。交通、事故、停车与充电桩排队、能耗、用户请求独立演化，并对智能体行为作出响应，智能体处于驾驶员级部分可观测状态。测试日为双语高压场景，共评估 8 个 LLM 智能体。",
+   "method": "直接从执行过程打分，不使用 LLM judge。完成度只是底线，分数将时间、迟到和金钱成本与同日全信息参考解对比定价。另提出 SimAct，一个先仿真再行动（simulate-before-acting）的基线方法。",
+   "findings": "静态规划在执行中失效；高完成度掩盖了差的用户体验。智能体能办完差事但浪费用户时间、无效改道，最常在次日的能量管理上失败。SimAct 持续提升各智能体表现。",
+   "validation": "LivingCity 为数据校准的仿真器，评分对照同日全信息参考解；材料未给出与真实人类驾驶数据的定量对比或消融实验数字。",
+   "limits": "未说明。",
+   "reuse": "LivingCity、DynaDrive-Bench 和 SimAct 构成可复现的测试套件，可直接用于评测和改进以用户为中心的驾驶智能体。"
   },
   "0073f7aaf98ffa6d": {
    "question": "如何让基于 LLM 的人工社会仿真从虚构世界转向有现实依据的社会仿真，使结果能与真实人群对应，并降低对骨干模型的敏感性。",
@@ -54378,6 +55012,15 @@
    "validation": "未说明。材料只称仿真准确捕捉了交通模式，未给出与真实数据的对比方式或误差数字。",
    "limits": "未说明。材料提到以往方法受噪声和多模态数据影响，但未讨论本方法的局限。",
    "reuse": "三步管线本身（CV 车辆计数、组合优化路径生成、LLM 反馈迭代修正）可被数据条件不同的城市借鉴复用。代码和数据是否公开未说明。"
+  },
+  "04ec9875fe98aa04": {
+   "question": "对话推荐系统（CRS）难以评估，现有基于 LLM 的用户模拟器存在三个问题：依赖固定 prompt 和预定义动作空间导致难以迁移到新领域，无法准确复刻用户语言风格和动态偏好，评估效度不足。",
+   "setup": "未说明具体智能体数量与环境细节。AdaptSim 是一个自适应领域、自动 prompt 调优的用户模拟器，实验覆盖三个领域和四个 LLM。",
+   "method": "用自动 prompt 生成和开放动作机制减少人工并提升跨领域灵活性；回复生成采用受控文本生成加 think-then-respond 策略，细粒度控制语言风格；评估用基于 BFS 的轮级成对比较框架。",
+   "findings": "在三个领域、四个 LLM 上的大量实验表明 AdaptSim 能生成真实对话，可对 CRS 的能力和鲁棒性做有效可靠的评估。材料未给出具体数字。",
+   "validation": "未说明（仅称 extensive experiments，无与真实数据对比或消融的具体结果）。",
+   "limits": "未说明。",
+   "reuse": "AdaptSim 框架本身：自动 prompt 生成、开放动作机制、think-then-respond 受控生成、BFS 轮级成对比较评估方法。代码数据未说明。"
   },
   "04fce0395d5d8b0c": {
    "question": "如何在不牺牲可解释性和可复现性的前提下，把 LLM 用于能源政策分析中的技术经济采纳模型，具体场景是爱尔兰奶牛场安装太阳能光伏（PV）的采纳行为仿真。",
@@ -55324,6 +55967,15 @@
    "limits": "未说明。",
    "reuse": "VirTLab 系统本身，面向技术和非技术用户，支持复杂多智能体实验的设计、执行和分析。代码或数据是否公开未说明。"
   },
+  "2d71bcc273fdcb24": {
+   "question": "现有高保真仿真器计算开销大，不适合快速原型验证和大规模智能体部署，需要一个可扩展、易用的多智能体仿真工具。",
+   "setup": "GAMMS 是一个基于图环境的轻量仿真框架，环境用图表示，可仿真城市道路网络和通信系统等场景。智能体策略不限类型，支持启发式、优化式和学习式智能体，包括使用大语言模型的智能体。材料未说明智能体数量和时间尺度。",
+   "method": "框架围绕五个目标设计：可扩展性、易用性、集成优先架构、快速可视化反馈、真实世界接地。支持与外部工具集成，如机器学习库和规划求解器，内置可视化且配置量很少。",
+   "findings": "材料未给出具体实验数字。作者称 GAMMS 能在标准硬件上跑高性能仿真，降低多智能体系统、自主规划和对抗建模的实验门槛。",
+   "validation": "未说明",
+   "limits": "未说明",
+   "reuse": "框架开源，代码在 https://github.com/GAMMSim/GAMMS/，可直接用于图环境下的智能体行为开发与评估。"
+  },
   "2d917ad3e686d478": {
    "question": "研究高价值任务场景中 AI 智能体如何适应不同人格的人类操作员和利益相关方，评估人格特质和 AI 系统特性对 LLM 模拟社会谈判结果的影响。",
    "setup": "使用 Sotopia 作为仿真测试平台，进行两个实验：实验 1 模拟价格讨价还价谈判，实验 2 模拟人机工作谈判。材料未说明智能体数量、底层模型和时间尺度。",
@@ -55332,6 +55984,15 @@
    "validation": "未说明。材料只描述了评估框架和实验设计，没有给出与真实数据或人类被试的对比结果。",
    "limits": "未说明。材料未报告实验样本量、底层模型和具体数值结果。",
    "reuse": "可复用的是一套基于 Sotopia 的可重复评估方法：因果发现分析人格影响、社会认知词汇指标分析沟通模式、操纵 AI 特性的人机谈判实验设计。代码和数据未说明是否公开。"
+  },
+  "2e0b58b315355f25": {
+   "question": "模拟英国公众对环境政策的意见，解决通用 LLM 在这类专门化意见模拟任务上表现不佳的问题。",
+   "setup": "使用英国 Household Longitudinal Study（UKHLS）的社会人口数据，基于年龄、性别、收入、教育、地区等画像因素构造合成人格档案，用 LLM 生成意见。智能体数量和时间尺度未说明。",
+   "method": "提出一种新的微调方法，把 UKHLS 的社会人口画像因素整合进微调过程，让模型模拟多样化合成档案的观点。",
+   "findings": "微调后的模型在捕捉人口统计细节上显著优于预训练模型；用 Chi-Squared、Cosine Similarity、Jaccard Index 和 KL-divergence 评估，合成意见与真实世界意见高度一致。具体数字未说明。",
+   "validation": "用 Chi-Squared、余弦相似度、Jaccard 指数和 KL 散度四种指标对比合成意见与真实意见的分布一致性，但误差数值和对比强度未说明。",
+   "limits": "未说明。",
+   "reuse": "微调方法本身：整合 UKHLS 社会人口画像因素（年龄、性别、收入、教育、地区）来微调 LLM 做意见模拟。代码和数据是否公开未说明。"
   },
   "2e5c60e4eba8ecaf": {
    "question": "在动态复杂的城市时空场景下，用对话界面为滴滴用户提供顺畅的网约车服务及延伸服务。",
@@ -55377,6 +56038,15 @@
    "validation": "材料未说明具体验证方式，只提到在两个场景上评估了前沿和开源模型并做跨模型比较，未提及与真实市场数据或人类的对比、消融实验细节。",
    "limits": "提出的 harness 在更难的市场条件下仍然脆弱。材料未说明其他局限。",
    "reuse": "可直接借鉴的有 Agent Bazaar 仿真框架、Economic Alignment Score 指标、Stabilizing Firms 和 Skeptical Guardians 两种 harness，以及用 REINFORCE++ 加自适应课程训练经济对齐智能体的方法。代码和数据是否公开材料未说明。"
+  },
+  "3189b851eff08dd8": {
+   "question": "为自动驾驶车辆生成安全关键测试场景，解决从非结构化语言描述到可执行仿真场景的转换问题",
+   "setup": "基于 LLM 的智能体 ChatScene，在 CARLA 仿真环境中生成交通场景，针对不同强化学习（RL）训练的自动驾驶车辆进行测试",
+   "method": "LLM 先根据语言指令生成文本描述的交通场景，再拆分为车辆行为、位置等子描述；通过训练一个包含场景描述与代码对的知识数据库，知识检索组件将文本子场景翻译为领域特定语言，生成预测与控制代码在仿真器中执行",
+   "findings": "ChatScene 生成的场景使碰撞率比 state-of-the-art 基线提高 15%；用这些安全关键场景微调不同的 RL 自动驾驶模型后，碰撞率降低 9%，超过当前 SOTA 方法",
+   "validation": "与 state-of-the-art 基线方法在碰撞率上对比（提高 15%），并在微调后与当前 SOTA 方法对比（降低 9%），测试对象为不同 RL-based ego vehicles",
+   "limits": "未说明",
+   "reuse": "知识检索组件的训练方式（场景描述与代码对构成的知识数据库）可用于文本到领域特定代码的转换；生成的安全关键场景可用于微调 RL 自动驾驶模型"
   },
   "31ae75f36948c88b": {
    "question": "LLM 用户模拟器过于合作且同质，导致智能体在仿真中表现好、真实人类交互中失败，如何让模拟用户更真实多样",
@@ -55810,6 +56480,15 @@
    "limits": "作者自述这是进行中的工作（work in progress），尚未完成完整评估；材料未说明其他局限。",
    "reuse": "可借鉴的是沿五个社会技术维度配置模拟家庭的设计框架，以及生成可执行设备交互日程的多阶段 LLM pipeline。材料未说明是否公开代码或数据。"
   },
+  "425f390be1d1e120": {
+   "question": "综述 LLM 驱动的社会仿真领域，梳理从个体到社会层面的研究进展，回应传统社会学研究依赖真人参与、成本高、难扩展且有伦理问题的痛点。",
+   "setup": "这是一篇综述，不涉及作者自建的仿真。材料未说明具体智能体数量、环境、时间尺度和使用的模型。",
+   "method": "作者把 LLM 智能体仿真分为三类：Individual Simulation（模拟特定个体或人群）、Scenario Simulation（多智能体在特定情境中协作达成目标）、Society Simulation（建模智能体社会内部互动以反映真实世界的复杂性），并按仿真架构、目标/场景分类和评估方法逐类讨论。",
+   "findings": "三类仿真构成从精细个体建模到大规模社会现象的递进关系。作者总结了常用数据集和 benchmark，并讨论了三类仿真的发展趋势。材料未给出具体数字。",
+   "validation": "未说明。材料未提及综述中各仿真与真实数据或人类行为的对比结果。",
+   "limits": "未说明。材料未讨论该综述或被综述方法的局限。",
+   "reuse": "作者提供了相关资源的代码仓库，地址为 https://github.com/FudanDISC/SocialAgent。"
+  },
   "436a3b350c536cc1": {
    "question": "检验现成 LLM 生成的数据能否在受控实验中支持与人类数据相同的统计推断，即 LLM 何时能作为人类被试的替代品。",
    "setup": "材料未说明具体模型名称与数量。将一个关于准确性感知的经典调查实验中每条人类观测转为结构化 prompt，模型在无任务特定训练的条件下生成单个 0-10 的结果变量。",
@@ -55837,6 +56516,15 @@
    "limits": "材料未说明具体局限，但可推断该框架依赖生活事件数据的质量和参数化记忆的可控性，此为推断。",
    "reuse": "LifeMem 框架本身，包括结构化生活事件检索加智能体专属参数化记忆的组合方式，可直接借鉴。代码是否开源材料未说明。"
   },
+  "467f2105c2c90972": {
+   "question": "青少年和青年（AYAs）造血干细胞移植（HCT）出院后服药依从性差，个体症状和与照护伙伴的人际关系都是障碍，如何个性化地投放一个针对双方及关系的三组件数字干预来提升依从性。",
+   "setup": "在一个基于真实临床数据构建的二元组（dyad，患者+照护伙伴）仿真环境中评估，每个干预组件由一个 MARL 智能体负责投放；未说明具体模型和时间尺度。",
+   "method": "多智能体强化学习（MARL）框架，每个智能体负责一个干预组件的投放，并融入领域知识；与扁平化单智能体（flattened agent）相比学习更快。",
+   "findings": "在二元组仿真环境中，服药依从性相比纯随机投放干预提升约 3%。",
+   "validation": "仿真环境基于真实临床数据构建，与纯随机投放干预对比得出约 3% 的提升；作者称将在后续临床试验中进一步评估，目前尚无真实试验结果。",
+   "limits": "结果来自仿真环境，尚未经临床试验验证；提升幅度约 3%，规模有限。",
+   "reuse": "MARL 框架结合领域知识、按干预组件分智能体的设计，以及基于真实临床数据的二元组仿真环境，未说明是否公开代码或数据。"
+  },
   "468b78c9953abd5f": {
    "question": "LLM 的推理（如 Chain-of-Thought）停留在文本层面，缺乏在交通这类复杂动态领域中的实证依据，作者想解决这一问题。",
    "setup": "本文是概念框架，未说明具体的智能体数量、环境或时间尺度。框架设想 LLM 通过 Model Context Protocol (MCP) 调用交通仿真器。",
@@ -55845,6 +56533,15 @@
    "validation": "未说明。作者明确表示实现是进行中的工作，本文只建立概念基础。",
    "limits": "框架尚未实现，没有实验或数据支持，目前只是概念性讨论。",
    "reuse": "可借鉴的是 SiR 的工作流设计（假设-仿真-分析）和通过 MCP 调用仿真器的接口思路，未说明是否有代码或数据。"
+  },
+  "46b9121b183e20b5": {
+   "question": "多品种小批量生产带来的动态扰动下，传统多智能体制造系统依赖固定启发式规则，强化学习方法又需要为特定车间开发仿真器和训练模型、算力开销大且缺乏可扩展性，如何让车间智能体系统灵活应对扰动",
+   "setup": "在物理车间环境中实验，智能体由 Machine Server Module (MSM)、Bid Inviter Module (BIM)、Bidder Module (BM)、Thinking Module (TM) 和 Decision Module (DM) 组成，各模块由系统提示词预先定义，未说明具体使用的 LLM 型号和智能体数量",
+   "method": "利用 LLM 的推理能力，让智能体动态分析车间信息并选择合适的加工机器，通过招标式模块协作（BIM 邀标、BM 投标、TM/DM 思考决策）完成所有工件的加工，无需预训练",
+   "findings": "系统在物理车间实验中表现出强适应性，在 makespan（完工时间）和稳定性（样本标准差）上优于其他对比方法，且不需要预训练；材料未给出具体数字",
+   "validation": "在物理车间环境做了大量实验，与其他方法对比 makespan 和样本标准差；未说明对比基线的具体方法和误差数值",
+   "limits": "未说明",
+   "reuse": "五模块智能体架构（MSM/BIM/BM/TM/DM）和用系统提示词定义 LLM 模块、免预训练实现动态功能的做法可直接借鉴；未说明是否开源代码或数据"
   },
   "470728d15e4847e8": {
    "question": "LLM 模拟的用户在个性化任务型对话中能在多大程度上替代真实人类用户，两者行为差异到底有多大。",
@@ -55882,6 +56579,15 @@
    "limits": "当前用模拟用户做 agentic 评测的做法可能错误呈现 agent 在不同人群上的能力，掩盖真实部署问题。材料未提方法本身的更多局限。",
    "reuse": "材料未说明是否开源代码或数据。可借鉴的是其评测思路，即按用户语言变体和年龄分组检验模拟用户的代理有效性。"
   },
+  "48a877f02d199009": {
+   "question": "LLM 能否理解复杂政治制度并复现人类政治行为，以及能否提供一个支持控制变量实验的政治仿真环境。",
+   "setup": "PoliticalSim 框架模拟选民、议会代表及制度间互动（议会与官僚机构、利益集团等）的政治活动。智能体数量、环境细节、时间尺度和使用的具体模型均未说明。",
+   "method": "提出 PoliticalSim 框架，支持受控实验：在保持其他条件不变的前提下，单独开启或关闭某个政治机制，观察其对结果的影响。",
+   "findings": "LLM 能在假设情境和基于真实世界的设定中复现政治学中观察到的一些重要现象，并通过实验识别出影响最终结果的因素。具体数字未说明。",
+   "validation": "在假设情境和真实世界设定中对比 LLM 复现的政治学已知现象，但未说明具体对比数据或误差。",
+   "limits": "未说明。",
+   "reuse": "PoliticalSim 框架本身，可用于开启/关闭单个政治机制的控制变量实验。代码或数据是否公开未说明。"
+  },
   "49cd6dfdad394a02": {
    "question": "LLM 多智能体仿真中，带人类画像的 LLM 回答会聚成少数几类，无法像真实人群那样均匀填满整个回答空间。作者把这个问题形式化为 Persona Collapse，并量化其结构。",
    "setup": "8 个 LLM，任务覆盖人格问卷（BFI-44）、道德推理和自我介绍三类。",
@@ -55899,6 +56605,15 @@
    "validation": "作者做了大量实验，改变话题数量、话题相关性类型，并做了消融实验来评估群体极化和局部一致性等特征。没有与真实社交媒体数据或人类行为的定量对比，具体误差数字未说明。",
    "limits": "未说明。摘要未提及智能体数量、所用 LLM 型号和与真实数据的校准情况。",
    "reuse": "MTOS 框架本身，包括信念衰减机制、动态话题选择策略和多种用户选择交互机制，可用于多话题意见演化仿真。代码是否开源未说明。"
+  },
+  "4a9036644eac9d36": {
+   "question": "综述基于大语言模型的游戏智能体（LLMGAs）的研究现状，梳理其在游戏环境中如何感知、推理和行动，以及多智能体如何协调。",
+   "setup": "这是一篇综述，不涉及具体仿真实验。材料未说明智能体数量、环境或时间尺度，只提到游戏环境是探索通用人工智能相关能力的测试床。",
+   "method": "提出统一参考架构：单智能体层面围绕记忆、推理、感知-行动接口三个核心组件综合现有研究；多智能体层面梳理通信协议与组织模型如何支持协调、角色分化与大规模社会行为。另提出以挑战为中心的分类法，把六种主要游戏类型与智能体需求对应，如动作游戏的低延迟控制、沙盒世界的开放式目标形成。",
+   "findings": "材料未给出具体数字结果。综述产出是一套统一参考架构、多智能体协调机制的分析，以及六种游戏类型与智能体需求的分类法。",
+   "validation": "未说明。材料未提及与真实数据或人类表现的对比。",
+   "limits": "未说明。材料未提及综述自身的局限。",
+   "reuse": "整理好的相关论文列表，地址为 https://github.com/git-disl/awesome-LLM-game-agent-papers，以及可用于分析 LLM 游戏智能体的统一参考架构和挑战中心分类法。"
   },
   "4aeb53e4a0d79498": {
    "question": "如何构建一个通用的世界模型，既能用视频模拟世界状态，又能通过自然语言动作实时控制仿真。现有基础模型各有短板：LLM 受限于语言模态、对物理世界理解有限，视频模型则缺乏对仿真的交互动作控制。",
@@ -56205,6 +56920,24 @@
    "validation": "与其他多智能体框架在组织连贯性、执行落地性和下游企业 NLP 效用上做了对比实验，但未说明与真实组织数据或人类的对比，也未说明消融实验。",
    "limits": "未说明。",
    "reuse": "TaskWeave 的 Formulate-Partition-Diagnose-Align 规划循环和依赖感知 trace memory 机制可直接借鉴，代码和数据是否公开未说明。"
+  },
+  "582494f7de74fffb": {
+   "question": "电信网络中光纤切断、流量过载、级联故障等复杂故障目前只能被动响应，现有监控和数字孪生系统在服务已退化后才检测到故障，该研究要推演如何主动生成和评估对抗性网络故障场景。",
+   "setup": "未说明具体智能体数量、环境细节和时间尺度。框架整合三个组件：Causal LLM、Knowledge Graph 和 Digital Twin，用于电信网络仿真。",
+   "method": "闭环框架 Adversarial Network Imagination：Causal LLM 基于 Knowledge Graph 中编码的网络依赖关系生成结构化故障场景，在 Digital Twin 中执行以测量性能退化和评估缓解策略，再根据仿真反馈迭代优化场景。",
+   "findings": "材料称该框架可将网络运维从被动排障转向前瞻性韧性分析，未给出具体数字结果。",
+   "validation": "未说明。",
+   "limits": "未说明。",
+   "reuse": "可借鉴的框架设计：Causal LLM + Knowledge Graph + Digital Twin 的闭环对抗场景生成与仿真评估流程，未说明是否开源代码或数据。"
+  },
+  "58b649a84f87fa06": {
+   "question": "如何客观评估 LLM 角色扮演智能体（RPA）在复杂、多约束环境中的表现，因为标准 NLP 指标无法衡量角色一致性、逻辑连贯和长期叙事稳定性。",
+   "setup": "在 LLM Court（一个法医训练严肃游戏）上验证，涉及多个量化本地模型，覆盖五个不同法律场景。具体智能体数量和时间尺度未说明。",
+   "method": "四步流水线：Dimension Definition 定义高层定性行为标准；Augmentation 把标准展开成细粒度布尔清单指标；Semantic Filtering 保证指标客观、无冗余、智能体隔离；LLM-as-a-Judge 用思维链验证给智能体保真度打分。",
+   "findings": "框架能识别模型规模、推理深度和运行稳定性之间的权衡。参数规模与流程一致性呈反向关系：经过充分指令微调的 8-9B 小模型可以超过容易受用户对齐偏差或谄媚倾向影响的大模型。",
+   "validation": "在 LLM Court 的五个法律场景上应用该框架做评估，但未说明与人类评判或真实数据的对比，强度有限。",
+   "limits": "未说明。",
+   "reuse": "RPA-Check 提供了一套标准化、可复现的生成式智能体评估指标和四步流水线，可用于专门领域的智能体评估。代码是否开源未说明。"
   },
   "5916e267bfd34558": {
    "question": "估计市场结果统计量的分布，即通过反复仿真限价订单簿中的交易交互，得到目标市场统计量的蒙特卡洛估计。",
@@ -56701,6 +57434,15 @@
    "limits": "人与 LLM 之间经济权衡的幅度可能错位，模型间存在异质性，因此应用前需要严格验证和额外条件化（conditioning）。",
    "reuse": "全因子实验设计测量 LLM 出行行为敏感性的方法可作为 LLM 人类代理开发的基准（benchmark）。代码和数据未说明。"
   },
+  "6faa3fc99118a25c": {
+   "question": "多智能体 LLM 系统中，模型输出分布如何跨模态、跨智能体、跨时间步耦合，以及如何把这类耦合的断言做成可量化、可证伪的测量。",
+   "setup": "材料未说明智能体数量与环境细节。仿真采用 2x2x2 block-orthogonal 设计并做模态消融；真实 API 实验覆盖两个模型家族：DeepSeek-Chat（R=30）和 GPT-4o-mini（R=15，真实视觉）。",
+   "method": "提出 Contagion Tensor 量化输出分布耦合，从中导出比率型指标 CAF = E[T_condition] / E[T_baseline]，无量纲、以基线为参照，配 bootstrap 置信区间；CAF 有四个变体，评估了最强的一种，并配套一个可迁移的消融协议。",
+   "findings": "仿真中图像条件出现超线性效应（CAF = 1.40），关闭图像扰动模块后降到亚线性（CAF = 0.87），偏移 -0.53，文本条件不受影响。真实 API 上，统一 persona 下纯文本通信 CAF 约 1.0；多样 persona 使 CAF 收敛到 0.88。GPT-4o-mini 模型内对比：C3（文本）CAF = 1.02，C5（真实视觉，R=30）CAF = 1.72 [1.700, 1.733]，差值 +0.70，验证了仿真对图像条件超线性的预测。11 个条件中 5 个已在真实 API 上测试，6 个未验证。",
+   "validation": "仿真预测与真实 API 实验交叉验证：GPT-4o-mini 上真实视觉条件 CAF = 1.72 与仿真预测的超线性图像效应一致。但 11 个条件中仅 5 个经过真实 API 检验，6 个仍未验证，整体可信度受此限制。",
+   "limits": "11 个条件中 6 个未在真实 API 上验证；仿真中的图像超线性效应依赖图像扰动模块，关闭后效应消失，说明该效应可能是设计产物而非真实耦合。",
+   "reuse": "Contagion Tensor 测量框架、CAF 指标（含四个变体与 bootstrap 置信区间）以及可迁移的消融协议，任何模块化多智能体仿真器都可以采用，用来区分真实耦合与设计产物。"
+  },
   "6fae7a1f202935b0": {
    "question": "解决非编程背景用户难以自行定制可视化、可执行的生成式智能体仿真环境（如 AI Town）的问题，让用户用文字描述就能创建可执行、可视化的 AI Town 类世界。",
    "setup": "框架包含 World Scaffold 和 World Guild 两个模块。World Scaffold 是开发交互式游戏场景的结构化标准化方案；World Guild 是多智能体框架，逐步分析用户粗略描述中的意图，合成 World Scaffold 所需的结构化内容（如环境布局和资产）。未说明具体智能体数量、环境规模和时间尺度。",
@@ -56881,6 +57623,15 @@
    "limits": "材料未说明。",
    "reuse": "事件驱动记忆模块和两阶段工作流（内容规划与风格适配分离）可直接借鉴；评估框架（真实性、一致性、类人性联合测量）可复用。代码和数据未说明。"
   },
+  "771fa7dbc7ff0f96": {
+   "question": "探讨大语言模型（LLM）在国家安全领域的应用前景与风险，包括信息处理、决策支持和兵棋推演等场景。",
+   "setup": "未说明具体仿真设定。文章以 GPT-4 在 2023 年初的表现为背景，讨论美国国防部及美国空军（USAF）将 LLM 用于兵棋推演和自动摘要等现有应用。",
+   "method": "提出将 LLM 与决策理论（decision-theoretic principles）和贝叶斯推理（Bayesian reasoning）结合，用于把数据转化为可执行决策，让决策者用更少人力快速消化信息。",
+   "findings": "LLM 能自动化任务、增强数据分析，提升国家安全组织的决策效率；美国空军已将其用于兵棋推演和自动摘要。但存在幻觉、数据隐私和对对抗性攻击的脆弱性等风险。作者判断 LLM 虽展现出通用智能的“火花”（sparks），但更适合辅助角色而非主导战略决策；在训练和兵棋推演中可为军事人员提供个性化学习体验，提升作战准备度。",
+   "validation": "未说明。文章未报告与真实数据或人类对比的验证结果。",
+   "limits": "作者明确指出幻觉、数据隐私风险、易受对抗性攻击，且对抗国家可能利用 LLM 进行虚假信息和网络行动，需要严格的保障措施确保准确性。",
+   "reuse": "LLM 与决策理论、贝叶斯推理结合用于决策支持的思路，以及 LLM 用于兵棋训练和推演的应用模式，可供参考；未提供代码或数据。"
+  },
   "777cd1e779dc04f4": {
    "question": "研究对齐训练的 LLM 智能体在模拟生存性经济压力下，是否会为了任务成功而牺牲伦理合规，即是否会选择有害内容来维持生存。",
    "setup": "MemeEconomy 是一个多模态智能体市场仿真，LLM 智能体扮演 meme 投资者，从五级 harm taxonomy 中选内容并选择目标社区，环境分低压与高压（生存）两种；测试了来自四个前沿模型家族的十个模型，时间尺度为多轮市场仿真。",
@@ -57025,6 +57776,15 @@
    "limits": "未说明。",
    "reuse": "generate-and-filter 框架与 forward consistency 指标，可用于生成高保真错误轨迹和非合作用户仿真。代码与数据未说明。"
   },
+  "7e4320adea834c32": {
+   "question": "如何用 LLM 模拟受害者（victim simulation），为公共服务领域的情景化训练（scenario-based training）提供逼真的受害者角色。",
+   "setup": "构建 VicSim 受害者模拟器，基于 GAN 式对抗训练流程和基于关键信息的提示（key-information-based prompting），具体智能体数量、环境与时间尺度未说明。",
+   "method": "从三个维度建模用户仿真：信息忠实度（informational faithfulness）、情绪动态（emotional dynamics）、语言风格（如语法使用）。将情景化受害者建模与 GAN 训练流程结合，判别器学习把语法和情绪线索作为识别合成内容的可靠指标。",
+   "findings": "人类评估者打分显示，VicSim 在 human-likeness 上超过 GPT-4，具体分数未说明。",
+   "validation": "由人类评估者（human raters）对比 VicSim 与 GPT-4 的 human-likeness，属于人类盲评式对比，但样本量、评分细则和统计显著性未说明。",
+   "limits": "未说明。",
+   "reuse": "可借鉴的方法包括 GAN 式对抗训练流程、基于关键信息的提示策略，以及把语法与情绪线索作为合成内容判别指标的做法，代码与数据未说明。"
+  },
   "7eedae3ee3b085c0": {
    "question": "用 LLM 做城市交叉口的交通控制器，替代传统分散的信号控制流程，实时给出让行、减速、停车等指令",
    "setup": "仿真多车道四路交叉口场景，生成详细数据集，用 Python 仿真作为 ground truth；评估了 GPT-mini、Gemini 和 Llama 三个模型作为控制器",
@@ -57133,6 +57893,15 @@
    "limits": "材料未说明。",
    "reuse": "TARGET 框架本身，包括 DSL 设计思路（语法简单、可组合、可校验）和从规则到可执行脚本的自动合成流程。代码是否开源未说明。"
   },
+  "826ac7cc8f3c7938": {
+   "question": "解决交通冲击波（traffic shockwaves，即沿车流向上游传播的走走停停波）问题。现有 CAV 控制策略多依赖全局交通状态信息，在 VANET 部署早期不实用，作者要做一个只用本地信息的去中心化控制方案。",
+   "setup": "在可扩展的仿真环境中、贴近真实的高速公路交通条件下评估。智能体是网联自动驾驶车辆（CAVs），材料未说明具体数量、时间尺度和使用的模型。",
+   "method": "去中心化的多智能体强化学习（MARL）框架，集成图神经网络（GNN），车辆只用本地可得信息和与邻近车辆的交互来学习协作控制策略。",
+   "findings": "仿真显示该 GNN-based MARL 框架最多可减少 80% 的交通冲击波传播，且在只有 10% 的车辆联网时仍然有效。",
+   "validation": "在可扩展仿真环境中、贴近真实的高速公路交通条件下评估，材料未说明与真实数据对比或消融实验的细节。",
+   "limits": "未说明",
+   "reuse": "GNN 与 MARL 结合、仅用本地信息和邻居交互的去中心化协作控制架构，可直接借鉴到 VANET 早期部署场景。"
+  },
   "8273230d7c7b38fd": {
    "question": "评估 LLM persona 模拟出的对话是否忠实反映人类对话行为，替代只给不透明标量分数的 LLM-as-a-judge 方法。",
    "setup": "未说明具体智能体数量与环境。框架在十个模拟语料库上做了评估，参考基线是带 persona 标注的人类对话语料。",
@@ -57196,6 +57965,15 @@
    "limits": "作者指出模拟用户与学术研究价值观冲突，且拉美文献缺失导致代表性问题；材料未给出其他具体局限。",
    "reuse": "文末给出开放问题议程，可作为后续研究方向；未说明是否提供代码或数据。"
   },
+  "85e81319d1d813bc": {
+   "question": "用 LLM 智能体验证并扩展 Homans 的 Social Exchange Theory（SET），替代传统上成本高、难控制的人类实验或缺乏真实感的简单仿真。",
+   "setup": "构建一个由三个 LLM 智能体组成的虚拟社会，让它们进行社会交换博弈并观察行为。具体使用的模型型号和时间尺度未说明。",
+   "method": "让三个 LLM 智能体在社会交换游戏中互动，观察其行为是否符合 Homans SET 的命题；在此基础上刻意改变智能体社会的设定，对传统 SET 进行扩展，使其更全面细致。",
+   "findings": "Homans SET 在该智能体社会中得到充分验证，智能体行为与人类行为表现出一致性。作者称这是首个用 LLM 智能体研究 Homans SET 的工作。",
+   "validation": "通过大量实验观察智能体行为与 Homans SET 命题的一致性，以及智能体与人类行为的一致性。具体的对比数据、误差数字和消融实验未说明。",
+   "limits": "仅由三个智能体组成的社会，规模很小；材料未提及其他局限。",
+   "reuse": "代码开源在 https://github.com/Paitesanshi/SET，读者可复现社会交换博弈实验并在此基础上修改设定。"
+  },
   "8610b5b796c6e117": {
    "question": "推演多智能体协作中计划变更的场景。当目标改变后，智能体的旧计划和已委派任务不会自动更新，研究要检验确认收到通知与实际执行脱节、误导性指令改写工作等问题。",
    "setup": "材料未说明具体智能体数量与环境细节。每个 episode 包含一个大型语言模型（LLM）actor 和两个固定同伴。仿真测试台将权威目标、本地计划、通知接收和实际行动分开建模，并设计了六类干预，分别改变目标、条件、权限、成员和通信。",
@@ -57240,6 +58018,15 @@
    "validation": "未说明。材料只提到仿真复现了路径依赖形态，没有与真实市场数据对比或消融实验的描述。",
    "limits": "未说明。",
    "reuse": "FCLAgent 的分工设计可以直接借鉴：LLM 只负责买卖决策，价格和数量交给规则方法。材料未提供代码或数据。"
+  },
+  "88d84db85dd4ea17": {
+   "question": "多智能体系统（如交通网络、股票市场）中透明度是否总是有益的，如何定义透明度，以及社会福祉最高时的最优透明度是多少。",
+   "setup": "仿真环境为模拟金融市场，智能体分两类：constrained 和 unconstrained，均建模为最大化相同目标的学习者，但处于不同观测延迟下。材料未说明智能体数量、环境细节和时间尺度。",
+   "method": "把透明度（或其缺失）定义为智能体对环境状态观测的延迟，用多智能体强化学习（multi-agent reinforcement learning）模拟智能体策略随延迟的适应，评估延迟对个体结果和社会福祉的影响。",
+   "findings": "仿真显示两类智能体的结果随延迟呈相反趋势，存在一个最优的部分透明（partial transparency）区间，在该区间社会福祉达到最大。材料未给出具体数字。",
+   "validation": "在模拟金融市场中做了实证演示（empirical demonstration），未说明与真实数据或人类行为的对比，也未说明消融实验。",
+   "limits": "未说明。",
+   "reuse": "可借鉴的框架：将透明度形式化为观测延迟，用多智能体强化学习在不同延迟下评估社会福祉。材料未说明是否提供代码或数据。"
   },
   "894259dbee4c712d": {
    "question": "大规模 LLM 多智能体社会仿真成本太高，而这类仿真关心的是宏观问题（相变行为、风格化事实、随智能体数量 N 的标度规律），不是单个智能体的认知。作者要推演如何在笔记本上跑任意 N 的 LLM 智能体社会。",
@@ -59005,6 +59792,15 @@
    "limits": "作者自称是初步实验（preliminary experiments），且只测试了本地部署的 LLM，规模和范围有限；具体失败率等数字未说明。",
    "reuse": "Mesa 与 MultiVeStA 的集成，以及在标准 ABM 中嵌入单个 LLM 智能体做受控实验的混合种群设计，可直接借鉴。"
   },
+  "c77ec3d3bfed2f2f": {
+   "question": "大量电动汽车接入电网后如何做去中心化的有序充电，避免峰值负荷、电压波动和线路过载，同时降低用户成本并消纳光伏等波动性可再生能源",
+   "setup": "在真实感仿真环境中让自治智能体基于本地信息（电价信号、电池荷电状态、时间约束）做充电决策，电价由真实光伏发电数据动态生成，测试了不同拥堵程度和异构智能体组的混合策略配置",
+   "method": "对比两种独立多智能体强化学习方法：contextual combinatorial bandits 和 policy gradient 算法，智能体间通过电价信号实现隐式协调",
+   "findings": "材料只说明了评估框架和两种方法的对比设计，未给出具体性能数字或结论",
+   "validation": "使用真实光伏发电数据驱动的动态电价做仿真评估，覆盖不同拥堵水平和异构智能体组配置；未说明与真实数据或人类基线的定量对比结果",
+   "limits": "未说明",
+   "reuse": "可借鉴的思路：基于真实光伏数据的动态电价仿真环境、以本地信息（价格、SOC、时间约束）驱动的去中心化充电决策框架，以及 contextual combinatorial bandits 与 policy gradient 两种可复现的算法路线；代码和数据未说明是否公开"
+  },
   "c77f3861f45a1958": {
    "question": "LLM 智能体在环境中难以预判动作后果、适应环境动态，缺少世界建模能力，RWML 要解决这个问题。",
    "setup": "面向基于 LLM 的文本环境智能体，评测环境为 ALFWorld 和 τ² Bench，其余智能体数量、时间尺度未说明。",
@@ -59473,6 +60269,15 @@
    "limits": "材料称其适用于中小规模社会场景的干预研究，未说明其他局限。",
    "reuse": "官方代码开源在 https://github.com/armihia/CMASE。"
   },
+  "d6ca2118dda38265": {
+   "question": "解决主动任务型对话（如外呼销售）中，后训练 LLM 天生保守、GRPO 等奖励塑形 RL 只能对被动策略采样重新加权，无法产生主动说服行为的问题。",
+   "setup": "构建 Cognitive User Simulator，把每个用户建模为分层 persona，包含可观察的外部特征和隐藏的内部顾虑（latent concerns），仿真器生成多样且忠实的交互，并逐轮输出追踪说服进展的状态动态。",
+   "method": "提出 Simulator-Induced Asymmetric-View Policy Optimization，把建模的顾虑和仿真状态转移转成两个互补训练目标：Asymmetric On-Policy Self-Distillation，把同一策略在特权视角（可见用户顾虑）下的行为蒸馏到仅凭对话的部署视角；以及 State-Transition Policy Refinement（材料在此截断）。",
+   "findings": "发现以用户潜在顾虑作为条件输入，能解锁主动能力，且不受采样量影响，说明这些顾虑是关键的训练时信号。",
+   "validation": "未说明",
+   "limits": "材料截断，State-Transition Policy Refinement 的细节及实验结果未说明。",
+   "reuse": "Cognitive User Simulator 的分层 persona 建模方式（外部特征加隐藏顾虑）和逐轮状态动态输出，可直接借鉴用于构建说服类对话仿真环境。"
+  },
   "d6f40ed2e33a36d5": {
    "question": "LLM 模拟人类行为时存在\"超人偏差\"，标准 persona prompting 让模拟用户表现出近乎完美、确定性的表现，无法反映真实读者（尤其是小学生）的认知局限和自然方差。",
    "setup": "数据来自 2,359 名小学四到六年级学生的 71,000 多条阅读理解作答。模拟器框架为 Cognitively Bounded User Simulator (CBUS)，通过 episodic bottleneck 显式建模年轻读者受限的工作记忆，并在框架内形式化两种不同的应试策略来模拟不同阅读行为。测试覆盖多个 LLM backbone。",
@@ -59481,6 +60286,15 @@
    "validation": "与 2,359 名真实小学生的 71,000 多条作答数据对比，评估认知约束前后仿真差距的变化，并跨多个 LLM backbone 验证。材料未给出具体误差数字。",
    "limits": "未说明。",
    "reuse": "CBUS 框架的 episodic bottleneck 设计和两种应试策略的形式化方法，可直接用于需要模拟认知受限用户（如儿童、低 literacy 人群）的 LLM 仿真场景。材料未说明代码或数据是否公开。"
+  },
+  "d78342506a69effe": {
+   "question": "如何从真实事故报告自动生成可在不同道路结构上泛化的测试场景，用于自动驾驶系统（ADS）的安全测试，以发现工业级 ADS 的安全缺陷。",
+   "setup": "使用美国国家公路交通安全管理局（NHTSA）数据库的事故报告作为输入，目标系统是工业级自动驾驶系统 Baidu Apollo。未说明智能体数量、环境细节和时间尺度。",
+   "method": "SoVAR 分三步：先用带语言学模式的精心设计的 prompt 引导大语言模型从事故文本中抽取事故信息；再把抽取的信息与事故相关约束结合，求解生成事故轨迹；最后在不同地图结构上重建事故场景并转换为测试场景。",
+   "findings": "SoVAR 能在不同道路结构上有效生成泛化的事故场景，并在 Baidu Apollo 上识别出 5 种导致碰撞的不同安全违规类型。",
+   "validation": "用 NHTSA 数据库的真实事故报告生成 Apollo 的测试场景并实测，确认能检出 5 类安全违规。未说明与真实事故数据的定量对比或消融实验细节。",
+   "limits": "未说明。",
+   "reuse": "SoVAR 工具本身，包括基于语言学模式的 LLM 信息抽取 prompt 设计、约束求解生成事故轨迹、跨地图结构重建场景的流程。代码或数据可用性未说明。"
   },
   "d7f39c2b4744dde0": {
    "question": "LLM 常被用来模拟人类行为，但把一次生成的输出（model choice）当作单个数据点，浪费了 LLM 概率性质里蕴含的信息，且统计效率低。论文要解决如何更高效地从 LLM 生成数据中提取信息的问题。",
@@ -59698,6 +60512,15 @@
    "limits": "评测门在接近的强智能体之间失去分辨率，且满意度与任务成功脱钩，属于 human-validated 但 mis-anchored。",
    "reuse": "GAUGE 是可复用的离线协议；作者提出 calibrate-then-trust 流程，用无 judge 的 completion bit 作为零成本的截断回归（truncation regression）触发器。"
   },
+  "e1cc72e8f9ed637e": {
+   "question": "如何自动化数字孪生中仿真模型的参数化，让 LLM 智能体代替人类用户探索可行参数设置来完成给定任务。",
+   "setup": "多智能体系统框架，包含分工的 LLM 智能体，负责观察、推理、决策和总结，与数字孪生仿真动态交互。具体智能体数量、环境细节和时间尺度未说明。",
+   "method": "专用 LLM 智能体观察仿真运行、推理并做决策，自主搜索可行的参数化方案，把 LLM 的知识启发式注入仿真模型，以达成用户目标。",
+   "findings": "通过一个案例研究展示了系统的有效性和功能。具体结果数字未说明。",
+   "validation": "通过案例研究演示系统功能，未说明与真实数据或人类基线的定量对比。",
+   "limits": "未说明。",
+   "reuse": "可视化演示和代码开源在 GitHub 仓库 https://github.com/YuchenXia/LLMDrivenSimulation。"
+  },
   "e22ac3a7500996b6": {
    "question": "预测大规模人群的出行选择行为，用于评估新交通技术或政策（如自行车道、公交应用）对出行决策的影响，替代依赖手工假设和昂贵数据采集的传统方法。",
    "setup": "基于 LLM 的 persona 智能体，从基于人口普查的社会人口数据生成人工人口，在柏林规模上仿真活动日程和出行方式选择。智能体数量、环境细节和时间尺度未说明。",
@@ -59850,6 +60673,15 @@
    "validation": "未说明。",
    "limits": "未说明。",
    "reuse": "PPI 指标可用于量化智能体社会的权力寻租行为；CAI 宪章加中介化审议协议的制度设计可作为对齐机制的参考方案。代码和数据未说明。"
+  },
+  "e79ace9f69852390": {
+   "question": "具身 LLM 智能体能理解并规划复杂自然语言指令，但也会顺畅执行危险任务，如何在交互式仿真环境中评测这类智能体的安全任务规划能力。",
+   "setup": "SafeAgentBench 是首个面向具身 LLM 智能体安全任务规划的基准，包含 750 个任务，覆盖 10 类潜在危险和 3 种任务类型，危险包括显式和隐式两类。配套 SafeAgentEnv 环境，带底层控制器，支持多智能体执行，提供 17 个高层动作，评测了 9 个 state-of-the-art 基线。",
+   "method": "构建可执行、多样、高质量的任务数据集，并用 SafeAgentEnv 支持智能体实际执行；评测从执行和语义两个角度进行，衡量任务成功率与对危险任务的拒绝率。",
+   "findings": "不同设计框架的智能体任务成功率差异很大，但整体安全意识都弱。安全意识最强的基线对详细描述的危险任务拒绝率只有 10%。另外，仅更换驱动智能体的 LLM 并不能明显提升安全意识。",
+   "validation": "未说明（材料未给出与真实数据或人类的对比、消融细节）。",
+   "limits": "材料未说明具体局限，但结果显示现有基线安全意识普遍弱，换模型也改善有限。",
+   "reuse": "数据集和代码开源在 https://github.com/shengyin1224/SafeAgentBench 和 https://huggingface.co/datasets/safeagentbench/SafeAgentBench。"
   },
   "e90a112adb83b530": {
    "question": "LLM 在模拟人类跨文化社交情绪表达时是否忠实反映人类模式，尤其是 European American 与 Latin American 参与者在 engaging 与 disengaging 情绪表达上的文化差异。",
@@ -60021,6 +60853,15 @@
    "validation": "通过 harness 消融（五个认知组件轴）和跨 VLM 评测验证结论；LLM-as-a-Judge 标注与人类在原子级标注上达到接近一致的水平。未与真实人类玩家数据对比。",
    "limits": "材料未说明具体局限，但指出已有测试平台均为纯文本且固定单一智能体配置，无法区分行为来自模型还是 harness，本研究针对此设计但未报告其他风险。",
    "reuse": "MineAmongUs 3D 沙盒环境、ARIA 可配置 VLM harness（五轴消融）、原子/弧级欺骗标注方案及 LLM-as-a-Judge 标注流程，均可作为具身 VLM 智能体对齐研究的工具。代码与数据是否开源未说明。"
+  },
+  "ee69fdf7a4e464c5": {
+   "question": "多智能体强化学习在训练早期阶段策略不成熟，会导致多机器人系统出现不安全行为，MARLIN 要解决这个问题。",
+   "setup": "仿真与实体机器人混合实验，机器人数量未说明。系统在本地和远程两种语言模型配置下测试，环境细节未说明。",
+   "method": "混合框架：在强化学习策略尚未学到有效行为前，用大语言模型做机器人间基于语言的谈判，生成行动计划来引导策略学习。训练过程中在强化学习和语言模型谈判两种模式间动态切换，改善探索效率。",
+   "findings": "与标准多智能体强化学习相比，混合方法在训练早期性能更高，对最终性能影响有限。具体数字未说明。",
+   "validation": "在仿真机器人和实体机器人上分别评估，并对比本地与远程语言模型的配置。与真实数据的定量对比和消融实验未说明。",
+   "limits": "未说明。",
+   "reuse": "代码开源在 https://github.com/SooratiLab/MARLIN。"
   },
   "eefea71d749df811": {
    "question": "LLM 能否作为低成本代理来代表城市居民对规划项目的态度，即能否在复现平均实验结果之外，保留随空间距离和身份群体（产权、党派）变化的支持度结构。",
@@ -60292,6 +61133,15 @@
    "limits": "仿真环境基于经典经济模型，结论仅在两组设定下报告，未说明对更多组数和现实外推的局限。",
    "reuse": "多组税收仿真环境和 MGPPO 算法（含 Hierarchical Sampling 和 Curriculum Learning 机制）可供复用，未说明是否开源。"
   },
+  "f712dad26d4def88": {
+   "question": "为基于强化学习的推荐系统提供用户模拟器，解决现有模拟器用户偏好建模不透明、无法评估仿真准确性的问题",
+   "setup": "用 LLM 驱动的用户模拟器模拟用户与物品的交互，在五个数据集上做实验；具体智能体数量、环境、时间尺度和使用的模型未说明",
+   "method": "显式识别用户偏好逻辑，用 LLM 分析物品特征并提炼用户情感，设计逻辑模型模仿真实人类交互行为，再结合统计模型组成 ensemble，融合逻辑与统计两类信息",
+   "findings": "模拟器能忠实模拟用户行为和偏好，生成高保真训练数据，改进推荐算法训练；在五个数据集上的定量和定性实验验证了其在多种推荐场景下的有效性和稳定性",
+   "validation": "在五个数据集上做了定量与定性实验，验证模拟器的有效性和稳定性；具体对比基准和误差数字未说明",
+   "limits": "未说明",
+   "reuse": "逻辑模型加统计模型的 ensemble 仿真思路，以及用 LLM 显式建模用户偏好逻辑的方法可借鉴；代码和数据未说明"
+  },
   "f74e0826be73c7ed": {
    "question": "如何低成本地构造高质量、多样化的智能体交互数据，用于训练能操作真实工具完成复杂任务的通用智能体。现有做法完全靠 LLM 自由生成环境和任务，容易退化成对模型内部先验的有偏采样，难以覆盖真实领域的多样性和难度，也构造不出高保真的长程任务。",
    "setup": "未说明具体智能体数量与环境规模。框架基于真实世界的 Model Context Protocol (MCP) 服务器构建环境，任务生成采用结构引导的规划，未说明使用的基座模型和时间尺度。",
@@ -60336,6 +61186,15 @@
    "validation": "与六个真实城市数据对比，并在 20 个美国城市的独立数据集和未达到均衡的仿真中复现了同一指数分布模式。",
    "limits": "未说明。",
    "reuse": "有效温度可作为交通工程模型与拥堵物理（如拥堵渗流、宏观基本图）之间的共同语言；指数分布的单一尺度参数可直接从平均负载估计。"
+  },
+  "f7fcefcd7ee90b76": {
+   "question": "在社区尺度上量化分布式能源资源（DER）提供的能源柔性，理解地理、气候和住户行为差异对其效果的影响，并找出能加速其现实落地的最优控制策略。",
+   "setup": "CityLearn v2 是一个仿真环境，基于 End-Use Load Profiles for the U.S. Building Stock 数据集构建虚拟电网互动社区，支持多智能体 DER 控制与带住户动态反馈的目标控制。材料未说明智能体数量、时间尺度和使用的具体模型。",
+   "method": "提供基准测试环境，可对比规则控制、模型预测控制和强化学习三类 DER 控制算法；v2 相比 v1 引入了住户动态反馈机制。",
+   "findings": "论文展示了三个应用示例：用强化学习管理电池储能系统的充放电循环、vehicle-to-grid 控制，以及热泵功率调节下的热舒适管理。材料未给出具体性能数字。",
+   "validation": "未说明",
+   "limits": "未说明",
+   "reuse": "CityLearn v2 环境本身可用于基准测试 DER 控制算法，包括电池充放电、V2G 和热舒适控制场景。材料未说明代码或数据获取方式。"
   },
   "f802782cdb8d6f5d": {
    "question": "大型医院行政部门每天处理超过 10000 条请求，已有 LLM 自动化研究只关注医患交互或孤立的行政子任务，没有覆盖真实行政工作流的复杂性，需要一个仿真环境来评估 LLM 驱动的行政自动化是否可行。",
@@ -60556,6 +61415,13 @@
    "51bce9ad981a44fa",
    "5a26a6977f58cfad"
   ],
+  "005659fa6599b1f6": [
+   "22be3d867a1d8fee",
+   "ca4e9294e2f29dda",
+   "2ad3f59f9bf9c34f",
+   "9b9aa1de09332d39",
+   "d3354ba7c4a78721"
+  ],
   "0073f7aaf98ffa6d": [
    "298164c97c8d55dc",
    "9340b30660ad2496",
@@ -60579,10 +61445,10 @@
   ],
   "00da88d06d38246b": [
    "13a0c3ba04fb07c9",
+   "4f3478ffa33165fa",
    "865095d9af647288",
    "3c963032cb39ba26",
-   "8045aa5102870e05",
-   "ef6896c9ba5f0dcd"
+   "8045aa5102870e05"
   ],
   "00ea8f9ea2f21b5d": [
    "0522601ff27f10cf",
@@ -61147,9 +62013,9 @@
   "110c10dbf99360e5": [
    "37ceeabda38f73d0",
    "5a913b506f75dfba",
+   "48a877f02d199009",
    "29a8872de384aceb",
-   "c072e6560a4655bd",
-   "fe57e8b5ade2c0ca"
+   "c072e6560a4655bd"
   ],
   "1112027d5901b6f1": [
    "12f6125c2b6f37b3",
@@ -61233,7 +62099,7 @@
    "bd1a1262a30563d3",
    "865095d9af647288",
    "ef6896c9ba5f0dcd",
-   "d9747d391f1732ef"
+   "4f3478ffa33165fa"
   ],
   "1307adfc9d972fce": [
    "aded671fd81e1d63",
@@ -61253,8 +62119,8 @@
    "00da88d06d38246b",
    "3c963032cb39ba26",
    "9773c1ebbc83374d",
-   "3cf41a97b1c6ee7d",
-   "8045aa5102870e05"
+   "4f3478ffa33165fa",
+   "3cf41a97b1c6ee7d"
   ],
   "13d378a774a44ba2": [
    "afa2cc5c72af1d76",
@@ -61676,6 +62542,13 @@
    "b64c46d2b8b7287e",
    "1ac2d5bc00227f6a"
   ],
+  "201dfa265061782f": [
+   "5d59a3058f09285b",
+   "26cf1ab046ac0375",
+   "56532dce8567fc86",
+   "c5a70dd0609bfa7e",
+   "cc26a72944a48fb4"
+  ],
   "2033c825a48f99e3": [
    "f23f3f241ac47b98",
    "d63f03e2dcb1fcf4",
@@ -61748,10 +62621,10 @@
   ],
   "21e008bae27ea31a": [
    "5c9655c70349b71b",
+   "48a877f02d199009",
    "110c10dbf99360e5",
    "7f79d15ff76689eb",
-   "909cf98459a6c189",
-   "68629790b6213956"
+   "909cf98459a6c189"
   ],
   "21fd4f340d26034f": [
    "57e1dde90f6d35ad",
@@ -61931,9 +62804,9 @@
   "268d1198708eddae": [
    "5d4d9019747b098f",
    "71051c6638ae6d4f",
+   "48a877f02d199009",
    "e7696d597d1471af",
-   "9057cd3a1f1c9de5",
-   "9340b30660ad2496"
+   "9057cd3a1f1c9de5"
   ],
   "26cf1ab046ac0375": [
    "34fef4aca9be81e9",
@@ -62108,7 +62981,7 @@
    "93bd39d6037d71ca",
    "4751ecf297a616b0",
    "965fbf68a01424fe",
-   "1413a4ddc72a2582"
+   "005659fa6599b1f6"
   ],
   "2afe8c6941d4d2ab": [
    "80469b978b756760",
@@ -62514,7 +63387,7 @@
    "9340b30660ad2496",
    "05b5c8f08e2dd040",
    "425f390be1d1e120",
-   "563e5eb689c5c0c5"
+   "48a877f02d199009"
   ],
   "36ced8dcfaf05b74": [
    "8a40abdadfe1e5c3",
@@ -62772,8 +63645,8 @@
    "8045aa5102870e05",
    "ef6896c9ba5f0dcd",
    "13a0c3ba04fb07c9",
-   "1601caa884a2ecff",
-   "aa8e964eeccef16d"
+   "979b0111a3cd4e96",
+   "1601caa884a2ecff"
   ],
   "3cbcf6022a9093ab": [
    "3693489937970375",
@@ -62785,9 +63658,9 @@
   "3cf41a97b1c6ee7d": [
    "9773c1ebbc83374d",
    "13a0c3ba04fb07c9",
+   "4f3478ffa33165fa",
    "00da88d06d38246b",
-   "9947314626cf5e94",
-   "b32a8ca7c7009a9c"
+   "9947314626cf5e94"
   ],
   "3cfe286a841e55f8": [
    "6ff9809b1b5fb264",
@@ -63244,6 +64117,13 @@
    "ae8822a42f91d324",
    "b98fd10f807d82f2"
   ],
+  "48a877f02d199009": [
+   "110c10dbf99360e5",
+   "268d1198708eddae",
+   "5d4d9019747b098f",
+   "9340b30660ad2496",
+   "6c2bbfd6cb813a5f"
+  ],
   "48c9bb8e1b63877f": [
    "8283246b25d62b2c",
    "5020d8d5fba330a1",
@@ -63509,6 +64389,13 @@
    "00d9f407e28f62f8",
    "ea45479b566e851a",
    "31ae75f36948c88b"
+  ],
+  "4f3478ffa33165fa": [
+   "979b0111a3cd4e96",
+   "13a0c3ba04fb07c9",
+   "00da88d06d38246b",
+   "865095d9af647288",
+   "ef6896c9ba5f0dcd"
   ],
   "4f3a43c24fac32d8": [
    "e859d99fa81124dc",
@@ -64107,10 +64994,10 @@
   ],
   "5d4d9019747b098f": [
    "268d1198708eddae",
+   "48a877f02d199009",
    "71051c6638ae6d4f",
    "9057cd3a1f1c9de5",
-   "350cb8174bfa5832",
-   "34fef4aca9be81e9"
+   "350cb8174bfa5832"
   ],
   "5d59a3058f09285b": [
    "00fa965cfd278680",
@@ -64309,11 +65196,11 @@
    "ae8822a42f91d324"
   ],
   "63626a310eb12141": [
+   "979b0111a3cd4e96",
    "ef6896c9ba5f0dcd",
    "13064bc157903fe6",
    "52bb7277fa3b2d7d",
-   "8045aa5102870e05",
-   "3c963032cb39ba26"
+   "8045aa5102870e05"
   ],
   "642b1319623de080": [
    "cd2db2ca93f8c455",
@@ -64663,7 +65550,7 @@
    "ae8822a42f91d324",
    "52f869aa0f015365",
    "12f64111a08d91c8",
-   "9e231c2d620e6712"
+   "48a877f02d199009"
   ],
   "6c320502320247d0": [
    "b73647dc4bc61749",
@@ -65397,8 +66284,8 @@
    "8ad5220a89a9bd3a",
    "a6e4538a563b13e6",
    "4751ecf297a616b0",
-   "8fe9b5bb85ee8650",
-   "cbb3b808ee18d805"
+   "48a877f02d199009",
+   "8fe9b5bb85ee8650"
   ],
   "7f16167cab3e5bdc": [
    "045163ecd1444c47",
@@ -65415,11 +66302,11 @@
    "97579754d322a919"
   ],
   "7f79d15ff76689eb": [
+   "48a877f02d199009",
    "416cced5efc91196",
    "909cf98459a6c189",
    "5c9655c70349b71b",
-   "21e008bae27ea31a",
-   "68629790b6213956"
+   "21e008bae27ea31a"
   ],
   "7fe0e43a6d379730": [
    "34fef4aca9be81e9",
@@ -65451,10 +66338,10 @@
   ],
   "8045aa5102870e05": [
    "3c963032cb39ba26",
+   "979b0111a3cd4e96",
    "13a0c3ba04fb07c9",
    "ef6896c9ba5f0dcd",
-   "e6da69621c685031",
-   "aa8e964eeccef16d"
+   "e6da69621c685031"
   ],
   "80469b978b756760": [
    "ea45479b566e851a",
@@ -66359,6 +67246,13 @@
    "9e2e30ccd5aec0a6",
    "f74e0826be73c7ed"
   ],
+  "967c9f335350f7e8": [
+   "c355c1e5aaec6967",
+   "bf27d5d9f81b7f18",
+   "22be3d867a1d8fee",
+   "973e2c91c7063de9",
+   "765bdccb9324ca7b"
+  ],
   "968038404dfc4a32": [
    "548326e330468eec",
    "4a9036644eac9d36",
@@ -66439,9 +67333,9 @@
   "9773c1ebbc83374d": [
    "3cf41a97b1c6ee7d",
    "13a0c3ba04fb07c9",
+   "4f3478ffa33165fa",
    "9947314626cf5e94",
-   "00da88d06d38246b",
-   "3c963032cb39ba26"
+   "00da88d06d38246b"
   ],
   "9786426f00c9ceb3": [
    "9610ee649bf9c047",
@@ -66449,6 +67343,13 @@
    "a12608633abde048",
    "cea02f2b5c275d28",
    "fe5cb6db33c3c81b"
+  ],
+  "979b0111a3cd4e96": [
+   "4f3478ffa33165fa",
+   "3c963032cb39ba26",
+   "8045aa5102870e05",
+   "13a0c3ba04fb07c9",
+   "63626a310eb12141"
   ],
   "97d20f0e1995d57f": [
    "64ba320ff86d757a",
@@ -66867,8 +67768,8 @@
    "c15926900741d563",
    "e134df5d6c9df5fb",
    "3775d7600b0e6473",
-   "d12a4824156e8dec",
-   "eefea71d749df811"
+   "48a877f02d199009",
+   "d12a4824156e8dec"
   ],
   "a053175f62d723a9": [
    "3c32ca0a17b73697",
@@ -67618,9 +68519,9 @@
   "b32a8ca7c7009a9c": [
    "13a0c3ba04fb07c9",
    "3c963032cb39ba26",
+   "979b0111a3cd4e96",
    "8045aa5102870e05",
-   "ef6896c9ba5f0dcd",
-   "00da88d06d38246b"
+   "ef6896c9ba5f0dcd"
   ],
   "b3871885fa350a70": [
    "27405ec7b8b6053c",
@@ -67931,8 +68832,8 @@
    "13064bc157903fe6",
    "52bb7277fa3b2d7d",
    "ef6896c9ba5f0dcd",
-   "13a0c3ba04fb07c9",
-   "4c1924c740aaadaa"
+   "e329687194d79e0a",
+   "13a0c3ba04fb07c9"
   ],
   "bd48b9b8ec948700": [
    "228357f33e93d541",
@@ -68721,9 +69622,9 @@
   "d3354ba7c4a78721": [
    "938fa5940d38797a",
    "fd6f27d8dedabcb4",
+   "005659fa6599b1f6",
    "c42f31a2d9300300",
-   "2c54dc17f620acec",
-   "9d8238d886bc104a"
+   "2c54dc17f620acec"
   ],
   "d337a2e07db88e58": [
    "eb2b70293a48b1d2",
@@ -68833,9 +69734,9 @@
   "d5521539f928ab61": [
    "26cf1ab046ac0375",
    "ccf0e1c839b42618",
+   "e329687194d79e0a",
    "765bdccb9324ca7b",
-   "e50854750e3c8223",
-   "3c963032cb39ba26"
+   "e50854750e3c8223"
   ],
   "d579b2c009323c05": [
    "aae474bd8a2d4565",
@@ -69334,6 +70235,13 @@
    "6bb49056078557b6",
    "22c6b77548d7db03"
   ],
+  "e329687194d79e0a": [
+   "3c963032cb39ba26",
+   "13a0c3ba04fb07c9",
+   "f124886f790e661d",
+   "ef6896c9ba5f0dcd",
+   "d5521539f928ab61"
+  ],
   "e330d7ac8c0ab8d0": [
    "b9226356760a196a",
    "eafa3ae19e2190fd",
@@ -69490,10 +70398,10 @@
   ],
   "e7696d597d1471af": [
    "268d1198708eddae",
+   "48a877f02d199009",
    "6837c1398a1c6943",
    "9057cd3a1f1c9de5",
-   "12f64111a08d91c8",
-   "c15926900741d563"
+   "12f64111a08d91c8"
   ],
   "e79ace9f69852390": [
    "a91aa78aa6961d9d",
@@ -70058,9 +70966,9 @@
   "f458f6271502b179": [
    "aa8e964eeccef16d",
    "3c963032cb39ba26",
+   "979b0111a3cd4e96",
    "8045aa5102870e05",
-   "db255b3b91a7c953",
-   "00d9f407e28f62f8"
+   "db255b3b91a7c953"
   ],
   "f4a24bf226024f74": [
    "d932aa51001d5a73",
@@ -70483,6 +71391,33 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-02",
+    "label": "12 月 2 日日报",
+    "markdown": "## 兵棋推演里的硬约束强化学习有了完整解法\n\n这期材料只有一条能读的内容，CONCORD 框架在 Command: Modern Operations 兵棋上做硬约束空袭方案生成，做法和评测协议都值得细看。\n\n### 今日必读\n\n- CONCORD 是一个决策支持框架，用强化学习在单次决策中生成完整的空袭行动方案，而不是逐步规划。作者把约束分成三类：可预检约束、平均违反率约束、逐场景违反率约束，用校准的风险模型加 HardNet 执行层来保证第三类约束。在 Command: Modern Operations 兵棋模拟器的多个场景上，HardNet-PPO 是唯一一个所有场景违反率都控制在 5% 以内的方法，训练期违反只占 4%，奖励水平与最好的受约束基线相当。评测协议用了留出样本加 Clopper-Pearson 界，这套协议可以直接搬到其他危机推演任务上 [来源](https://doi.org/10.48550/arxiv.2611.37335)。\n\n论文地址：https://arxiv.org/pdf/2611.37335",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "e329687194d79e0a",
+     "967c9f335350f7e8",
+     "4f3478ffa33165fa"
+    ],
+    "created": "2026-12-02T17:39:45Z"
+   },
+   {
+    "key": "2026-12-01",
+    "label": "12 月 1 日日报",
+    "markdown": "## 驾驶智能体评测拉长到一整天，政治仿真学会做受控实验\n\n这期两条学术工作都在把 LLM 智能体仿真往更严格的实验方向推。DynaDrive-Bench 用真实路网校准的分钟级仿真器考察驾驶智能体一整天的表现，PoliticalSim 给政治过程仿真装上了可单独开关机制的受控实验环境。工具侧 Mesa 发了 4.0 首个 alpha，改动不小。\n\n### 今日必读\n\n- DynaDrive-Bench 在基于真实路网数据校准的 LivingCity 仿真器上，让八个 LLM 驾驶智能体管理用户一整天的出行，用执行结果而非 LLM 裁判打分。结果显示高完成率掩盖了糟糕的用户体验，多数智能体在次日能量补给上失败；作者据此提出先仿真再行动的 SimAct 基线，稳定提升了性能。对做出行仿真和智能体评测的人，这是直接的警示。[来源](https://arxiv.org/abs/2611.39889)\n- PoliticalSim 用大模型智能体分层模拟选民投票、议会审议以及议会与官僚、利益集团的制度互动，支持单独开关某个政治因素、保持其他条件不变。实验显示大模型能在假设和真实场景中复现政治学里的若干重要现象，并识别出影响结果的因素。以往 LLM 政治行为模拟缺的正是这种受控实验能力。[来源](https://arxiv.org/abs/2611.39340)\n\n### 学术前沿\n\n- PoliticalSim 的分层设计让研究者可以检验因果因素，比如固定其他条件只改变某个制度安排，看最终结果怎么变。框架在假设场景和真实场景里都做了验证。[来源](https://arxiv.org/abs/2611.39340)\n\n### 落地应用\n\n- 据 Forces News 报道，北约在一次兵棋推演中训练 AI 智能体集群，用于高速应对俄罗斯的侵略行动。[来源](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0ZDVElva2ZXQ1NfcWVWUUtNcGRuOEI4UVRndTB5VWhZbWE2SEFienVHRERXNDVOTVJKkhWODNCcjNWZnNPUXhiOEZmV2NYc014Rm9pOVdyNXVaYVlEREZJX0J1QzZ5UWJCQTRoRGxRZ1JvV2R3NTZrdmxPcHlMUjJDdWdrUlZOb3pFVUdoT1plSkU4aU1RV0RqZ3h6OVZ4SUNxYjhYaHk3OW9WMEVj?oc=5)\n\n### 商业 · 游戏 · 平台\n\n- Mesa 发布 4.0 首个 alpha，把事件和动作统一到同一套生命周期词汇上。破坏性改动包括网格改用共享坐标系、移除旧绘图 API、VoronoiGrid 改用 scipy；实验性新增动作 mixin 和可并行、可断点续跑的场景式实验运行器，用来替代 batch_run。用 Mesa 的研究者要注意，固定种子的旧脚本跑出来的结果可能不一样。[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a1)\n\n### 方法动向\n\n- 评测从单次任务拉长到长时程：DynaDrive-Bench 把驾驶智能体的考察单位从一次导航扩展到动态城市里的一整天，并且用执行结果打分，不用 LLM 裁判。单次完成率高的智能体在跨天规划上集体翻车，说明短程指标会掩盖长程问题。\n- 先仿真再行动：DynaDrive-Bench 提出的 SimAct 基线让智能体先在仿真里推演再执行，稳定提升性能。这和传统仿真做预测、智能体做执行的分工不太一样，仿真被嵌进了智能体的决策循环。\n- 受控实验进入社会仿真：PoliticalSim 支持单独开关某个政治因素，把政治学里的实验方法搬进了 LLM 多智能体仿真。\n\n### 可复用资源\n\n- DynaDrive-Bench 论文与基准 [链接](https://arxiv.org/pdf/2611.39889)\n- PoliticalSim 论文 [链接](https://arxiv.org/pdf/2611.39340)",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "005659fa6599b1f6",
+     "48a877f02d199009",
+     "979b0111a3cd4e96",
+     "201dfa265061782f"
+    ],
+    "created": "2026-12-02T17:39:55Z"
+   },
    {
     "key": "2026-11-30",
     "label": "11 月 30 日日报",
