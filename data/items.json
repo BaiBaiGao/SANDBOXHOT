@@ -294,16 +294,28 @@
    "domain_guess": "academic",
    "added": "2026-12-01T05:14:56Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 69,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 80,
+   "tags": [
+    "驾驶智能体",
+    "评测基准",
+    "城市模拟器"
+   ],
+   "title_zh": "DynaDrive-Bench：在动态城市仿真中评测 LLM 驾驶智能体的全天用户体验",
+   "summary_zh": "作者在真实路网数据校准的分钟级仿真器 LivingCity 上构建了 DynaDrive-Bench，考察 LLM 驾驶智能体管理用户一整天的出行表现。八个智能体的评测显示，高完成率掩盖了糟糕的用户体验，多数智能体在次日能量补给上失败。作者据此提出先仿真再行动的 SimAct 基线，稳定提升性能。",
    "cluster": "005659fa6599b1f6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.64
+   "hot": 28.05,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "relevant": true,
+   "topics": [
+    "urban",
+    "eval"
+   ],
+   "applied": true
   },
   "0073f7aaf98ffa6d": {
    "id": "0073f7aaf98ffa6d",
@@ -1571,6 +1583,37 @@
    "score2": 82,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "03f5d2092f62e909": {
+   "id": "03f5d2092f62e909",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa2xsQUJUVGVBT3MzcllMVFVfYUdJbzVFUFhMVGdiR1FZZUFYV0FWakQxcjNHMzhwcXhleHR3cUI3aUY5bkdtWVRvOE9oQ0RqNDhsTUpwb1dFZG5JWWFFQlNEUGVOYS1ibWRFb19IWFpOUkJXaFBiSzFzS3pYd0dlX2Jmdl91Q3JO?oc=5",
+   "title": "游戏圈该慌了，仿生 Agent 真把 NPC 养活了 - Sohu",
+   "text": "游戏圈该慌了，仿生 Agent 真把 NPC 养活了 Sohu",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T01:36:13Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 31,
+   "kw_terms": [
+    "npc",
+    "agent"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 31,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "045163ecd1444c47": {
    "id": "045163ecd1444c47",
@@ -8050,6 +8093,59 @@
    ],
    "applied": false
   },
+  "14456bbcd189934a": {
+   "id": "14456bbcd189934a",
+   "url": "https://arxiv.org/abs/2612.02238",
+   "title": "Robust LLM-based User Simulation With Trained Latent-State Dynamics",
+   "text": "User simulators for training and evaluating LLM-based conversational agents must perform well off-policy (i.e., when facing novel agents). Recent work has argued that explicitly modeling user latent state can improve simulator fidelity and off-policy robustness, but treating that state as a latent variable in LLM-based user simulation faces challenges such as intractability and unidentifiability given observational data. Consequently, latent-state simulation has generally been approached heuristically. We develop RUSTLeD, a principled probabilistic framework for latent-state learning that formalizes fine-tuning on latent-state labels as posterior-regularized maximization of the marginal likelihood of observed conversational data, smoothly interpolating between teacher distillation and autoencoding. Our self-normalized importance sampling EM algorithm (SNIS-EM) addresses the problems facing current heuristic approaches. Beyond offering sound probabilistic foundations for latent-state simulation, RUSTLeD yields simulators that generalize better to unseen agents than natural baselines, both in the likelihood of held-out human conversations and in reproducing human behavior.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T17:11:40Z",
+   "authors": [
+    "Martin Mladenov",
+    "Jihwan Jeong",
+    "Hubert Pham",
+    "Anushya Subbiah",
+    "Craig Boutilier"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.02238",
+    "categories": [
+     "cs.LG",
+     "cs.CL"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "user simulation",
+    "user simulator",
+    "simulation",
+    "simulator",
+    "llm",
+    "agents"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "14456bbcd189934a",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 56.12
+  },
   "1465a55bff71e654": {
    "id": "1465a55bff71e654",
    "url": "https://arxiv.org/abs/2606.12616",
@@ -12481,13 +12577,31 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-01T02:49:35Z",
-   "status": "filtered",
-   "llm": false,
+   "status": "selected",
+   "llm": true,
    "domain": "platform",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 56,
+   "tags": [
+    "开源框架",
+    "智能体仿真",
+    "Mesa"
+   ],
+   "title_zh": "Mesa 4.0 alpha 1 发布：统一事件与动作生命周期，实验性替代 batch_run",
+   "summary_zh": "多智能体仿真框架 Mesa 发布 4.0 首个 alpha 版，把事件和动作统一到同一套生命周期词汇上，并带来多项破坏性清理：网格改用共享坐标系、移除旧绘图 API、VoronoiGrid 改用 scipy。实验性新增动作 mixin、可并行可断点续跑的场景式实验运行器，替代 batch_run。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:47Z",
+   "relevant": true,
+   "topics": [
+    "framework"
+   ],
+   "score1": 52,
+   "score2": 60,
+   "model2": "Qwen3.8-27B",
+   "applied": false,
+   "cluster": "201dfa265061782f",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 29.5
   },
   "2033c825a48f99e3": {
    "id": "2033c825a48f99e3",
@@ -13555,12 +13669,27 @@
    "domain_guess": "application",
    "added": "2026-12-01T21:38:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 30,
+   "tags": [
+    "兵棋推演",
+    "气候风险",
+    "情景推演"
+   ],
+   "title_zh": "欧洲以兵棋推演推演 AMOC 崩溃情景",
+   "summary_zh": "Wisevoter 报道欧洲就大西洋经向翻转环流（AMOC）崩溃情景开展兵棋推演。材料只有标题，未披露参与方、推演方法与是否使用 AI。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "relevant": false,
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "score1": 48,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "224626012e393d36": {
    "id": "224626012e393d36",
@@ -15143,6 +15272,37 @@
    "score1": 52,
    "score2": 75,
    "model2": "Qwen3.8-27B"
+  },
+  "2656633ceb5aeae4": {
+   "id": "2656633ceb5aeae4",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkNPdTQyWUNxZ1lhbW9VTG1QZVNqT3lPczZLcDlUeUJ1cnNXYUR4cnYwa3JpS3dlV095SU82eExzWU45X1V2Ynh4TnlCNEhFeWpZWFdZa3htM1lQS0JiRjEwR3lwb05DbG96N0NLejFVM2dNMmUxWXI3MVhBNkdvVkRKRnIzeGo0dmN1Smw3TThrVkhULU1EUTk4Q1ZtaEFtbmdGTi11Z2J6czRv?oc=5",
+   "title": "MindInventory Strengthens Strategic Focus on AI, Healthcare Software and Enterprise Digital Twin - Yahoo Finance",
+   "text": "MindInventory Strengthens Strategic Focus on AI, Healthcare Software and Enterprise Digital Twin Yahoo Finance",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T13:53:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "digital twin",
+    "ai"
+   ],
+   "domain_guess": "business",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "business",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "268d1198708eddae": {
    "id": "268d1198708eddae",
@@ -18409,6 +18569,57 @@
    "topics": [],
    "applied": false
   },
+  "2ec1e5780451ae02": {
+   "id": "2ec1e5780451ae02",
+   "url": "https://arxiv.org/abs/2612.00952",
+   "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+   "text": "Adaptive learning and curricular coordination are strategies for student success that work by opposite means. Adaptive learning increases variation among learners, whereas coordination holds a common core across sections. Earlier adaptive systems contained the conflict by selecting and sequencing content written in advance. Agents built on large language models compose content at the moment of use, so the content itself varies across learners. This article presents the AI-Enhanced Dynamic Curriculum Integration Framework (AID-CIF), a synthesis of Activity Theory, Technological Pedagogical Content Knowledge, curriculum coherence, and design-based research in which AI agent systems mediate instruction. The framework places two requirements on the mediating layer. Structural coherence is an invariant: the paths that agents assign must remain within the set that the coordinated curriculum admits, and the content that they generate must do so within a stated tolerance. Instructional integrity requires delivered content to respect the curriculum's constraints of fact, logic, norm, and format. The framework states four propositions, each with proposed observations. Both requirements are defined relative to a curriculum specification; thus the manuscript states what a course must specify before a generative agent can serve it: outcomes with an observable verb, content, conditions, and a criterion; tasks that elicit the stated performance; and criteria for interpreting the evidence. A fifth proposition offers a way to test that dependence. A worked example from gateway mathematics illustrates the specification. The article closes with implications for instructional design practice and for research on agent-mediated instruction.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T04:38:15Z",
+   "authors": [
+    "Juan B. Gutiérrez"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.00952",
+    "categories": [
+     "cs.CY",
+     "cs.AI",
+     "math.HO"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 80,
+   "kw_terms": [
+    "generative agent",
+    "large language model",
+    "language model",
+    "ai agent",
+    "agents",
+    "agent",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "2ec1e5780451ae02",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 46.81
+  },
   "2ecdb64c16bbd36d": {
    "id": "2ecdb64c16bbd36d",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05NTBUaWNBNXhhOWJEUHI0MmhYU1g0MDhJX2hPRFlCcTktQ2RTR2tjZnM2bDFjQXVUUFhva3hPMC0yNnZsd1BPYUZWWW5ydGVrUFJJOEp3UElwOGRoekI0?oc=5",
@@ -21296,6 +21507,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "367ae1e863e9021b": {
+   "id": "367ae1e863e9021b",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ042cWxSYVBrbnFpcDUxcnUwaThwZUUyX29HUVZzcWRMZ3B2SzVKWjNYMFJWb2xUdDRBMFRtY3dCTTdCbDBjZ1BTQW9FTlVFMTBma3pNbGF0bFZNYV8xTTJfMnFrSTVkS2gxclhDSlR3YXIyb2xaelYxSE0tVE5qQjBIaTBpQ1JONjJheUNueXlmNms?oc=5",
+   "title": "A look inside a wargame exercise amid Arctic storm scenarios - Arctic Today",
+   "text": "A look inside a wargame exercise amid Arctic storm scenarios Arctic Today",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T09:35:19Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "3693489937970375": {
    "id": "3693489937970375",
@@ -24869,12 +25110,21 @@
    "domain_guess": "business",
    "added": "2026-12-01T02:49:35Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "business",
-   "score": 33,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 30,
+   "tags": [
+    "AI仿真",
+    "创业公司",
+    "商业地产"
+   ],
+   "title_zh": "一家AI仿真创业公司在联合广场附近转租办公空间，计划扩大纽约业务",
+   "summary_zh": "CoStar 报道，一家 AI 仿真创业公司在联合广场附近签下转租办公空间，计划在纽约大幅扩张。材料没有公司名、融资额或产品信息。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "relevant": true,
+   "topics": [],
+   "applied": false
   },
   "3f083f34c35b5a38": {
    "id": "3f083f34c35b5a38",
@@ -28778,16 +29028,28 @@
    "domain_guess": "academic",
    "added": "2026-12-01T05:14:56Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 78,
+   "tags": [
+    "政治仿真",
+    "多智能体",
+    "受控实验"
+   ],
+   "title_zh": "PoliticalSim：用大模型智能体分层模拟选民、议会与制度互动的政治动态",
+   "summary_zh": "作者提出 PoliticalSim 框架，用大模型智能体模拟选民投票、议会审议以及议会与官僚、利益集团之间的制度互动。框架支持受控实验，可以单独开关某个政治因素、保持其他条件不变。实验显示大模型能在假设和真实场景中复现政治学里的若干重要现象，并识别出影响最终结果的因素。",
    "cluster": "48a877f02d199009",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.81
+   "hot": 22.94,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "relevant": true,
+   "topics": [
+    "social-sim",
+    "policy"
+   ],
+   "applied": true
   },
   "48c9bb8e1b63877f": {
    "id": "48c9bb8e1b63877f",
@@ -29910,6 +30172,62 @@
    "topics": [],
    "applied": false
   },
+  "4bd47cd23cea6661": {
+   "id": "4bd47cd23cea6661",
+   "url": "https://arxiv.org/abs/2612.01540",
+   "title": "MEDSWE-BENCH: A Benchmark for Biomedical Software Engineering Agents",
+   "text": "Subtle bugs in biomedical software can silently invalidate scientific and clinical conclusions without triggering runtime failures. Existing benchmarks miss this failure mode: PR-mined coding benchmarks suffer from pretraining leakage, while biomedical agent benchmarks largely omit multilingual, repository-level tasks, rigorous tests, and strong sandboxing. We introduce \\textbf{\\bench{}}, comprising \\textbf{81} feature-level biomedical engineering tasks across \\textbf{33} open-source repositories, \\textbf{8} translational domains, and \\textbf{8} languages. To construct it, we develop \\textbf{\\forge{}}, a multi-agent framework that extracts live-repository tasks, stress-tests contract-grounded scientific oracles under formula-free prompts, and evaluates patches in history-stripped, offline containers. Across six frontier reasoning models, top systems (\\texttt{GPT-6.2 Sol} and \\texttt{Claude Fable 5}) reach only \\textbf{49.4\\%} and \\textbf{45.7\\%} accuracy; open-source models trail proprietary ones by \\textbf{3.1$\\times$} while using \\textbf{27$\\times$} more tokens per solve, and \\textbf{33.3\\%} of tasks remain unsolved. Trajectory auditing reveals that \\textbf{86.1\\%} of true failures stem from scientific identification and realization rather than localization---over \\textbf{80\\%} of which pass agents' local tests while violating clinical conventions or repository contracts---and \\textbf{75.1\\%} attempt blocked upstream lookups, underscoring the need for hardened sandbox isolation.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T11:08:37Z",
+   "authors": [
+    "Zhaoyang Zhu",
+    "Sicong Li",
+    "Zihan Liao",
+    "Luyao Ma",
+    "Zhihua Zhang",
+    "Lei Liu",
+    "Yue Shen",
+    "Jian Wang",
+    "Jinjie Gu"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.01540",
+    "categories": [
+     "cs.SE",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 62,
+   "kw_terms": [
+    "sandbox",
+    "agents",
+    "agent",
+    "gpt",
+    "claude"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 62,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "4bd47cd23cea6661",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 39.85
+  },
   "4be2ddb84408c0d9": {
    "id": "4be2ddb84408c0d9",
    "url": "https://arxiv.org/abs/2507.05639",
@@ -30001,12 +30319,17 @@
    "domain_guess": "game",
    "added": "2026-12-01T05:14:56Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 8,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "4c06807679c6fc67": {
    "id": "4c06807679c6fc67",
@@ -31614,16 +31937,30 @@
    "domain_guess": "application",
    "added": "2026-12-01T21:38:43Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 58,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 52,
+   "tags": [
+    "兵棋推演",
+    "军事AI",
+    "空军"
+   ],
+   "title_zh": "Air & Space Forces Magazine：AI 将改变美国空军兵棋推演的方式",
+   "summary_zh": "Air & Space Forces Magazine 发表文章，讨论人工智能将如何改变美国空军的兵棋推演方式。原文仅提供标题，正文内容未随材料给出，具体方法与结论无法从现有信息中确认。",
    "cluster": "4f3478ffa33165fa",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 40.68
+   "hot": 29.77,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 80,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "4f3a43c24fac32d8": {
    "id": "4f3a43c24fac32d8",
@@ -34816,17 +35153,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-01T05:14:56Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 57,
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "551be236eade1655",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.67
+   "hot": 25.67,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "5534ab33eb497186": {
    "id": "5534ab33eb497186",
@@ -37761,6 +38103,50 @@
    ],
    "applied": true
   },
+  "5ccd32e6ff9e8ec8": {
+   "id": "5ccd32e6ff9e8ec8",
+   "url": "https://gauss.motor.dev/motor/interlock",
+   "title": "Show HN: Interlock, an open shell command safety classifier",
+   "text": "Hey all, we built this shell command classifier for our internal experimentation with custom harnesses and local LLMs, but I thought others might be able to get some use from it as well. The `interlock` binary clocks in at ~22 MiB, and runs checks in ~8-16 ms on my M2 Ultra cheese grater tower. In \"auto\" mode, the big players all ask a black box classifier model if commands being run by the agent should be allowed. It's super handy to have this capability for local work as well, and I also used building it as an excuse to get some experience training a small (but effective) encoder model on a domain with a limited vocabulary, and have the whole shebang run by Neon with my guidance (it's a great model, but can still spin out in strange ways). The first version was trained from scratch using a corpus generated by Neon with a \"shell simulation environment\" I asked for inspired by fuzzing techniques. It worked well on the held-out set from the corpus, but then didn't generalize well to similar but different commands it hadn't ever seen. The second version used https://huggingface.co/jhu-clsp/ettin-encoder-17m as a base, and then ran the generated corpus as a fine-tuning pass, which got much better results (and added some awareness of non-shell code which helps spots dangerous things in executed Python or JS scripts). All of the pipeline for generating data, training, and fine-tuning is included in the repo. It tries to be clever about doing things like expanding variables, taking ambient shell context into account, looking into scripts that are being executed, seeing if something is obfuscated using things like base64, etc. It also supports a large group of shell syntaxes (parses and converts them to a common IR before processing further). However (and hopefully this is somewhat obvious), there's only so much a tool like this can do to detect unsafe behavior (what if the script being executed downloads new code to execute?) so be safe and run your stuff in a sandbox (there are a million providers out there at this point) when unsure about safety. Have fun!",
+   "source_id": "hn-agent-simulation",
+   "source_name": "Hacker News · agent simulation",
+   "source_group": "community",
+   "kind": "news",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T15:54:04Z",
+   "authors": [
+    "ncd"
+   ],
+   "extra": {
+    "points": 6,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50730767"
+   },
+   "kw_score": 89,
+   "kw_terms": [
+    "simulation environment",
+    "sandbox",
+    "simulation",
+    "llms",
+    "agent"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "5ccd32e6ff9e8ec8",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 77.89
+  },
   "5cdf7d2359bfaef5": {
    "id": "5cdf7d2359bfaef5",
    "url": "https://arxiv.org/abs/2507.17379",
@@ -37972,12 +38358,23 @@
    "domain_guess": "game",
    "added": "2026-12-01T21:38:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 35,
+   "tags": [
+    "生活模拟",
+    "游戏",
+    "AI NPC"
+   ],
+   "title_zh": "36氪讨论生活模拟游戏能否做出最真实、有人味的生活感",
+   "summary_zh": "36氪欧洲站发文讨论生活模拟游戏，问这类游戏是否终于能做到最真实、最有生活气息的人味。材料只有标题，没有提到 AI 驱动角色或具体技术方案。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "relevant": true,
+   "topics": [
+    "game"
+   ],
+   "applied": false
   },
   "5d4d9019747b098f": {
    "id": "5d4d9019747b098f",
@@ -41032,7 +41429,7 @@
    "cluster": "65a6177cefba9d11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.52,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T19:43:16Z",
    "relevant": true,
@@ -42301,12 +42698,17 @@
    "domain_guess": "application",
    "added": "2026-12-01T21:38:43Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 38,
+   "llm": true,
+   "domain": "academic",
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "6908bae80504eef1": {
    "id": "6908bae80504eef1",
@@ -43184,7 +43586,7 @@
    "cluster": "6a0e10d4cd044515",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.49,
+   "hot": 6.93,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -48833,6 +49235,52 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "7953b8a0a85dec59": {
+   "id": "7953b8a0a85dec59",
+   "url": "https://doi.org/10.3724/sp.j.1042.2026.2121",
+   "title": "The effect of the AI-augmented scientific approach to entrepreneurial decision-making on new venture idea formation",
+   "text": "The rapid advancement of artificial intelligence (AI) is reshaping how entrepreneurs generate, test, and refine new venture ideas. Concurrently, the scientific approach to entrepreneurial decision-making—which encourages entrepreneurs to think, act, and decide like scientists by building theories of value creation, formulating testable hypotheses, collecting evidence through experimentation, evaluating results rigorously, and updating theories accordingly—has attracted increasing scholarly attention. Despite the growing convergence of these two streams of research, the theoretical underpinnings of the scientific approach in AI contexts and the mechanisms through which it shapes new venture idea formation remain underexplored. To address this gap, this research proposes the concept of the “AI-augmented scientific approach to entrepreneurial decision-making” and investigates how this approach affects new venture idea formation. Drawing on the entrepreneur-as-scientist perspective, we present four interconnected sub-studies that reveal how entrepreneurs leverage this approach to iteratively refine new venture ideas toward convergence. Study 1 introduces the concept of the “AI-augmented scientific approach to entrepreneurial decision-making” and elaborates on its theoretical underpinnings. Building on the five-step scientific decision-making framework—Theory, Hypothesis, Evidence, Evaluation, and Decision—we illustrate how AI is integrated into each step. On the one hand, AI enhances decision-making by expanding the space for theorizing, accelerating hypothesis generation, enabling market simulation, reducing cognitive biases, and improving theory-evidence consistency during theory updating. On the other hand, AI also introduces several risks, including over-reliance on data-driven theorizing, inferential disconnects between theories and hypotheses, inadequate validation due to the lack of real-world feedback, deviations from entrepreneurs’ strategic commitments, and convergence in decision-making that reduces the dispersion of theories. Overall, the effects of the AI-augmented scientific approach are highly context-dependent, varying across entrepreneur-level and task-level contexts. Study 2 investigates the effects of the AI-augmented scientific approach on new venture idea construction during the theory-building stage. We argue that this approach enhances the innovativeness of new venture ideas by combining the systematic logic of the scientific approach with AI’s pattern recognition capabilities. However, because AI relies heavily on high-frequency patterns in training data, it tends to generate statistically probable solutions while overlooking low-probability but potentially critical insights. Consequently, it reduces idea innovativeness dispersion by producing solutions concentrated around dominant patterns. With respect to theory-market alignment, the combination of the scientific approach’s emphasis on systematic observation and AI’s sophisticated data analytics improves entrepreneurs’ structured understanding of complex markets, thereby enabling stronger alignment between value-creation theories and market needs. We further argue that entrepreneurial imaginativeness moderates these relationships. Study 3 investigates the effects of the AI-augmented scientific approach on new venture idea testing during the theory-testing stage. We argue that this approach increases the degree of experimentation because the scientific approach emphasizes proactive evidence seeking, whereas AI enhances rigor in experimental design and reduces biases in interpreting results. Moreover, AI accelerates experimentation through automated data processing, predictive modeling, and timely feedback generation. We further argue that entrepreneurial resources—including both resource availability and resource bricolage—serve as boundary conditions that moderate these effects. Study 4 investigates the effects of the AI-augmented scientific approach on n",
+   "source_id": "openalex-generative-agents",
+   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T00:00:00Z",
+   "authors": [
+    "Yida Tao",
+    "YU Xiaoyu"
+   ],
+   "extra": {
+    "venue": "Advances in Psychological Science",
+    "pdf": "https://journal.psych.ac.cn/xlkxjz/CN/article/downloadArticleFile.do?attachType=PDF&id=7912",
+    "doi": "https://doi.org/10.3724/sp.j.1042.2026.2121",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 78,
+   "kw_terms": [
+    "market simulation",
+    "simulation",
+    "artificial intelligence",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 78,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "7953b8a0a85dec59",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 42.68
+  },
   "798f36df6a71ed6b": {
    "id": "798f36df6a71ed6b",
    "url": "https://doi.org/10.21279/1454-864x-26-i1-024",
@@ -49637,6 +50085,37 @@
    "score1": 42,
    "score2": 20,
    "model2": "Qwen3.8-27B"
+  },
+  "7a628cc06cb4cf00": {
+   "id": "7a628cc06cb4cf00",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51VnNDZExENzFScmdaQkRUZjlWVlZ1dDYzQTRDQ2Y2SlRUTVA3SDEyVGRTTmZDMXhGdU8yMEdIT1JJNFRmaEd4ZW5Xa2gzeDY0a3dqWnp3?oc=5",
+   "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场 - 腾讯新闻",
+   "text": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场 腾讯新闻",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T06:31:29Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 48,
+   "kw_terms": [
+    "世界模拟器",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 48,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "7a7e4851013385f3": {
    "id": "7a7e4851013385f3",
@@ -54556,6 +55035,53 @@
    ],
    "applied": false
   },
+  "87b5b51fc30be24b": {
+   "id": "87b5b51fc30be24b",
+   "url": "https://arxiv.org/abs/2612.01127",
+   "title": "GCP: A Safety-Aware, Payment-Agnostic Commerce Protocol for Automotive and Mobility Agents",
+   "text": "Personal agents are moving from conversation to commerce, but general agent-commerce protocols are not designed for automotive and mobility needs: buying a part that fits a specific VIN, booking maintenance at an authorized dealer, binding insurance, or reserving a vehicle under safety and consumer-protection rules. This paper proposes GCP 1.0, an open, capability-based commerce protocol for automotive and mobility agents. GCP adds four things that general protocols lack: (i) vehicle context and safety gates as first-class objects; (ii) a delegation and authorization ladder that lets a human grant bounded purchase authority and revoke it at any time; (iii) a payment-agnostic intent layer over cards, wallets, Alipay, WeChat Pay, UnionPay, OEM finance, and agent-native tokens; and (iv) a typed exception and recovery model. GCP is compatible by translation: it consumes Poppy identity and session credentials, maps catalog, cart, and checkout to UCP and ACP, and carries safety and authorization fields as extension namespaces. We specify the protocol, provide a reference implementation and conformance suite, and introduce AutomotiveCommerce-Bench, 60 tasks across parts, merchandise, after-sales service, and insurance/reservation with hidden compatibility, safety, authorization, and exception traps. In a real-LLM study with three models, GCP raises task success from 64.5% (manual web) and 69.4% (generic agent commerce) to 92.2%, cuts misbuy from 35.5%/30.6% to 7.8%, and raises exception recovery from about 58% to 89.6%. A Stripe test-mode sandbox (180 charges, 180/180 reconciled) shows bounded delegation cuts human approvals by 70% with no loss of success; in a cockpit simulation, unsafe driving-time purchase attempts fall from 47.9% to 0%; and on a real aftermarket parts/service catalog, success rises from 26.7% to 100%. The protocol, benchmark, and all raw results are released.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T06:55:43Z",
+   "authors": [
+    "Jipu Su"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.01127",
+    "categories": [
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "19 pages, 12 tables, 5 figures"
+   },
+   "kw_score": 77,
+   "kw_terms": [
+    "sandbox",
+    "simulation",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 77,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "87b5b51fc30be24b",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 46.57
+  },
   "881f070e7004c803": {
    "id": "881f070e7004c803",
    "url": "https://arxiv.org/abs/2411.05683",
@@ -57155,12 +57681,27 @@
    "domain_guess": "application",
    "added": "2026-12-01T21:38:43Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 46,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "platform",
+   "score": 20,
+   "tags": [
+    "深度研究智能体",
+    "模拟环境",
+    "开源模型"
+   ],
+   "title_zh": "Allen AI 发布 DR Tulu 2：在多样模拟环境中训练的开放深度研究智能体",
+   "summary_zh": "Hugging Face 博客介绍 DR Tulu 2，一个在多种模拟环境中训练的开放深度研究智能体。材料正文为空，训练环境的具体构成、规模与评测结果均未披露。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "relevant": false,
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 58,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "8d03d353b74e8efd": {
    "id": "8d03d353b74e8efd",
@@ -58752,7 +59293,7 @@
    "cluster": "9057cd3a1f1c9de5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.42,
+   "hot": 7.69,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -58817,7 +59358,7 @@
    "cluster": "909cf98459a6c189",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.64,
+   "hot": 9.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -58882,6 +59423,52 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "90d59ad88cb08ab4": {
+   "id": "90d59ad88cb08ab4",
+   "url": "https://doi.org/10.5281/zenodo.24668236",
+   "title": "Cognitive Wargaming and the Gorgon Trap: Designing Exercises for Black Noise and Mission Command",
+   "text": "Designing wargames that capture the dynamics of cognitive warfare is an immense methodological challenge. Exercises have successfully introduced simulated media feeds and influence operations into military education, testing how participants evaluate contested information. Yet modeling the full operational reality of modern hybrid conflict requires moving beyond exercises in persuasion and media verification. Adversaries do not need to persuade a target of a false narrative if they can paralyze its decision cycle. Drawing on fifteen years of multi-hazard civ-mil wargames conducted across the United States, Ukraine, Kosovo, and the Philippines (2011 to 2026), this practice-oriented article examines how compound crises and cognitive attacks collapse institutional sensemaking. We apply a cognitive warfare model to explain how white noise (additive information saturation) and black noise (the deliberate suppression or severance of trusted baseline signals and sensors) destroy a command staff's orientation. Using the Presage-Process-Product (3P) pedagogical framework and action theory, we analyze empirical adjudication logs from the Hoorten wargame. The findings show that when baseline communications and data streams go dark, centralized staffs suffer epistemic decoupling. Although their objective room for manoeuvre remains intact, their subjective room for manoeuvre may collapse as officers wait for verification that never arrives. We conclude with concrete design principles for professional military education (PME), demonstrating how black-noise simulations build the decentralized trust required for oppdragsbasert ledelse (mission command) and cognitive superiority. Keywords: wargaming, cognitive superiority, mission command, professional military education, black noise, hybrid warfare, cognitive warfare, oppdragsbasert ledelse, Gorgon Trap, Binkowski Doctrine",
+   "source_id": "openalex-wargame-llm",
+   "source_name": "OpenAlex · 期刊/会议（兵棋推演与 AI）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T00:00:00Z",
+   "authors": [
+    "Chad M. Briggs"
+   ],
+   "extra": {
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "pdf": "https://zenodo.org/records/24668237/files/CW-wargaming.pdf",
+    "doi": "https://doi.org/10.5281/zenodo.24668236",
+    "cited_by": 0,
+    "type": "report"
+   },
+   "kw_score": 80,
+   "kw_terms": [
+    "wargame",
+    "wargaming",
+    "simulation",
+    "simulated",
+    "simulate"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "90d59ad88cb08ab4",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 30.96
   },
   "90d95cad3128e268": {
    "id": "90d95cad3128e268",
@@ -61264,17 +61851,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-01T05:14:56Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 75,
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "95b359272787579c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.94
+   "hot": 29.94,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "95e33ecfe0ac0232": {
    "id": "95e33ecfe0ac0232",
@@ -61711,7 +62303,7 @@
    "cluster": "9661adbdf38f0036",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.51,
+   "hot": 8.58,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -61814,16 +62406,30 @@
    "domain_guess": "application",
    "added": "2026-12-01T21:38:43Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 65,
+   "tags": [
+    "城市仿真",
+    "推演平台",
+    "交通"
+   ],
+   "title_zh": "广交研自研城市仿真推演平台 CitySim 获第五届琶洲算法大赛季军",
+   "summary_zh": "广州交通研究机构自研的城市仿真推演平台 CitySim 在第五届琶洲算法大赛中获得季军。材料只有这一条新闻标题，没有平台功能、比赛细节或结果数据。",
    "cluster": "967c9f335350f7e8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.31
+   "hot": 30.05,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "relevant": true,
+   "topics": [
+    "urban"
+   ],
+   "score1": 55,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "968038404dfc4a32": {
    "id": "968038404dfc4a32",
@@ -62734,16 +63340,30 @@
    "domain_guess": "application",
    "added": "2026-12-01T02:49:35Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 62,
+   "tags": [
+    "兵棋推演",
+    "军事AI",
+    "北约"
+   ],
+   "title_zh": "北约兵棋推演用 AI 智能体集群高速应对俄罗斯威胁",
+   "summary_zh": "Forces News 报道，北约在一次兵棋推演中训练 AI 智能体集群，用于高速应对俄罗斯的侵略行动。材料只有标题，没有推演细节、参与方和结果数据。",
    "cluster": "979b0111a3cd4e96",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 47.83
+   "hot": 30.26,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 62,
+   "score2": 85,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "97d20f0e1995d57f": {
    "id": "97d20f0e1995d57f",
@@ -64358,6 +64978,54 @@
    "topics": [],
    "applied": false
   },
+  "9abfee5a01f3dabf": {
+   "id": "9abfee5a01f3dabf",
+   "url": "https://arxiv.org/abs/2612.00455",
+   "title": "Scaling Collaborative and Self-Organizing Agents (CSOAs) for a Wargame Construct",
+   "text": "In this paper, we model multiple agents working collaboratively in a peer-to-peer network as cooperative games. We show that collaborative agents can self-organize (CSOA) to reach the best value as a collective system via each agent's unilateral evolution. The methods are based on quantum-mechanics-inspired algorithms such as quantum adiabatic evolution transformation (QAET) and quantum intelligence game (QIG) theory or the QAET-QIG framework. In this framework, we show CSOAs can consider knowledge or causal graphs, take unilateral moves, and contribute to a global optimization in a peer-to-peer network with minimum communication. We apply the QAET-QIG framework to a wargame construct that can potentially improve traditional cooperation with values of distributed participation, load balancing, and signature reduction by using mixed CSOAs for a contested logistics scenario.",
+   "source_id": "arxiv-wargame",
+   "source_name": "arXiv · 兵棋/推演/危机模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T22:17:59Z",
+   "authors": [
+    "Ying Zhao",
+    "Charles Zhou",
+    "Timothy Cahoe"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.00455",
+    "categories": [
+     "cs.ET",
+     "math.QA"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 64,
+   "kw_terms": [
+    "wargame",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 64,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "9abfee5a01f3dabf",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 34.17
+  },
   "9ac49cfd60d09294": {
    "id": "9ac49cfd60d09294",
    "url": "https://arxiv.org/abs/2505.04651",
@@ -64522,6 +65190,54 @@
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-19T15:42:20Z",
    "relevant": false
+  },
+  "9b3a113a53bfffb1": {
+   "id": "9b3a113a53bfffb1",
+   "url": "https://arxiv.org/abs/2611.40585",
+   "title": "When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift",
+   "text": "Tool-using language agents rely on cross-episode memory to amortize multi-step exploration, yet external application states mutate between sessions. Prior memory maintenance frameworks assume an explicit change trigger--a new document, version bump, drift event, or user correction. We study silent environment drift, where underlying databases and APIs change between episodes with no external signal. We introduce StaleWorld, a benchmark of 787 executable AppWorld tasks across 3,608 worlds with paired stable/drift arms, audited gold, background noise, global drift, and unseen templates for per-task difference-in-differences ($\\mathrm{DiD}$). We propose Derivation-Certificate Memory (DCM), treating stored notes as warranted beliefs backed by read-only premise certificates verified live at read time: DCM-Core (minimal operator certificates), DCM-Auto (opportunistic in-budget LLM-synthesized verifiers under read-only sandboxing and cost gates), and DCM-Repair (witness-guided revision via live premise diffs plus anchor-gated action replay). On 700 covered tasks, retrieval collapses by 65.0 points post-drift ($0.834 \\to 0.184$, $\\mathrm{DiD}=-0.648$), submitting stale answers on 100.0% of drifted answer episodes with prior memory and committing 143 wrong-target actions. DCM-Core limits loss to 10.0 points ($0.807 \\to 0.706$, beating memoryless re-solving at 25.7% lower cost), rejects 100.0% ($537/537$) of stale certificates with 0 stale acceptances, cuts wrong-target actions by $143\\times$ ($1$ vs. $143$), and triggers $0/3{,}271$ noise false suspensions. DCM-Repair reaches 0.723 post-drift accuracy across 11 policies and 0.891 on stochastic streams (+19.0 points over TTL at 40%--48% lower cost), while DCM-Auto generalizes zero-prior to 29 unseen templates and results hold in zero-key pools and MoE models.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T07:07:40Z",
+   "authors": [
+    "Dawei Ren",
+    "Yan Zhang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2611.40585",
+    "categories": [
+     "cs.CL"
+    ],
+    "venue": "arXiv",
+    "comment": "26 pages, 22 tables"
+   },
+   "kw_score": 63,
+   "kw_terms": [
+    "sandbox",
+    "llm",
+    "language agent",
+    "language agents",
+    "agents"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 63,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "9b3a113a53bfffb1",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 27.02
   },
   "9b65454511cb7536": {
    "id": "9b65454511cb7536",
@@ -64817,12 +65533,27 @@
    "domain_guess": "application",
    "added": "2026-12-01T05:14:56Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 30,
+   "tags": [
+    "兵棋推演",
+    "气候风险",
+    "欧洲"
+   ],
+   "title_zh": "POLITICO 报道欧洲就“难以想象”的气候灾难开展兵棋推演",
+   "summary_zh": "POLITICO.eu 报道欧洲正在用兵棋推演模拟极端气候灾难情景。材料只有标题，未给出推演规模、组织方或是否引入 AI 智能体。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "relevant": false,
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "score1": 50,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "9be077a5f9145b4f": {
    "id": "9be077a5f9145b4f",
@@ -66250,6 +66981,36 @@
    ],
    "applied": true
   },
+  "9ea0461c78d3df13": {
+   "id": "9ea0461c78d3df13",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNkp1MWFiTGhOS2FTYlE2NTRkTzh3dGFiSjhCMktKZk4wa1ZsdWIydGlOd3NhTkM2VG1pVmhrVFBUQmhLalJPTUVTOWU4bm5yMFpOLVNPck11eG4tcy16bnhrM1JBeEZzdTFhYXg0TnRkVWRjRGw0UThMZVU2cTlzblpsY1hTQQ?oc=5",
+   "title": "OriginalVoices launches Twineo 2.0 digital twin app - IT Brief UK",
+   "text": "OriginalVoices launches Twineo 2.0 digital twin app IT Brief UK",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T09:39:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "digital twin"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "9ed068be6f7623c0": {
    "id": "9ed068be6f7623c0",
    "url": "https://arxiv.org/abs/2503.04798",
@@ -67296,6 +68057,50 @@
    ],
    "applied": true
   },
+  "a143f272725d55c7": {
+   "id": "a143f272725d55c7",
+   "url": "https://doi.org/10.5281/zenodo.24346675",
+   "title": "Red Teaming With AI At The Core Of Military Officer Education",
+   "text": "Real-world adversaries constantly change and adapt. AI can generate such realistic opponents for real-time wargaming scenarios. AI-augmented training can enhance human analytical capabilities rather than replacing them. This allows young officers to be exposed to more realistic scenarios during training, resulting in more confident decision-making, adaptability, and creativity.",
+   "source_id": "openalex-wargame-llm",
+   "source_name": "OpenAlex · 期刊/会议（兵棋推演与 AI）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-20T00:00:00Z",
+   "authors": [
+    "Karlotta Garinet",
+    "Sandrina Murphy"
+   ],
+   "extra": {
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "pdf": "https://zenodo.org/records/24346676/files/Red%20Teaming%20With%20AI%20At%20The%20Core%20Of%20Military%20Officer%20Education.pdf",
+    "doi": "https://doi.org/10.5281/zenodo.24346675",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 58,
+   "kw_terms": [
+    "wargaming",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 58,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "a143f272725d55c7",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 0.0
+  },
   "a19bf5b7231a2d8c": {
    "id": "a19bf5b7231a2d8c",
    "url": "https://arxiv.org/abs/2606.14474",
@@ -68121,17 +68926,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-01T02:49:35Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 78,
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "a2b05083dda192cb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.08
+   "hot": 13.08,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a2b9ef93c44bf432": {
    "id": "a2b9ef93c44bf432",
@@ -68887,17 +69697,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-02T03:42:00Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 55,
+   "status": "filtered",
+   "llm": true,
+   "domain": "academic",
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "a42000227a80cd29",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 47.15
+   "hot": 47.15,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a42c4529295669b4": {
    "id": "a42c4529295669b4",
@@ -69027,6 +69842,37 @@
    "score1": 48,
    "score2": 10,
    "model2": "Qwen3.8-27B"
+  },
+  "a47bbaaf2e4b3aab": {
+   "id": "a47bbaaf2e4b3aab",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMERSTXRQNjhfRXo5S3NwTEJVM1pzZENYMHM0YnBTY0dXRDd1eWJXMmhOUHRweVhCYXcwdHBHd2cycVVjMG1rMDVJNEhoemZ2N05lNHB3WTNWaktYYzFiVmNDZUxhMjJsamRxWGlBaWl0Nk8zUUVNdWRjVlFsS0JrX2NSMkd3S3Fi?oc=5",
+   "title": "Fujitsu Develops Digital Twin Intelligence Framework for Cross-Domain Simulation - Bisinfotech",
+   "text": "Fujitsu Develops Digital Twin Intelligence Framework for Cross-Domain Simulation Bisinfotech",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T07:26:07Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "digital twin",
+    "simulation"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "a47fdb305498120b": {
    "id": "a47fdb305498120b",
@@ -70077,6 +70923,44 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "a6f3c45fa068f434": {
+   "id": "a6f3c45fa068f434",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVy10cVhUYWc1UTJLSVY1MzJmQnNHZjNFODhacUkyeEZsU3V5SVNmeDZPNWk4bWZNRjFGR240TUp5by1QZTB0RV9MWW53bDV0aFRhWFczdGtTc3paXzhySl9qQjA5bUNCZjltZTNfRWZqcG0zZ3ZHQVhyaFlvUWxzb2EzVDlBa0h3TlBUV0k1ZWNwb01Cam0yLTdnNi1Pd0RoX0RTb09leU5oNkpELTJjQmdGMXJwalBXXzZpQVdRd0JhSWtIaldYdnFaTGRnM1EtR3JrWjRHQ3dkaTJ4LUpGbnU3d3BCd0RxN3c?oc=5",
+   "title": "AI Agents from Separate Companies Reach Agreement in Seconds in Digital Twin Consortium Negotiation Testbed - EIN Presswire",
+   "text": "AI Agents from Separate Companies Reach Agreement in Seconds in Digital Twin Consortium Negotiation Testbed EIN Presswire",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T17:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 70,
+   "kw_terms": [
+    "digital twin",
+    "ai agent",
+    "ai agents",
+    "agents",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 70,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "a6f3c45fa068f434",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 69.25
   },
   "a6fdcc4a5b8eaaa4": {
    "id": "a6fdcc4a5b8eaaa4",
@@ -72897,6 +73781,64 @@
    "score2": 60,
    "model2": "Qwen3.8-27B"
   },
+  "af23aee867d82d9d": {
+   "id": "af23aee867d82d9d",
+   "url": "https://arxiv.org/abs/2612.02437",
+   "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+   "text": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions simulate outcomes with hard-coded rules, which limits their realism. Inspired by wargames, where human umpires judge how each decision plays out, we propose LLM umpires prompted by domain experts. This approach scales, because experts encode their knowledge once in a prompt instead of judging every decision, and it improves as LLMs do. We introduce LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces. As a proof of concept, we use this framework to build FuzzyDecisionBench, which contains three environments: Career Planning, Startup Founding, and NFL Head Coach. We calibrate each environment on development data and validate it on held-out human and LLM ratings and historical data, providing initial evidence that LLM umpires can simulate fuzzy decisions. The strongest models close only $37.1$-$69.1\\%$ of the utility gap to an approximate oracle upper bound, and models tend to converge on similar conventional strategies even when higher-scoring ones exist in the environment. More broadly, environments like these could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.",
+   "source_id": "arxiv-wargame",
+   "source_name": "arXiv · 兵棋/推演/危机模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T18:58:55Z",
+   "authors": [
+    "Caroline Choi",
+    "Neil Band",
+    "Nick Rui",
+    "Sandra Yang",
+    "Zeyneb Kaya",
+    "Ludwig Schmidt",
+    "Tengyu Ma"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.02437",
+    "categories": [
+     "cs.AI",
+     "cs.CL",
+     "cs.LG"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "wargame",
+    "simulation environment",
+    "simulation",
+    "simulate",
+    "llm",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "af23aee867d82d9d",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 57.58
+  },
   "af45058668cd573a": {
    "id": "af45058668cd573a",
    "url": "https://arxiv.org/abs/2609.07353",
@@ -73770,17 +74712,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-01T02:49:35Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 75,
+   "score": 20,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "b0915a72ede31f7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.73
+   "hot": 17.73,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "b0967f50dbab2915": {
    "id": "b0967f50dbab2915",
@@ -74841,12 +75788,23 @@
    "domain_guess": "platform",
    "added": "2026-12-01T02:49:35Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 32,
+   "tags": [
+    "数字孪生",
+    "视频监控",
+    "产品发布"
+   ],
+   "title_zh": "Probotics将在CES 2027展出基于CCTV的数字孪生监控平台POS",
+   "summary_zh": "Probotics 宣布将在 CES 2027 展出 POS，一个基于闭路电视画面的数字孪生监控平台。材料只有标题，没有说明是否涉及智能体或推演能力。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "relevant": true,
+   "topics": [
+    "urban"
+   ],
+   "applied": false
   },
   "b3021f1cba087037": {
    "id": "b3021f1cba087037",
@@ -81563,6 +82521,57 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "c59039eeb7b8fc93": {
+   "id": "c59039eeb7b8fc93",
+   "url": "https://doi.org/10.1038/s44460-026-00144-x",
+   "title": "An AI-driven robotic system for two-dimensional hetero-assemblies",
+   "text": "Nanomaterials stacked on demand, such as rotationally assembled two-dimensional (2D) van der Waals layered compounds, provide a versatile platform for quantum simulation and the exploration of exotic electronic phases. However, such nanoassemblies remain largely confined to inefficient, manually operated processes at present, limiting their potential for probing emergent physical phenomena. There is a pressing need in the field for high-precision, automated assembly techniques, especially for the scalable fabrication of 2D twistronic heterostructures. Here we present an intelligent automation system dedicated to the fabrication of van der Waals stacks, following the state-of-the-art protocol for the dry transfer of exfoliated 2D materials. This system further employs metadata generated from each automated stacking procedure to perform reinforcement learning, thereby continuously bettering its performance. As a concrete demonstration, we fabricate twisted bilayer graphene, known for its challenging preparation, and exhibit its unconventional superconductivity near the magic angle. Our work may pave the way for high-throughput fabrication of low-dimensional nanomaterials, including twistronic heterostructures, in which the integrated data mining and artificial intelligence could accelerate the discovery of novel physical phenomena.",
+   "source_id": "openalex-generative-agents",
+   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T00:00:00Z",
+   "authors": [
+    "Xiaoxi Li",
+    "Jinkun He",
+    "Haojie Liu",
+    "Xiao Liu",
+    "Zewen Wu",
+    "Jing Li",
+    "Kai Zhao",
+    "Shan Li",
+    "Xingdan Sun",
+    "Xiaoxue Fan",
+    "Zhiren Xiong",
+    "Xingguang Wu"
+   ],
+   "extra": {
+    "venue": "Nature Sensors",
+    "pdf": "https://www.nature.com/articles/s44460-026-00144-x.pdf",
+    "doi": "https://doi.org/10.1038/s44460-026-00144-x",
+    "cited_by": 6,
+    "type": "article"
+   },
+   "kw_score": 43,
+   "kw_terms": [
+    "simulation",
+    "artificial intelligence",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "c597620275a0b709": {
    "id": "c597620275a0b709",
    "url": "https://arxiv.org/abs/2606.18272",
@@ -81701,7 +82710,7 @@
    "cluster": "c5a70dd0609bfa7e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.36
+   "hot": 0.0
   },
   "c5ea418997695a4e": {
    "id": "c5ea418997695a4e",
@@ -82273,12 +83282,23 @@
    "domain_guess": "application",
    "added": "2026-12-01T21:38:43Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "数字孪生",
+    "医疗仿真",
+    "市场分析"
+   ],
+   "title_zh": "数字孪生手术室市场预计到2030年保持25%年复合增长",
+   "summary_zh": "EIN News 报道，数字孪生医院手术室市场预计到 2030 年以 25% 的年复合增长率稳步增长。材料只有标题，没有厂商、规模或技术细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "relevant": true,
+   "topics": [
+    "health"
+   ],
+   "applied": false
   },
   "c6fd0694b18109c4": {
    "id": "c6fd0694b18109c4",
@@ -83837,12 +84857,26 @@
    "domain_guess": "application",
    "added": "2026-12-01T21:38:43Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 30,
+   "tags": [
+    "数字孪生",
+    "网络仿真",
+    "6G"
+   ],
+   "title_zh": "中兴发表面向6G核心网数字孪生的探索研究",
+   "summary_zh": "中兴发布《面向6G核心网数字孪生的探索与研究》，讨论用数字孪生建模 6G 核心网。材料只有标题，没有给出方法、数据或验证结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "relevant": false,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 42,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "cb7e66c2aaff6939": {
    "id": "cb7e66c2aaff6939",
@@ -85607,12 +86641,27 @@
    "domain_guess": "application",
    "added": "2026-12-01T21:38:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 30,
+   "tags": [
+    "兵棋推演",
+    "气候安全",
+    "情景推演"
+   ],
+   "title_zh": "兵棋推演尝试弥补气候安全议题的想象缺口",
+   "summary_zh": "Mirage News 报道一场针对气候安全“想象缺口”的兵棋推演。材料仅有标题，未说明推演设计、参与机构与 AI 的使用情况。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "relevant": false,
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "score1": 48,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "d0515552c15a2699": {
    "id": "d0515552c15a2699",
@@ -87771,12 +88820,26 @@
    "domain_guess": "application",
    "added": "2026-12-01T02:49:35Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 20,
+   "tags": [
+    "虚拟训练场",
+    "算力底座",
+    "电信"
+   ],
+   "title_zh": "佛山电信建虚拟训练场与双万兆算力底座，用样机和仿真做训练",
+   "summary_zh": "佛山电信搭建虚拟训练场，配套双万兆算力底座，用样机加仿真的方式做训练。报道来自佛山新闻传媒中心，材料只有标题，没有说明仿真对象、智能体或效果数据。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:45Z",
+   "relevant": false,
+   "topics": [
+    "framework"
+   ],
+   "score1": 45,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "d44c0b7ad257769c": {
    "id": "d44c0b7ad257769c",
@@ -88117,6 +89180,36 @@
    "score1": 48,
    "score2": 72,
    "model2": "Qwen3.8-27B"
+  },
+  "d4bcca6937551181": {
+   "id": "d4bcca6937551181",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObzBwdVBjWG9PQlFnVnVFRGV5S3VUYm1wWldHSm9ZQWRJdktPbmlZS1pSZEVWVU0xZ0pxcnFtUjRfVzhtUHQ1QjA4QXFPY2cxTi1uTGxGRWpCYkkxVmdvZV9CaXI2d2Z1VTVwajhWQlpkYXlMYkFyc2t1UFEtcHlpTEdqVHlvMEllYUZtTXZ1U1BNXzRSLVBhLXZTYW5TUDI2eFJ4dkQtWG5mUQ?oc=5",
+   "title": "Re-Twin Energy raises €4.5M to scale its ‘flight simulator’ for battery storage - Tech.eu",
+   "text": "Re-Twin Energy raises €4.5M to scale its ‘flight simulator’ for battery storage Tech.eu",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T09:01:12Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 15,
+   "kw_terms": [
+    "simulator"
+   ],
+   "domain_guess": "business",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "business",
+   "score": 15,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "d4d49dd5394f6434": {
    "id": "d4d49dd5394f6434",
@@ -90428,6 +91521,36 @@
    ],
    "applied": false
   },
+  "da66b8be327fba62": {
+   "id": "da66b8be327fba62",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa25ZZ2U0Sk11YWsyQTBFWjA1RWRVaXpOdXF5eXRsY2RrSVJLdmV3YXZMbW0xajRwbkJsd01sYnhpWXQzT254T1NRNVNTbFZNU1NtdHIxMWtCN3JlQVpaSWQ2azRjamxhS3B5RTdsOE5aX3dJZXNYRVRZMnpTRzlxM196cm1NZzhGaFlHeVFwcmxrSWpRRHpkVlptMkdHa3hNVnMySmdxaVVTQ2oxY2RQU1JDNURFaEdhak1hSWJHSklMc2ZUcV84UzVlMUFTNVBYdnc?oc=5",
+   "title": "L&T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA - ANI News",
+   "text": "L&T Technology Services Unveils Multi-Organ Digital Twin Platform Powered by NVIDIA ANI News",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T10:59:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "digital twin"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "dae935835b9c9345": {
    "id": "dae935835b9c9345",
    "url": "https://arxiv.org/abs/2506.10853",
@@ -91377,6 +92500,46 @@
    ],
    "applied": false
   },
+  "ddc765104147e571": {
+   "id": "ddc765104147e571",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746280&idx=3&sn=c12d5e80d999646b8efd34a9ab1f48a6",
+   "title": "前沿模型的Robot-Use，成功率仅13%！离真正可用还有多远？",
+   "text": "新智元 2026-12-01 16:22 北京 新智元报道 过去两年，Computer Use让通用大模型学会了像人一样操作电脑：看屏幕、点鼠标、敲键盘，在真实软件中端到端完成复杂的工作流。 如今，这一范式正在从屏幕延伸到物理世界：模型不再点击按钮，而是通过工具接口驱动机械臂和移动底盘，观察相机画面、下达动作指令，再根据执行反馈调整下一步。这种新范式被称为Robot Use，相应的智能体即Robot-Use Agent（RUA）。 9月初，OpenAI发布GPT-6 Astra。 公开演示中，它仅凭简单的自然语言指令，就能操控机械臂临摹梵高的《星空》、削黄瓜皮；面对陌生的具身任务，也无需事先提供示教数据。一个并非专为机器人训练的通用大模型直接上手操作机器人，让人们看到了通用具身智能的曙光。 模型的迭代速度同样惊人。 在具身领域常用的评测基准RoboDojo上，GPT-6 Astra取得29分，不久之后，Claude Fable 5.2便把成绩推高到64.9分。通用具身智能似乎已近在眼前？ 与此同时，越来越多研究者开始反思RoboDojo等主流基准的局限：场景往往只有一张桌面和少量待交互的物体，交互方式也较为单一，大多数任务只需抓取和放置就能完成。 真实世界要复杂得多：物体摆放更密集，场景类型更丰富，物体本身还带有各式各样的功能结构，比如可折叠的餐桌、可切换物镜的显微镜、带抽屉和旋钮的空气炸锅。 在这样真实的场景中，今天的Agent还能把任务做完吗？ RoboWild 给出的答案是：还不能。在RoboWild构建的真实场景与任务中，表现最好的Claude Fable 5.2成功率仅为13.28%。真正能走进人类日常生活的具身Agent，还有很长的路要走。 项目主页： https://robowild.xlang.ai/ 论文： https://huggingface.co/datasets/xlangai/RoboWild/blob/main/RoboWild.pdf 代码： https://github.com/xlang-ai/RoboWild 场景与资产： https://huggingface.co/datasets/xlangai/RoboWild RoboWild由香港大学XLANG Lab推出。团队此前发布的OSWorld与OSWorld 2.0，已成为ComputerUse时代被广泛采用的标杆评测。当这股浪潮从屏幕涌向物理世界，团队将同样的评测思路带到了Robot Use: RoboWild是一套面向通用前沿模型的Robot-Use评测基准，在物理仿真中搭建布置完整的生活与工作场景，让模型根据自然语言指令自主观察环境、调用机器人操作工具，并依据执行反馈逐步推进任务。 基准包含 38个场景、4,480个物体实例、60多种交互行为，以及覆盖4种机器人本体的341个任务—本体组合。 目标物体散布在台面、柜子、架子等不同区域；许多物体带有可操作的部件，或需要按步骤触发的功能。 在RoboWild当前的主评测中，表现最好的Claude Fable 5.2，整体加权任务成功率也只有13.28%。 RoboWild演示：复杂场景、可交互物体，以及模型通过工具驱动 机器人 的操作过程。 贴近真实生活的高密度场景 机器人走进一个房间，目标可能藏在柜门后，也可能混在几个外观相似的物体之间。 桌边摆着其他工具，手臂伸过去的路上有障碍；即使抓住了物体，也未必有足够的空间把它取出来。 RoboWild的38个场景覆盖23类空间，包括厨房、洗衣房、儿童活动室、维修车间、实验室与商店。按任务初始布局统计，平均每平方米摆放3.60个物体。模型需要在遮挡、杂物和相似对象中认准目标，并把视觉判断落实到可执行的移动与操作上。 便利店场景：货架、冷柜和收银台上摆满包装相近的商品。模型要在密集陈列中认准目标，再判断从哪里下手。 这些布局直接影响操作：从哪个方向接近目标，夹爪能否伸进容器，抓起之后往哪里移，都会受到周围物体的限制。 对场景的理解，必须进一步落实到可达性、避障和接触关系上。 这正是RoboWild中「in the wild 」 的含义：在可复现的仿真里，保留日常环境对操作的真实约束。 把鸡蛋装进蛋盒：水槽、刀具和食材围绕在操作区域，抓取与放置都要顾及周围物体。 从Pick-and-Place到家居设备与工具使用 「从工具箱里拿出工具」只是一句很短的要求，实际操作中却可能要先展开联动托盘，才能够到下层的物体。台钳的把手一转，钳口随之移动；空气炸锅既有滑动抽屉，也有需要调节的旋钮。 模型要理解部件之间的联动关系，并检查每一步操作是否带来了预期的变化。 展开工具箱的联动层架，再取出需要的工具。 工作台 与周围杂物共同限制 机器人 能怎样接近目标。 例如，把牛排放进空气炸锅，关严抽屉，再将温度设为180°C，就需要连续完成物体放置、抽屉操作和旋钮调节。每个部件各有自己的运动方式，动作还要按设备的使用顺序衔接起来。 空气炸锅任务流程示意：放入牛排、关严抽屉，再把温度设为180°C。 RoboWild保留了把手、按钮、滑轨、铰链与旋转机构等可操作结构，并让机械联动、解锁、出料和设备运行等功能对交互作出响应。它还纳入了 可变形物体、颗粒与液体相关交互 ，让操作涉及的物理状态更加丰富。 功能交互要求模型 从「认出物体 」 进一步走到「判断结构、用途和状态 」 ：该抓哪个部件、沿什么方向移动，旋转之后机构有没有联动，按钮按下后设备是否真正进入目标状态。 RoboWild的几何、碰撞与关节由物理仿真支撑，部分功能由交互驱动的逻辑实现，从而能够稳定复现这些操作条件。 按下饮水机的出水开关，让水流进入纸杯。设备部件与流动材料共同参与操作。 双臂从晾衣架收起衣物。布料会改变形状，晾衣杆也限制了动作空间。 把粘毛滚筒伸入猫爬架隔层，贴着软垫清理猫毛。工具要接触到目标表面，同时避开架子的边框。 长程任务中的多步依赖与状态跟踪 完整的具身任务需要把感知、规划和操作串联起来，部分任务还涉及导航与跨区域搬运。例如，先给喂食器补充狗粮，再向大狗碗里放出五颗粮食：模型既要操作容器和出料机构、对准承接位置，也要持续确认出料数量。 把七块积木搬到露台，再照原样搭出三跨桥，需要记住结构、搬运物体并重新摆放；找到合适的内六角扳手、打开上锁的盒子，则把目标识别、工具使用、双臂配合和机构操作串在了一起。 另一项显微镜任务要求把红色载玻片平放在载物台上，让样本对准通光孔，再打开后方光源、转动转盘，将光线调到最亮。模型需要持续确认样本的位置和设备的工作状态。 显微镜任务流程示意：对齐载玻片，开启光源，再调节光线。 在239种独立任务设置中， 85.4%包含多个子目标，65.7%存在子目标之间的先后依赖 。前一步没有做到位，后面的计划就可能失去前提；中途出错时，模型还要识别当前状态，判断该从哪里接着做。 RoboWild为这些任务设置了可执行的评测器。物体是否到位、放稳，关节是否打开，功能状态是否改变，都可以成为判定条件； 对有顺序或次数要求的任务，还会核对交互历史。 最终结果和必要的执行过程，共同决定任务有没有真正完成。 用烧烤夹翻动牛排。 机器人 需要先操控工具，再通过工具与目标接触。 转动显微镜的物镜转盘。任务要求操作设备的具体部件，并确认功能状态发生变化。 Robot-Use的跨本体泛化评测 同一个任务换一台机器人，操作方法可能就得重新设计。手臂长度、可达范围、单臂还是双臂、夹爪还是灵巧手，以及移动方式和控制接口，都会影响动作能否实现。 RoboWild纳入了 Dexmate Vega-1、Mobile ALOHA、Franka Mobile和Unitree G1 。239种独立任务设置全部支持Dexmate Vega-1，其中 34种 扩展到另外三种机器人，形成 341个任务—本体组合 。 跨本体评测 要求模型结合机器人的结构与控制能力调整操作。在RGB ReAct设定下，五个模型在Unitree G1的34种共享任务上无一成功，凸显出高层决策与底层本体控制之间的衔接难题。 把木块垫在椅子的短腿下，让椅子恢复平稳。模型需要兼顾椅子的姿态、木块的位置，以及椅脚是否得到稳定支撑。 通用模型的Robot-Use接入框架 RoboWild以通用视觉语言模型为核心构建Robot-Use Agent。默认的ReAct设定下，模型读取任务说明、可用的操作指令和RGB相机图像，同时获得相机标定、机器人状态等必要信息。 模型决定末端位姿、夹爪开合等动作参数，底层工具负责运动规划和执行。新图像与执行反馈随后返回模型：抓取是否成功，物体是否移动到了预期位置，接下来需要继续原计划，还是先修正当前状态？ 开门就是一个直观的例子：模型需要结合相机视角和机器人状态，接近门把手、调整夹爪姿态，再根据动作后的反馈继续操作。 Robot-Use交互演示：结合相机观察调用动作工具，接近门把手、调整动作并继续开门。 基准还支持让模型编写并运行代码，组合感知、规划与执行工具。这样既能检验模型自身的能力，也能比较不同工具、反馈形式和智能体框架对操作效果的影响。 整个评测中，通用视觉语言模型都通过工具接口接入环境，无需针对每项任务单独训练策略。 模型接收任务说明、 机器人 操作规范和视觉观察，通过工具调用或代码执行驱动机器人，再根据新观察继续行动。 一只夹爪拿住商品包装，另一只持扫码枪，对准包装上的 条码 。双臂需要配合调整工具与包装的相对位置。 前沿模型实测 最高成功率13.28% RoboWild主评测覆盖五个前沿模型，使用RGB视觉输入与ReAct工",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T08:22:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "仿真",
+    "agent",
+    "gpt",
+    "claude",
+    "ai",
+    "大模型",
+    "智能体"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "ddc765104147e571",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 37.05
+  },
   "ddd3909ac5aee689": {
    "id": "ddd3909ac5aee689",
    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652743839&idx=1&sn=a67894f913cf7a3cc0f89c51bfccc409",
@@ -92266,7 +93429,7 @@
    "cluster": "dff28a2c09e72983",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.29,
+   "hot": 10.85,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -93205,7 +94368,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.77
+   "hot": 7.16
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -93950,16 +95113,29 @@
    "domain_guess": "academic",
    "added": "2026-12-01T21:38:43Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 65,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 72,
+   "tags": [
+    "兵棋推演",
+    "强化学习",
+    "约束策略"
+   ],
+   "title_zh": "CONCORD 框架用 HardNet-PPO 在 CMO 兵棋中生成满足硬约束的空袭方案",
+   "summary_zh": "作者提出 CONCORD 决策支持框架，用强化学习在单次决策中生成完整空袭行动方案，把约束分为可预检、平均违反率和逐场景违反率三类。在 Command: Modern Operations 兵棋模拟器上，HardNet-PPO 是唯一在所有场景下违反率都控制在 5% 水平以内的方法，训练期违反仅占 4%，奖励与最好的受约束基线相当。",
    "cluster": "e329687194d79e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.89
+   "hot": 9.85,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:35Z",
+   "relevant": true,
+   "topics": [
+    "wargame",
+    "eval"
+   ],
+   "brief_fail": 1,
+   "applied": false
   },
   "e330d7ac8c0ab8d0": {
    "id": "e330d7ac8c0ab8d0",
@@ -96914,7 +98090,7 @@
    "cluster": "eb23f0e3187b6aeb",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.06,
+   "hot": 6.58,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-26T09:40:49Z",
    "relevant": true,
@@ -98311,6 +99487,36 @@
     "eval"
    ],
    "applied": false
+  },
+  "ee2e4208ac2e8a91": {
+   "id": "ee2e4208ac2e8a91",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWTM2by1GdUdqYlF3ZnQtVl82NTZ5YklwUFZnc0phVUdsdmJFb0VPVm9rMGRrNHN1RHJlZmliaHZXZ3ZNd2p1TkFzM25oTmFwb1ZPNkxRc0tSMG56ZjhoSklOMXc0TDJkVnptdmpaSDlESG1Bc3Z5SlRXaTA5bnl0aE9XRUo?oc=5",
+   "title": "Global Digital Twin Hospitality Platforms Market Size, Share & Forecast 2036 - Fact.MR",
+   "text": "Global Digital Twin Hospitality Platforms Market Size, Share & Forecast 2036 Fact.MR",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T18:30:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "digital twin"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "ee31925e0a34b674": {
    "id": "ee31925e0a34b674",
@@ -100328,6 +101534,36 @@
    "is_lead": true,
    "hot": 0.0
   },
+  "f22dcc6bf1b73639": {
+   "id": "f22dcc6bf1b73639",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV0o2Y1I2eHVVeHFOUEhEMkdDZFB0eFJtWEJUbTB6aDR2Y2tULTdwMi1DbldfTS1IZTNQejU1LUh1LWoySXV5OFNzUEdsQXhRWkt2S1F6dWxnOHEwaG1PT1ROQmRzN0tDaTFuVFpud2FHczYxazljMEhHUzRfelV0ZV9weEhOdVFQRkp1Tm9uQmJLRERseHc3b09RSzdrTS1zSnk4YkNUdkRGSVFuNzlUNEw4ZklKQTk1UXNRVFVyMEs3eWRwZTFSUWZB?oc=5",
+   "title": "U.S. Space Force, International Allies Launch Inaugural ‘Partner to Win’ Wargame at UCF - EIN Presswire",
+   "text": "U.S. Space Force, International Allies Launch Inaugural ‘Partner to Win’ Wargame at UCF EIN Presswire",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T23:59:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "f23f3f241ac47b98": {
    "id": "f23f3f241ac47b98",
    "url": "https://arxiv.org/abs/2611.03980",
@@ -101912,17 +103148,31 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-01T02:49:35Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 58,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 35,
+   "tags": [
+    "兵棋推演",
+    "国防合同",
+    "军事AI"
+   ],
+   "title_zh": "AMERICAN SYSTEMS 获 2300 万美元合同，为参联会 J-8 提供兵棋推演与分析支持",
+   "summary_zh": "AMERICAN SYSTEMS 拿下参联会 J-8 的 Wargaming, Analytic and Technical Support Services IV 合同，金额 2300 万美元，为兵棋推演与分析工作提供技术支持。材料未说明其中 AI 的具体角色。",
    "cluster": "f6a3f0a7e259b443",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.74
+   "hot": 6.74,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-02T17:38:40Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 45,
+   "score2": 35,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "f7045ddacae448fb": {
    "id": "f7045ddacae448fb",
@@ -102242,6 +103492,62 @@
     "generative-agents"
    ],
    "applied": false
+  },
+  "f7a2eeb31163fba6": {
+   "id": "f7a2eeb31163fba6",
+   "url": "https://arxiv.org/abs/2612.01946",
+   "title": "ARGO: Agentic Reconstruction of Physics-Grounded Growing Orchards from Videos",
+   "text": "Autonomous orchard robotics is bottlenecked by crop seasonality and complex branch geometry and topology that evolve as plants grow. Real-to-sim digital twins promise a repeatable year-round testbed, yet existing pipelines primarily target structured indoor environments and struggle to recover intricate orchard geometry. To serve as a viable substitute for field trials, an orchard digital twin must jointly capture thin, self-occluding branch geometry, biomaterial physics under contact and load, and phenological growth across the season. However, no existing approach reconstructs observed trees from field data to drive both physical interaction and seasonal evolution. We present ARGO (Agentic Reconstruction of Physics-Grounded Growing Orchards), an agentic real-to-sim framework that reconstructs an orchard row from field video into a simulation-ready scene. ARGO couples vision-language agents with L-TreeSim, a procedural model that represents each observed tree as a parametric axial tree encoding organ topology, geometry, and lifespans. Three agents parse the row layout and initialize each axial tree for refinement, assemble the background, and tune the materials and lighting. From each reconstructed axial tree, L-TreeSim compiles both the visual mesh and a sag-free articulated physics asset governed by Euler-Bernoulli beam theory, while evolving the same structure from dormancy to harvest. On the benchmark orchard video, ARGO substantially outperforms state-of-the-art real-to-sim baselines in layout localization and 3D geometry recovery.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-01T14:45:30Z",
+   "authors": [
+    "Ruiming Du",
+    "Yiyuan Lin",
+    "Rundong Luo",
+    "Yuekun Dai",
+    "Kaiwen Sheng",
+    "Tian Qiu",
+    "Daoyuan Jin",
+    "Yu Jiang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.01946",
+    "categories": [
+     "cs.CV"
+    ],
+    "venue": "arXiv",
+    "comment": "Project page: https://perrydoremi.github.io/ARGO/"
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "digital twin",
+    "simulation",
+    "digital twins",
+    "language agent",
+    "language agents",
+    "agentic",
+    "agents"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-02T17:45:03Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "f7a2eeb31163fba6",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 54.18
   },
   "f7e37f23054d2f1c": {
    "id": "f7e37f23054d2f1c",

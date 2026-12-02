@@ -1,22 +1,31 @@
 {
  "daily": [
   {
+   "key": "2026-12-02",
+   "label": "12 月 2 日日报",
+   "markdown": "## 兵棋推演里的硬约束强化学习有了完整解法\n\n这期材料只有一条能读的内容，CONCORD 框架在 Command: Modern Operations 兵棋上做硬约束空袭方案生成，做法和评测协议都值得细看。\n\n### 今日必读\n\n- CONCORD 是一个决策支持框架，用强化学习在单次决策中生成完整的空袭行动方案，而不是逐步规划。作者把约束分成三类：可预检约束、平均违反率约束、逐场景违反率约束，用校准的风险模型加 HardNet 执行层来保证第三类约束。在 Command: Modern Operations 兵棋模拟器的多个场景上，HardNet-PPO 是唯一一个所有场景违反率都控制在 5% 以内的方法，训练期违反只占 4%，奖励水平与最好的受约束基线相当。评测协议用了留出样本加 Clopper-Pearson 界，这套协议可以直接搬到其他危机推演任务上 [来源](https://doi.org/10.48550/arxiv.2611.37335)。\n\n论文地址：https://arxiv.org/pdf/2611.37335",
+   "ai": true,
+   "model": "GLM-5.3",
+   "item_ids": [
+    "e329687194d79e0a",
+    "967c9f335350f7e8",
+    "4f3478ffa33165fa"
+   ],
+   "created": "2026-12-02T17:39:45Z"
+  },
+  {
    "key": "2026-12-01",
    "label": "12 月 1 日日报",
-   "markdown": "## 12 月 1 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents [来源](https://arxiv.org/abs/2611.39340)\n- Agentic Construction of Aqueous Transition States [来源](https://arxiv.org/abs/2611.38099)\n- GUIDER 2.0: Switch-Aware Human Intent Inference for Mobile Manipulation [来源](https://arxiv.org/abs/2611.39597)\n- Synthesizing Fast and Accurate Immediate-Response DRAM Latency Models with Agents [来源](https://arxiv.org/abs/2611.38375)\n- DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City [来源](https://arxiv.org/abs/2611.39889)\n- AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites [来源](https://arxiv.org/abs/2611.40049)\n\n### 落地应用\n- Nato wargame trains army of AI agents to counter Russian aggression at incredible speed - Forces News [来源](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0ZDVElva2ZXQ1NfcWVWUUtNcGRuOEI4UVRndTB5VWhZbWE2SEFienVHRERXNDVOTVJKSkhWODNCcjNWZnNPUXhiOEZmV2NYc014Rm9pOVdyNXVaYVlEREZJX0J1QzZ5UWJCQTRoRGxRZ1JvV2R3NTZrdmxPcHlMUjJDdWdrUlZOb3pFVUdoT1plSkU4aU1RV0RqZ3h6OVZ4SUNxYjhYaHk3OW9WMEVj?oc=5)\n- AMERICAN SYSTEMS awarded $23M Joint Staff J-8 Wargaming, Analytic and Technical Support Services IV contract - OrangeSlices AI [来源](https://news.google.com/rss/articles/CBMizgFBVV95cUxPUjB1WFl6SjUzY1R5TnRaTHAyU0xxWFhsQVdxVHl5Xy0wb0x4dzFpTmFwYnVuamVmSHBkd2k0X3gzRjN2R2FmNmwwWHhpUGR5ampQbUdtNFlKaDN5U29Ia2hROWpHZUdSUWc4dnlnb2g1NUdIOGo4dDRXa1pWOWo4c01ZaGdGa3JYczljai1QVlJ4dE5HaWFrYTdnRGkwWWRxd3Z4bk85Z0lLaUw4RExxdS0xWXdyMjY1d1dOMDdZZXR0MzVSUlNOZnpxSmUyUQ?oc=5)",
-   "ai": false,
-   "model": null,
+   "markdown": "## 驾驶智能体评测拉长到一整天，政治仿真学会做受控实验\n\n这期两条学术工作都在把 LLM 智能体仿真往更严格的实验方向推。DynaDrive-Bench 用真实路网校准的分钟级仿真器考察驾驶智能体一整天的表现，PoliticalSim 给政治过程仿真装上了可单独开关机制的受控实验环境。工具侧 Mesa 发了 4.0 首个 alpha，改动不小。\n\n### 今日必读\n\n- DynaDrive-Bench 在基于真实路网数据校准的 LivingCity 仿真器上，让八个 LLM 驾驶智能体管理用户一整天的出行，用执行结果而非 LLM 裁判打分。结果显示高完成率掩盖了糟糕的用户体验，多数智能体在次日能量补给上失败；作者据此提出先仿真再行动的 SimAct 基线，稳定提升了性能。对做出行仿真和智能体评测的人，这是直接的警示。[来源](https://arxiv.org/abs/2611.39889)\n- PoliticalSim 用大模型智能体分层模拟选民投票、议会审议以及议会与官僚、利益集团的制度互动，支持单独开关某个政治因素、保持其他条件不变。实验显示大模型能在假设和真实场景中复现政治学里的若干重要现象，并识别出影响结果的因素。以往 LLM 政治行为模拟缺的正是这种受控实验能力。[来源](https://arxiv.org/abs/2611.39340)\n\n### 学术前沿\n\n- PoliticalSim 的分层设计让研究者可以检验因果因素，比如固定其他条件只改变某个制度安排，看最终结果怎么变。框架在假设场景和真实场景里都做了验证。[来源](https://arxiv.org/abs/2611.39340)\n\n### 落地应用\n\n- 据 Forces News 报道，北约在一次兵棋推演中训练 AI 智能体集群，用于高速应对俄罗斯的侵略行动。[来源](https://news.google.com/rss/articles/CBMirwFBVV95cUxOX0ZDVElva2ZXQ1NfcWVWUUtNcGRuOEI4UVRndTB5VWhZbWE2SEFienVHRERXNDVOTVJKkhWODNCcjNWZnNPUXhiOEZmV2NYc014Rm9pOVdyNXVaYVlEREZJX0J1QzZ5UWJCQTRoRGxRZ1JvV2R3NTZrdmxPcHlMUjJDdWdrUlZOb3pFVUdoT1plSkU4aU1RV0RqZ3h6OVZ4SUNxYjhYaHk3OW9WMEVj?oc=5)\n\n### 商业 · 游戏 · 平台\n\n- Mesa 发布 4.0 首个 alpha，把事件和动作统一到同一套生命周期词汇上。破坏性改动包括网格改用共享坐标系、移除旧绘图 API、VoronoiGrid 改用 scipy；实验性新增动作 mixin 和可并行、可断点续跑的场景式实验运行器，用来替代 batch_run。用 Mesa 的研究者要注意，固定种子的旧脚本跑出来的结果可能不一样。[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a1)\n\n### 方法动向\n\n- 评测从单次任务拉长到长时程：DynaDrive-Bench 把驾驶智能体的考察单位从一次导航扩展到动态城市里的一整天，并且用执行结果打分，不用 LLM 裁判。单次完成率高的智能体在跨天规划上集体翻车，说明短程指标会掩盖长程问题。\n- 先仿真再行动：DynaDrive-Bench 提出的 SimAct 基线让智能体先在仿真里推演再执行，稳定提升性能。这和传统仿真做预测、智能体做执行的分工不太一样，仿真被嵌进了智能体的决策循环。\n- 受控实验进入社会仿真：PoliticalSim 支持单独开关某个政治因素，把政治学里的实验方法搬进了 LLM 多智能体仿真。\n\n### 可复用资源\n\n- DynaDrive-Bench 论文与基准 [链接](https://arxiv.org/pdf/2611.39889)\n- PoliticalSim 论文 [链接](https://arxiv.org/pdf/2611.39340)",
+   "ai": true,
+   "model": "GLM-5.3",
    "item_ids": [
+    "005659fa6599b1f6",
     "48a877f02d199009",
     "979b0111a3cd4e96",
-    "a2b05083dda192cb",
-    "95b359272787579c",
-    "b0915a72ede31f7a",
-    "005659fa6599b1f6",
-    "f6a3f0a7e259b443",
-    "551be236eade1655"
+    "201dfa265061782f"
    ],
-   "created": "2026-12-01T21:38:43Z"
+   "created": "2026-12-02T17:39:55Z"
   },
   {
    "key": "2026-11-30",
