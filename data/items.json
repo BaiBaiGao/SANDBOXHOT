@@ -307,7 +307,7 @@
    "cluster": "005659fa6599b1f6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.71,
+   "hot": 19.21,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-02T17:38:35Z",
    "relevant": true,
@@ -1608,12 +1608,24 @@
    "domain_guess": "game",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 31,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 38,
+   "tags": [
+    "AI NPC",
+    "智能体",
+    "游戏"
+   ],
+   "title_zh": "搜狐文章称仿生 Agent 让游戏 NPC 具备自主行为",
+   "summary_zh": "搜狐一篇标题为“游戏圈该慌了，仿生 Agent 真把 NPC 养活了”的文章讨论用仿生 Agent 驱动游戏 NPC。材料只有标题，没有给出技术方案、智能体数量或实际效果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:56Z",
+   "relevant": true,
+   "topics": [
+    "game",
+    "generative-agents"
+   ],
+   "applied": false
   },
   "045163ecd1444c47": {
    "id": "045163ecd1444c47",
@@ -2965,17 +2977,32 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-03T08:22:53Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 70,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 45,
+   "tags": [
+    "数字孪生",
+    "谈判",
+    "多智能体"
+   ],
+   "title_zh": "Digital Twin Consortium 谈判测试床中，不同公司的 AI 智能体数秒内达成协议",
+   "summary_zh": "据 Detroit Free Press 报道，Digital Twin Consortium 搭建的谈判测试床让来自不同企业的 AI 智能体在数秒内完成协商并达成一致。材料只有标题，未披露参与方、协议内容与验证方式。",
    "cluster": "a6f3c45fa068f434",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 112.76
+   "hot": 112.76,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:39Z",
+   "relevant": true,
+   "topics": [
+    "org",
+    "framework"
+   ],
+   "score1": 45,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "06cd215f478bdf9e": {
    "id": "06cd215f478bdf9e",
@@ -8173,16 +8200,29 @@
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 72,
+   "tags": [
+    "用户模拟",
+    "潜在状态",
+    "对话仿真",
+    "概率建模"
+   ],
+   "title_zh": "RUSTLeD：用训练式隐状态动力学让 LLM 用户模拟器在陌生智能体面前更稳健",
+   "summary_zh": "Google 团队提出 RUSTLeD，一个训练 LLM 用户模拟器隐状态的概率框架。它把隐状态标签微调形式化为后验正则化的边际似然最大化，用自归一化重要性采样 EM 算法求解。实验显示，学出的模拟器在未见过的对话智能体上比自然基线泛化更好，既在留出人类对话的似然上占优，也能更好复现人类行为。",
    "cluster": "14456bbcd189934a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.43
+   "hot": 34.58,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:34Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "applied": false
   },
   "1465a55bff71e654": {
    "id": "1465a55bff71e654",
@@ -8582,12 +8622,26 @@
    "domain_guess": "game",
    "added": "2026-12-03T08:22:53Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 45,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "application",
+   "score": 20,
+   "tags": [
+    "兵棋推演",
+    "军事仿真",
+    "作战效能"
+   ],
+   "title_zh": "英国兵棋推演警告：三天内一个旅或损失六成战斗力",
+   "summary_zh": "伦敦商业新闻报道的一场兵棋推演给出结论，英国一个旅在三天内可能损失 60% 的作战效能。材料只有标题，未披露推演方、想定设置和是否使用 AI 智能体。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:53Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "15d42c8c2b9ed517": {
    "id": "15d42c8c2b9ed517",
@@ -9516,6 +9570,54 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "18182722a6d19915": {
+   "id": "18182722a6d19915",
+   "url": "https://doi.org/10.3389/fdata.2026.2042880",
+   "title": "Toward Civic Digital Twins: co-design the citizen-centric future of cities",
+   "text": "Urban Digital Twins (UDTs) have become a reference paradigm for data-driven urban management, yet they mostly model the physical city and treat citizens as sources of data rather than as actors of urban change. We argue for a shift toward citizen-centric twins and introduce the concept of Civic Digital Twin (CDT). Beyond sensing the city, a CDT must model social dynamics, including cooperation and conflict among citizens and collectives, capture how urban transformation processes unfold, and serve as an engagement and co-design tool for civic stakeholders throughout the decision cycle. Building on the experience of the Bologna Digital Twin initiative, we outline the key components of a CDT and the technical research challenges it raises: the composition of micro-models, the management and communication of uncertainty, self-adaptation, and explainability and accountability.",
+   "source_id": "openalex-generative-agents",
+   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T00:00:00Z",
+   "authors": [
+    "Massimiliano Luca",
+    "Bruno Lepri",
+    "Riccardo Gallotti",
+    "Stefania Paolazzi",
+    "Mauro Bigi",
+    "Marco Pistore"
+   ],
+   "extra": {
+    "venue": "Frontiers in Big Data",
+    "pdf": "https://www.frontiersin.org/journals/big-data/articles/10.3389/fdata.2026.2042880/pdf",
+    "doi": "https://doi.org/10.3389/fdata.2026.2042880",
+    "cited_by": 36,
+    "type": "article"
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "digital twin",
+    "digital twins"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-03T19:58:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "18182722a6d19915",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 31.79
   },
   "182e71ca4f407794": {
    "id": "182e71ca4f407794",
@@ -12669,7 +12771,7 @@
    "cluster": "201dfa265061782f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.88
+   "hot": 20.2
   },
   "2033c825a48f99e3": {
    "id": "2033c825a48f99e3",
@@ -13418,17 +13520,22 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-03T08:22:53Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "platform",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 28,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "21c9cf5bc491951f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 44.35
+   "hot": 44.35,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:45Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "21cdddd171e04f50": {
    "id": "21cdddd171e04f50",
@@ -15401,12 +15508,17 @@
    "domain_guess": "business",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "business",
-   "score": 43,
+   "score": 20,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:53Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "268d1198708eddae": {
    "id": "268d1198708eddae",
@@ -17627,16 +17739,31 @@
    "domain_guess": "academic",
    "added": "2026-12-03T08:22:53Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 64,
+   "tags": [
+    "用户模拟",
+    "多轮对话",
+    "推理时规划"
+   ],
+   "title_zh": "推理时想象对话走向：用用户模拟器做前瞻规划改进多轮对话回复选择",
+   "summary_zh": "作者提出 imagined-conversation planning，在推理时让模型对每个候选回复想象未来 H 轮对话，用偏好奖励、对话终局得分或两者结合来评估，选出最优回复。在 PRISM 和 ColBench 上与直接采样和 Best-of-K 对比，初步结果显示对话级前瞻有潜力，效果取决于规划目标的选择。",
    "cluster": "2b0f76eeba368df1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 48.54
+   "hot": 32.84,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:34Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "score1": 63,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "2bcb841d9f7f9983": {
    "id": "2bcb841d9f7f9983",
@@ -18028,6 +18155,36 @@
    "score1": 52,
    "score2": 70,
    "model2": "Qwen3.8-27B"
+  },
+  "2d7c0faeb38db3f3": {
+   "id": "2d7c0faeb38db3f3",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5USlpPN0diMVhlY0pLYlRxVVAxWHF4WEt6NE1pRnBIRWZieW53R2xPN3FoOUZ2RXdkVi1rQWFfRHd3Q3NkWjlyQVBaMmZ0d28?oc=5",
+   "title": "物理仿真，仿得真吗？-36氪 - www.36kr.com",
+   "text": "物理仿真，仿得真吗？-36氪 www.36kr.com",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-03T01:38:16Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-03T19:58:51Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "2d917ad3e686d478": {
    "id": "2d917ad3e686d478",
@@ -18763,17 +18920,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 80,
+   "score": 30,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "2ec1e5780451ae02",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.89
+   "hot": 37.89,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:34Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "2ecdb64c16bbd36d": {
    "id": "2ecdb64c16bbd36d",
@@ -20797,12 +20959,17 @@
    "domain_guess": "application",
    "added": "2026-12-03T08:22:53Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 50,
+   "llm": true,
+   "domain": "game",
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:50Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "343827b25d121b9d": {
    "id": "343827b25d121b9d",
@@ -21716,12 +21883,26 @@
    "domain_guess": "application",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 20,
+   "tags": [
+    "兵棋推演",
+    "危机模拟",
+    "北极"
+   ],
+   "title_zh": "Arctic Today 走进一场北极风暴情景兵棋演练",
+   "summary_zh": "Arctic Today 报道了一场以北极风暴为情景的兵棋演练现场。材料只有标题，未说明推演主体、规模，也没有提到 AI 智能体参与。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:50Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 48,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "3693489937970375": {
    "id": "3693489937970375",
@@ -24505,6 +24686,36 @@
    "score2": 80,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "3d348ffb9292490d": {
+   "id": "3d348ffb9292490d",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5pTFI4d0ZReW5iRC0zWElJZWZnSkFSazYyYVNRcTd0ajAwMVlXOXEwc3o3czlOZzRBYmlrcHpHSmswZmhsTEhCSTlrVnA?oc=5",
+   "title": "大晓Mundo：让世界模型真正可编辑、可交互、可仿真 - 凤凰网",
+   "text": "大晓Mundo：让世界模型真正可编辑、可交互、可仿真 凤凰网",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-30T07:55:53Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-03T19:58:51Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "3d4b9e6241c92c02": {
    "id": "3d4b9e6241c92c02",
@@ -28085,12 +28296,23 @@
    "domain_guess": "application",
    "added": "2026-12-03T08:22:53Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 45,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 35,
+   "tags": [
+    "数字孪生",
+    "脑电信号",
+    "生物模拟"
+   ],
+   "title_zh": "Claude 接入活体小鼠脑电信号，三晚构建数字孪生体",
+   "summary_zh": "报道称 Claude 接入活体小鼠的脑电信号，用三个晚上构建出对应的数字孪生体。材料只有标题，来源为小型站点，未说明方法、数据规模与验证方式。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:50Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": true
   },
   "45b3ce91455f3edf": {
    "id": "45b3ce91455f3edf",
@@ -29257,7 +29479,7 @@
    "cluster": "48a877f02d199009",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.57,
+   "hot": 15.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-02T17:38:35Z",
    "relevant": true,
@@ -30432,17 +30654,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 62,
+   "score": 25,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "4bd47cd23cea6661",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.26
+   "hot": 32.26,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "4be2ddb84408c0d9": {
    "id": "4be2ddb84408c0d9",
@@ -32166,7 +32393,7 @@
    "cluster": "4f3478ffa33165fa",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.1,
+   "hot": 20.38,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-02T17:38:40Z",
    "relevant": true,
@@ -35615,13 +35842,32 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-03T08:22:53Z",
-   "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "status": "selected",
+   "llm": true,
+   "domain": "academic",
+   "score": 49,
+   "tags": [
+    "具身智能",
+    "仿真环境",
+    "任务基准"
+   ],
+   "title_zh": "智源TALK：清华大学提出覆盖五大领域30个操作任务的具身智能仿真基准",
+   "summary_zh": "这是智源社区一期讲座的预告或报道，清华大学团队介绍了一个具身智能仿真基准，覆盖五大应用领域、30个仿真操作任务和180种配置。材料只有标题，没有正文，具体方法和结果无法确认。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:53Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 58,
+   "score2": 40,
+   "model2": "Qwen3.8-27B",
+   "applied": false,
+   "cluster": "5620a73c87bd97ec",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 40.24
   },
   "5624aabffcf09c9e": {
    "id": "5624aabffcf09c9e",
@@ -35729,17 +35975,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-03T08:22:53Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 80,
+   "score": 28,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "5635584c5f55c134",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 54.8
+   "hot": 54.8,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:34Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "563e5eb689c5c0c5": {
    "id": "563e5eb689c5c0c5",
@@ -38435,17 +38686,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-02T17:45:03Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 80,
+   "status": "filtered",
+   "llm": true,
+   "domain": "platform",
+   "score": 12,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "5ccd32e6ff9e8ec8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 63.06
+   "hot": 63.06,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:34Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "5cdf7d2359bfaef5": {
    "id": "5cdf7d2359bfaef5",
@@ -39803,6 +40059,40 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "5fd6365f055b5fa9": {
+   "id": "5fd6365f055b5fa9",
+   "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics",
+   "title": "Mistral AI applies language model architecture to vehicle crash physics",
+   "text": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, \"Crashtral,\" calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be released openly on Hugging Face starting in January 2027. The article Mistral AI applies language model architecture to vehicle crash physics appeared first on The Decoder .",
+   "source_id": "rss-the-decoder",
+   "source_name": "The Decoder",
+   "source_group": "aihot",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-03T14:00:08Z",
+   "authors": [
+    "Maximilian Schreiner"
+   ],
+   "extra": {},
+   "kw_score": 38,
+   "kw_terms": [
+    "simulation",
+    "language model",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-03T19:58:51Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 38,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "5fe59e8d79b48b1a": {
    "id": "5fe59e8d79b48b1a",
@@ -43886,7 +44176,7 @@
    "cluster": "6a0e10d4cd044515",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.61,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -49569,17 +49859,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 78,
+   "score": 28,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "7953b8a0a85dec59",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 34.55
+   "hot": 34.55,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "798f36df6a71ed6b": {
    "id": "798f36df6a71ed6b",
@@ -50410,12 +50705,26 @@
    "domain_guess": "application",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 48,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 20,
+   "tags": [
+    "世界模拟器",
+    "具身智能",
+    "训练环境"
+   ],
+   "title_zh": "物原科技发布物理世界模拟器 TensorOrbit，10 秒生成 AI 训练场",
+   "summary_zh": "物原科技发布物理世界模拟器 TensorOrbit，称可在 10 秒内生成供 AI 自主进化训练的场景。材料只有标题，未给出技术细节、验证结果或开放情况。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:50Z",
+   "relevant": false,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 58,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "7a7e4851013385f3": {
    "id": "7a7e4851013385f3",
@@ -51550,6 +51859,45 @@
     "generative-agents"
    ],
    "applied": false
+  },
+  "7d649ec3079c3e33": {
+   "id": "7d649ec3079c3e33",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSE9KY0x5Nkc3Q3piWDRITmJBMnVscFltNGJVeE9BVGFqUVppWmZzUUtRVmVGcDcxOVg2a2g0cVNEUmdwZy1oOEZJMDVQb2xRNFNKVmYxSFBsaVdtUENhZkEzVWNmVXlxV2VmbXcxbHVzbS1qZnlMRjhGTWFVdW5zXzJXRDdDQ3g1Qkh2WmlKZXEwQ1YtcnVnNWtPVkhMOW4yNWROdHM1bHVMeXdGZzQzOVdfb1JVcjlJckNBX0tpVmdsUWNialJ3atIBzgFBVV95cUxQU2hVbzE5Q2w1a1l0U0JZS1NjMkp5NDQ1TlktRWdqb1pnZkpBa0dvWUNmWTR5NmZ4dzNDeVBjR2lrMm1ZenpLb1BrUE1hZ0FsMjhTQ2x3LTd1S2N3dDFNYldhaHpnSVBsSHRhT3haaDhZRFJ4ZzNUR1JfbXV3X0tKZXNhcDQ5Y2kwRGt0SnZ2OHdwalA4dmtVVTdFVVFhY0lYWTVMY3JCaWh2dUE3ZXFwT0JGTnFpNE84UGZrUjRab1M2Zmk5ZS1aMmtnU0hDUQ?oc=5",
+   "title": "AI agents, digital twins to reshape HR operations as organisations move beyond automation - Storyboard18",
+   "text": "AI agents, digital twins to reshape HR operations as organisations move beyond automation Storyboard18",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-03T10:46:02Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 95,
+   "kw_terms": [
+    "digital twin",
+    "digital twins",
+    "ai agent",
+    "ai agents",
+    "agents",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-03T19:58:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "7d649ec3079c3e33",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 70.03
   },
   "7d798b71213f75ec": {
    "id": "7d798b71213f75ec",
@@ -55370,17 +55718,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 77,
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "87b5b51fc30be24b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.7
+   "hot": 37.7,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "881f070e7004c803": {
    "id": "881f070e7004c803",
@@ -59658,7 +60011,7 @@
    "cluster": "909cf98459a6c189",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.69,
+   "hot": 6.51,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -59759,16 +60112,28 @@
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 74,
+   "tags": [
+    "兵棋推演",
+    "认知战",
+    "危机模拟",
+    "指挥决策"
+   ],
+   "title_zh": "认知战兵棋推演与“戈耳工陷阱”：黑噪声如何瓦解指挥参谋的态势感知",
+   "summary_zh": "作者基于2011至2026年在美国、乌克兰、科索沃和菲律宾开展的十五年军民多灾种兵棋推演经验，分析复合危机与认知攻击如何瓦解机构的认知建构。文章用“白噪声”与“黑噪声”模型解释敌方无需说服目标，只需切断可信基线信号即可瘫痪其决策循环，并给出职业军事教育的设计原则。",
    "cluster": "90d59ad88cb08ab4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.06
+   "hot": 19.61,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:34Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
   },
   "90d95cad3128e268": {
    "id": "90d95cad3128e268",
@@ -59988,17 +60353,32 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-03T08:22:53Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 75,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 15,
+   "tags": [
+    "具身智能",
+    "仿真训练",
+    "蒸馏"
+   ],
+   "title_zh": "ActiveMoMa 用仿真中验证过的重试结果蒸馏移动操作智能体，可迁移到真机",
+   "summary_zh": "作者把教师模型对失败技能的回答当作待验证假设，在保存的仿真状态里执行候选重试，用结果监督“重试还是重规划”的决策。学生模型只在仿真中训练，换到另一台机器人后仍能迁移到真机和新任务。",
    "cluster": "9118511a23b43f81",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 56.23
+   "hot": 56.23,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:39Z",
+   "relevant": false,
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "912161c66cf55580": {
    "id": "912161c66cf55580",
@@ -62659,7 +63039,7 @@
    "cluster": "9661adbdf38f0036",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.95,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -62775,7 +63155,7 @@
    "cluster": "967c9f335350f7e8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.33,
+   "hot": 20.58,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-02T17:38:35Z",
    "relevant": true,
@@ -63412,16 +63792,29 @@
    "domain_guess": "academic",
    "added": "2026-12-03T08:22:53Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 70,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 78,
+   "tags": [
+    "合成样本",
+    "社会仿真",
+    "评测基准",
+    "校准"
+   ],
+   "title_zh": "五款大模型生成硅基样本的信念网络与真实人类差异显著",
+   "summary_zh": "作者用世界价值观调查中国样本（3036人、115个态度题）对比DeepSeek、GLM、GPT、Gemini、Grok生成的硅基受访者，发现五个模型的信念网络聚类性和模块度都高于人类，仅28.6%到53.4%的人类显著信念关联被同号恢复。政治文化领域偏差最大，主观社会阶层越低误差增长越快。",
    "cluster": "974cb13d3112f479",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 53.05
+   "hot": 49.99,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:39Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "applied": true
   },
   "9755cd21fabb05ab": {
    "id": "9755cd21fabb05ab",
@@ -63584,12 +63977,27 @@
    "domain_guess": "application",
    "added": "2026-12-03T08:22:53Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 25,
+   "tags": [
+    "兵棋推演",
+    "气候风险",
+    "国家安全"
+   ],
+   "title_zh": "AMOC 崩溃兵棋推演警示欧洲严寒与国家安全风险",
+   "summary_zh": "Beinsure 报道了一场以 AMOC（大西洋经向翻转环流）崩溃为设定的兵棋推演，结论指向欧洲气温骤降与国家安全风险。材料只有标题，未披露推演组织方、参与方与是否使用 AI。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:50Z",
+   "relevant": false,
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "score1": 52,
+   "score2": 25,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "9772ca3115020a24": {
    "id": "9772ca3115020a24",
@@ -63792,7 +64200,7 @@
    "cluster": "979b0111a3cd4e96",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.5,
+   "hot": 20.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-02T17:38:35Z",
    "relevant": true,
@@ -64768,16 +65176,28 @@
    "domain_guess": "platform",
    "added": "2026-12-03T08:22:53Z",
    "status": "selected",
-   "llm": false,
-   "domain": "platform",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "llm": true,
+   "domain": "academic",
+   "score": 66,
+   "tags": [
+    "评测基准",
+    "上下文学习",
+    "机器人仿真"
+   ],
+   "title_zh": "清华提出ICLWorld基准：智能体在屏幕上学规则尚可，到机器人上成功率骤降至26%",
+   "summary_zh": "清华大学团队发布ICLWorld，一个覆盖computer use与robot use的在线上下文学习基准，含30个自建环境、160个任务和630段示范视频。六个前沿模型测试显示，最强模型在电脑操作上成功率76%–82%，机器人操作仅24%–26%。能答对规则不等于能执行，只测单一规则或只在示范情境中测试都会高估智能体能力。",
    "cluster": "990b7476d704f163",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 44.35
+   "hot": 41.26,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:45Z",
+   "relevant": true,
+   "topics": [
+    "eval",
+    "world-env"
+   ],
+   "applied": false
   },
   "9947314626cf5e94": {
    "id": "9947314626cf5e94",
@@ -65494,16 +65914,30 @@
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
    "score": 64,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "tags": [
+    "兵棋推演",
+    "多智能体",
+    "自组织"
+   ],
+   "title_zh": "用量子启发的 QAET-QIG 框架让协作智能体在兵棋推演中自组织",
+   "summary_zh": "作者把对等网络中多个协作智能体建模为合作博弈，提出量子绝热演化变换与量子智能博弈相结合的 QAET-QIG 框架。智能体可借助知识或因果图做单边演化，在极少通信下实现全局优化。框架被应用到一个对抗后勤场景的兵棋构念中，带来分布式参与、负载均衡和信号特征降低等价值。",
    "cluster": "9abfee5a01f3dabf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.66
+   "hot": 23.4,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:39Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 58,
+   "score2": 70,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "9ac49cfd60d09294": {
    "id": "9ac49cfd60d09294",
@@ -65707,16 +66141,29 @@
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 63,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 66,
+   "tags": [
+    "智能体记忆",
+    "沙盒环境",
+    "评测基准"
+   ],
+   "title_zh": "StaleWorld 基准与 DCM 记忆方法：让智能体在环境静默漂移下识别过期记忆",
+   "summary_zh": "作者研究工具型语言智能体面临的环境静默漂移问题：数据库和 API 在会话之间变化，却没有任何外部信号提示。他们构建了 StaleWorld 基准（787 个可执行 AppWorld 任务、3608 个世界），并提出 Derivation-Certificate Memory，把存储的记忆当作需要实时验证的信念。检索式记忆在漂移后准确率从 0.834 跌到 0.184，而 DCM-Core 只降到 0.706，并拒绝了全部 537 个过期证书。",
    "cluster": "9b3a113a53bfffb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.87
+   "hot": 19.38,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:39Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "eval",
+    "framework"
+   ],
+   "applied": false
   },
   "9b65454511cb7536": {
    "id": "9b65454511cb7536",
@@ -67483,12 +67930,26 @@
    "domain_guess": "platform",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 10,
+   "tags": [
+    "数字分身",
+    "合成样本",
+    "用户模拟"
+   ],
+   "title_zh": "OriginalVoices 发布 Twineo 2.0，用数字分身模拟受访者",
+   "summary_zh": "OriginalVoices 推出 Twineo 2.0 数字分身应用。材料只有标题，未说明分身如何构建、能否替代真人样本，以及与真实调研数据的对比结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:53Z",
+   "relevant": false,
+   "topics": [
+    "human-behavior"
+   ],
+   "score1": 48,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "9ed068be6f7623c0": {
    "id": "9ed068be6f7623c0",
@@ -68569,16 +69030,30 @@
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 58,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 70,
+   "tags": [
+    "兵棋推演",
+    "红队对抗",
+    "军事教育"
+   ],
+   "title_zh": "用 AI 红队对抗嵌入军官教育：生成逼真对手提升年轻军官决策信心",
+   "summary_zh": "这篇论文提出把 AI 生成的红队对手放进实时兵棋推演，作为军官教育的核心环节。作者认为 AI 增强的是人的分析能力而非替代它。年轻军官在训练中接触更真实的对手，决策信心、适应性和创造力都会提升。",
    "cluster": "a143f272725d55c7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 0.0
+   "hot": 0.0,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:45Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 60,
+   "score2": 80,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "a19bf5b7231a2d8c": {
    "id": "a19bf5b7231a2d8c",
@@ -68927,17 +69402,22 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-03T08:22:53Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "platform",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "academic",
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "a21051c43157ff66",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 44.35
+   "hot": 44.35,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:45Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a23c85ecaf300719": {
    "id": "a23c85ecaf300719",
@@ -70386,13 +70866,31 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-02T17:45:03Z",
-   "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "status": "selected",
+   "llm": true,
+   "domain": "business",
+   "score": 60,
+   "tags": [
+    "数字孪生",
+    "跨域仿真",
+    "企业平台"
+   ],
+   "title_zh": "富士通开发跨域仿真用数字孪生智能框架",
+   "summary_zh": "据 Bisinfotech 报道，富士通开发了一套面向跨域仿真的数字孪生智能框架。报道只有标题，未披露技术细节、验证结果或应用案例。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:50Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 55,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false,
+   "cluster": "a47bbaaf2e4b3aab",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 35.4
   },
   "a47fdb305498120b": {
    "id": "a47fdb305498120b",
@@ -71471,16 +71969,30 @@
    "domain_guess": "application",
    "added": "2026-12-02T17:45:03Z",
    "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 70,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "llm": true,
+   "domain": "business",
+   "score": 52,
+   "tags": [
+    "多智能体",
+    "谈判",
+    "数字孪生"
+   ],
+   "title_zh": "数字孪生联盟谈判测试床：不同公司的 AI 智能体数秒内达成协议",
+   "summary_zh": "数字孪生联盟发布了一个谈判测试床，来自不同公司的 AI 智能体在其中进行谈判，数秒内就达成协议。材料只有新闻标题，没有披露测试床的具体机制、参与公司、协议内容和验证方式。",
    "cluster": "a6f3c45fa068f434",
-   "cluster_size": 2,
+   "cluster_size": 1,
    "is_lead": true,
-   "hot": 112.76
+   "hot": 35.22,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:45Z",
+   "relevant": true,
+   "topics": [
+    "org"
+   ],
+   "score1": 52,
+   "score2": 85,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "a6fdcc4a5b8eaaa4": {
    "id": "a6fdcc4a5b8eaaa4",
@@ -72388,6 +72900,36 @@
    "score1": 52,
    "score2": 65,
    "model2": "Qwen3.8-27B"
+  },
+  "a957e8c7a7ca8982": {
+   "id": "a957e8c7a7ca8982",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZUVpN1dQbEFQckNFbGNvdVI4OF9JZ1YtU3dJTTl3RUp2RzJsOXJOYXFhR1J3dEc1bExJd0lqaXh4ZERtOThFLVlTZ09HX0VKVVBOcXlNQU9iTDNaRDVFV3BvSU9hNTBsVDdIeElXbnJ3cFphRTZnNTVMQ2pvOWJzMmpncGZ0Q040ZXJYcGIwYlJ6Y0NJN0xNbHlYRjBETFIxMzVfUGVR?oc=5",
+   "title": "Wargame Finds Estonia Could Contain Russian Attack in 2029, but at Heavy Cost - SSBCrack",
+   "text": "Wargame Finds Estonia Could Contain Russian Attack in 2029, but at Heavy Cost SSBCrack",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-03T08:50:15Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-03T19:58:51Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "a97bd54c83b6161f": {
    "id": "a97bd54c83b6161f",
@@ -74348,16 +74890,30 @@
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 76,
+   "tags": [
+    "决策评测",
+    "LLM裁判",
+    "仿真环境",
+    "基准"
+   ],
+   "title_zh": "用 LLM 当裁判模拟开放式长期决策，最强模型仅追平 37%–69% 的效用差距",
+   "summary_zh": "作者提出 LLM-as-Environment 框架，让大模型像兵棋推演中的人类裁判一样判定每次决策的后果，替代硬编码规则来仿真长期开放式决策。基于该框架构建了 FuzzyDecisionBench，含职业规划、创业、NFL 主教练三个环境，并用留出的人类评分、LLM 评分和历史数据做了校准与验证。结果显示最强模型只追平近似最优上界 37.1%–69.1% 的效用差距，且倾向收敛到常规策略。",
    "cluster": "af23aee867d82d9d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.62
+   "hot": 37.46,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:34Z",
+   "relevant": true,
+   "topics": [
+    "wargame",
+    "eval",
+    "world-env"
+   ],
+   "applied": false
   },
   "af45058668cd573a": {
    "id": "af45058668cd573a",
@@ -76239,12 +76795,17 @@
    "domain_guess": "application",
    "added": "2026-12-03T08:22:53Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "academic",
+   "score": 25,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:53Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "b2c485b53a59b6fb": {
    "id": "b2c485b53a59b6fb",
@@ -79079,12 +79640,17 @@
    "domain_guess": "platform",
    "added": "2026-12-03T08:22:53Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 28,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:53Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "bac68c4c09ffe7d6": {
    "id": "bac68c4c09ffe7d6",
@@ -83145,12 +83711,17 @@
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 43,
+   "score": 15,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:45Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "c597620275a0b709": {
    "id": "c597620275a0b709",
@@ -89784,12 +90355,17 @@
    "domain_guess": "business",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "business",
-   "score": 15,
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:56Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "d4d49dd5394f6434": {
    "id": "d4d49dd5394f6434",
@@ -92124,12 +92700,17 @@
    "domain_guess": "platform",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 28,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:53Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "dae935835b9c9345": {
    "id": "dae935835b9c9345",
@@ -92397,6 +92978,40 @@
    "score1": 55,
    "score2": 85,
    "model2": "Qwen3.8-27B"
+  },
+  "dba007e148576570": {
+   "id": "dba007e148576570",
+   "url": "https://siliconangle.com/2026/12/03/mistral-introduces-crashtral-to-bring-physics-ai-simulations-to-automotive-engineering",
+   "title": "Mistral introduces Crashtral to bring physics AI simulations to automotive engineering",
+   "text": "French foundation model developer Mistral AI SAS today announced the launch of its first physics AI model, Crashtral, trained on petabyte-scale simulation data to provide crash simulation data for the automotive industry. Crash simulation presents an extremely difficult engineering problem because a collision involves numerous interconnected physical phenomena unfolding within a fraction of a second. […] The post Mistral introduces Crashtral to bring physics AI simulations to automotive engineering appeared first on SiliconANGLE .",
+   "source_id": "rss-siliconangle-ai",
+   "source_name": "SiliconANGLE · AI",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-03T14:00:58Z",
+   "authors": [
+    "Kyt Dotson"
+   ],
+   "extra": {},
+   "kw_score": 38,
+   "kw_terms": [
+    "simulation",
+    "foundation model",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-03T19:58:51Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 38,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "dbc161157636202c": {
    "id": "dbc161157636202c",
@@ -93109,16 +93724,31 @@
    "domain_guess": "platform",
    "added": "2026-12-02T17:45:03Z",
    "status": "selected",
-   "llm": false,
-   "domain": "platform",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "llm": true,
+   "domain": "academic",
+   "score": 70,
+   "tags": [
+    "评测基准",
+    "具身智能",
+    "机器人仿真"
+   ],
+   "title_zh": "港大XLANG Lab发布RoboWild基准：前沿模型操作真实场景机器人任务成功率仅13.28%",
+   "summary_zh": "香港大学XLANG Lab推出Robot-Use评测基准RoboWild，在物理仿真中搭建38个高密度生活与工作场景，让通用大模型通过工具接口驱动机器人完成341个任务-本体组合。表现最好的Claude Fable 5.2整体加权成功率只有13.28%，在Unitree G1的34个共享任务上五个模型无一成功。结果显示通用具身智能离可用还有很大距离。",
    "cluster": "ddc765104147e571",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.99
+   "hot": 29.6,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:45Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 64,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "ddd3909ac5aee689": {
    "id": "ddd3909ac5aee689",
@@ -94009,7 +94639,7 @@
    "cluster": "dff28a2c09e72983",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.78,
+   "hot": 7.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-01T02:40:37Z",
    "relevant": true,
@@ -94948,7 +95578,7 @@
    "cluster": "e1bea160dec662bd",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.79
+   "hot": 0.0
   },
   "e1cc72e8f9ed637e": {
    "id": "e1cc72e8f9ed637e",
@@ -95332,17 +95962,31 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-03T08:22:53Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "platform",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "academic",
+   "score": 10,
+   "tags": [
+    "兵棋推演",
+    "人才培养",
+    "国家安全"
+   ],
+   "title_zh": "弗吉尼亚理工开设兵棋推演研究生证书项目，面向国家安全决策训练",
+   "summary_zh": "弗吉尼亚理工公共与国际事务学院（SPIA）推出兵棋推演研究生证书项目，面向需要研判未来国家安全挑战的分析人员与决策者，用推演检验设想、暴露风险。项目由 Paul Kearney 提供介绍，未提及 AI 相关内容。",
    "cluster": "e27d0d3403156b20",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 68.69
+   "hot": 68.69,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:45Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 58,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "e2a7006ff05d8867": {
    "id": "e2a7006ff05d8867",
@@ -95743,7 +96387,7 @@
    "cluster": "e329687194d79e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.97,
+   "hot": 6.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-02T17:38:35Z",
    "relevant": true,
@@ -100128,12 +100772,17 @@
    "domain_guess": "application",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:53Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "ee31925e0a34b674": {
    "id": "ee31925e0a34b674",
@@ -101064,12 +101713,23 @@
    "domain_guess": "application",
    "added": "2026-12-03T08:22:53Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 45,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 38,
+   "tags": [
+    "数字孪生",
+    "脑电信号",
+    "生物模拟"
+   ],
+   "title_zh": "Claude Opus 5 接入活体小鼠脑电信号，三晚构建数字孪生体",
+   "summary_zh": "凤凰网科技报道称 Claude Opus 5 接入活体小鼠脑电信号，三个晚上构建出数字孪生体。材料只有标题，未披露实验设计、样本量与结果验证。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:50Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": true
   },
   "f033d2df81ed6a4d": {
    "id": "f033d2df81ed6a4d",
@@ -102205,12 +102865,26 @@
    "domain_guess": "application",
    "added": "2026-12-02T17:45:03Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 20,
+   "tags": [
+    "兵棋推演",
+    "太空军",
+    "盟友协作"
+   ],
+   "title_zh": "美太空军与盟国在 UCF 启动首届 Partner to Win 兵棋推演",
+   "summary_zh": "美国太空军与盟国在中佛罗里达大学（UCF）举办首届“Partner to Win”兵棋推演。材料只有标题，未披露推演内容、参与国名单及是否引入 AI 智能体。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:50Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 50,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "f23f3f241ac47b98": {
    "id": "f23f3f241ac47b98",
@@ -104186,16 +104860,32 @@
    "domain_guess": "academic",
    "added": "2026-12-02T17:45:03Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 59,
+   "tags": [
+    "数字孪生",
+    "具身环境",
+    "real-to-sim",
+    "农业机器人"
+   ],
+   "title_zh": "ARGO 用视觉语言智能体从果园视频重建可物理仿真、能随季节生长的数字孪生",
+   "summary_zh": "作者提出 ARGO 框架，用视觉语言智能体把田间视频重建为仿真就绪的果园场景。每棵树表示为参数化轴向树，既编译出基于欧拉-伯努利梁理论的物理资产，又能模拟从休眠到收获的季节生长。在基准果园视频上，ARGO 在布局定位和三维几何恢复上明显超过现有 real-to-sim 基线。",
    "cluster": "f7a2eeb31163fba6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 43.86
+   "hot": 27.36,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-03T19:43:34Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 58,
+   "score2": 60,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "f7e37f23054d2f1c": {
    "id": "f7e37f23054d2f1c",
