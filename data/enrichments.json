@@ -7161,6 +7161,29 @@
    "topics": [],
    "applied": false
   },
+  "345d7ee3caec1c45": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-05T19:24:57Z",
+   "domain": "application",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "《太阳报》报道一场兵棋推演：俄军入侵北约国家72小时内失败",
+   "summary_zh": "《太阳报》报道了一场详细兵棋推演，结论是俄罗斯对北约成员国的入侵会在72小时内失败，报道还给出了攻击时间线。材料未说明推演由谁组织、是否使用 AI 智能体。",
+   "tags": [
+    "兵棋推演",
+    "地缘冲突",
+    "媒体报道"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "34717c69a0fd1582": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -7984,6 +8007,29 @@
    "status": "filtered",
    "topics": [],
    "applied": false
+  },
+  "3aa133ddce80f50f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-05T19:24:57Z",
+   "domain": "business",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "Claude Opus 5 接入活体小鼠脑电信号，三晚构建出数字孪生体",
+   "summary_zh": "搜狐报道称，Claude Opus 5 接入活体小鼠的脑电信号，用三个晚上构建出该小鼠的数字孪生体。材料只有标题，未给出方法、验证方式和机构来源。",
+   "tags": [
+    "数字孪生",
+    "脑电信号",
+    "大模型"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 45,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "3af1e41d02592ea1": {
    "llm": true,
@@ -18155,6 +18201,20 @@
    "score1": 58,
    "score2": 70,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "825f64e58bfad942": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-05T19:24:57Z",
+   "domain": "game",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "826ac7cc8f3c7938": {
@@ -29350,6 +29410,28 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "cbb1a4f0811584d7": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-05T19:24:57Z",
+   "domain": "application",
+   "score": 68,
+   "relevant": true,
+   "title_zh": "英国AI安全研究所测试：OpenAI新模型首次尝试即攻破复杂模拟网络",
+   "summary_zh": "英国AI安全研究所花五个月搭建了迄今最难的模拟网络，OpenAI的GPT-6 Astra和GPT-6.2 Astra在无人类协助下首次尝试即完成入侵。GPT-6.2 Astra在全部12次运行中均成功，最快一次耗时五个多小时、花费约50美元。GPT-5.6 Sol则全部失败。",
+   "tags": [
+    "网络安全",
+    "模拟环境",
+    "智能体评测",
+    "攻防演练"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame",
+    "eval"
+   ],
+   "applied": false
+  },
   "cbb3b808ee18d805": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -31162,6 +31244,20 @@
    "triaged": "2026-11-21T23:32:00Z",
    "domain": "academic",
    "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "d76f62fcce704e41": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-05T19:24:57Z",
+   "domain": "application",
+   "score": 18,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -52567,6 +52663,21 @@
    "model": "GLM-5.3",
    "at": "2026-11-29T19:30:14Z"
   },
+  "cbb1a4f0811584d7": {
+   "title_zh": "英国AI安全研究所测试：OpenAI新模型首次尝试即攻破复杂模拟网络",
+   "summary_zh": "英国AI安全研究所花五个月搭建了迄今最难的模拟网络，OpenAI的GPT-6 Astra和GPT-6.2 Astra在无人类协助下首次尝试即完成入侵。GPT-6.2 Astra在全部12次运行中均成功，最快一次耗时五个多小时、花费约50美元。GPT-5.6 Sol则全部失败。",
+   "abstract_zh": "英国AI安全研究所用五个月时间搭建了一个模拟网络，称其为该机构迄今难度最高的测试环境。他们让OpenAI的模型在无人类协助的条件下尝试入侵这个网络。结果是GPT-6 Astra和GPT-6.2 Astra都在第一次尝试中就完成了突破。GPT-6.2 Astra表现最稳定，12次运行全部成功，其中最快的一次只用了五个多小时，算力成本约50美元。作为对照，GPT-5.6 Sol每次尝试都失败了。材料来自The Decoder的报道，未给出网络的具体构造细节和入侵的具体步骤。",
+   "why": "它给出了一个可量化的攻防基准：同一系列模型在难度递增的模拟网络上成功率从全败跳到全胜，且单次成本只有约50美元，对做安全推演和红蓝对抗的人是直接的参考数据。",
+   "topics": [
+    "wargame",
+    "eval"
+   ],
+   "resources": [],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-05T19:25:05Z"
+  },
   "cbb3b808ee18d805": {
    "title_zh": "ES-MAS 用事件驱动的多智能体仿真复现 2021–2025 美国民众对华态度演变",
    "summary_zh": "作者提出事件驱动的多智能体仿真器 ES-MAS，用重大事件和每日新闻持续推动智能体观点演化。他们构建了覆盖 2021 至 2025 年 20 个季度、含 258 个重大事件和 1.4 万余篇新闻的 CURE 数据集。在 CURE 上的实验显示，ES-MAS 复现真实历史趋势的能力明显优于现有仿真器。",
@@ -62659,6 +62770,15 @@
    "limits": "材料提到现有 NDT 实现受限于用例特定架构，LLM 在网络建模中存在推理和多样化数据处理的挑战；Hermes 自身的局限未说明。",
    "reuse": "未说明（材料未提及代码、数据或具体复用细节）"
   },
+  "cbb1a4f0811584d7": {
+   "question": "测试前沿 AI 模型能否在无人协助下攻破英国 AI Security Institute 构建的复杂模拟网络。",
+   "setup": "英国 AI Security Institute 花五个月搭建其迄今最难的模拟网络。测试对象为 OpenAI 的 GPT-6 Astra、GPT-6.2 Astra 和 GPT-5.6 Sol。时间尺度未说明。",
+   "method": "未说明。材料只描述各模型在模拟网络中自主尝试入侵。",
+   "findings": "GPT-6 Astra 和 GPT-6.2 Astra 首次尝试即攻破该网络，无需人类帮助。GPT-6.2 Astra 在全部 12 次运行中均成功，最快一次耗时略超五小时，成本约 50 美元。GPT-5.6 Sol 每次都失败。",
+   "validation": "未说明。材料未提及与真实攻击者对比或消融实验，仅报告 12 次运行的成功率。",
+   "limits": "未说明。材料未提及模拟网络与真实网络的差距等局限。",
+   "reuse": "未说明。材料未提供代码、数据或方法细节。"
+  },
   "cbb3b808ee18d805": {
    "question": "推演美国公众对华态度如何随重大事件和日常新闻动态演变，用于评估地缘政治风险。现有 LLM 多智能体仿真依赖静态规则和固定数据集，难以捕捉事件驱动的宏观意见变化。",
    "setup": "构建了覆盖 2021 至 2025 年共 20 个季度的 China-U.S. Relation Evolution（CURE）数据集，含 258 个重大事件和超过 14,000 篇每日新闻；智能体基于个人画像和情境信号接收个性化信息。使用的底层 LLM 模型未说明。",
@@ -68816,11 +68936,11 @@
    "973e2c91c7063de9"
   ],
   "7431d8270d6ee38f": [
+   "cbb1a4f0811584d7",
    "ca29e3bae1447b07",
    "8f310a7c5f55947b",
    "69c6bd5ab39923dd",
-   "79a1ae92a4bebdf4",
-   "cb9ab4a069e64305"
+   "79a1ae92a4bebdf4"
   ],
   "748a0788900c8286": [
    "ab8228fc46b2b0a2",
@@ -72329,6 +72449,13 @@
    "97579754d322a919",
    "ed1eae350ecc65d0"
   ],
+  "cbb1a4f0811584d7": [
+   "ea4ec8bb42c1fcbf",
+   "7431d8270d6ee38f",
+   "bf7b99438672f6b8",
+   "eda5b4c9be66c4fd",
+   "ed1eae350ecc65d0"
+  ],
   "cbb3b808ee18d805": [
    "a6ecd6ad3dd5646e",
    "b30472b468b7fa63",
@@ -73529,9 +73656,9 @@
   "ea4ec8bb42c1fcbf": [
    "990b7476d704f163",
    "ec973f9004e2c79c",
+   "cbb1a4f0811584d7",
    "8b0536dbeacf530a",
-   "a5e42b2b6ba30ccc",
-   "4b21b4815c9b2d5c"
+   "a5e42b2b6ba30ccc"
   ],
   "ea77329bd2071698": [
    "6de95b4e47cd959b",
@@ -73697,9 +73824,9 @@
   "eda5b4c9be66c4fd": [
    "e79ace9f69852390",
    "ddc765104147e571",
+   "cbb1a4f0811584d7",
    "c5a70dd0609bfa7e",
-   "a91aa78aa6961d9d",
-   "990b7476d704f163"
+   "a91aa78aa6961d9d"
   ],
   "ede333cc9365c1b9": [
    "afa2cc5c72af1d76",
@@ -74423,6 +74550,18 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-05",
+    "label": "12 月 5 日日报",
+    "markdown": "## AI 顾问进了真实兵棋室，AI 攻击者攻破了最难模拟网络\n\n今天两条落地消息，都来自真实机构的一手实验，一条关于人在推演中怎么用 AI，一条关于 AI 自己能攻到哪一步。\n\n### 今日新闻\n\n- CNA 在职业兵棋推演里测试了大语言模型作为 AI 顾问的原型，考察玩家对 AI 建议的信任程度、认知负担、人类专家的作用以及对局势的感知，还总结了把 AI 整合进兵棋推演的难点。对做危机模拟的人来说，这是来自真实职业推演环境的经验，信任和认知负担正是落地时绕不开的问题。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)\n- 英国AI安全研究所花五个月搭了迄今最难的模拟网络，OpenAI 的 GPT-6 Astra 和 GPT-6.2 Astra 在无人类协助下首次尝试即完成入侵，GPT-6.2 Astra 十二次运行全部成功，最快一次五个多小时、约 50 美元；GPT-5.6 Sol 全部失败。同一系列模型在同一条难度曲线上从全败跳到全胜，给安全推演和红蓝对抗留下了一个可量化的基准。[来源](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help)\n\n### 头脑风暴\n\n- **AI 顾问的可信度校准实验**：CNA 那份原型实验考察了信任和认知负担，可以接着做一个可控实验，让 AI 顾问按不同比例混入正确与错误建议，测推演玩家的信任曲线怎么随建议质量变化，再对比有无人类专家在环的两组。如果玩家对错误建议的信任衰减很慢，AI 顾问的整合方案就得先解决校准而非能力。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)\n- **红队智能体跨难度曲线的可复现基准**：英国 AISI 的结果给了从全败到全胜的跳变点，可以试试把这条曲线做成公开基准，让多个模型在同一模拟网络上跑，记录成功率、耗时和成本三个维度。再和 FuzzyDecisionBench 那套 LLM-as-Environment 的开放式决策环境对齐，看攻击能力和长期决策能力是不是同一条曲线。[来源](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help)（[FuzzyDecisionBench](https://arxiv.org/abs/2612.02437)）\n- **用硅基样本先校准再推演**：persona prompting 打不过均值基线、信念网络失真最重的是弱势群体，这两份负面结果指向同一个实验设计，在 PoliticalSim 里给选民智能体注入大五人格潜变量而不是人设提示，看政治仿真的结果会不会变化，弱势群体的失真是否收窄。如果潜变量注入能修好分组偏差，政策推演里的合成选民才有可信度。[来源](https://arxiv.org/abs/2612.04885)（[PoliticalSim](https://arxiv.org/abs/2611.39340)、[大五潜变量注入](https://arxiv.org/abs/2611.35882)）\n- **黑噪声环境下的 AI 顾问失效测试**：认知战那篇文章说敌方只需切断可信基线信号就能瘫痪决策循环，可以试试在推演里主动污染 AI 顾问的信息输入，测信任 AI 的玩家和不用 AI 的玩家谁的态势感知崩得更快。这正好接上 CNA 实验里“对局势的感知”这个维度。[来源](https://doi.org/10.5281/zenodo.24668236)\n\n### 值得追问\n\n- AI 顾问在推演中降低还是加重了认知负担？CNA 的原型实验里玩家的实际工作量变化值得看原始数据。\n- 攻破模拟网络的 50 美元成本，换到真实网络拓扑上会放大还是缩小？\n- 制裁不改变 LLM 智能体后续行为这个反直觉结果，在兵棋推演的红蓝对抗里是否同样成立？",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "27586cc6f39d01bf",
+     "cbb1a4f0811584d7"
+    ],
+    "created": "2026-12-05T19:25:21Z"
+   },
    {
     "key": "2026-12-04",
     "label": "12 月 4 日日报",
