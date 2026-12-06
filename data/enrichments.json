@@ -3663,6 +3663,30 @@
    "topics": [],
    "applied": false
   },
+  "1a38e1c70c696f8a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T01:48:03Z",
+   "domain": "application",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "100 名专家推演大西洋关键洋流崩溃，复盘推演过程与结论",
+   "summary_zh": "《卫报》报道 100 名专家围绕大西洋经向翻转环流崩溃做了一次推演演练，并给出推演中发生的情况。材料只有标题，未说明是否使用 AI 智能体或模型驱动。",
+   "tags": [
+    "情景推演",
+    "气候风险",
+    "专家演练"
+   ],
+   "status": "filtered",
+   "topics": [
+    "policy",
+    "wargame"
+   ],
+   "score1": 58,
+   "score2": 25,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "1a441ed6cf9fa02f": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -9483,6 +9507,20 @@
    "topics": [],
    "applied": false
   },
+  "43ee0feed772de49": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T01:48:03Z",
+   "domain": "game",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "4416ecc5ca10c341": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10132,6 +10170,29 @@
    ],
    "score1": 52,
    "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "49f73a1772c78ae4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T01:48:03Z",
+   "domain": "game",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "R星确认 GTA6 拥有超过 3.3 万个独特 NPC",
+   "summary_zh": "R星确认《GTA6》中有超过 3.3 万个独特 NPC。材料只有标题，没有说明这些 NPC 是否由 AI 驱动、行为如何生成。",
+   "tags": [
+    "AI NPC",
+    "游戏",
+    "GTA6"
+   ],
+   "status": "filtered",
+   "topics": [
+    "game"
+   ],
+   "score1": 40,
+   "score2": 15,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -11334,6 +11395,29 @@
    "score2": 72,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "50f4edb44d5ab3b5": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T01:48:03Z",
+   "domain": "application",
+   "score": 30,
+   "relevant": false,
+   "title_zh": "兵棋推演显示俄军入侵爱沙尼亚将造成惨重伤亡",
+   "summary_zh": "Perspectify 报道一场兵棋推演，结论是若俄罗斯入侵爱沙尼亚，战况将极为血腥。材料只有标题，未交代推演主办方、规则与是否引入 AI 智能体。",
+   "tags": [
+    "兵棋推演",
+    "地缘政治",
+    "北约"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "50fa9e7118f6b71e": {
    "llm": true,
@@ -13532,6 +13616,20 @@
    "score1": 63,
    "score2": 78,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "5f3fec4363f90836": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T01:48:03Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "5f419b89884109ca": {
@@ -27325,6 +27423,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "bd09d49016ed45ef": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T01:48:03Z",
+   "domain": "application",
+   "score": 5,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "bd19589f19b1a0b9": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -31699,6 +31811,20 @@
    "topics": [],
    "applied": false
   },
+  "dab27a734a5af917": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T01:48:05Z",
+   "domain": "game",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "dae935835b9c9345": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -32161,6 +32287,26 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "de63ed1a804246c8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T01:48:03Z",
+   "domain": "game",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "动视申请专利：用玩家语音聊天数据训练会骂人的 AI NPC",
+   "summary_zh": "动视提交专利申请，用语音聊天内容训练 AI NPC 说出攻击性台词。材料只有标题，没有说明训练方法、数据规模和是否已用于《使命召唤》。",
+   "tags": [
+    "AI NPC",
+    "游戏",
+    "专利"
+   ],
+   "status": "filtered",
+   "topics": [
+    "game"
+   ],
+   "applied": false
+  },
   "de6f83a94f9c3ead": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -32574,6 +32720,20 @@
    "triaged": "2026-11-21T17:39:47Z",
    "domain": "academic",
    "score": 25,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "e18a0c7ce2fa25c5": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T01:48:03Z",
+   "domain": "application",
+   "score": 5,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
