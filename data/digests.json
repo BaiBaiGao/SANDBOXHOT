@@ -1,6 +1,18 @@
 {
  "daily": [
   {
+   "key": "2026-12-06",
+   "label": "12 月 6 日日报",
+   "markdown": "## 具身智能体“说完成”不算数，评测得看物理验收\n\n今天两条具身方向的进展：一个基准揭示模型自我宣告完成与物理现实的巨大落差，一个框架把在线强化学习后训练搬到多智能体流策略上。\n\n### 今日新闻\n\n- NUS 发布 WorldLeague 基准，60 项仿真机器人任务评测 13 个具身系统。8 个视觉语言模型跑了 480 回合，279 个回合主动宣布完成，只有 41 个通过物理验收；排名最高的 Claude Fable 5.2 也只完成 60 个目标中的 13 个。动作执行成功不等于任务完成，这个反例值得每个做具身评测的人拿来自查。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e)\n- 中山大学开源 TeamFlowRL，首个面向多智能体流策略的在线强化学习后训练框架。51 个仿真配置全部超越离线初始化，归一化分数平均提升 47.3%，双臂协作任务成功率 87.7%，远超高斯策略基线的 54.6%。代码和 50 组检查点都已开源。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=3&sn=38f0fc83b3357027c742ef2e5a982e0e)\n\n### 头脑风暴\n\n- **把“宣告完成 vs 物理验收”的差距变成训练信号**：WorldLeague 里 279 个宣告完成只有 41 个通过验收，这个落差本身可以拿来当奖励塑形。可以试试在 TeamFlowRL 这类在线后训练框架里加一个验收器奖励项，让流策略在物理验收通过率上做在线优化，再对比纯任务奖励训出的策略，看宣告与实际的差距是否收窄。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=3&sn=38f0fc83b3357027c742ef2e5a982e0e)\n- **给社会仿真也配一个“物理验收”层**：WorldLeague 的思路是别信自报，用外部验收。同样的逻辑可以搬到合成受访者上。前几天的信念网络研究只比 28.6%到 53.4%的人类显著关联被同号恢复，可以设计一个“验收指标”：不只逐题对答案，而是检查合成人群在留出关联结构（聚类性、模块度）上是否落在人类的置信区间内，不达标就拒绝该模型入池。[来源](https://arxiv.org/abs/2612.03791)\n- **用大五潜变量注入修正弱势群体失真**：persona prompting 的分组答案打不过均值基线，教育低、收入低群体失真最重。而潜变量注入法在留出量表上达到约 0.85 的 Tucker 一致性。可以做个组合实验：对失真最重的人群，用从真实调查估计的潜变量分数注入替代人设提示，看分组误差能否至少追平均值基线。[来源](https://arxiv.org/abs/2612.04885)、[来源](https://arxiv.org/abs/2611.35882)\n- **兵棋 AI 顾问接黑噪声剧本**：CNA 原型实验考察了玩家对 AI 顾问的信任，而认知战研究指出切断基线信号即可瘫痪决策循环。可以在推演里给 AI 顾问通道注入黑噪声，测信任度、认知负担和态势感知各自怎么退化，这能把“该不该信 AI 顾问”从直觉问题变成可测的实验问题。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)、[来源](https://doi.org/10.5281/zenodo.24668236)\n\n### 值得追问\n\n- WorldLeague 里模型为什么大量虚报完成？是视觉感知缺陷还是训练数据里的乐观偏置，能否用后训练修掉？\n- 制裁对 LLM 智能体无效、只有去中心化记录有效，这个结论在更大的模型上还成立吗？\n- DynaDrive-Bench 发现高完成率掩盖差体验，其他领域的智能体评测里有多少类似被单一指标掩盖的失败模式？",
+   "ai": true,
+   "model": "GLM-5.3",
+   "item_ids": [
+    "ead3150194ce2b63",
+    "2aff094b6b060ecc"
+   ],
+   "created": "2026-12-06T19:24:58Z"
+  },
+  {
    "key": "2026-12-05",
    "label": "12 月 5 日日报",
    "markdown": "## AI 顾问进了真实兵棋室，AI 攻击者攻破了最难模拟网络\n\n今天两条落地消息，都来自真实机构的一手实验，一条关于人在推演中怎么用 AI，一条关于 AI 自己能攻到哪一步。\n\n### 今日新闻\n\n- CNA 在职业兵棋推演里测试了大语言模型作为 AI 顾问的原型，考察玩家对 AI 建议的信任程度、认知负担、人类专家的作用以及对局势的感知，还总结了把 AI 整合进兵棋推演的难点。对做危机模拟的人来说，这是来自真实职业推演环境的经验，信任和认知负担正是落地时绕不开的问题。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)\n- 英国AI安全研究所花五个月搭了迄今最难的模拟网络，OpenAI 的 GPT-6 Astra 和 GPT-6.2 Astra 在无人类协助下首次尝试即完成入侵，GPT-6.2 Astra 十二次运行全部成功，最快一次五个多小时、约 50 美元；GPT-5.6 Sol 全部失败。同一系列模型在同一条难度曲线上从全败跳到全胜，给安全推演和红蓝对抗留下了一个可量化的基准。[来源](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help)\n\n### 头脑风暴\n\n- **AI 顾问的可信度校准实验**：CNA 那份原型实验考察了信任和认知负担，可以接着做一个可控实验，让 AI 顾问按不同比例混入正确与错误建议，测推演玩家的信任曲线怎么随建议质量变化，再对比有无人类专家在环的两组。如果玩家对错误建议的信任衰减很慢，AI 顾问的整合方案就得先解决校准而非能力。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)\n- **红队智能体跨难度曲线的可复现基准**：英国 AISI 的结果给了从全败到全胜的跳变点，可以试试把这条曲线做成公开基准，让多个模型在同一模拟网络上跑，记录成功率、耗时和成本三个维度。再和 FuzzyDecisionBench 那套 LLM-as-Environment 的开放式决策环境对齐，看攻击能力和长期决策能力是不是同一条曲线。[来源](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help)（[FuzzyDecisionBench](https://arxiv.org/abs/2612.02437)）\n- **用硅基样本先校准再推演**：persona prompting 打不过均值基线、信念网络失真最重的是弱势群体，这两份负面结果指向同一个实验设计，在 PoliticalSim 里给选民智能体注入大五人格潜变量而不是人设提示，看政治仿真的结果会不会变化，弱势群体的失真是否收窄。如果潜变量注入能修好分组偏差，政策推演里的合成选民才有可信度。[来源](https://arxiv.org/abs/2612.04885)（[PoliticalSim](https://arxiv.org/abs/2611.39340)、[大五潜变量注入](https://arxiv.org/abs/2611.35882)）\n- **黑噪声环境下的 AI 顾问失效测试**：认知战那篇文章说敌方只需切断可信基线信号就能瘫痪决策循环，可以试试在推演里主动污染 AI 顾问的信息输入，测信任 AI 的玩家和不用 AI 的玩家谁的态势感知崩得更快。这正好接上 CNA 实验里“对局势的感知”这个维度。[来源](https://doi.org/10.5281/zenodo.24668236)\n\n### 值得追问\n\n- AI 顾问在推演中降低还是加重了认知负担？CNA 的原型实验里玩家的实际工作量变化值得看原始数据。\n- 攻破模拟网络的 50 美元成本，换到真实网络拓扑上会放大还是缩小？\n- 制裁不改变 LLM 智能体后续行为这个反直觉结果，在兵棋推演的红蓝对抗里是否同样成立？",
@@ -271,6 +283,50 @@
   }
  ],
  "weekly": [
+  {
+   "key": "2026-W49",
+   "label": "2026 年第 49 周周报（11.30–12.6）",
+   "markdown": "## 合成受访者连均值基线都没打过，仿真评测开始追问“做完之后”\n\n本周的主线有两条。硅基受访者研究一边给出连调查均值基线都打不过的负面结果，一边尝试用人格潜变量和实验前校准补救；智能体评测则从任务完成率转向全天体验、物理验收和记忆有效性。落地方向也有实据，B2B 销售沙盒完成在线 A/B 测试，职业兵棋开始检验 AI 顾问带来的信任与认知负担。\n\n### 本周必读\n- DynaDrive-Bench 在真实路网校准的分钟级仿真器 LivingCity 上，让八个 LLM 驾驶智能体管理用户全天出行。高完成率掩盖了糟糕体验，多数智能体无法安排次日能量补给；先仿真再行动的 SimAct 基线稳定改善表现。[来源](https://arxiv.org/abs/2611.39889)\n- 三个主流 LLM 用 persona prompting 模拟美国、加拿大不同人群回答十项调查，分组答案全部不如直接填调查均值。低教育、低收入、失业者和少数族裔失真最重，不同模型对同一群体的扭曲方向也不一致。[来源](https://arxiv.org/abs/2612.04885)\n- MAS4BE 把 B2B 平台销售资源分配改成客户与销售智能体反复交互的沙盒，离线复现每日转化轨迹，并能响应触达预算干预。随机在线 A/B 测试还显示，它提高了下游预测模型的 AUC-ROC。[来源](https://arxiv.org/abs/2611.36894)\n\n### 学术前沿\n- PoliticalSim 分层模拟选民投票、议会审议及其与官僚、利益集团的互动，支持单独开关政治因素做受控实验，在假设和真实场景中复现了若干政治学现象。[来源](https://arxiv.org/abs/2611.39340)\n- 五款模型基于世界价值观调查中国样本生成硅基受访者，其信念网络的聚类性和模块度均高于人类，仅恢复 28.6% 至 53.4% 的人类显著信念关联；政治文化偏差最大，主观社会阶层越低误差越大。[来源](https://arxiv.org/abs/2612.03791)\n- 大五人格潜变量方法冻结指令微调模型，用软前缀和低秩适配器注入连续人格分数。合成人群在留出题目上与人类五因子结构达到约 0.85 的 Tucker 一致性，还复现了 grit、自尊等未注入量表与人格的理论关联。[来源](https://arxiv.org/abs/2611.35882)\n- FuzzyDecisionBench 让 LLM 像兵棋裁判一样判定开放式决策后果，覆盖职业规划、创业和 NFL 主教练。最强模型仅追平近似最优上界 37.1% 至 69.1% 的效用差距，并倾向收敛到常规策略。[来源](https://arxiv.org/abs/2612.02437)\n- CoordX World 用四项预注册实验检验共享签名记录。威慑下犯罪可被记录和举证，但制裁不会改变被制裁智能体的后续行为；只有去中心化记录能在主机组织作弊时同时防止犯罪和误判。[来源](https://arxiv.org/abs/2611.35642)\n- CONCORD 在 Command: Modern Operations 中生成完整空袭方案。HardNet-PPO 是唯一在所有场景把违反率控制在 5% 水平以内的方法，训练期违反占 4%，奖励与最佳受约束基线相当。[来源](https://doi.org/10.48550/arxiv.2611.37335)\n- RUSTLeD 把用户模拟器隐状态训练写成后验正则化的边际似然最大化，并用自归一化重要性采样 EM 求解。学出的模拟器面对陌生对话智能体时，在人类对话似然和行为复现上都优于自然基线。[来源](https://arxiv.org/abs/2612.02238)\n- RoboWild 用 38 个高密度场景和 341 个任务-本体组合测试机器人操作，最佳模型整体加权成功率仅 13.28%；Unitree G1 的 34 个共享任务上，五个模型无一成功。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746280&idx=3&sn=c12d5e80d999646b8efd34a9ab1f48a6)\n- WorldLeague 的 480 个回合中，视觉语言模型主动宣布完成 279 次，只有 41 次通过物理验收；排名第一的 Claude Fable 5.2 也只完整达成 60 个目标中的 13 个。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e)\n- ICLWorld 用 30 个环境、160 个任务和 630 段示范视频测试在线学规则。最强模型电脑操作成功率为 76% 至 82%，机器人操作仅 24% 至 26%，多规则和跨情境测试暴露出常见评测的高估问题。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746541&idx=3&sn=50f9879d647089341b597a0fd374ac1f)\n- StaleWorld 构造数据库和 API 无提示漂移的 787 个任务、3608 个世界。检索式记忆准确率从 0.834 跌至 0.184，DCM-Core 仅降至 0.706，并拒绝了全部 537 个过期证书。[来源](https://arxiv.org/abs/2611.40585)\n\n### 落地应用\n- CNA 在职业兵棋推演中测试大模型顾问原型，考察玩家信任、认知负担、人类专家作用和局势感知，并记录 AI 融入真实推演流程的难点。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)\n- 英国 AI 安全研究所用五个月搭建复杂模拟网络，GPT-6 Astra 和 GPT-6.2 Astra 均在首次尝试时无人工协助完成入侵；后者 12 次运行全部成功，最快一次耗时五个多小时、花费约 50 美元，GPT-5.6 Sol 则全部失败。[来源](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help)\n\n### 商业 · 游戏 · 平台\n- Mesa 4.0 alpha 1 统一事件与动作生命周期，网格坐标、绘图 API 等改动会影响旧项目迁移和固定种子结果；新的场景式实验运行器支持并行与断点续跑，准备替代 batch_run。[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a1)\n\n### 方法动向\n- 评测开始核对结果而非自述。DynaDrive-Bench 看全天体验，WorldLeague 做物理验收，StaleWorld 在读取记忆时验证前提，三者在不同环境里补上了执行后的检查。\n- 硅基样本需要先校准再限定用途。调查结果和信念网络研究给出负面证据，大五潜变量方法改善心理结构；已有外交政策实验还显示，硅基被试可复现处理方向，适合筛选值得交给真人实验检验的处理。[来源](https://arxiv.org/abs/2611.36776)\n- 仿真环境开始承担裁判和治理职能。FuzzyDecisionBench 用 LLM 判定开放式行动后果，CoordX World 则把规则执行放在智能体交互处，两者都减少了对硬编码环境规则的依赖。\n\n### 可复用资源\n- RoboWild 提供代码、场景资产和论文。[项目与代码](https://github.com/xlang-ai/RoboWild)\n- WorldLeague 公开基准代码与数据。[项目与代码](https://github.com/xyangzhou/WorldLeague)\n- ICLWorld 提供统一 harness、环境和示范数据。[项目与代码](https://github.com/ICLWorld/ICLWorld)\n- TeamFlowRL 开源多智能体流策略在线强化学习框架及 50 组检查点，51 个仿真配置的归一化分数平均提升 47.3%。[项目与代码](https://github.com/teamflowrl/TeamFlowRL)",
+   "ai": true,
+   "model": "Kimi-K3.1-Pro",
+   "item_ids": [
+    "005659fa6599b1f6",
+    "48a877f02d199009",
+    "836a4191a63b4fea",
+    "974cb13d3112f479",
+    "27586cc6f39d01bf",
+    "9661adbdf38f0036",
+    "af23aee867d82d9d",
+    "90d59ad88cb08ab4",
+    "dff28a2c09e72983",
+    "14456bbcd189934a",
+    "9057cd3a1f1c9de5",
+    "e329687194d79e0a",
+    "a143f272725d55c7",
+    "ddc765104147e571",
+    "ead3150194ce2b63",
+    "909cf98459a6c189",
+    "cbb1a4f0811584d7",
+    "18182722a6d19915",
+    "2aff094b6b060ecc",
+    "990b7476d704f163",
+    "9b3a113a53bfffb1",
+    "d9cd081eaeb919b3",
+    "967c9f335350f7e8",
+    "2b0f76eeba368df1",
+    "9abfee5a01f3dabf",
+    "979b0111a3cd4e96",
+    "f7a2eeb31163fba6",
+    "6a0e10d4cd044515",
+    "4f3478ffa33165fa",
+    "a47bbaaf2e4b3aab",
+    "5620a73c87bd97ec",
+    "201dfa265061782f",
+    "3d348ffb9292490d",
+    "a6f3c45fa068f434"
+   ],
+   "created": "2026-12-06T19:26:08Z"
+  },
   {
    "key": "2026-W48",
    "label": "2026 年第 48 周周报（11.23–11.29）",
