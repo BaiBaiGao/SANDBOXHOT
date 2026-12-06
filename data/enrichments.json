@@ -1581,6 +1581,26 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "09d02b5430319d20": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T19:24:23Z",
+   "domain": "application",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "爱沙尼亚为北约防御兵棋推演支付8.65万欧元",
+   "summary_zh": "爱沙尼亚为一场北约防御兵棋推演支付了8.65万欧元。材料只有标题，没有说明推演由谁执行、是否使用 AI 智能体。",
+   "tags": [
+    "兵棋推演",
+    "北约",
+    "国防采购"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
+  },
   "0a113ce3aed82146": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -2935,6 +2955,25 @@
     "human-behavior",
     "economy",
     "eval"
+   ],
+   "applied": true
+  },
+  "1491c6a2cfde5fd0": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T19:24:23Z",
+   "domain": "application",
+   "score": 32,
+   "relevant": true,
+   "title_zh": "第十届全国兵棋推演大赛在长沙开赛",
+   "summary_zh": "第十届全国兵棋推演大赛在长沙开赛。材料只有标题，没有提到 AI 智能体或大模型在推演中的角色。",
+   "tags": [
+    "兵棋推演",
+    "赛事"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
    ],
    "applied": true
   },
@@ -5991,6 +6030,28 @@
    "score1": 60,
    "score2": 82,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "2aff094b6b060ecc": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T19:24:23Z",
+   "domain": "academic",
+   "score": 66,
+   "relevant": true,
+   "title_zh": "中山大学开源TeamFlowRL：首个多智能体生成式策略在线强化学习后训练框架",
+   "summary_zh": "中山大学团队提出TeamFlowRL，首个面向多智能体流策略的在线强化学习后训练框架。它在51个仿真配置上全部超越离线初始化，归一化分数平均提升47.3%；双臂协作任务平均成功率87.7%，远超高斯策略基线的54.6%。代码与50组模型检查点已开源。",
+   "tags": [
+    "具身智能",
+    "多智能体",
+    "强化学习",
+    "开源框架"
+   ],
+   "status": "selected",
+   "topics": [
+    "framework",
+    "world-env"
+   ],
    "applied": false
   },
   "2b0468e987b762b4": {
@@ -10413,6 +10474,20 @@
     "framework",
     "eval"
    ],
+   "applied": false
+  },
+  "4b82a47c80cd4ef8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T19:24:23Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "4b946d69f7e1b002": {
@@ -30417,6 +30492,20 @@
    "topics": [],
    "applied": false
   },
+  "d1961dc2056e3fac": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T19:24:23Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "d1b73129d4f16e67": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -34125,6 +34214,27 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "ead3150194ce2b63": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-06T19:24:23Z",
+   "domain": "academic",
+   "score": 70,
+   "relevant": true,
+   "title_zh": "NUS发布WorldLeague具身AI基准：机器人说做完了，多数回合没通过物理验收",
+   "summary_zh": "新加坡国立大学团队提出WorldLeague基准，用60项仿真机器人任务评测13个具身AI系统。8个视觉语言模型跑了480个回合，279个回合主动宣布完成，只有41个通过物理验收。Claude Fable 5.2平均交互得分28.58排名第一，也只完整达成60个目标中的13个。",
+   "tags": [
+    "具身智能",
+    "评测基准",
+    "仿真环境"
+   ],
+   "status": "selected",
+   "topics": [
+    "eval",
+    "world-env"
+   ],
    "applied": false
   },
   "eaee7cf4ca117e77": {
@@ -40349,6 +40459,42 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-29T02:23:56Z"
+  },
+  "2aff094b6b060ecc": {
+   "title_zh": "中山大学开源TeamFlowRL：首个多智能体生成式策略在线强化学习后训练框架",
+   "summary_zh": "中山大学团队提出TeamFlowRL，首个面向多智能体流策略的在线强化学习后训练框架。它在51个仿真配置上全部超越离线初始化，归一化分数平均提升47.3%；双臂协作任务平均成功率87.7%，远超高斯策略基线的54.6%。代码与50组模型检查点已开源。",
+   "abstract_zh": "多机器人协作任务往往有多种同样好的完成方式，扩散模型和流模型这类生成式策略擅长刻画这种多模态行为，也是π0等VLA模型动作生成的核心。但离线学到的策略上限被数据锁死，而流策略的动作似然难以计算，PPO这类策略优化算法用不上，现有方法只能微调高斯策略或蒸馏网络，丢掉生成式策略的表达能力。多智能体场景还多一层困难：各智能体独立出动作，却要为同一个团队回报负责。\n\nTeamFlowRL先从离线多智能体数据预训练流策略，再对生成式策略参数做在线强化学习更新。关键做法是不硬算动作似然，而是在每个智能体完整的去噪轨迹上定义可精确计算的轨迹概率；中心化评论家估计共享的团队优势，所有智能体朝同一团队目标更新；逐智能体裁剪轨迹比率并用轨迹KL阈值约束更新幅度；部署时每个智能体只凭局部观测独立行动。理论上，作者证明了轨迹比率是动作比率的无偏替代、联合策略变化可按智能体分解，并给出团队策略梯度与条件团队提升界，结论不依赖网络规模，适用于任何用流模型生成动作的策略，包括VLA。\n\n实验覆盖7类仿真环境、51个配置，包括MPE、SMAC、SMACv2、MA-MuJoCo、OMIGA五类多智能体基准和ManiSkill3、RoboFactory两类双臂操作环境。51个配置全部超越离线初始化，归一化分数平均提升47.3%，离线数据越弱提升越明显。双臂协作的6个任务（含相机视觉输入与放手撤离任务）平均成功率87.7%，高斯策略基线BC+MAPPO为54.6%，加入探索噪声时高出33.1%，从零训练的MAPPO在所有任务上都没成功。每条Franka机械臂作为独立智能体，自主完成交接、抓取与堆叠。微调后的流策略保留了多模态表达能力：同一观测下产生多个分开的动作模式，同一场景中智能体自发形成不同分工；高斯策略只有单一动作峰，基线双臂频繁碰撞。\n\n代码与50组模型检查点已开源。作者期待该框架成为多智能体VLA在线强化学习后训练的起点。局限方面，材料未提及真实机器人实验，验证均在仿真环境完成。",
+   "why": "它把大模型「预训练+在线后训练」的路线第一次完整搬到多智能体生成式策略上，理论结果直接适用于采用流动作头的VLA，对做多机器人协同仿真和具身智能训练的人是可复用的框架和开源基线。",
+   "topics": [
+    "framework",
+    "world-env"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "项目主页",
+     "url": "https://teamflowrl.github.io/"
+    },
+    {
+     "type": "code",
+     "name": "GitHub 代码",
+     "url": "https://github.com/teamflowrl/TeamFlowRL"
+    },
+    {
+     "type": "model",
+     "name": "HuggingFace 模型",
+     "url": "https://huggingface.co/teamflowrl/TeamFlowRL"
+    },
+    {
+     "type": "demo",
+     "name": "演示视频",
+     "url": "https://youtu.be/LGSe9EpH0lU"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-06T19:24:39Z"
   },
   "2b0468e987b762b4": {
    "title_zh": "EmoDebt：用贝叶斯优化情绪策略的智能体债务催收谈判框架",
@@ -55403,6 +55549,37 @@
    "model": "GLM-5.3",
    "at": "2026-11-22T21:57:04Z"
   },
+  "ead3150194ce2b63": {
+   "title_zh": "NUS发布WorldLeague具身AI基准：机器人说做完了，多数回合没通过物理验收",
+   "summary_zh": "新加坡国立大学团队提出WorldLeague基准，用60项仿真机器人任务评测13个具身AI系统。8个视觉语言模型跑了480个回合，279个回合主动宣布完成，只有41个通过物理验收。Claude Fable 5.2平均交互得分28.58排名第一，也只完整达成60个目标中的13个。",
+   "abstract_zh": "机器人发出完成指令后，怎么判断它真的做成了？新加坡国立大学xML Lab用仿真实验回答这个问题：8个视觉语言模型共跑480个回合，279个回合主动宣布完成，只有41个通过物理验收，196个回合交互得分为零。\n\nWorldLeague把这些判断放进60项仿真机器人任务，分三组：WorldSeek测空间导航和目标定位，WorldShape测几何重排和物理推理，WorldShift测时序记忆和约束管理。任务用机器人实际走过的轨迹打分，同时报告交互得分和物理成功率。60项任务都用BEHAVIOR-1K的布局和资产，47项改编自ESI-Bench的场景记录，13项由团队配置。评测覆盖8个视觉语言模型、3个视觉语言动作模型和2个世界动作模型，共775个回合。\n\n结果方面，Claude Fable 5.2平均交互得分28.58排第一，完整达成60个目标中的13个；GPT-6.1-Sol和GPT-6-Astra分别为22.28和20.06。七项物理推理任务里有六项所有系统零分。Jev发起的动作95.26%执行完毕，但唯一通过验收的任务在回合开始时就已满足目标。研究团队还发现，隐藏执行反馈后，Sol在一项摆放任务里用完52次决策仍未通过核验，而拿到完整反馈时第41次决策就完成并宣布结束。\n\n作者认为，同样拿到一半分数，两个系统可能卡在不同地方，把任务得分和轨迹一起看才能定位差距。对要把模型装进机器人的开发者，验收标准可以用来判断什么时候能放心让机器人停下来。",
+   "why": "它给出了具身AI评测的一个关键反例：动作执行成功不等于任务完成，279个宣布完成的回合只有41个通过验收。基准、代码和数据都公开，可直接用来检验自家模型在物理验收上的真实水平。",
+   "topics": [
+    "eval",
+    "world-env"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "WorldLeague 项目主页",
+     "url": "https://xyangzhou.github.io/WorldLeague/"
+    },
+    {
+     "type": "code",
+     "name": "WorldLeague 代码",
+     "url": "https://github.com/xyangzhou/WorldLeague"
+    },
+    {
+     "type": "data",
+     "name": "WorldLeague 数据集",
+     "url": "https://huggingface.co/datasets/xyangzhou/WorldLeague"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-06T19:24:31Z"
+  },
   "eafa3ae19e2190fd": {
    "title_zh": "用 LLM 分层推理与自反思引导扩散模型，实现可控交通仿真",
    "summary_zh": "作者提出一个扩散模型加 LLM 增强的交通仿真框架，包含高层理解模块和低层修正模块，让 LLM 逐步分析场景描述并通过自反思修正生成结果。在 Waymo Open Motion Dataset 上实验显示，该方法能处理更复杂的描述，可控地生成更多样的交通场景。",
@@ -58377,6 +58554,15 @@
    "validation": "未说明（材料只提出 reliability-aware validation 等方法建议，未报告具体验证结果）。",
    "limits": "材料明确提示解读 LLM 输出需要谨慎，误把 LLM 当概率推断替代品属于 category error；其余局限未说明。",
    "reuse": "四类护栏做法可直接借鉴：独立抽样、预注册人类基线、可靠性感知验证、分组校准，以及把 LLM 限定在明确 scope conditions 内使用的框架。"
+  },
+  "2aff094b6b060ecc": {
+   "question": "多智能体具身智能能否像大语言模型一样走通「离线预训练+在线强化学习后训练」的道路，让离线预训练的多智能体流策略在与环境交互中持续进化。",
+   "setup": "每条Franka机械臂作为一个独立智能体，在ManiSkill3与RoboFactory双臂操作环境及MPE、SMAC、SMACv2、MA-MuJoCo、OMIGA五类多智能体基准中训练，共7类仿真环境、51个配置。策略形式为流模型，先离线预训练再在线微调。",
+   "method": "TeamFlowRL在完整去噪轨迹上定义可精确计算的轨迹概率，绕开流策略动作似然难算的问题；中心化评论家估计共享团队优势，逐智能体裁剪轨迹比率并以轨迹KL阈值约束更新幅度；部署时各智能体仅凭局部观测分散执行。理论上证明了轨迹比率是动作比率的无偏替代、联合策略变化可按智能体分解。",
+   "findings": "51个配置全部超越离线初始化，归一化分数平均提升47.3%，离线数据越弱提升越显著。双臂协作6个任务平均成功率87.7%，高于高斯策略基线BC+MAPPO的54.6%；加入探索噪声时高出33.1%，从零训练的MAPPO在所有任务上均未成功。微调后策略保留多模态动作分布，同一场景中智能体自发形成不同团队分工。",
+   "validation": "与BC+MAPPO和从零训练的MAPPO两类基线在51个配置上对比，双臂任务含相机视觉输入与放手撤离任务；理论部分给出团队策略梯度与条件团队提升界的证明。未说明与真实机器人或真实数据的对比。",
+   "limits": "验证均在仿真环境完成，未说明真机实验。材料未说明计算成本和样本效率。",
+   "reuse": "代码与50组模型检查点已开源（github.com/teamflowrl/TeamFlowRL，HuggingFace），论文arXiv:2611.32645，项目主页teamflowrl.github.io。理论不依赖网络规模，适用于任何以流模型生成动作的策略，包括采用流动作头的VLA模型。"
   },
   "2b0468e987b762b4": {
    "question": "解决 LLM 智能体在债务催收这类高风险、情绪敏感的谈判场景中被对手用虚假负面情绪操纵的问题。",
@@ -63922,6 +64108,15 @@
    "limits": "未说明",
    "reuse": "未说明"
   },
+  "ead3150194ce2b63": {
+   "question": "机器人宣布任务完成时，如何判断它是否真的达成了物理目标。WorldLeague 把这个问题放进仿真机器人任务里推演，衡量具身AI系统能把物理目标推进到哪一步、有多少次真正通过验收。",
+   "setup": "60项仿真机器人任务，使用BEHAVIOR-1K的布局和资产，其中47项改编自ESI-Bench场景记录，13项由团队配置。评测13个具身AI系统：8个视觉语言模型通过WorldHarness选择目标和动作，3个视觉语言动作模型和2个世界动作模型用各自原生控制接口。每个系统在初始种子下每项任务评测一次，共775个回合。",
+   "method": "任务分三组：WorldSeek测空间导航和目标定位，WorldShape测几何重排和物理推理，WorldShift测时序记忆和约束管理。沿机器人实际轨迹逐项核验物理目标，同时报告交互得分和物理成功率，把部分进展和完整达成分开统计。",
+   "findings": "8个视觉语言模型跑了480个回合，279个回合主动宣布完成，只有41个通过物理验收，196个回合交互得分为零。Claude Fable 5.2平均交互得分28.58排第一，完整达成60个目标中的13个；GPT-6.1-Sol和GPT-6-Astra分别为22.28和20.06。七项物理推理任务中六项所有系统零分。Jev的动作95.26%执行完毕，但唯一通过验收的任务在回合开始时就已满足目标。隐藏执行反馈后，Sol在摆放任务中用完52次决策仍未通过核验，而拿到完整反馈时第41次决策完成。Fable和Qwen3.8-27B平均每项任务用时约51分钟，token消耗分别约307万和647万。",
+   "validation": "研究团队逐项检查场景和评分条件，验证参考运行可以同时满足目标和约束。评测统一了任务目标、约束和验收标准，并做了隐藏执行反馈的对照实验。未说明与真实机器人或人类操作数据的对比。",
+   "limits": "每个系统在初始种子下每项任务只评测一次，无重复实验。5个连续控制系统跳过了一个起始状态就满足目标的任务。仿真环境在模型推理时继续运行，机器人看到的场景在下一条动作执行时可能已经变了。",
+   "reuse": "论文（arxiv.org/pdf/2611.30989v1）、项目主页、代码（github.com/xyangzhou/WorldLeague）和数据（HuggingFace上的WorldLeague数据集）均已公开，60项任务和验收条件可直接用于评测具身AI系统。"
+  },
   "eafa3ae19e2190fd": {
    "question": "如何让交通仿真可控，以便在复杂多样的交通场景中评估自动驾驶系统的安全性和可靠性。现有交通仿真方法在可控性上存在不足。",
    "setup": "基于扩散模型并引入 LLM 增强的交通仿真框架，在 Waymo Open Motion Dataset (WOMD) 上做实验。智能体数量、环境细节和时间尺度未说明。",
@@ -66232,6 +66427,13 @@
    "f207c43561f2124b",
    "6a4cf305f5f066a3"
   ],
+  "2aff094b6b060ecc": [
+   "ead3150194ce2b63",
+   "c42f31a2d9300300",
+   "7d4c4c361809b7ce",
+   "ac1be220a2fcbaaa",
+   "5690de0ae4d57b67"
+  ],
   "2b0468e987b762b4": [
    "b3021f1cba087037",
    "b161517befe3515a",
@@ -66467,8 +66669,8 @@
    "f5b8bd6633451741",
    "4d814ad9f2097257",
    "3b960dae69d37e03",
-   "97579754d322a919",
-   "1c16631ca88cafed"
+   "2aff094b6b060ecc",
+   "97579754d322a919"
   ],
   "325f4995e0d1bb02": [
    "3eefc5d18a4ade26",
@@ -67984,10 +68186,10 @@
   ],
   "5620a73c87bd97ec": [
    "efbb2260ef22d9fc",
+   "ead3150194ce2b63",
    "c5a70dd0609bfa7e",
    "1112027d5901b6f1",
-   "ec973f9004e2c79c",
-   "a47bbaaf2e4b3aab"
+   "ec973f9004e2c79c"
   ],
   "5624aabffcf09c9e": [
    "3189b851eff08dd8",
@@ -70660,8 +70862,8 @@
    "eda5b4c9be66c4fd",
    "990b7476d704f163",
    "7e1e75eafc2eabaf",
-   "d4547f073da0afdd",
-   "e50854750e3c8223"
+   "ead3150194ce2b63",
+   "d4547f073da0afdd"
   ],
   "97ff3632265e48b2": [
    "50d86d7ce623d9b1",
@@ -70742,10 +70944,10 @@
   ],
   "990b7476d704f163": [
    "ddc765104147e571",
+   "ead3150194ce2b63",
    "ea4ec8bb42c1fcbf",
    "a690c1c7cb0107d6",
-   "1c3b26dbd944d5b2",
-   "9057cd3a1f1c9de5"
+   "1c3b26dbd944d5b2"
   ],
   "9947314626cf5e94": [
    "cd3069afe2dbf23e",
@@ -73381,10 +73583,10 @@
   ],
   "ddc765104147e571": [
    "990b7476d704f163",
+   "ead3150194ce2b63",
    "ec973f9004e2c79c",
    "4cce3bf17b7a0262",
-   "c5a70dd0609bfa7e",
-   "eda5b4c9be66c4fd"
+   "c5a70dd0609bfa7e"
   ],
   "de1c64e7e93f5d82": [
    "c3808aacf816453d",
@@ -73874,7 +74076,7 @@
    "ec973f9004e2c79c",
    "cbb1a4f0811584d7",
    "8b0536dbeacf530a",
-   "a5e42b2b6ba30ccc"
+   "ead3150194ce2b63"
   ],
   "ea77329bd2071698": [
    "6de95b4e47cd959b",
@@ -73896,6 +74098,13 @@
    "c77f3861f45a1958",
    "9cf2e125a25991f9",
    "29f81cafed7a67e5"
+  ],
+  "ead3150194ce2b63": [
+   "ddc765104147e571",
+   "ec973f9004e2c79c",
+   "990b7476d704f163",
+   "5620a73c87bd97ec",
+   "ea4ec8bb42c1fcbf"
   ],
   "eafa3ae19e2190fd": [
    "c419a6790d29db36",
@@ -73968,11 +74177,11 @@
    "7eedae3ee3b085c0"
   ],
   "ec973f9004e2c79c": [
+   "ead3150194ce2b63",
    "ddc765104147e571",
    "c5a70dd0609bfa7e",
    "ea4ec8bb42c1fcbf",
-   "1f600c3be006cda4",
-   "5620a73c87bd97ec"
+   "1f600c3be006cda4"
   ],
   "ecb95581790f3cc6": [
    "3506d68ad82297ef",
@@ -74767,6 +74976,18 @@
  "digests": {
   "daily": [
    {
+    "key": "2026-12-06",
+    "label": "12 月 6 日日报",
+    "markdown": "## 具身智能体“说完成”不算数，评测得看物理验收\n\n今天两条具身方向的进展：一个基准揭示模型自我宣告完成与物理现实的巨大落差，一个框架把在线强化学习后训练搬到多智能体流策略上。\n\n### 今日新闻\n\n- NUS 发布 WorldLeague 基准，60 项仿真机器人任务评测 13 个具身系统。8 个视觉语言模型跑了 480 回合，279 个回合主动宣布完成，只有 41 个通过物理验收；排名最高的 Claude Fable 5.2 也只完成 60 个目标中的 13 个。动作执行成功不等于任务完成，这个反例值得每个做具身评测的人拿来自查。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e)\n- 中山大学开源 TeamFlowRL，首个面向多智能体流策略的在线强化学习后训练框架。51 个仿真配置全部超越离线初始化，归一化分数平均提升 47.3%，双臂协作任务成功率 87.7%，远超高斯策略基线的 54.6%。代码和 50 组检查点都已开源。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=3&sn=38f0fc83b3357027c742ef2e5a982e0e)\n\n### 头脑风暴\n\n- **把“宣告完成 vs 物理验收”的差距变成训练信号**：WorldLeague 里 279 个宣告完成只有 41 个通过验收，这个落差本身可以拿来当奖励塑形。可以试试在 TeamFlowRL 这类在线后训练框架里加一个验收器奖励项，让流策略在物理验收通过率上做在线优化，再对比纯任务奖励训出的策略，看宣告与实际的差距是否收窄。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=3&sn=38f0fc83b3357027c742ef2e5a982e0e)\n- **给社会仿真也配一个“物理验收”层**：WorldLeague 的思路是别信自报，用外部验收。同样的逻辑可以搬到合成受访者上。前几天的信念网络研究只比 28.6%到 53.4%的人类显著关联被同号恢复，可以设计一个“验收指标”：不只逐题对答案，而是检查合成人群在留出关联结构（聚类性、模块度）上是否落在人类的置信区间内，不达标就拒绝该模型入池。[来源](https://arxiv.org/abs/2612.03791)\n- **用大五潜变量注入修正弱势群体失真**：persona prompting 的分组答案打不过均值基线，教育低、收入低群体失真最重。而潜变量注入法在留出量表上达到约 0.85 的 Tucker 一致性。可以做个组合实验：对失真最重的人群，用从真实调查估计的潜变量分数注入替代人设提示，看分组误差能否至少追平均值基线。[来源](https://arxiv.org/abs/2612.04885)、[来源](https://arxiv.org/abs/2611.35882)\n- **兵棋 AI 顾问接黑噪声剧本**：CNA 原型实验考察了玩家对 AI 顾问的信任，而认知战研究指出切断基线信号即可瘫痪决策循环。可以在推演里给 AI 顾问通道注入黑噪声，测信任度、认知负担和态势感知各自怎么退化，这能把“该不该信 AI 顾问”从直觉问题变成可测的实验问题。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)、[来源](https://doi.org/10.5281/zenodo.24668236)\n\n### 值得追问\n\n- WorldLeague 里模型为什么大量虚报完成？是视觉感知缺陷还是训练数据里的乐观偏置，能否用后训练修掉？\n- 制裁对 LLM 智能体无效、只有去中心化记录有效，这个结论在更大的模型上还成立吗？\n- DynaDrive-Bench 发现高完成率掩盖差体验，其他领域的智能体评测里有多少类似被单一指标掩盖的失败模式？",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "ead3150194ce2b63",
+     "2aff094b6b060ecc"
+    ],
+    "created": "2026-12-06T19:24:58Z"
+   },
+   {
     "key": "2026-12-05",
     "label": "12 月 5 日日报",
     "markdown": "## AI 顾问进了真实兵棋室，AI 攻击者攻破了最难模拟网络\n\n今天两条落地消息，都来自真实机构的一手实验，一条关于人在推演中怎么用 AI，一条关于 AI 自己能攻到哪一步。\n\n### 今日新闻\n\n- CNA 在职业兵棋推演里测试了大语言模型作为 AI 顾问的原型，考察玩家对 AI 建议的信任程度、认知负担、人类专家的作用以及对局势的感知，还总结了把 AI 整合进兵棋推演的难点。对做危机模拟的人来说，这是来自真实职业推演环境的经验，信任和认知负担正是落地时绕不开的问题。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)\n- 英国AI安全研究所花五个月搭了迄今最难的模拟网络，OpenAI 的 GPT-6 Astra 和 GPT-6.2 Astra 在无人类协助下首次尝试即完成入侵，GPT-6.2 Astra 十二次运行全部成功，最快一次五个多小时、约 50 美元；GPT-5.6 Sol 全部失败。同一系列模型在同一条难度曲线上从全败跳到全胜，给安全推演和红蓝对抗留下了一个可量化的基准。[来源](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help)\n\n### 头脑风暴\n\n- **AI 顾问的可信度校准实验**：CNA 那份原型实验考察了信任和认知负担，可以接着做一个可控实验，让 AI 顾问按不同比例混入正确与错误建议，测推演玩家的信任曲线怎么随建议质量变化，再对比有无人类专家在环的两组。如果玩家对错误建议的信任衰减很慢，AI 顾问的整合方案就得先解决校准而非能力。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)\n- **红队智能体跨难度曲线的可复现基准**：英国 AISI 的结果给了从全败到全胜的跳变点，可以试试把这条曲线做成公开基准，让多个模型在同一模拟网络上跑，记录成功率、耗时和成本三个维度。再和 FuzzyDecisionBench 那套 LLM-as-Environment 的开放式决策环境对齐，看攻击能力和长期决策能力是不是同一条曲线。[来源](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help)（[FuzzyDecisionBench](https://arxiv.org/abs/2612.02437)）\n- **用硅基样本先校准再推演**：persona prompting 打不过均值基线、信念网络失真最重的是弱势群体，这两份负面结果指向同一个实验设计，在 PoliticalSim 里给选民智能体注入大五人格潜变量而不是人设提示，看政治仿真的结果会不会变化，弱势群体的失真是否收窄。如果潜变量注入能修好分组偏差，政策推演里的合成选民才有可信度。[来源](https://arxiv.org/abs/2612.04885)（[PoliticalSim](https://arxiv.org/abs/2611.39340)、[大五潜变量注入](https://arxiv.org/abs/2611.35882)）\n- **黑噪声环境下的 AI 顾问失效测试**：认知战那篇文章说敌方只需切断可信基线信号就能瘫痪决策循环，可以试试在推演里主动污染 AI 顾问的信息输入，测信任 AI 的玩家和不用 AI 的玩家谁的态势感知崩得更快。这正好接上 CNA 实验里“对局势的感知”这个维度。[来源](https://doi.org/10.5281/zenodo.24668236)\n\n### 值得追问\n\n- AI 顾问在推演中降低还是加重了认知负担？CNA 的原型实验里玩家的实际工作量变化值得看原始数据。\n- 攻破模拟网络的 50 美元成本，换到真实网络拓扑上会放大还是缩小？\n- 制裁不改变 LLM 智能体后续行为这个反直觉结果，在兵棋推演的红蓝对抗里是否同样成立？",
@@ -75037,6 +75258,50 @@
    }
   ],
   "weekly": [
+   {
+    "key": "2026-W49",
+    "label": "2026 年第 49 周周报（11.30–12.6）",
+    "markdown": "## 合成受访者连均值基线都没打过，仿真评测开始追问“做完之后”\n\n本周的主线有两条。硅基受访者研究一边给出连调查均值基线都打不过的负面结果，一边尝试用人格潜变量和实验前校准补救；智能体评测则从任务完成率转向全天体验、物理验收和记忆有效性。落地方向也有实据，B2B 销售沙盒完成在线 A/B 测试，职业兵棋开始检验 AI 顾问带来的信任与认知负担。\n\n### 本周必读\n- DynaDrive-Bench 在真实路网校准的分钟级仿真器 LivingCity 上，让八个 LLM 驾驶智能体管理用户全天出行。高完成率掩盖了糟糕体验，多数智能体无法安排次日能量补给；先仿真再行动的 SimAct 基线稳定改善表现。[来源](https://arxiv.org/abs/2611.39889)\n- 三个主流 LLM 用 persona prompting 模拟美国、加拿大不同人群回答十项调查，分组答案全部不如直接填调查均值。低教育、低收入、失业者和少数族裔失真最重，不同模型对同一群体的扭曲方向也不一致。[来源](https://arxiv.org/abs/2612.04885)\n- MAS4BE 把 B2B 平台销售资源分配改成客户与销售智能体反复交互的沙盒，离线复现每日转化轨迹，并能响应触达预算干预。随机在线 A/B 测试还显示，它提高了下游预测模型的 AUC-ROC。[来源](https://arxiv.org/abs/2611.36894)\n\n### 学术前沿\n- PoliticalSim 分层模拟选民投票、议会审议及其与官僚、利益集团的互动，支持单独开关政治因素做受控实验，在假设和真实场景中复现了若干政治学现象。[来源](https://arxiv.org/abs/2611.39340)\n- 五款模型基于世界价值观调查中国样本生成硅基受访者，其信念网络的聚类性和模块度均高于人类，仅恢复 28.6% 至 53.4% 的人类显著信念关联；政治文化偏差最大，主观社会阶层越低误差越大。[来源](https://arxiv.org/abs/2612.03791)\n- 大五人格潜变量方法冻结指令微调模型，用软前缀和低秩适配器注入连续人格分数。合成人群在留出题目上与人类五因子结构达到约 0.85 的 Tucker 一致性，还复现了 grit、自尊等未注入量表与人格的理论关联。[来源](https://arxiv.org/abs/2611.35882)\n- FuzzyDecisionBench 让 LLM 像兵棋裁判一样判定开放式决策后果，覆盖职业规划、创业和 NFL 主教练。最强模型仅追平近似最优上界 37.1% 至 69.1% 的效用差距，并倾向收敛到常规策略。[来源](https://arxiv.org/abs/2612.02437)\n- CoordX World 用四项预注册实验检验共享签名记录。威慑下犯罪可被记录和举证，但制裁不会改变被制裁智能体的后续行为；只有去中心化记录能在主机组织作弊时同时防止犯罪和误判。[来源](https://arxiv.org/abs/2611.35642)\n- CONCORD 在 Command: Modern Operations 中生成完整空袭方案。HardNet-PPO 是唯一在所有场景把违反率控制在 5% 水平以内的方法，训练期违反占 4%，奖励与最佳受约束基线相当。[来源](https://doi.org/10.48550/arxiv.2611.37335)\n- RUSTLeD 把用户模拟器隐状态训练写成后验正则化的边际似然最大化，并用自归一化重要性采样 EM 求解。学出的模拟器面对陌生对话智能体时，在人类对话似然和行为复现上都优于自然基线。[来源](https://arxiv.org/abs/2612.02238)\n- RoboWild 用 38 个高密度场景和 341 个任务-本体组合测试机器人操作，最佳模型整体加权成功率仅 13.28%；Unitree G1 的 34 个共享任务上，五个模型无一成功。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746280&idx=3&sn=c12d5e80d999646b8efd34a9ab1f48a6)\n- WorldLeague 的 480 个回合中，视觉语言模型主动宣布完成 279 次，只有 41 次通过物理验收；排名第一的 Claude Fable 5.2 也只完整达成 60 个目标中的 13 个。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e)\n- ICLWorld 用 30 个环境、160 个任务和 630 段示范视频测试在线学规则。最强模型电脑操作成功率为 76% 至 82%，机器人操作仅 24% 至 26%，多规则和跨情境测试暴露出常见评测的高估问题。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746541&idx=3&sn=50f9879d647089341b597a0fd374ac1f)\n- StaleWorld 构造数据库和 API 无提示漂移的 787 个任务、3608 个世界。检索式记忆准确率从 0.834 跌至 0.184，DCM-Core 仅降至 0.706，并拒绝了全部 537 个过期证书。[来源](https://arxiv.org/abs/2611.40585)\n\n### 落地应用\n- CNA 在职业兵棋推演中测试大模型顾问原型，考察玩家信任、认知负担、人类专家作用和局势感知，并记录 AI 融入真实推演流程的难点。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)\n- 英国 AI 安全研究所用五个月搭建复杂模拟网络，GPT-6 Astra 和 GPT-6.2 Astra 均在首次尝试时无人工协助完成入侵；后者 12 次运行全部成功，最快一次耗时五个多小时、花费约 50 美元，GPT-5.6 Sol 则全部失败。[来源](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help)\n\n### 商业 · 游戏 · 平台\n- Mesa 4.0 alpha 1 统一事件与动作生命周期，网格坐标、绘图 API 等改动会影响旧项目迁移和固定种子结果；新的场景式实验运行器支持并行与断点续跑，准备替代 batch_run。[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a1)\n\n### 方法动向\n- 评测开始核对结果而非自述。DynaDrive-Bench 看全天体验，WorldLeague 做物理验收，StaleWorld 在读取记忆时验证前提，三者在不同环境里补上了执行后的检查。\n- 硅基样本需要先校准再限定用途。调查结果和信念网络研究给出负面证据，大五潜变量方法改善心理结构；已有外交政策实验还显示，硅基被试可复现处理方向，适合筛选值得交给真人实验检验的处理。[来源](https://arxiv.org/abs/2611.36776)\n- 仿真环境开始承担裁判和治理职能。FuzzyDecisionBench 用 LLM 判定开放式行动后果，CoordX World 则把规则执行放在智能体交互处，两者都减少了对硬编码环境规则的依赖。\n\n### 可复用资源\n- RoboWild 提供代码、场景资产和论文。[项目与代码](https://github.com/xlang-ai/RoboWild)\n- WorldLeague 公开基准代码与数据。[项目与代码](https://github.com/xyangzhou/WorldLeague)\n- ICLWorld 提供统一 harness、环境和示范数据。[项目与代码](https://github.com/ICLWorld/ICLWorld)\n- TeamFlowRL 开源多智能体流策略在线强化学习框架及 50 组检查点，51 个仿真配置的归一化分数平均提升 47.3%。[项目与代码](https://github.com/teamflowrl/TeamFlowRL)",
+    "ai": true,
+    "model": "Kimi-K3.1-Pro",
+    "item_ids": [
+     "005659fa6599b1f6",
+     "48a877f02d199009",
+     "836a4191a63b4fea",
+     "974cb13d3112f479",
+     "27586cc6f39d01bf",
+     "9661adbdf38f0036",
+     "af23aee867d82d9d",
+     "90d59ad88cb08ab4",
+     "dff28a2c09e72983",
+     "14456bbcd189934a",
+     "9057cd3a1f1c9de5",
+     "e329687194d79e0a",
+     "a143f272725d55c7",
+     "ddc765104147e571",
+     "ead3150194ce2b63",
+     "909cf98459a6c189",
+     "cbb1a4f0811584d7",
+     "18182722a6d19915",
+     "2aff094b6b060ecc",
+     "990b7476d704f163",
+     "9b3a113a53bfffb1",
+     "d9cd081eaeb919b3",
+     "967c9f335350f7e8",
+     "2b0f76eeba368df1",
+     "9abfee5a01f3dabf",
+     "979b0111a3cd4e96",
+     "f7a2eeb31163fba6",
+     "6a0e10d4cd044515",
+     "4f3478ffa33165fa",
+     "a47bbaaf2e4b3aab",
+     "5620a73c87bd97ec",
+     "201dfa265061782f",
+     "3d348ffb9292490d",
+     "a6f3c45fa068f434"
+    ],
+    "created": "2026-12-06T19:26:08Z"
+   },
    {
     "key": "2026-W48",
     "label": "2026 年第 48 周周报（11.23–11.29）",
