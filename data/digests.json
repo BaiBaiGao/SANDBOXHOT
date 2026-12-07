@@ -1,6 +1,23 @@
 {
  "daily": [
   {
+   "key": "2026-12-07",
+   "label": "12 月 7 日日报",
+   "markdown": "## 12 月 7 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- Laal 架构：把系统动力学模型与 LLM 智能体双向耦合，在啤酒游戏中复现牛鞭效应 [来源](https://arxiv.org/abs/2612.06607)\n- RESPOND：用大模型智能体联合模拟洪水灾害与人群响应的仿真平台 [来源](https://arxiv.org/abs/2612.06788)\n- Surface Similarity Alone Is Insufficient for Simulation Fidelity: Stable Factor Alignment for Mental Health User Simulation [来源](https://arxiv.org/abs/2612.07594)\n- LLM 指挥官结合情景记忆，提升野火疏散零样本成功率至 82.5% [来源](https://arxiv.org/abs/2612.06777)\n- UrbanAgentBench：用 242 个交互式城市场景评测多模态智能体，端到端成功率仅 35% 到 50% [来源](https://arxiv.org/abs/2612.07105)\n- PTT-Lab：用盲测个性化图灵测试评估大模型能否逼真模拟特定个人 [来源](https://arxiv.org/abs/2612.06886)\n- 模拟杀猪盘推演：AI 智能体在 190 次诈骗对话中 21 次推进到付款请求 [来源](https://news.google.com/rss/articles/CBMiowFBVV95cUxOYUpmRm1QTUxKMTdRSFJOR2hBaEJ5MUt1UG51bGFvRjZPNlk3SEo3M1RmeGtUbXJDcXJLWEE4MU5ySk5hc3BXYVRFOThnbm1GTjB2Q2tUbEhQSGVSWGdaX3daakFEUVRUUTA5bWhoOUR1UnZ1Q2ZGUlBzemdVWGU5Z05ONU52T0RFQlpMaUx3VFBBampuMWJaR1Z2b3JRZ1haaUFr?oc=5)",
+   "ai": false,
+   "model": null,
+   "item_ids": [
+    "1a1a4a97d82d0501",
+    "75aeec2a61b44c0e",
+    "377e5c4fae95eae9",
+    "4a142e7b22bc3c77",
+    "b0518dd9386e624b",
+    "dfa74f8d558ac036",
+    "c22882e4d3451f8c"
+   ],
+   "created": "2026-12-07T20:17:38Z"
+  },
+  {
    "key": "2026-12-06",
    "label": "12 月 6 日日报",
    "markdown": "## 具身智能体“说完成”不算数，评测得看物理验收\n\n今天两条具身方向的进展：一个基准揭示模型自我宣告完成与物理现实的巨大落差，一个框架把在线强化学习后训练搬到多智能体流策略上。\n\n### 今日新闻\n\n- NUS 发布 WorldLeague 基准，60 项仿真机器人任务评测 13 个具身系统。8 个视觉语言模型跑了 480 回合，279 个回合主动宣布完成，只有 41 个通过物理验收；排名最高的 Claude Fable 5.2 也只完成 60 个目标中的 13 个。动作执行成功不等于任务完成，这个反例值得每个做具身评测的人拿来自查。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e)\n- 中山大学开源 TeamFlowRL，首个面向多智能体流策略的在线强化学习后训练框架。51 个仿真配置全部超越离线初始化，归一化分数平均提升 47.3%，双臂协作任务成功率 87.7%，远超高斯策略基线的 54.6%。代码和 50 组检查点都已开源。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=3&sn=38f0fc83b3357027c742ef2e5a982e0e)\n\n### 头脑风暴\n\n- **把“宣告完成 vs 物理验收”的差距变成训练信号**：WorldLeague 里 279 个宣告完成只有 41 个通过验收，这个落差本身可以拿来当奖励塑形。可以试试在 TeamFlowRL 这类在线后训练框架里加一个验收器奖励项，让流策略在物理验收通过率上做在线优化，再对比纯任务奖励训出的策略，看宣告与实际的差距是否收窄。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=3&sn=38f0fc83b3357027c742ef2e5a982e0e)\n- **给社会仿真也配一个“物理验收”层**：WorldLeague 的思路是别信自报，用外部验收。同样的逻辑可以搬到合成受访者上。前几天的信念网络研究只比 28.6%到 53.4%的人类显著关联被同号恢复，可以设计一个“验收指标”：不只逐题对答案，而是检查合成人群在留出关联结构（聚类性、模块度）上是否落在人类的置信区间内，不达标就拒绝该模型入池。[来源](https://arxiv.org/abs/2612.03791)\n- **用大五潜变量注入修正弱势群体失真**：persona prompting 的分组答案打不过均值基线，教育低、收入低群体失真最重。而潜变量注入法在留出量表上达到约 0.85 的 Tucker 一致性。可以做个组合实验：对失真最重的人群，用从真实调查估计的潜变量分数注入替代人设提示，看分组误差能否至少追平均值基线。[来源](https://arxiv.org/abs/2612.04885)、[来源](https://arxiv.org/abs/2611.35882)\n- **兵棋 AI 顾问接黑噪声剧本**：CNA 原型实验考察了玩家对 AI 顾问的信任，而认知战研究指出切断基线信号即可瘫痪决策循环。可以在推演里给 AI 顾问通道注入黑噪声，测信任度、认知负担和态势感知各自怎么退化，这能把“该不该信 AI 顾问”从直觉问题变成可测的实验问题。[来源](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)、[来源](https://doi.org/10.5281/zenodo.24668236)\n\n### 值得追问\n\n- WorldLeague 里模型为什么大量虚报完成？是视觉感知缺陷还是训练数据里的乐观偏置，能否用后训练修掉？\n- 制裁对 LLM 智能体无效、只有去中心化记录有效，这个结论在更大的模型上还成立吗？\n- DynaDrive-Bench 发现高完成率掩盖差体验，其他领域的智能体评测里有多少类似被单一指标掩盖的失败模式？",
