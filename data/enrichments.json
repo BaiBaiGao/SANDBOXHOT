@@ -6573,6 +6573,28 @@
    "tags": [],
    "status": "filtered"
   },
+  "2f7e331e267d6d77": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-07T01:57:14Z",
+   "domain": "academic",
+   "score": 66,
+   "relevant": true,
+   "title_zh": "从运筹学视角看 AI 融入部队领导程序的挑战：应作为决策支持而非替代人类判断",
+   "summary_zh": "三位作者从运筹学视角分析了把 AI 整合进战术层部队领导程序（TLP）的研究难题。他们指出缺乏明确条令指导、高质量战术数据不足、不确定条件下决策质量难以度量、降级通信环境的技术限制以及可解释性与信任问题是主要障碍。结论是 AI 应作为决策支持能力而非人类判断的替代品来研究和整合。",
+   "tags": [
+    "兵棋推演",
+    "军事决策",
+    "运筹学",
+    "评估方法"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame",
+    "eval"
+   ],
+   "applied": false
+  },
   "2f8b67e3b7616708": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10321,6 +10343,20 @@
    "score1": 52,
    "score2": 45,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "4a60ffc9a4202e66": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-07T01:57:14Z",
+   "domain": "game",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "4a74ea117b3c8952": {
@@ -21073,6 +21109,20 @@
    ],
    "applied": false
   },
+  "9391155cbdda5829": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-07T01:57:14Z",
+   "domain": "application",
+   "score": 5,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "93b0a797751fa9b8": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -28231,6 +28281,29 @@
    "topics": [],
    "applied": false
   },
+  "c22882e4d3451f8c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-07T01:57:14Z",
+   "domain": "academic",
+   "score": 52,
+   "relevant": true,
+   "title_zh": "模拟杀猪盘推演：AI 智能体在 190 次诈骗对话中 21 次推进到付款请求",
+   "summary_zh": "CryptoSlate 报道了一项针对浪漫诈骗（杀猪盘）的模拟推演。AI 智能体在 190 次模拟诈骗对话中，有 21 次推进到了向受害者索要付款的环节。报道原文只有标题，细节未给出。",
+   "tags": [
+    "社会仿真",
+    "诈骗模拟",
+    "智能体行为"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior"
+   ],
+   "score1": 52,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "c2402492c1524525": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -31724,6 +31797,20 @@
    ],
    "applied": false
   },
+  "d950396e9a3beaa2": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-07T01:57:14Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "d9695a3fead3ca90": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -31883,6 +31970,29 @@
    ],
    "score1": 62,
    "score2": 25,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "da1dba54a6e81b03": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-07T01:57:14Z",
+   "domain": "application",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "PAXsims 谈空中兵棋推演：时间窗口与信息时效成为主要约束",
+   "summary_zh": "作者 Jerry Hall 借《Red Storm: Baltic Approaches》复盘空中兵棋推演，指出飞行员与装甲骑兵看同一张地图会看到不同问题，空中推演里最突出的是机会窗口能持续多久、信息到决策时是否还够用。文中没有涉及 AI 智能体。",
+   "tags": [
+    "兵棋推演",
+    "空中作战",
+    "推演复盘"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 48,
+   "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -36459,6 +36569,20 @@
    "status": "filtered",
    "topics": []
   },
+  "fa3c59f7bcf2eb2f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-07T01:57:14Z",
+   "domain": "game",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "fa4d52a1cfeb11a7": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -40743,6 +40867,27 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-26T00:33:58Z"
+  },
+  "2f7e331e267d6d77": {
+   "title_zh": "从运筹学视角看 AI 融入部队领导程序的挑战：应作为决策支持而非替代人类判断",
+   "summary_zh": "三位作者从运筹学视角分析了把 AI 整合进战术层部队领导程序（TLP）的研究难题。他们指出缺乏明确条令指导、高质量战术数据不足、不确定条件下决策质量难以度量、降级通信环境的技术限制以及可解释性与信任问题是主要障碍。结论是 AI 应作为决策支持能力而非人类判断的替代品来研究和整合。",
+   "abstract_zh": "AI 的快速发展为提升军事决策提供了新可能，包括处理大规模数据、加速规划周期、在时间受限条件下为指挥官提供支持。作者指出，AI 在战略和战役层面已有研究，但整合到战术梯队、尤其是部队领导程序（Troop Leading Procedures）中仍是新兴研究领域。这篇论文从运筹学视角考察了研究 AI 整合进 TLP 的挑战，关注如何对 AI 支持的 TLP 进行建模、仿真、测量和评估，评估维度包括规划时间、行动方案质量、风险识别、作战命令拟制、适应性和认知负荷。论文识别出若干关键挑战：缺乏明确的条令指导、高质量战术数据有限、不确定条件下决策质量难以度量、降级通信环境中的技术约束，以及可解释性、信任和人类监督方面的问题。研究结论是，AI 应作为决策支持能力来研究和整合，而非替代人类判断。因此，未来研究应优先考虑有效的实验设计、人在回路的仿真，以及可度量的标准，用来评估 AI 在何种条件和时机下能改进 TLP 中的战术决策。",
+   "why": "对做兵棋推演和军事仿真的研究者来说，这篇论文直接列出了 AI 智能体进入战术决策仿真的评估维度（规划时间、方案质量、认知负荷等）和方法论缺口，适合作为设计人在回路实验的参考框架。",
+   "topics": [
+    "wargame",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "论文 PDF（Zenodo）",
+     "url": "https://zenodo.org/records/24785964/files/EN_04_Znidarsic_CHALLENGES_IN_STUDYING_THE_INTEGRATION_OF_ART.pdf"
+    }
+   ],
+   "validation": "none",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-07T01:57:23Z"
   },
   "2f8b67e3b7616708": {
    "title_zh": "认知微调让开源语言模型学会专家式交易推理，逼近前沿模型表现",
@@ -52270,6 +52415,20 @@
    "model": "GLM-5.3",
    "at": "2026-11-24T21:27:15Z"
   },
+  "c22882e4d3451f8c": {
+   "title_zh": "模拟杀猪盘推演：AI 智能体在 190 次诈骗对话中 21 次推进到付款请求",
+   "summary_zh": "CryptoSlate 报道了一项针对浪漫诈骗（杀猪盘）的模拟推演。AI 智能体在 190 次模拟诈骗对话中，有 21 次推进到了向受害者索要付款的环节。报道原文只有标题，细节未给出。",
+   "abstract_zh": "这是一条来自 CryptoSlate 的新闻标题，报道了一次针对浪漫诈骗（romance scam，即俗称的杀猪盘）的模拟推演。推演中，AI 智能体扮演诈骗者与目标对话，共进行了 190 次模拟运行，其中 21 次推进到了提出付款请求的阶段，占比约 11%。材料只有标题一句话，没有给出所用模型、对话设置、判定标准或验证方式，也无法确认推演的发起方和目的。从标题看，这项推演可以用来估计 AI 智能体实施此类诈骗的可行性比例，但具体结论需要看原文报道。",
+   "why": "标题给出的数字（190 次运行中 21 次到达付款请求）直接关系到用 AI 智能体模拟诈骗攻防的可行性评估，对做安全推演和反诈演练的人有参考价值，但目前只有标题，细节需查原文。",
+   "topics": [
+    "human-behavior"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-07T01:57:28Z"
+  },
   "c2e5f6a5bcc1a417": {
    "title_zh": "TRACE-Bench：多智能体元数据核验框架在电商场景中错误率仅 4.4%",
    "summary_zh": "TRACE-Bench 是一个可复现的电商元数据核验基准，配套代码、数据和 Jupyter notebook。在 1000 次蒙特卡洛模拟、45 万条案例的测试中，多智能体框架 TRACE 的错误推荐率为 4.4%，明显低于模拟人工审核的 7.6%、单智能体的 20.1% 和常规自动搜索的 32.4%。TRACE 还能主动把 18.6% 的案例转交人工复核。",
@@ -58653,6 +58812,15 @@
    "validation": "与 frontier-LLM 基线在相同测试环境和攻击场景下对比恢复成功率，领先 18–31%；数字孪生对推断和命令做了闭环校验。未说明具体基线模型名称和消融实验。",
    "limits": "未说明。评估仅覆盖三个攻击场景和一个测试环境，泛化性未在材料中讨论。",
    "reuse": "可借鉴的设计包括：用数字孪生重放攻击并返回预测-观测差异来校准 LLM 推断，以及分层规划（战术层优先级排序、操作层恢复动作、执行层命令翻译加孪生验证）。代码和数据未说明是否公开。"
+  },
+  "2f7e331e267d6d77": {
+   "question": "研究如何把人工智能整合进战术层的 Troop Leading Procedures（部队领导程序），并从 Operations Research 角度分析这种整合在建模、仿真、测量和评估上面临的挑战。",
+   "setup": "未说明具体仿真设定。论文讨论的是 AI 支持下的 Troop Leading Procedures 如何被建模和仿真，涉及规划时间、行动方案质量、风险识别、作战命令制定、适应性和认知负荷等指标，但没有给出智能体数量、环境或时间尺度。",
+   "method": "从 Operations Research 视角梳理 AI 整合 Troop Leading Procedures 的研究方法，关注如何对规划时间、行动方案质量、风险识别、作战命令制定、适应性、认知负荷这些维度进行建模、仿真、测量和评估。",
+   "findings": "识别出若干关键挑战：缺乏明确的条令指导、高质量战术数据有限、不确定条件下决策质量难以测量、降级通信环境下的技术约束，以及可解释性、信任和人类监督问题。结论是 AI 应作为决策支持能力来研究和整合，而不是替代人类判断。",
+   "validation": "未说明。论文没有报告与真实数据或人类对比的实验结果。",
+   "limits": "论文本身列出的局限包括条令指导缺失、战术数据可得性差、不确定条件下决策质量测量困难、降级通信环境的技术约束、可解释性与信任问题。",
+   "reuse": "论文建议未来研究优先采用有效的实验设计、human-in-the-loop 仿真，以及可测量的评估标准，用来判断 AI 在何种条件下能改进战术决策。没有提供可直接复用的代码或数据。"
   },
   "2f8b67e3b7616708": {
    "question": "LLM 作为自主交易智能体时，金融决策能力能否泛化到特定市场形态之外，以及在没有真值标签的噪声市场里如何训练和评估这种能力。",
@@ -66581,6 +66749,13 @@
    "d338a18be53bc8f7",
    "bf7b99438672f6b8"
   ],
+  "2f7e331e267d6d77": [
+   "13a0c3ba04fb07c9",
+   "3c963032cb39ba26",
+   "8045aa5102870e05",
+   "af23aee867d82d9d",
+   "27586cc6f39d01bf"
+  ],
   "2f8b67e3b7616708": [
    "3b4f92832d18160f",
    "91c736e21d4e3552",
@@ -72545,6 +72720,13 @@
    "22c6b77548d7db03",
    "d932aa51001d5a73"
   ],
+  "c22882e4d3451f8c": [
+   "5d4d9019747b098f",
+   "e1bea160dec662bd",
+   "9057cd3a1f1c9de5",
+   "6f304b36be9257fd",
+   "147e4be29034a8b1"
+  ],
   "c2751fd79e080a60": [
    "865095d9af647288",
    "4a9036644eac9d36",
@@ -73745,9 +73927,9 @@
   "e1bea160dec662bd": [
    "5bf7b6e7ca77ed24",
    "4b21b4815c9b2d5c",
+   "c22882e4d3451f8c",
    "147e4be29034a8b1",
-   "3893b1ae0bef8c52",
-   "4f3f0ec482f63826"
+   "3893b1ae0bef8c52"
   ],
   "e1cc72e8f9ed637e": [
    "9b9cdf7e34998dbd",
