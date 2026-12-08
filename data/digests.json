@@ -1,6 +1,23 @@
 {
  "daily": [
   {
+   "key": "2026-12-08",
+   "label": "12 月 8 日日报",
+   "markdown": "## 12 月 8 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- 首尔驾驶世界模型：把真实街道和车流变成可编程的推演世界 [来源](https://arxiv.org/abs/2612.11222)\n- 十款大模型扮演政治人设后，分歧分布与真人完全相反 [来源](https://arxiv.org/abs/2612.10342)\n- MERLIN：基于英军反潜战兵棋的不完全信息对抗决策强化学习基准 [来源](https://arxiv.org/abs/2612.09207)\n- RAIL：用理性锚点与人类参照诊断 LLM 多智能体系统中的认知偏差 [来源](https://arxiv.org/abs/2612.10404)\n- BadCoEvo：只篡改环境接口就能给技能-策略共进化智能体植入后门 [来源](https://arxiv.org/abs/2612.08466)\n- Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering [来源](https://arxiv.org/abs/2611.41729)\n\n### 落地应用\n- 谷歌开发者博客介绍用纵向仿真评估 AI 健康智能体 [来源](https://news.google.com/rss/articles/CBMimAFBVV95cUxOSzJYSnJIVE5xSlZrbHBzVnpFTmFkb0lOeVd2ZFRHNjVEWjRsazVjNUJHV2YzWUVmY3BfT0pCbFhoTGtvZ3Z3SHZ2QktQelpxMnZQc3pZZWdNaXZTU1N1S05WUjRBMjFSaXhuUnZqRFo3LVNzTEZOVUstZ19IdG9rWlF1MDhobzVNZXVWQTg1RVF4aUk3Yl9ZUQ?oc=5)",
+   "ai": false,
+   "model": null,
+   "item_ids": [
+    "66498e8af0920e25",
+    "78855bb7e28d50c7",
+    "20c65377ad84dad8",
+    "5d32b0be687356b7",
+    "6af879439337f5d5",
+    "990b38356b79081c",
+    "d92930fcc996cf26"
+   ],
+   "created": "2026-12-08T22:07:54Z"
+  },
+  {
    "key": "2026-12-07",
    "label": "12 月 7 日日报",
    "markdown": "## 混合架构与应急推演：LLM 智能体仿真这期的两条主线\n\n这期 7 条里 6 篇来自 arXiv，集中在两类工作：把 LLM 智能体和物理或系统动力学模型耦合起来做灾害与供应链推演，以及给“模拟人”这件事补评测协议。应急场景出现三篇，看起来正在成为多智能体仿真的主战场。\n\n### 今日必读\n\n- Laal 架构把经过验证的系统动力学模型和 LLM 智能体双向耦合：SD 模型约束智能体的感知和可行动作，智能体的聚合行为又反过来驱动 SD 流量。在啤酒游戏上跑 20 次 52 周仿真，复现了牛鞭效应，还发现智能体嘴上能说出牛鞭风险，行为上照样触发它。这个“能复述风险但照犯”的发现对仿真结果可信度评估很有参考价值。[来源](https://arxiv.org/abs/2612.06607)\n- RESPOND 平台把高精度洪水预报和基于智能体的人类行为模型耦合，每个智能体用大模型模块结合警报、道路封闭、社交信号和水位变化做情境化推理，模拟疏散人流、资源寻找和通信模式，输出可用于应急管理和城市规划的结果。[来源](https://arxiv.org/abs/2612.06788)\n- 野火疏散协调平台里，轻量 LLM Commander 智能体观察拥堵和火势发出高层路由决策。在 150 个用户智能体的合成城市基准上，强化学习策略在分布内疏散率 92.6%，火情零样本偏移时掉到 67.1%，LLM Commander 加情景记忆把零样本疏散率拉回 82.5%。情景记忆缓解 RL 策略在分布偏移下的崩塌，这个思路可复用。[来源](https://arxiv.org/abs/2612.06777)\n\n### 学术前沿\n\n- UrbanAgentBench 用 242 个交互式城市场景评测多模态智能体，要求主动检索缺失信息、多轮澄清并组合跨领域 API 工具链。八个前沿模型里，地图-网页任务端到端成功率只有 50%，卫星任务 35%，给出了当前模型的真实水位。[来源](https://arxiv.org/abs/2612.07105)\n- 心理咨询数据集通常只提供一条真实回复，把它当唯一目标会让仿真模型过拟合偶然措辞。作者提出稳定因子对齐（SFA），用探索性因子分析找出可从用户画像和对话历史稳定预测的回复因子，再构造偏好做迭代优化，在中文心理咨询语料上拿到评测系统里最高的 LLM 评判响应性和非重复性得分。[来源](https://arxiv.org/abs/2612.07594)\n- 个性化图灵测试（PTT）通过盲测比较真实材料与 AI 生成的个人模拟，评估大模型模拟特定个人的能力。配套的 PTT-Lab 平台覆盖中英文五个领域的 21 位作者，支持三种模拟粒度和三种信息暴露水平。[来源](https://arxiv.org/abs/2612.06886)\n\n### 方法动向\n\n- 混合架构成为主流做法：Laal 用 SD 模型约束智能体，RESPOND 把洪水预报和行为模型耦合，野火疏散用 LLM 做高层指挥、RL 做底层执行。共同点是让物理或因果模型管约束，LLM 管情境化决策，而不是让纯 LLM 智能体裸跑。\n- 评测从静态提示转向交互协议：UrbanAgentBench 要求主动检索和多轮澄清，PTT 用盲测协议评估个体模拟。看起来社区在补“怎么判断仿真像不像”这块短板。\n- 训练目标层面开始纠偏：SFA 指出单条观测续写会让模型学表面措辞，转向因子筛选加偏好优化。\n\n### 可复用资源\n\n- UrbanAgentBench，242 个交互式城市场景基准：[论文](https://arxiv.org/pdf/2612.07105)\n- PTT-Lab，个性化图灵测试在线标注平台与语料：[论文](https://arxiv.org/pdf/2612.06886)",
