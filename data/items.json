@@ -8469,7 +8469,7 @@
    "cluster": "14456bbcd189934a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.88,
+   "hot": 7.27,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-03T19:43:34Z",
    "relevant": true,
@@ -9922,7 +9922,7 @@
    "cluster": "18182722a6d19915",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.97,
+   "hot": 7.36,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-04T10:22:49Z",
    "relevant": true,
@@ -10924,7 +10924,7 @@
    "cluster": "1a1a4a97d82d0501",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.5,
+   "hot": 17.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T11:47:43Z",
    "relevant": true,
@@ -13642,6 +13642,51 @@
    "triaged": "2026-11-19T17:30:49Z",
    "relevant": false,
    "topics": []
+  },
+  "20c65377ad84dad8": {
+   "id": "20c65377ad84dad8",
+   "url": "https://arxiv.org/abs/2612.09207",
+   "title": "MERLIN: A Benchmark for Adversarial Decision-Making under Imperfect Information",
+   "text": "In this initial report, we introduce MERLIN, a reinforcement learning benchmark based on an adversarial, asymmetric, imperfect-information Anti-Submarine Warfare (ASW) wargame created by the British military. We describe the game and our implementation. Moreover, we train two baseline reinforcement learning agents using a PPO method and an Ataraxos-inspired method. We present and discuss the baseline results. The MERLIN environment and training code are available at https://github.com/FelixRydell/MERLIN",
+   "source_id": "arxiv-wargame",
+   "source_name": "arXiv · 兵棋/推演/危机模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-05T22:02:04Z",
+   "authors": [
+    "Felix Rydell",
+    "Mika Cohen"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.09207",
+    "categories": [
+     "cs.LG"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 58,
+   "kw_terms": [
+    "wargame",
+    "agents"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-08T07:56:54Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 58,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "20c65377ad84dad8",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 25.13
   },
   "20c9449be10622d2": {
    "id": "20c9449be10622d2",
@@ -16701,7 +16746,7 @@
    "cluster": "27586cc6f39d01bf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.98,
+   "hot": 22.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-05T01:56:24Z",
    "relevant": true,
@@ -18154,7 +18199,7 @@
    "cluster": "2aff094b6b060ecc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.91,
+   "hot": 29.46,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-06T19:24:23Z",
    "relevant": true,
@@ -18350,7 +18395,7 @@
    "cluster": "2b0f76eeba368df1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.48,
+   "hot": 6.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-03T19:43:34Z",
    "relevant": true,
@@ -23360,7 +23405,7 @@
    "cluster": "377e5c4fae95eae9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.76,
+   "hot": 18.24,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T02:21:04Z",
    "relevant": true,
@@ -31135,7 +31180,7 @@
    "cluster": "4a142e7b22bc3c77",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.74,
+   "hot": 17.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T11:47:43Z",
    "relevant": true,
@@ -33820,7 +33865,7 @@
    "cluster": "4f3478ffa33165fa",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.64,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-02T17:38:40Z",
    "relevant": true,
@@ -36034,7 +36079,7 @@
    "cluster": "a6f3c45fa068f434",
    "cluster_size": 3,
    "is_lead": false,
-   "hot": 24.16,
+   "hot": 22.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-04T10:22:43Z",
    "relevant": true,
@@ -37434,7 +37479,7 @@
    "cluster": "5620a73c87bd97ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.17
+   "hot": 8.46
   },
   "5624aabffcf09c9e": {
    "id": "5624aabffcf09c9e",
@@ -40457,6 +40502,54 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "5d32b0be687356b7": {
+   "id": "5d32b0be687356b7",
+   "url": "https://arxiv.org/abs/2612.10404",
+   "title": "RAIL: Rational- and Human-Anchored Inspection of Cognitive Bias in LLM Multi-Agent Systems",
+   "text": "LLM-based multi-agent systems (MAS) are increasingly used in open-ended decision-making and simulation tasks, yet final outputs alone do not reveal whether their judgment, updating, negotiation, and action processes are reliable and aligned with application goals. Cognitive bias offers a measurable diagnostic lens for this gap. We introduce RAIL (Rational- and Human-Anchored Inspection for LLM-based multi-agent systems), a framework for diagnosing cognitive bias in MAS. RAIL uses controlled cognitive-bias probes with rational anchors and empirical human references to construct configuration-aware cognitive profiles, performs representation/inference/action (R/I/A) process attribution, tracks interaction trajectories, and translates selected signals into diagnosis-aligned guidance for external validation. Controlled diagnosis shows that cognitive bias in MAS is a system-level phenomenon: MAS assembly reshapes rather than erases backbone tendencies, and memory, communication, and topology can interact. Across three MAS applications, guidance derived from selected diagnostic signals yields application-aligned, content-specific behavioral changes in some settings, showing that RAIL's diagnostic outputs can remain informative beyond controlled probes.",
+   "source_id": "arxiv-negotiation-games",
+   "source_name": "arXiv · 谈判/外交/博弈多智能体",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-07T06:04:58Z",
+   "authors": [
+    "Yiran Zhao",
+    "Lu Zhou",
+    "Ruyi Chen",
+    "Yufei Chen",
+    "Xiaogang Xu",
+    "Jiafei Wu",
+    "Liming Fang",
+    "Zhe Liu"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.10404",
+    "categories": [
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "Accepted to AAAI-27 (Main Technical Track). Extended version with technical appendices. 18 pages, 3 figures"
+   },
+   "kw_score": 51,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-08T07:56:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 51,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "5d4417870bf7d5df": {
    "id": "5d4417870bf7d5df",
@@ -43986,6 +44079,64 @@
    "topics": [],
    "applied": false
   },
+  "66498e8af0920e25": {
+   "id": "66498e8af0920e25",
+   "url": "https://arxiv.org/abs/2612.11222",
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "text": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-07T14:49:11Z",
+   "authors": [
+    "Hyunwook Choi",
+    "Jungho Lee",
+    "Hyunsung Kim",
+    "Dahyun Chung",
+    "Geon Yeong Park",
+    "Seungryong Kim",
+    "Jin-Hwa Kim",
+    "Dongyoon Han",
+    "Sangdoo Yun"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.11222",
+    "categories": [
+     "cs.CV"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "traffic simulation",
+    "world model",
+    "simulation",
+    "simulated",
+    "simulate",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-08T07:56:54Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "66498e8af0920e25",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 62.47
+  },
   "66963406b3bba2b9": {
    "id": "66963406b3bba2b9",
    "url": "https://arxiv.org/abs/2412.20505",
@@ -46163,7 +46314,7 @@
    "cluster": "6af879439337f5d5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.4
+   "hot": 17.91
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -50621,7 +50772,7 @@
    "cluster": "75aeec2a61b44c0e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.28,
+   "hot": 17.8,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T11:47:43Z",
    "relevant": true,
@@ -51511,6 +51662,56 @@
    "topics": [],
    "applied": false
   },
+  "78855bb7e28d50c7": {
+   "id": "78855bb7e28d50c7",
+   "url": "https://arxiv.org/abs/2612.10342",
+   "title": "LLM personas reverse where human political disagreement is greatest",
+   "text": "Large language models (LLMs) have emerged as potential low-cost substitutes for human survey respondents. Yet making LLM outputs safe and socially acceptable may conflict with faithfully representing human attitudes, including socially undesirable ones. We compare ten LLMs (1.08 million attempted runs) with 1,785 U.S. adults, varying issue sensitivity, question wording through logical negation, and demographic and political persona assignments. Among humans, liberal-conservative preference gaps nearly doubled from ordinary to socially sensitive issues (0.86 to 1.69 points on a seven-point scale). All ten LLM-assigned political personas reversed this pattern: gaps were 0.10 to 1.8 points smaller on sensitive issues. LLM responses also exhibited substantially less within-group variation than humans. Even persona-matched synthetic respondents can lead researchers to the opposite conclusion about where political disagreement is greatest.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-07T04:55:00Z",
+   "authors": [
+    "Guoer Liu",
+    "Naijia Liu",
+    "Henry H. Zhou"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.10342",
+    "categories": [
+     "cs.AI",
+     "cs.CY"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 80,
+   "kw_terms": [
+    "synthetic respondents",
+    "llm",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-08T07:56:54Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "78855bb7e28d50c7",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 54.15
+  },
   "78b02461cfa18021": {
    "id": "78b02461cfa18021",
    "url": "https://arxiv.org/abs/2410.06372",
@@ -51627,6 +51828,38 @@
     "eval"
    ],
    "applied": true
+  },
+  "78c99ffc0a05487a": {
+   "id": "78c99ffc0a05487a",
+   "url": "https://paxsims.wordpress.com/2026/12/07/us-plans-to-oust-canada-from-wargames",
+   "title": "US plans to oust Canada from wargames",
+   "text": "The New York Times reports today that the US Department of Defense has drafted plans to remove the Canadian Armed Forces from some American military exercises and wargames. According to the report: One email, sent on Dec. 3 by Col. Alexandra Weiskopf, the director of Pentagon press operations, said, “Select COCOMs will eliminate Canadian participation […]",
+   "source_id": "rss-paxsims",
+   "source_name": "PAXsims（兵棋推演）",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-08T03:36:38Z",
+   "authors": [
+    "Rex Brynen"
+   ],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-08T07:56:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "78e2d06de9b6dd47": {
    "id": "78e2d06de9b6dd47",
@@ -56461,7 +56694,7 @@
    "cluster": "836a4191a63b4fea",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.93,
+   "hot": 12.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-04T10:22:43Z",
    "relevant": true,
@@ -65940,7 +66173,7 @@
    "cluster": "974cb13d3112f479",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.39,
+   "hot": 10.51,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-03T19:43:39Z",
    "relevant": true,
@@ -67323,7 +67556,7 @@
    "cluster": "990b7476d704f163",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.4,
+   "hot": 8.68,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-03T19:43:45Z",
    "relevant": true,
@@ -71045,7 +71278,7 @@
    "cluster": "a6f3c45fa068f434",
    "cluster_size": 3,
    "is_lead": false,
-   "hot": 24.16,
+   "hot": 22.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-05T01:56:24Z",
    "relevant": true,
@@ -73112,7 +73345,7 @@
    "cluster": "a47bbaaf2e4b3aab",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.06
+   "hot": 7.44
   },
   "a47fdb305498120b": {
    "id": "a47fdb305498120b",
@@ -74204,7 +74437,7 @@
    "cluster": "a6f3c45fa068f434",
    "cluster_size": 3,
    "is_lead": true,
-   "hot": 24.16,
+   "hot": 22.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-03T19:43:45Z",
    "relevant": true,
@@ -77241,7 +77474,7 @@
    "cluster": "af23aee867d82d9d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.53,
+   "hot": 7.88,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-03T19:43:34Z",
    "relevant": true,
@@ -78134,7 +78367,7 @@
    "cluster": "b0518dd9386e624b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.68,
+   "hot": 17.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T11:47:43Z",
    "relevant": true,
@@ -80003,6 +80236,42 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "b4c255aea1a2df19": {
+   "id": "b4c255aea1a2df19",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQenU4bng1R3Z5dThJcWRtQVZCQl9DRzJfVVdRc0w0VEJRUXVkcFF3N3BMOXEwN1lnTnFaLXdVNEZVZVUxZzc2a0xmOHJwWUE1VVhSeGwzMVBzMWpMRUJibTRkR0g2RmZXTkVFbUtSQlJlZ2xld2NxSl96Vm1kNUh3dFFsaDhBeXU3bGU5Q19GZTBqb2M2WjFjdl92a1ZMTkhiMmc?oc=5",
+   "title": "美智库兵棋推演报告，一旦中美未来爆发冲突，美军撑不过40天 - Sohu",
+   "text": "美智库兵棋推演报告，一旦中美未来爆发冲突，美军撑不过40天 Sohu",
+   "source_id": "gnews-zh-wargame",
+   "source_name": "Google 新闻 · 中文：兵棋推演与人工智能",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-07T23:11:06Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 80,
+   "kw_terms": [
+    "推演",
+    "兵棋",
+    "兵棋推演"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-08T07:56:54Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "b4c255aea1a2df19",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 70.49
+  },
   "b4d1668269dc5edb": {
    "id": "b4d1668269dc5edb",
    "url": "https://arxiv.org/abs/2611.32209",
@@ -81088,6 +81357,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "b722875310b76553": {
+   "id": "b722875310b76553",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rUGtJTlRheC1VemQzckI2MDQ2YmtaSklnOF9HZWFsZ05kWEl0SnYxbTZ1RXNMaXI5NXZhTVhjTTBhYXRtcmF1WEduTkVydU1FdXlN?oc=5",
+   "title": "比《GTA6》神人NPC更抽象的，是骂游戏“龟男模拟器”的云玩家 - Sohu",
+   "text": "比《GTA6》神人NPC更抽象的，是骂游戏“龟男模拟器”的云玩家 Sohu",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-11-25T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-08T07:56:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "b73647dc4bc61749": {
    "id": "b73647dc4bc61749",
@@ -84948,7 +85247,7 @@
    "cluster": "c22882e4d3451f8c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.37,
+   "hot": 28.04,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T01:57:14Z",
    "relevant": true,
@@ -89012,7 +89311,7 @@
    "cluster": "cbb1a4f0811584d7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.01
+   "hot": 24.94
   },
   "cbb3b808ee18d805": {
    "id": "cbb3b808ee18d805",
@@ -94806,7 +95105,7 @@
    "cluster": "d848a4ceb8e6e64c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 76.35
+   "hot": 70.49
   },
   "d86ed20d20603adb": {
    "id": "d86ed20d20603adb",
@@ -95111,7 +95410,7 @@
    "cluster": "d92930fcc996cf26",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 50.68
+   "hot": 46.79
   },
   "d932aa51001d5a73": {
    "id": "d932aa51001d5a73",
@@ -95620,7 +95919,7 @@
    "cluster": "d9cd081eaeb919b3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.97,
+   "hot": 12.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-04T10:22:43Z",
    "relevant": true,
@@ -97072,7 +97371,7 @@
    "cluster": "ddc765104147e571",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.74,
+   "hot": 6.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-03T19:43:45Z",
    "relevant": true,
@@ -98025,7 +98324,7 @@
    "cluster": "dfa74f8d558ac036",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.19,
+   "hot": 15.87,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T11:47:43Z",
    "relevant": true,
@@ -102686,7 +102985,7 @@
    "cluster": "ead3150194ce2b63",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.64,
+   "hot": 25.52,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-06T19:24:23Z",
    "relevant": true,
@@ -108537,7 +108836,7 @@
    "cluster": "f7a2eeb31163fba6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.23,
+   "hot": 5.75,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-03T19:43:34Z",
    "relevant": true,
