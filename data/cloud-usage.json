@@ -22729,6 +22729,106 @@
    "completion": 826,
    "reasoning": 38,
    "credits": 0.868
+  },
+  {
+   "at": "2026-12-09T12:58:30Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 3470,
+   "cached": 0,
+   "completion": 919,
+   "reasoning": 0,
+   "credits": 0.14292
+  },
+  {
+   "at": "2026-12-09T12:58:33Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 2263,
+   "cached": 0,
+   "completion": 46,
+   "reasoning": 0,
+   "credits": 0.04894
+  },
+  {
+   "at": "2026-12-09T12:58:37Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 765,
+   "cached": 0,
+   "completion": 44,
+   "reasoning": 0,
+   "credits": 0.05646
+  },
+  {
+   "at": "2026-12-09T12:58:45Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1885,
+   "cached": 0,
+   "completion": 564,
+   "reasoning": 5,
+   "credits": 0.61744
+  },
+  {
+   "at": "2026-12-09T12:58:53Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1860,
+   "cached": 0,
+   "completion": 514,
+   "reasoning": 0,
+   "credits": 0.58544
+  },
+  {
+   "at": "2026-12-09T12:58:59Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1772,
+   "cached": 0,
+   "completion": 410,
+   "reasoning": 0,
+   "credits": 0.51312
+  },
+  {
+   "at": "2026-12-09T12:59:02Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 357,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 0.00018
+  },
+  {
+   "at": "2026-12-09T12:59:14Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1220,
+   "cached": 0,
+   "completion": 336,
+   "reasoning": 0,
+   "credits": 0.38336
+  },
+  {
+   "at": "2026-12-09T12:59:20Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1203,
+   "cached": 0,
+   "completion": 375,
+   "reasoning": 0,
+   "credits": 0.40248
+  },
+  {
+   "at": "2026-12-09T12:59:24Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1108,
+   "cached": 0,
+   "completion": 244,
+   "reasoning": 0,
+   "credits": 0.31392
   }
  ]
 }

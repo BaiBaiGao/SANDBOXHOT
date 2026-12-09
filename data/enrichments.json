@@ -1337,6 +1337,20 @@
    ],
    "applied": false
   },
+  "07beeb34aa17a4da": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T12:58:33Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "07d3626d5fa79992": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -4936,6 +4950,28 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "22549d09f11263fb": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T12:58:30Z",
+   "domain": "academic",
+   "score": 66,
+   "relevant": true,
+   "title_zh": "几何感知框架在兵棋仿真中区分多智能体策略性行为差异",
+   "summary_zh": "作者提出了一个可解释的几何感知框架，用来比较多智能体轨迹集合，判断观测到的轨迹差异是策略不同还是自然波动。在星际争霸多智能体挑战（SMAC）的混合策略场景中，该框架成功识别出其中的激进追击子群，全程不需要个体智能体的策略标签。",
+   "tags": [
+    "兵棋推演",
+    "多智能体",
+    "轨迹分析",
+    "可解释性"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame",
+    "eval"
+   ],
+   "applied": false
+  },
   "228357f33e93d541": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -5950,6 +5986,29 @@
    "tags": [],
    "status": "filtered",
    "topics": []
+  },
+  "29d782724514bbae": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T12:58:30Z",
+   "domain": "application",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "美第1战区信息优势分队与乔治城大学合作举办印太兵棋推演",
+   "summary_zh": "据 EIN News 报道，美国陆军第 1 战区信息优势分队（1st TIAD）与乔治城大学合作开展一场印太方向兵棋推演。材料只有标题，未说明推演规模、想定内容与是否使用 AI 智能体。",
+   "tags": [
+    "兵棋推演",
+    "印太",
+    "军民合作"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 45,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "29f81cafed7a67e5": {
    "llm": true,
@@ -12260,6 +12319,26 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "53deb83bdf3a147e": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T12:58:30Z",
+   "domain": "application",
+   "score": 32,
+   "relevant": true,
+   "title_zh": "搜狐转载美智库兵棋推演报告称中美冲突中美军撑不过40天",
+   "summary_zh": "材料只有标题，称某美国智库的兵棋推演报告得出中美若爆发冲突美军撑不过 40 天的结论，未给出智库名称、推演方法与 AI 参与情况。",
+   "tags": [
+    "兵棋推演",
+    "地缘政治",
+    "智库报告"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
+  },
   "53ed084752fdeb33": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -16341,6 +16420,31 @@
    "topics": [],
    "applied": false
   },
+  "6f92e125de72515f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T12:58:30Z",
+   "domain": "academic",
+   "score": 68,
+   "relevant": true,
+   "title_zh": "从聊天机器人到交通控制器：LLM 在交通系统管理中的三角色综述",
+   "summary_zh": "这篇叙事综述把 LLM 在交通领域的讨论从自动驾驶转向基础设施运营方视角，提出 Chatbot、Predictor、Controller 三角色分类，每个角色对应不同的安全准则。66 篇研究中只有 2 篇报告了真实部署或运营案例证据。作者认为聊天机器人角色现在就可部署，控制器角色只适合人在环的受限试点。",
+   "tags": [
+    "交通仿真",
+    "大模型",
+    "综述",
+    "安全验证"
+   ],
+   "status": "selected",
+   "topics": [
+    "urban",
+    "eval"
+   ],
+   "score1": 62,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "6faa3fc99118a25c": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -19273,6 +19377,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "8518e446044bad12": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T12:58:30Z",
+   "domain": "academic",
+   "score": 78,
+   "relevant": true,
+   "title_zh": "DEBATE 基准显示：LLM 智能体显式交互不必然提升社会仿真预测力",
+   "summary_zh": "作者提出 DEBATE 基准，四人先报告私人意见、讨论三轮、再报告意见，比较六种预测条件。合成交互比算力匹配的独立基线 MAE 更低，但不优于安慰剂交互；用真实人类讨论记录条件化预测端点则优于合成交互。结论是交互只在模型能判断哪些证据值得更新预测时才有预测价值。",
+   "tags": [
+    "社会仿真",
+    "智能体交互",
+    "评测基准",
+    "观点动力学"
+   ],
+   "status": "selected",
+   "topics": [
+    "social-sim",
+    "eval",
+    "human-behavior"
+   ],
+   "applied": false
+  },
   "85689d499d65f156": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -21854,6 +21981,26 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "95cdd72ddf13cb49": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T12:58:30Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "AMD 收购机器人仿真技术企业，阿里发布视频生成模型 HappyWan",
+   "summary_zh": "数智早参汇总两条消息：AMD 收购一家机器人仿真技术领域企业，阿里巴巴发布新一代视频生成大模型 HappyWan。材料未披露收购标的、金额与仿真技术细节。",
+   "tags": [
+    "机器人仿真",
+    "收购",
+    "商业动态"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
    "applied": false
   },
   "95e33ecfe0ac0232": {
@@ -25512,6 +25659,29 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "a9c3c21d7394bf64": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T12:58:30Z",
+   "domain": "business",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "AMD 收购波兰仿真公司 Robotec.ai，强化物理 AI 与机器人开发",
+   "summary_zh": "AMD 收购波兰仿真技术公司 Robotec.ai，用于加强物理 AI 与机器人开发能力。材料未给出交易金额、Robotec.ai 的产品线与收购后的整合计划。",
+   "tags": [
+    "机器人仿真",
+    "物理AI",
+    "收购"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 42,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "aa767d1260bdd08a": {
@@ -29618,6 +29788,20 @@
    "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "c76116d129c429b4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T12:58:30Z",
+   "domain": "application",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "c77ec3d3bfed2f2f": {
    "llm": true,
@@ -40515,6 +40699,27 @@
    "model": "GLM-5.3",
    "at": "2026-11-19T17:44:11Z"
   },
+  "22549d09f11263fb": {
+   "title_zh": "几何感知框架在兵棋仿真中区分多智能体策略性行为差异",
+   "summary_zh": "作者提出了一个可解释的几何感知框架，用来比较多智能体轨迹集合，判断观测到的轨迹差异是策略不同还是自然波动。在星际争霸多智能体挑战（SMAC）的混合策略场景中，该框架成功识别出其中的激进追击子群，全程不需要个体智能体的策略标签。",
+   "abstract_zh": "在兵棋这类多智能体场景里，智能体的移动轨迹能透露隐藏策略和战术角色。难点在于判断观测到的轨迹差异到底意味着行为不同，还是只是自然变化。作者为此提出一个可解释的几何感知框架，用来比较多智能体轨迹集合，把与策略关联的行为和参考性的群体运动区分开。框架在星际争霸多智能体挑战（SMAC）这个受控的多智能体兵棋测试台上评估，场景是包含一个激进追击子群的混合策略设置。框架由三部分分析组成：可分形状张量描述智能体轨迹，弹性泛函分析刻画行为特征随时间的变化，最大均值差异（MMD）比较观测集合。三者合起来捕捉机动组织、交战动态以及行为模式之间的分布差异，在构建表示和计算差异分数时都不需要个体智能体的策略标签。作者指出，虽然演示是在兵棋仿真里做的，但更广的目标是在轨迹观测是主要测量手段的场景下，支持可解释的行为判别和作战态势感知。",
+   "why": "它提供了一个不需要策略标签就能从轨迹里识别子群行为差异的可复用方法，对做兵棋推演和红蓝对抗分析、只能拿到移动数据的研究者有直接参考价值。",
+   "topics": [
+    "wargame",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文",
+     "url": "https://arxiv.org/pdf/2612.12278"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-09T12:58:59Z"
+  },
   "228357f33e93d541": {
    "title_zh": "Deep Persona：用心理学三层结构构建角色扮演智能体并配套免参照评测框架",
    "summary_zh": "作者提出 Deep Persona，把人格拆成外显表达、潜在信念和核心动机三层，用剧本决定论和有限能动性约束 LLM，让角色在长对话中保持一致。同时给出一个免参照评测框架，用心理临床量表和对抗压力测试对照真实人类对话分布。评测发现 LLM 语用流利但情感表达和共同注意有系统性缺陷，结构化人格能缓解这些问题。",
@@ -46339,6 +46544,27 @@
    "model": "GLM-5.3",
    "at": "2026-11-21T01:44:24Z"
   },
+  "6f92e125de72515f": {
+   "title_zh": "从聊天机器人到交通控制器：LLM 在交通系统管理中的三角色综述",
+   "summary_zh": "这篇叙事综述把 LLM 在交通领域的讨论从自动驾驶转向基础设施运营方视角，提出 Chatbot、Predictor、Controller 三角色分类，每个角色对应不同的安全准则。66 篇研究中只有 2 篇报告了真实部署或运营案例证据。作者认为聊天机器人角色现在就可部署，控制器角色只适合人在环的受限试点。",
+   "abstract_zh": "这篇综述关注大语言模型进入交通系统的路径，即从面向人的交互界面逐步走向运营决策支持，作者认为这一转变在每一步都会改变对安全性、延迟和治理的要求。与多数研究把重心放在自动驾驶上不同，作者站在基础设施运营方的角度，考察交通管理流程、信号控制、事件管理和高速公路运营，指出这些场景的约束条件是公共部门问责和失效安全默认设置，而不是车辆感知与控制。\n\n作者提出一个三角色分类：Chatbot、Predictor、Controller，按运营耦合深度而非任务领域划分，并论证每个角色受不同的安全准则约束，分别对应认知安全、校准安全和运营安全，需要不同的验证方法。在梳理的 66 篇研究中，三个结构性矛盾反复出现：概率性文本生成与硬性安全约束的矛盾；注意力机制架构与时空物理规律的矛盾；基准精度与运营实用性的矛盾。只有 2 篇研究报告了真实世界部署或运营案例证据，其余都在纯仿真或基准设置下完成。\n\n基于这一证据基础，作者按角色给出校准后的就绪度评估：Chatbot 角色在认知安全护栏下现在就可以部署；Controller 角色应处于受限试点模式，由运营人员在环监督；Predictor 角色最需要继续方法论上的成熟。文末给出一个可操作的安全准则框架、证据缺口审计和面向可部署 TSMO 系统的研究议程。",
+   "why": "它把 LLM 在交通仿真中的角色按运营耦合深度分类，并明确指出绝大多数研究停留在仿真和基准层面、缺乏真实部署证据，这对做交通仿真和推演的人是一份直接的证据缺口清单和部署前检查框架。",
+   "topics": [
+    "urban",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文",
+     "url": "https://arxiv.org/pdf/2612.12036"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-09T12:58:53Z"
+  },
   "6faa3fc99118a25c": {
    "title_zh": "传染张量：量化多智能体 LLM 输出分布耦合的测量框架及其审计",
    "summary_zh": "作者提出传染张量框架，用 CAF 比率指标量化 LLM 输出分布在模态、智能体和时间步之间的耦合。仿真消融发现图像条件的超线性效应（CAF=1.40）在关闭图像扰动模块后塌缩为 0.87，GPT-4o-mini 真实 API 实验验证了超线性图像条件预测（CAF=1.72）。",
@@ -48022,6 +48248,28 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-30T11:55:22Z"
+  },
+  "8518e446044bad12": {
+   "title_zh": "DEBATE 基准显示：LLM 智能体显式交互不必然提升社会仿真预测力",
+   "summary_zh": "作者提出 DEBATE 基准，四人先报告私人意见、讨论三轮、再报告意见，比较六种预测条件。合成交互比算力匹配的独立基线 MAE 更低，但不优于安慰剂交互；用真实人类讨论记录条件化预测端点则优于合成交互。结论是交互只在模型能判断哪些证据值得更新预测时才有预测价值。",
+   "abstract_zh": "LLM 智能体社会仿真普遍会显式重演交互过程，因为人类过程本身是社会性的，但重演社会过程并不说明交互本身在预测上是必要的：显式推演可能带来有用信号，也可能只是消耗算力，甚至引起不必要的预测变动。作者用 DEBATE 基准研究这个问题。DEBATE 的设定是四个人先报告私人意见，就一个话题讨论三轮，然后再次报告意见。作者围绕三个问题比较六种预测条件。第一，不交互能预测多少？Initial Persistence 和 One-shot Independent 提供低算力的初始状态参照。第二，显式推演在额外算力和社会结构化暴露之外还有没有价值？Compute-matched Independent（CMI）、Placebo Interaction 和 Synthetic Interaction 使用相同的模型算力安排，分别对应私人反思、非依附式回放和互惠的焦点智能体交互。第三，观察到的人类交互是否包含合成推演恢复不了的预测信号？Human Trace 用参与者真实的讨论历史条件化端点预测器。预测效度主要用平均绝对误差（MAE）衡量。结果显示，Synthetic 比 CMI 的 MAE 更低，但相对 Placebo 没有可检测的优势；Human Trace 优于 Synthetic。作者进一步考察交互何时值得更新预测。观察到的人类交互有助于识别真实的变化及其方向，但对稳定的端点也会带来更多不必要的更新；Human Trace 相对 One-shot 在总体 MAE 上没有可检测的改进。因此更新选择是关键挑战：只有当模型能区分值得修正预测的证据和不应改变预测的证据时，交互才有预测价值。",
+   "why": "它给“多智能体显式交互是否必要”提供了一个算力匹配的对照实验设计（含安慰剂交互条件），做社会仿真的人在增加交互环节前应该先过这一关。",
+   "topics": [
+    "social-sim",
+    "eval",
+    "human-behavior"
+   ],
+   "resources": [
+    {
+     "type": "benchmark",
+     "name": "DEBATE",
+     "url": "https://arxiv.org/pdf/2612.12613"
+    }
+   ],
+   "validation": "human_experiment",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-09T12:58:45Z"
   },
   "85e81319d1d813bc": {
    "title_zh": "用三个大模型智能体验证霍曼斯社会交换理论，并扩展出更细的版本",
@@ -59323,6 +59571,15 @@
    "limits": "未说明。",
    "reuse": "框架可作为可解释的研究工具，用于探查智能体级决策理由和做敏感性分析；代码和数据是否公开未说明。"
   },
+  "22549d09f11263fb": {
+   "question": "在兵棋等多智能体仿真中，判断观测到的多智能体轨迹差异是源于不同的策略行为，还是只是自然变化，从而从运动轨迹推断隐藏的策略和战术角色。",
+   "setup": "使用 StarCraft Multi-Agent Challenge 作为受控多智能体兵棋测试环境，在包含一个激进追击（aggressive pursuit）子群的混合策略设定下评估，智能体数量和时间尺度未说明。",
+   "method": "提出一个可解释的几何感知框架，组合三项分析：用 separable shape tensors 描述智能体轨迹，用 elastic functional analysis 描述随时间变化的行为特征，用 maximum mean discrepancy 比较观测集合。整个过程不需要个体智能体的策略标签。",
+   "findings": "该框架能在混合策略设定中区分出激进追击子群的行为，捕捉机动组织、交战动态和行为模式之间的分布差异，材料未给出具体数字。",
+   "validation": "未说明。",
+   "limits": "未说明。",
+   "reuse": "可复用三项分析组件的组合方法（separable shape tensors、elastic functional analysis、maximum mean discrepancy），且构建表征和计算差异时无需策略标签，代码和数据未说明是否公开。"
+  },
   "228357f33e93d541": {
    "question": "解决现有 LLM persona 模拟依赖浅层角色描述、无法在长程交互中保持角色行为连贯的问题",
    "setup": "未说明具体智能体数量与环境。架构为三层：observable expression（可观察表达）、latent beliefs（潜在信念）、core motivational drives（核心动机驱动），用于构建 role-playing agents",
@@ -61474,6 +61731,15 @@
    "limits": "人与 LLM 之间经济权衡的幅度可能错位，模型间存在异质性，因此应用前需要严格验证和额外条件化（conditioning）。",
    "reuse": "全因子实验设计测量 LLM 出行行为敏感性的方法可作为 LLM 人类代理开发的基准（benchmark）。代码和数据未说明。"
   },
+  "6f92e125de72515f": {
+   "question": "LLM 在交通系统管理与运营（TSMO）中能扮演什么角色、各角色离实际部署有多远，以及每个角色需要什么样的安全与验证要求。",
+   "setup": "叙述性综述，不涉及仿真设定。覆盖 66 篇已发表研究，视角从自动驾驶研究转向基础设施运营方，包括交通管理流程、信号运营、事件管理和高速公路运营。",
+   "method": "提出按运营耦合深度（而非任务领域）划分的三角色分类法：Chatbot、Predictor、Controller，并论证每个角色对应不同的安全准则（分别为 epistemic、calibration、operational safety）和不同的验证方式。",
+   "findings": "66 篇研究中反复出现三个结构性张力：概率文本生成对硬安全约束、注意力架构对时空物理、基准准确率对运营效用。只有 2 篇报告了真实部署或运营案例证据，其余均为纯仿真或基准测试。就绪度评估：Chatbot 角色在 epistemic 安全护栏下现在即可部署；Controller 角色应处于带操作员在环监督的受限试点模式；Predictor 角色在部署前最需要方法上的继续成熟。",
+   "validation": "未说明（材料未描述具体的对比数据或验证实验，仅提及对 66 篇研究的证据基础做了证据缺口审计）。",
+   "limits": "材料自述的局限：绝大多数研究停留在仿真或基准测试，真实部署证据极少（66 篇中仅 2 篇），因此就绪度结论的证据基础薄弱。",
+   "reuse": "可直接借鉴的是三角色分类法、按角色区分的安全准则框架（epistemic/calibration/operational safety）、证据缺口审计方法和面向可部署 TSMO 系统的研究议程。代码和数据未说明。"
+  },
   "6faa3fc99118a25c": {
    "question": "多智能体 LLM 系统中，模型输出分布如何跨模态、跨智能体、跨时间步耦合，以及如何把这类耦合的断言做成可量化、可证伪的测量。",
    "setup": "材料未说明智能体数量与环境细节。仿真采用 2x2x2 block-orthogonal 设计并做模态消融；真实 API 实验覆盖两个模型家族：DeepSeek-Chat（R=30）和 GPT-4o-mini（R=15，真实视觉）。",
@@ -62112,6 +62378,15 @@
    "validation": "未说明。",
    "limits": "作者指出模拟用户与学术研究价值观冲突，且拉美文献缺失导致代表性问题；材料未给出其他具体局限。",
    "reuse": "文末给出开放问题议程，可作为后续研究方向；未说明是否提供代码或数据。"
+  },
+  "8518e446044bad12": {
+   "question": "LLM 智能体社会仿真中显式交互推演是否真的提供预测价值，还是只是消耗算力或引入不必要的预测变动。",
+   "setup": "使用 DEBATE 基准：四个人先报告私人意见，就一个话题讨论三轮，再报告意见。围绕三个问题比较六种预测条件。",
+   "method": "设置低算力基线（Initial Persistence、One-shot Independent）、算力匹配对照（CMI、Placebo Interaction、Synthetic Interaction，三者共享同一模型算力调度，分别用私人反思、非条件回放、互惠焦点智能体交互），以及用真实讨论历史作为条件的 Human Trace。预测效度主要用 MAE 衡量。",
+   "findings": "Synthetic 比 CMI 的 MAE 更低，但相对 Placebo 无可检测优势；Human Trace 优于 Synthetic。真实人类交互能识别真实变化及其方向，但对稳定终点会带来更多不必要的更新，Human Trace 相对 One-shot 在总体 MAE 上无可检测提升。",
+   "validation": "通过算力匹配对照（CMI、Placebo）分离显式推演的额外价值，并与 Human Trace 对比检验真实交互信号，属于消融式验证；未说明与外部真实数据的对比。",
+   "limits": "交互只有在模型能区分“值得修订的证据”和“应保持预测不变的证据”时才有预测价值，更新选择是关键挑战；材料未说明其他局限。",
+   "reuse": "DEBATE 基准的六条件实验设计和算力匹配对照方法可直接借鉴；未说明代码或数据是否公开。"
   },
   "85e81319d1d813bc": {
    "question": "用 LLM 智能体验证并扩展 Homans 的 Social Exchange Theory（SET），替代传统上成本高、难控制的人类实验或缺乏真实感的简单仿真。",
@@ -66260,9 +66535,9 @@
   "075bfc9f428362e0": [
    "c327ff1c60ab9a79",
    "2944f1746c1b162f",
+   "6f92e125de72515f",
    "f0ddcf45ea76dfc5",
-   "9ff36f330ad0ff8d",
-   "3eefc5d18a4ade26"
+   "9ff36f330ad0ff8d"
   ],
   "076463a98f9257f7": [
    "dffe5b6218143f26",
@@ -66436,8 +66711,8 @@
    "ef1fba0c494d4d22",
    "4b946d69f7e1b002",
    "ef61df5eb8c64c07",
-   "1d9f2564b1ab783f",
-   "350cb8174bfa5832"
+   "8518e446044bad12",
+   "1d9f2564b1ab783f"
   ],
   "0c0e78dcd3988c1a": [
    "b5d6734182857bca",
@@ -67237,6 +67512,13 @@
    "ec67226e90f076de",
    "3dccb41c2cc4ab54"
   ],
+  "22549d09f11263fb": [
+   "00d9f407e28f62f8",
+   "ca7b10c91394792a",
+   "9abfee5a01f3dabf",
+   "8045aa5102870e05",
+   "3c963032cb39ba26"
+  ],
   "228357f33e93d541": [
    "a946d990e04e3f53",
    "380cd9d6e38b5a37",
@@ -67597,9 +67879,9 @@
   "2b0468e987b762b4": [
    "b3021f1cba087037",
    "b161517befe3515a",
+   "8518e446044bad12",
    "7ad2c2e21e504cb5",
-   "b4efa2faee656a47",
-   "777cd1e779dc04f4"
+   "b4efa2faee656a47"
   ],
   "2b09014f7653140f": [
    "3189b851eff08dd8",
@@ -68290,9 +68572,9 @@
   "3cfe286a841e55f8": [
    "6ff9809b1b5fb264",
    "5d4d9019747b098f",
+   "8518e446044bad12",
    "2d917ad3e686d478",
-   "00d9f407e28f62f8",
-   "4f0a1c29c09b7899"
+   "00d9f407e28f62f8"
   ],
   "3d348ffb9292490d": [
    "12e01c2583b1406c",
@@ -68967,11 +69249,11 @@
    "04ec9875fe98aa04"
   ],
   "4d814ad9f2097257": [
+   "6f92e125de72515f",
    "642b1319623de080",
    "cd2db2ca93f8c455",
    "3dccb41c2cc4ab54",
-   "7a3eeda26c88c283",
-   "eafa3ae19e2190fd"
+   "7a3eeda26c88c283"
   ],
   "4db09406978f96a9": [
    "9d8238d886bc104a",
@@ -70401,6 +70683,13 @@
    "6d8a2b95881427f1",
    "f0ddcf45ea76dfc5"
   ],
+  "6f92e125de72515f": [
+   "90d95cad3128e268",
+   "3dccb41c2cc4ab54",
+   "7eedae3ee3b085c0",
+   "cd2db2ca93f8c455",
+   "7a3eeda26c88c283"
+  ],
   "6faa3fc99118a25c": [
    "9d25417a3d92c202",
    "c9143a1f2ac2cace",
@@ -70432,9 +70721,9 @@
   "6ff9809b1b5fb264": [
    "3cfe286a841e55f8",
    "dbc161157636202c",
+   "8518e446044bad12",
    "fe57e8b5ade2c0ca",
-   "aeca006546bc4198",
-   "110c10dbf99360e5"
+   "aeca006546bc4198"
   ],
   "7013d07277e4fddb": [
    "a9a85fcb41e84458",
@@ -71206,6 +71495,13 @@
    "a1e7eda82c695a3e",
    "07926ec76f99b571"
   ],
+  "8518e446044bad12": [
+   "aeca006546bc4198",
+   "f1be77ffa321b464",
+   "0856c29adf22c46d",
+   "f23f3f241ac47b98",
+   "80469b978b756760"
+  ],
   "85689d499d65f156": [
    "6281613eef2b3451",
    "40578ca089704cb6",
@@ -71505,7 +71801,7 @@
    "18a0dc9a34751113",
    "f78d06faac51e5fa",
    "80469b978b756760",
-   "4d1a503f066ff4ee"
+   "8518e446044bad12"
   ],
   "8c952ca021dc4349": [
    "a1e7eda82c695a3e",
@@ -71582,7 +71878,7 @@
    "ef61df5eb8c64c07",
    "551842910b5fbf4b",
    "d509fd896ab437cf",
-   "07ac4ce6a7f4a68c"
+   "8518e446044bad12"
   ],
   "8e5d8a17cf8cbd9f": [
    "ee0c7cde2128367e",
@@ -72245,9 +72541,9 @@
   "9abfee5a01f3dabf": [
    "aa8e964eeccef16d",
    "e50854750e3c8223",
+   "22549d09f11263fb",
    "e329687194d79e0a",
-   "27586cc6f39d01bf",
-   "979b0111a3cd4e96"
+   "27586cc6f39d01bf"
   ],
   "9ac49cfd60d09294": [
    "9c4e7d91600a5cfc",
@@ -73015,7 +73311,7 @@
    "3dccb41c2cc4ab54",
    "765bdccb9324ca7b",
    "b9226356760a196a",
-   "7fe0e43a6d379730"
+   "6f92e125de72515f"
   ],
   "acd88a75a5d308d1": [
    "1ad03e628f4cb359",
@@ -73074,11 +73370,11 @@
    "3c096beab19bc742"
   ],
   "aeca006546bc4198": [
+   "8518e446044bad12",
    "f1be77ffa321b464",
    "0856c29adf22c46d",
    "f23f3f241ac47b98",
-   "8ad5220a89a9bd3a",
-   "78855bb7e28d50c7"
+   "8ad5220a89a9bd3a"
   ],
   "aedac99ca09eaf5f": [
    "82417a27a131d5d9",
@@ -73466,9 +73762,9 @@
   "b780eead904f50ed": [
    "00d9f407e28f62f8",
    "b527f71069261b75",
+   "8518e446044bad12",
    "d9747d391f1732ef",
-   "f4dcc7503327c052",
-   "4f0a1c29c09b7899"
+   "f4dcc7503327c052"
   ],
   "b79b3d5976ec5a92": [
    "9057cd3a1f1c9de5",
@@ -74081,7 +74377,7 @@
    "d9747d391f1732ef",
    "e9e0a40ded7de718",
    "2d71bcc273fdcb24",
-   "8e6bc9f5f7b21811"
+   "22549d09f11263fb"
   ],
   "cb6229cd294bf5b8": [
    "436a3b350c536cc1",
@@ -74317,9 +74613,9 @@
   "d12a4824156e8dec": [
    "a03bc65bf1651083",
    "75aeec2a61b44c0e",
+   "8518e446044bad12",
    "a6ecd6ad3dd5646e",
-   "985bd6dd3b2c571d",
-   "7f0552d7100ebdfb"
+   "985bd6dd3b2c571d"
   ],
   "d14b79dec4b10b5a": [
    "077c17aecafb6ad0",
@@ -75089,7 +75385,7 @@
    "9d25417a3d92c202",
    "3b4f92832d18160f",
    "b2c485b53a59b6fb",
-   "f2f4f3ec4d43fd89"
+   "22549d09f11263fb"
   ],
   "e496bd26add67a4e": [
    "cd181b82196eb0e0",
@@ -76076,11 +76372,11 @@
    "86750a924e107414"
   ],
   "fc97273e83d39f85": [
+   "22549d09f11263fb",
    "27586cc6f39d01bf",
    "9057cd3a1f1c9de5",
    "aa8e964eeccef16d",
-   "eda5b4c9be66c4fd",
-   "8045aa5102870e05"
+   "eda5b4c9be66c4fd"
   ],
   "fca4351615a523ee": [
    "b0518dd9386e624b",
