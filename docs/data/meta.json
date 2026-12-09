@@ -4,15 +4,15 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-09T00:53:35Z",
+ "generated": "2026-12-09T07:15:07Z",
  "counts": {
-  "academic": 915,
+  "academic": 918,
   "business": 18,
-  "application": 203,
+  "application": 204,
   "platform": 5,
   "game": 1
  },
- "total": 962,
+ "total": 966,
  "reads": 959,
  "research": 9,
  "ai_items": 961,
@@ -264,7 +264,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 249,
+   "items": 250,
    "home": "",
    "query": "(abs:\"social simulation\" OR abs:\"agent-based model\" OR abs:\"agent-based modeling\" OR abs:\"agent-based simulation\" OR abs:\"multi-agent simulation\" OR abs:\"generative agents\" OR abs:\"simulated society\" OR abs:\"society simulation\") AND (abs:LLM OR abs:\"large language model\" OR abs:\"language agents\")",
    "ok": true
@@ -276,7 +276,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 24,
+   "items": 25,
    "home": "",
    "query": "(abs:wargame OR abs:wargaming OR abs:\"war game\" OR abs:\"tabletop exercise\" OR abs:\"crisis simulation\" OR abs:\"policy simulation\" OR abs:\"scenario simulation\") AND (abs:LLM OR abs:\"large language model\" OR abs:agent OR abs:agents)",
    "ok": true
@@ -336,7 +336,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 151,
+   "items": 152,
    "home": "",
    "query": "(abs:urban OR abs:traffic OR abs:mobility OR abs:\"travel behavior\") AND (abs:\"agent-based\" OR abs:\"generative agents\" OR abs:simulation) AND (abs:LLM OR abs:\"large language model\" OR abs:\"language agents\")",
    "ok": true
@@ -564,7 +564,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 2,
+   "items": 3,
    "home": "https://news.google.com/rss/search?q=%E5%85%B5%E6%A3%8B%E6%8E%A8%E6%BC%94+%28%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B+OR+%E6%99%BA%E8%83%BD%E4%BD%93%29+when%3A14d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
    "query": "",
    "ok": true
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-09T00:53:35Z",
+  "at": "2026-12-09T07:15:07Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1262,
-  "kept_7d": 147,
-  "selected_7d": 40,
+  "collected_7d": 1286,
+  "kept_7d": 153,
+  "selected_7d": 44,
   "digests_7d": 9
  }
 }
