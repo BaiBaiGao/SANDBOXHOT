@@ -9589,6 +9589,29 @@
    "topics": [],
    "applied": false
   },
+  "42e3321c3032dfca": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T00:51:33Z",
+   "domain": "application",
+   "score": 48,
+   "relevant": true,
+   "title_zh": "水下兵棋推演：最难的决定是等待",
+   "summary_zh": "Jerry Hall 在 PAXsims 上撰文，从《Silent Service》到《Command: Professional Edition》，讨论水下兵棋推演。他认为发现接触目标只是开始，仿真保真度决定了玩家能知道什么，而按兵不动本身也是一种指挥决策。",
+   "tags": [
+    "兵棋推演",
+    "水下作战",
+    "仿真保真度"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 45,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "4337712da9d8511a": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -16268,6 +16291,20 @@
    ],
    "applied": true
   },
+  "6f56ad846766cc7c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T00:51:33Z",
+   "domain": "game",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "6f7646e5a06709ab": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -22696,6 +22733,31 @@
    ],
    "applied": false
   },
+  "990b38356b79081c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T00:51:33Z",
+   "domain": "academic",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "NavCWM 用可执行 3D 代码把导航语义规划与视觉渲染解耦，冻结视频生成器轨迹分从 0.277 升到 0.503",
+   "summary_zh": "作者提出免训练的 Navigation Code World Model，从局部第一视角观测合成带视觉层与碰撞层的场景代码，经闭环验证后再做路径规划，并驱动视频生成与 3DGS 两种渲染后端。在 Target-Bench 上把冻结视频生成器的加权轨迹总分从 0.277 提到 0.503，超过微调基线，场景代理可零样本迁移到另外两个渲染器。",
+   "tags": [
+    "世界模型",
+    "机器人仿真",
+    "导航",
+    "3DGS"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "urban"
+   ],
+   "score1": 58,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "990b7476d704f163": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -23177,6 +23239,20 @@
    "score1": 52,
    "score2": 15,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "9bf174e0440515a4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T00:51:33Z",
+   "domain": "platform",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "9bf4a51e2f84180a": {
@@ -24744,6 +24820,25 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "a5906db19f56395c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T00:51:33Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "AMD 收购机器人仿真技术公司 Robotec.ai",
+   "summary_zh": "凤凰网科技报道 AMD 收购机器人仿真技术企业 Robotec.ai，材料未披露交易金额与具体整合计划。",
+   "tags": [
+    "机器人仿真",
+    "收购"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
    "applied": false
   },
   "a5922f25d2db4b85": {
@@ -29182,6 +29277,20 @@
    ],
    "applied": true
   },
+  "c4afe442bc049d64": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T00:51:33Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "c5855b353200b765": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -31622,6 +31731,20 @@
    "triaged": "2026-11-21T17:39:34Z",
    "domain": "academic",
    "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "d50997ea571c84b4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-09T00:51:33Z",
+   "domain": "application",
+   "score": 25,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -42902,6 +43025,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-29T02:21:23Z"
+  },
+  "42e3321c3032dfca": {
+   "title_zh": "水下兵棋推演：最难的决定是等待",
+   "summary_zh": "Jerry Hall 在 PAXsims 上撰文，从《Silent Service》到《Command: Professional Edition》，讨论水下兵棋推演。他认为发现接触目标只是开始，仿真保真度决定了玩家能知道什么，而按兵不动本身也是一种指挥决策。",
+   "abstract_zh": "这篇发表在 PAXSims 上的文章由 Jerry Hall 撰写，主题是水下（潜艇）兵棋推演。作者以《Silent Service》和《Command: Professional Edition》两款游戏为线索展开讨论。文章的核心观点有三个：第一，在潜艇作战中探测到一个接触目标只是整个决策过程的起点，而不是结束；第二，仿真的保真度直接塑造了玩家能够获得的信息，玩家所知道的取决于模拟系统如何呈现水下态势；第三，等待、暂不行动本身就可以构成一种独立的指挥决策，而不只是无所作为。材料为一段简介式文字，未给出文章正文的更多细节、具体推演案例或数据结果。",
+   "why": "对做兵棋推演和危机模拟的从业者来说，这篇文章讨论了仿真保真度如何决定推演者的信息环境，以及“不行动”作为决策选项的设计问题，这两个点在推演规则和 AI 智能体行为建模上都直接相关。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "none",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-09T00:51:40Z"
   },
   "436a3b350c536cc1": {
    "title_zh": "直接对照经典调查实验，检验现成 LLM 能否替代真人做行为研究",
@@ -67025,10 +67162,10 @@
   ],
   "20c65377ad84dad8": [
    "3c963032cb39ba26",
+   "42e3321c3032dfca",
    "e329687194d79e0a",
    "5a90bf61fac82f10",
-   "8045aa5102870e05",
-   "af23aee867d82d9d"
+   "8045aa5102870e05"
   ],
   "20c9449be10622d2": [
    "31fde3164d228b7c",
@@ -68422,6 +68559,13 @@
    "428902e2f96e61da",
    "03a64b8de7fbbbf8",
    "51b4ef58897edacf"
+  ],
+  "42e3321c3032dfca": [
+   "13a0c3ba04fb07c9",
+   "00da88d06d38246b",
+   "3c963032cb39ba26",
+   "20c65377ad84dad8",
+   "90d59ad88cb08ab4"
   ],
   "4364fb4ec04108a0": [
    "91403590391f428a",
@@ -76082,6 +76226,22 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-08",
+    "label": "12 月 8 日日报",
+    "markdown": "## 世界模型开始推演真实城市，合成受访者却被泼了冷水\n\n这期六条里五条来自 arXiv，方向集中在两件事：一是把仿真环境做得更贴近真实世界，二是反过来检查仿真结果到底可不可信。城市交通、兵棋和后门攻击都在往前者走，认知偏差诊断和合成受访者的对照实验属于后者。\n\n### 今日必读\n\n- 首尔驾驶世界模型把城市级交通仿真和视频生成耦合起来，LLM 服务端智能体把自然语言的 what-if 请求转成可执行程序，客户端智能体驾驶周围车辆，视频生成器可以从任意车辆、任意时刻渲染这个世界，让世界模型从“看起来像真实城市”变成能推演真实城市交通的工具 [来源](https://arxiv.org/abs/2612.11222)。\n- 十款大模型扮演政治人设后跑了 108 万次，和 1785 名美国成年人对比：真人的自由派与保守派偏好差距从普通议题到敏感议题几乎翻倍（七点量表上从 0.86 升到 1.69），十款模型全部反转了这个模式，敏感议题上的差距反而缩小 0.10 到 1.8 分。想用合成样本替代真人调查的研究者应该先看这个结果 [来源](https://arxiv.org/abs/2612.10342)。\n- MERLIN 把英军设计的一款非对称、不完全信息的反潜战兵棋做成了强化学习基准，训练了 PPO 和 Ataraxos 启发的两个基线智能体并报告结果，环境和训练代码已开源，做兵棋推演的人可以直接拿它测自己的决策智能体 [来源](https://arxiv.org/abs/2612.09207)。\n\n### 学术前沿\n\n- RAIL 用带理性锚点的受控探针和人类经验参照给 LLM 多智能体系统构建认知画像，对表征、推理、行动过程做归因。实验表明认知偏差是系统级现象：多智能体组装会重塑而非消除骨干模型的偏差倾向，记忆、通信和拓扑结构之间存在交互 [来源](https://arxiv.org/abs/2612.10404)。\n- BadCoEvo 揭示了一个新攻击面：不接触任务目标、奖励或模型内部，只在环境观测-动作接口上做手脚，就能给技能-策略共进化的 LLM 智能体植入后门。在 ALFWorld 和 WebShop 上攻击成功率最高 50.0%，且不误伤正常任务；后门同时藏在技能库和策略权重里，单独清理一个组件无法根除 [来源](https://arxiv.org/abs/2612.08466)。\n\n### 方法动向\n\n- 仿真和生成正在往一块走。首尔驾驶模型用交通仿真提供动态、用视频生成提供外观，两边耦合而不是各做各的，这条路线对做城市级沙盘有直接参考价值。\n- 仿真可信度的检查从看最终输出推进到过程级。RAIL 做偏差画像和归因，政治人设那篇用大规模对照实验暴露合成受访者的分布反转，两篇合起来看，多智能体仿真的输出不能直接当结论用。\n- 环境本身成了攻击面。BadCoEvo 说明操纵沙盒的观测-动作接口就足以让共进化学习回路自己学会恶意行为，做智能体仿真环境的人需要把接口完整性纳入威胁模型。\n\n### 可复用资源\n\n- MERLIN 反潜战兵棋 RL 基准，环境与训练代码开源 [GitHub](https://github.com/FelixRydell/MERLIN)",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "66498e8af0920e25",
+     "78855bb7e28d50c7",
+     "20c65377ad84dad8",
+     "5d32b0be687356b7",
+     "6af879439337f5d5",
+     "d92930fcc996cf26"
+    ],
+    "created": "2026-12-09T00:51:57Z"
+   },
    {
     "key": "2026-12-07",
     "label": "12 月 7 日日报",
