@@ -3,21 +3,22 @@
   {
    "key": "2026-12-11",
    "label": "12 月 11 日日报",
-   "markdown": "## 12 月 11 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- Concordia Island：用数百个生成式智能体在沙盒小镇里做心理学评估 [来源](https://arxiv.org/abs/2612.16981)\n- 反思式 LLM 数字孪生框架为 256 名真实社媒用户建模半年行为 [来源](https://arxiv.org/abs/2612.16747)\n- UCSD团队推出RoboClock基准：把真实时间流逝纳入具身智能体评测，顶尖模型全员跌破9% [来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747888&idx=3&sn=aecf2cfda9d6b5976aa25cddb1c79d49)\n- Robot Daily Exam：让机器人智能体连上十天班的新基准，GPT-6.2 领先且跨天记忆带来 13.2% 提升 [来源](https://arxiv.org/abs/2612.15352)\n- 几何感知框架在星际争霸多智能体兵棋仿真中区分攻击性子群行为 [来源](https://doi.org/10.48550/arxiv.2612.12278)\n- 研究发现：朴素 AI 智能体在模拟劳动力市场中变成买方垄断者 [来源](https://news.google.com/rss/articles/CBMinAFBVV95cUxQeEhqem04VWRkQWhJX0NNa3FLN3NwRm1SNXF5by1tLXpqSjRrZkdBRTVMYlZGRkNxUVdVYTl0RXhqSHpOOHR2bk5Xck5WZkM1bkhfajV1LVkza0VtZjNyeXkyMzNiN0hhOVZpT296WGNQRkdxaFVQeUhGQ3ZJSUpUUkN6c3l6by1abWxfY2tzUVJfbTJua2RKVzQ4cS0?oc=5)\n\n### 落地应用\n- 美国陆军战争学院探讨用合成智能体提升兵棋推演的认知下限 [来源](https://news.google.com/rss/articles/CBMibEFVX3lxTE9IdjJiY1VnQ3IwT2ZzUUpESkJKQXlkZEhKYnhKT1pfTXNIdzg3Q2cweHY0MU5DSDF6QlRVeDRtOTBjaEU0V2Jhb2dVbTFMOXdZUUpwdUtJbDY1RlZ4QzlhY3FRY21uS0cwNUk2LQ?oc=5)\n- 《银行家》：用兵棋推演改进压力测试 [来源](https://news.google.com/rss/articles/CBMiekFVX3lxTE5SX3JLREFNRGJmRjRtOERtbHdkaThQeDZqOHJzRG9MdEFSV3VybHFYaHNKOEJYNFJWd1NROXJ0N3JBSHNDSXBzcjdtd2VXUHZucE1xZGsxVjdoMTBzLUN0U1BOT3dPSS1RQnBid2l3TFBjTzJFcTRlVTh3?oc=5)\n\n### 商业 · 游戏 · 平台\n- 首尔世界模型 2：把真实城市影像转成 AI 生成的仿真 [来源](https://news.google.com/rss/articles/CBMinAFBVV95cUxNczluZnpDUEx2Tmd6VExRZG5yZTN0VDFQeDJxdjJOQzRwdE9BTXFjQmdiTUNRakMxVHFpUFIxQng0dmRyQWp2bGFmZ25QRFpwbHh5NzduNGVxbVRzSHIySVR6YWgtWU9lQVQyLTlHQkxLdFVSTTRKVW5GbG9jbXE4bjZOc3NPM0t6U2FrWWhjcHNCaU1QbjRybnRLSVU?oc=5)",
-   "ai": false,
-   "model": null,
+   "markdown": "## 沙盒小镇里的长期模拟出了问题，具身评测开始给“时间”计费\n\n这期两条主线：一是生成式智能体评估从单次实验走向长期沙盒生活，Concordia Island 给出了心理测量方法，也点出状态坍缩的风险；二是具身评测开始把真实时间流逝算进成绩，RoboClock 让顶尖模型全员跌破 9%。\n\n### 今日必读\n\n- Concordia Island 构建了一个开放沙盒世界，让数百个智能体自主生活、工作和社交，再用一套合成心理学评估套件检验其内在体验。结果显示部分模型组合的自我报告与人类情绪结构部分相似，对失业等生活事件有情境化的情绪反应，但长期模拟中会出现不真实吸引子盆地这类系统性失败。它把评估从单次实验推进到整个小镇的长期生活，方法可直接复用 [来源](https://arxiv.org/abs/2612.16981)。\n- UCSD 团队发布 RoboClock 基准，覆盖 5 大领域 60 项高时效任务，把模型推理延迟计入环境时钟后，所有顶尖模型成绩跌破 9%。真机实验与仿真榜单排序高度一致，Spearman 相关系数超过 0.85，这等于给仿真榜单的可信度提供了直接证据 [来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747888&idx=3&sn=aecf2cfda9d6b5976aa25cddb1c79d49)。\n- 反思式数字孪生框架把用户画像当作可编辑的自然语言结构，每步预测后与真实行为对比并生成针对性修改。在 256 名真实用户、52 万条帖子的六个月纵向数据上，全部九项指标超过四个基线，36 组消融对比全部呈正效应，做舆论传播仿真的人可以直接对照复现 [来源](https://arxiv.org/abs/2612.16747)。\n\n### 学术前沿\n\n- Robot Daily Exam 让多模态大模型智能体在家庭、办公室、医院等六个场景连续工作 10 个工作日，考察持续交互和跨天自我改进。GPT-6.2 两个版本在纯运动控制模式下得分约 31.7%，跨天记忆平均带来 13.2% 的提升；用户模拟器验证与物理验证的模型排名基本一致，但会系统性高估子任务完成情况 [来源](https://arxiv.org/abs/2612.15352)。\n- 几何感知框架用于比较多智能体轨迹集合，判断轨迹差异是策略不同还是自然波动。在星际争霸多智能体挑战（SMAC）上，它在混合策略场景中识别出攻击性追击子群，全程不需要单个智能体的策略标签，对从观测数据反推对手意图的兵棋推演有直接参考价值 [来源](https://doi.org/10.48550/arxiv.2612.12278)。\n\n### 方法动向\n\n- 时间正在成为具身评测的一等公民。RoboClock 用延迟对齐协议和四层指标把“不会做”和“来不及做”分开度量，Robot Daily Exam 则把考察周期拉长到 10 个工作日，两者都在拆掉“模型思考时世界暂停”这个隐藏假设。\n- 长期模拟的失败模式开始被系统记录。Concordia Island 发现智能体状态会坍缩到不真实吸引子盆地，这提示做长周期社会仿真时需要配套的定性审计，不能只看单点指标。\n- 画像即文本、反思即更新。数字孪生框架把用户画像做成可编辑的自然语言结构，用反思循环持续修正，配六个月真实数据验证，这条路线对信息级联仿真里“画像怎么维护”的老问题给出了一个可操作的答案。\n\n### 可复用资源\n\n- RoboClock 基准，含项目页与代码 [来源](https://github.com/roboclockai/roboclock)\n- Concordia Island 论文 [来源](https://arxiv.org/pdf/2612.16981)\n- 反思式数字孪生框架论文 [来源](https://arxiv.org/pdf/2612.16747)",
+   "ai": true,
+   "model": "GLM-5.3",
    "item_ids": [
     "1bb3936b158dde39",
     "8ee46a5b12b60d7a",
     "444706051de0471a",
     "1c3b9b32b25c608e",
     "e1ea37e4ad128add",
+    "4f0be4d4dee704a6",
     "6e7e908a03c9b4d0",
     "d505bfa61631993d",
     "fd6fae5db083032c",
     "3d9de61a3afac4d1"
    ],
-   "created": "2026-12-12T03:48:24Z"
+   "created": "2026-12-12T04:22:11Z"
   },
   {
    "key": "2026-12-10",
