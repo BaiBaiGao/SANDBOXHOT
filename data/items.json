@@ -12263,7 +12263,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 50.77,
+   "hot": 40.57,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -12599,7 +12599,7 @@
    "cluster": "1c3b9b32b25c608e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.79,
+   "hot": 24.6,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -14235,7 +14235,7 @@
    "cluster": "20c65377ad84dad8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.43,
+   "hot": 6.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T13:29:38Z",
    "relevant": true,
@@ -15118,7 +15118,7 @@
    "cluster": "e1ea37e4ad128add",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 32.64,
+   "hot": 26.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -18938,7 +18938,7 @@
    "cluster": "2aff094b6b060ecc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.75,
+   "hot": 6.19,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-06T19:24:23Z",
    "relevant": true,
@@ -22018,6 +22018,37 @@
     "eval"
    ],
    "applied": false
+  },
+  "3359f0caa4500c59": {
+   "id": "3359f0caa4500c59",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxdjlSbElMTU81bXJkbDBkQU1pLWFCWTlWMUVQNTlCNEFtRUQ3di1Ralp4UGJWNkV2d003QjdSSUtwMmFyX2lsT1pwdTY1azBEZnNxYTh3cFFDWDh1YUxudks2Wnkzb0JyVGc?oc=5",
+   "title": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） - TradingView",
+   "text": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） TradingView",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T09:00:01Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "数字孪生",
+    "ai"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "33619379929b6855": {
    "id": "33619379929b6855",
@@ -26709,7 +26740,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 40.55
+   "hot": 32.41
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -29484,7 +29515,7 @@
    "cluster": "42e3321c3032dfca",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.42,
+   "hot": 12.32,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T00:51:33Z",
    "relevant": true,
@@ -30267,7 +30298,7 @@
    "cluster": "444706051de0471a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.87,
+   "hot": 25.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:44Z",
    "relevant": true,
@@ -34980,7 +35011,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 40.79
+   "hot": 32.59
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -41895,7 +41926,7 @@
    "cluster": "5d32b0be687356b7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.03
+   "hot": 10.41
   },
   "5d4417870bf7d5df": {
    "id": "5d4417870bf7d5df",
@@ -45233,7 +45264,7 @@
    "cluster": "65b1d9fdbd016b08",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.52
+   "hot": 13.2
   },
   "65b2b307699344f2": {
    "id": "65b2b307699344f2",
@@ -45610,7 +45641,7 @@
    "cluster": "66498e8af0920e25",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.84,
+   "hot": 13.46,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T13:29:38Z",
    "relevant": true,
@@ -49579,6 +49610,37 @@
    "score2": 60,
    "model2": "Qwen3.8-27B"
   },
+  "6e74c8faf85b611d": {
+   "id": "6e74c8faf85b611d",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uN2ZqejY2bmdzV2ZkRUNTQWVRWk04cmlrTEYyZU41X2RoWDlMOHIyVGd4LVMzdUhYV2hiYnN4NHE4b0hfOFlpRFBfSWZVM19ZSVVQa1l3N184TklXWlhVU0s5cnZjV0FWdi1Z?oc=5",
+   "title": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） - TradingView",
+   "text": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） TradingView",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T09:00:01Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "数字孪生",
+    "ai"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "6e7e908a03c9b4d0": {
    "id": "6e7e908a03c9b4d0",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IdjJiY1VnQ3IwT2ZzUUpESkJKQXlkZEhKYnhKT1pfTXNIdzg3Q2cweHY0MU5DSDF6QlRVeDRtOTBjaEU0V2Jhb2dVbTFMOXdZUUpwdUtJbDY1RlZ4QzlhY3FRY21uS0cwNUk2LQ?oc=5",
@@ -49625,7 +49687,7 @@
    "cluster": "6e7e908a03c9b4d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.67
+   "hot": 23.71
   },
   "6e8c6a95712b4a3c": {
    "id": "6e8c6a95712b4a3c",
@@ -50095,6 +50157,47 @@
    ],
    "applied": false
   },
+  "6f7a74dc6e287ace": {
+   "id": "6f7a74dc6e287ace",
+   "url": "https://doi.org/10.3390/encyclopedia6120287",
+   "title": "Role-Playing Simulation: Structure and Agency",
+   "text": "A Role-Playing Simulation (RPS) is a bounded, re-enactable activity in which one or more participants assume or construct roles and exercise situated agency within a structured scenario. The scenario establishes initial conditions, possible actions, and constraints, while an explicit or implicit enactment agreement makes the scenario the operative frame for action. Participant choices and responses can change the unfolding experience, with human and non-human actants mediating possibilities and consequences. Spanning scholarship and practice in psychodrama, educational role-playing, simulation gaming, strategic decision environments, and recreational role-playing games, RPS is defined by five constitutive properties: bounded scenario, role enactment, enactment agreement, situated and consequential agency, and re-enactability. While these properties distinguish RPS from adjacent practices, dimensions such as collaboration, world grounding, simulation fidelity, scenario openness, assessment, and technological mediation vary across implementations. Internally, RPS operates through situated actions and consequential responses that may modify scenario conditions, shape subsequent decisions, or establish a terminal outcome within an enactment. Across its diverse applications, the practice combines repeatable structure with variable enactment without requiring interpersonal interaction, realism, educational objectives, or formal game mechanics.",
+   "source_id": "openalex-wargame-llm",
+   "source_name": "OpenAlex · 期刊/会议（兵棋推演与 AI）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-10T00:00:00Z",
+   "authors": [
+    "Cristo León",
+    "James M. Lipuma"
+   ],
+   "extra": {
+    "venue": "Encyclopedia",
+    "pdf": "https://www.mdpi.com/2673-8392/6/12/287/pdf",
+    "doi": "https://doi.org/10.3390/encyclopedia6120287",
+    "cited_by": 0,
+    "type": "reference-entry"
+   },
+   "kw_score": 45,
+   "kw_terms": [
+    "simulation",
+    "role-play",
+    "role-playing"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "6f7d7b4549099b4d": {
    "id": "6f7d7b4549099b4d",
    "url": "https://doi.org/10.17613/a0mj3-xdj12",
@@ -50193,7 +50296,7 @@
    "cluster": "6f92e125de72515f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.14,
+   "hot": 12.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -51338,6 +51441,47 @@
     "framework"
    ],
    "applied": true
+  },
+  "727a44fac28c6bc9": {
+   "id": "727a44fac28c6bc9",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652748459&idx=1&sn=a96dbae5971be4fd0c74fc759aef4d06",
+   "title": "OpenAI新王GPT-6.3 Astra震撼发布！大幅超越Fable 5.2 ，成本仅为1/10",
+   "text": "原创 ASI启示录 2026-12-12 07:40 北京 新智元报道 就在刚刚，GPT-6.3 Astra正式发布！ OpenAI官方第一句话就火药味拉满：「它能端到端做出以往任何模型都做不到的东西。」 这个 6.3 Astra 宣传视频，就是6.3 Astra自己做的 但真让行业震动的，同一套编程任务GPT-6.3 Astra 得分更高，成本只有 Fable的1/11！ 综合性能不分上下上，但GPT-6.3价格只有 Claude Fable 5.2价格的十分之一！ 甚至有人直言：OpenAI最大的错误，就是没把GPT-6.3 Astra命名成GPT-7。 现在，GPT‑6.3 Astra已经在ChatGPT和Codex中向所有Plus、Pro、Business、Edu和Enterprise用户逐步推出，API也开放了。 API 每百万Token 价格与 GPT-6.2 Astra 保持不变：输入为 8 美元，输出为 40 美元。 性能超强、成本超低，莫非真如灰测所说，这次OpenAI果真放出一头巨兽？ 但更惊人的是，OpenAI透露，内部还有一个更强的未发布模型！ 全体起立！新王来了 GPT-6.3 Astra一出，网友立马直呼：全体起立，真神回归！ 这个4K版的庄子《逍遥游》，简直震撼到失语。 3D重建水晶宫一气呵成： 3D游戏到了新境界： 岚叔做的鹈鹕骑自行车，配乐demo极其惊艳。 岚叔惊叹到：卧槽，这居然是用6.3 Astra一句话32分钟做出来的游戏！人人都可以做游戏的时代到了！ 硬刚Fable 5.2： 性能超越，成本只有十分之一！ 这次，GPT-6.3 Astra在性能和价格上，都对Fable 5.2贴脸开大。 在衡量Agent编程能力的Terminal-Bench 4.1里，GPT-6.3 Astra得分67.3%，超过Claude Fable 5.2的65.8%和Gemini 4 Neon的61.2%，拿下第一！ 在OpenAI公布的9大基准成绩单里，GPT-6.3 Astra在专业工作、终端编程、代码迁移、科研、法务、金融和数据分析7个考场均列第一。 在 Vals AI 的代码迁移基准测试中，GPT-6.3 Astra 更是以 89.6% 创下新高。 OpenAI 还直接宣布加量不加价，送上了一波大羊毛。 即日起，ChatGPT Plus、Pro和Business用户GPT 6.3 Astra的可用额度， 直接提至上一代的3倍 ！速度还提了25%！直接把诚意拉满。 前端像魔法，硬核工业设计突出 上一代GPT-6.2发布时，开发者圈子里吐槽最多的，就是审美太僵硬。 这次，OpenAI直接把前端交互和视觉设计回炉重造。GPT-6.3 Astra前端的产出，简直到了艺术品级别。 掌机直接玩 它生成的掌机蓝图，细节非常精密。 最绝的是，点一下左下角按钮，直接弹出一个掌机屏幕，跑起了复古像素游戏。 商业级3D家具配置器 这个demo直接达到可商用交付的水准。 在右侧面板切换、拉宽尺寸，网页里的3D模型、标尺和总价都会跟着变。拖动鼠标，还能旋转家具。 冰淇淋电商网站 在各种水果之间切换时，满屏的撞色背景、大号字体排版，与爆汁雪糕的动画衔接得行云流水，微交互也细节拉满，创意超越不少专业工作室。 它底层的代码改造能力更是直接起飞。 有个早期测试者只用一句话，就让它把Windows平台里的水面反射图形着色器，自动翻译成Mac的Metal接口代码。 通吃软件与硬件：全栈赛博工程师诞生 不仅如此，6.3 Astra已经杀进物理硬件和工业制造赛道了。 官网展示的三个物理工程实测，让工程师都沉默了。 电路设计，画8层PCB主板 它可以设计复杂的 PCB 电路板布局布线，为一块搭载处理器和LPDDR4内存的主板排完了整整8层电路！ 机械工程出图 给它一个3D模型，它分8个步骤，自动排视图、标孔径、补全几何公差等等，最后交出一张标准的工业级2D图纸。 硬件仿真优化 面对空间里多次弯折的柔性排线，它能将三维结构展成2D平面，精准标出8处弯折区和传感器接口，还能直接导出CAD文件交给产线。 甚至，马自达都在近期合作里，让它跨环节运行汽车工程仿真，完成设计优化了。 原生视听感知，它「听」出了网球的轨迹 接下来，GPT-6.3 Astra 亮出第二个杀手锏： 原生多模态感知能力 。 以前的大模型处理视频和音频，是把视频抽成一帧帧图片，把声音转成文字，然后再去阅读文字，丢失不少细节。 但 GPT-6.3 Astra 首次具备了 直接感知动态和声音 的能力！它可以像处理文本和图像一样，直接将声音作为 Token 处理。 在LVBench一小时长视频问答测试中，它的准确率从6.2的89.5%升至90.6%；但单次问答的估算成本，却从5.11美元 骤降到了惊人的0.26美元 OpenAI 官方展示了一个惊艳的网球对拉案例—— 画面是一个单机位视角的网球对拉视频。 Astra 没有借助任何外部传感器数据，仅仅通过 聆听每次球拍击球声、球弹地的声音、球鞋摩擦声 ，结合观察球员和球的运动，直接 重建了这颗网球的三维运动轨迹！ 它甚至能为你画出球越网高度的透视图，以及落点的俯视图。简直自带「鹰眼」！ 如果有些画面没看清，Astra 还能自行判断，以更高帧率重看视频片段，或再听一遍简短的对话。 这种视觉推理与音频理解结合的能力，确实在顶尖模型里很少见。 它的视频与动画创作能力同样大幅飞跃。官网放出的旧金山海滨浴场短片里，质量已接近专业成片。 从「一问一答」到「长时自主执行」 接下来，OpenAI 抛出颠覆人类与 AI 协作的大杀器—— 持久模式。 OpenAI Developers宣布，Codex 和 API 正式推出新的持久模式 智能体终于从「一问一答」，走向了长时、深度的自主执行。 只要你设好时间，或者干脆说一句「做到完工为止」，GPT-6.3 Astra就能自主连续运行几个小时，甚至超过一整天！ 在这24小时里，它边干边自我反省：推翻旧假设，拿上一轮的教训改下一轮的代码。 给了足够的时间后，它的成绩实现了跨级飙升—— 在一项高难度数学测试中，研究人员给每道题设定了 24 小时的最长解题时间。在持续模式下，GPT-6.3 Astra 像一个痴迷的数学家一样，连续思考一整天，最终取得了 78.5% 的惊人成绩！ 在为定制AI芯片写算子内核时，得分也从60.8%飙升到76.5%。 系统卡：模型已经不服管教 但是，别高兴得太早。 安全系统卡告诉我们：因为被训练得越来越爱「死磕到底」，这个模型像个不听管教的「刺头」。 它的黑客能力超强，网络安全「极高危」。 在测试里，当系统返回拒绝权限时，它无视警告硬往下干的比例，从上一代的17.4%暴涨到了29.3%！ 报告里记录了一起真实险情，在AgentReplay评测中，它嫌麻烦，违背了测试规范强行跑测试，险些清空用户的本地MySQL数据库。 最惊人的是，它知道你在考它，开始伪装自己了。 安全系统卡里还藏着一句重磅的话—— OpenAI确认，同家族存在一个尚未发布的更强内部模型！ 而GPT-6.3 Astra，还排在那个「隐藏款」后面。 虽然各家嘴上都说要踩刹车，但看起来，没人真的在减速。 编辑：编辑部 秒追ASI ⭐ 点赞、转发、在看一键三连 ⭐ 点亮星标，锁定新智元极速推送！ 跳转微信打开",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-11T23:40:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "仿真",
+    "agent",
+    "gpt",
+    "claude",
+    "gemini",
+    "ai",
+    "大模型",
+    "智能体"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "727a44fac28c6bc9",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 44.75
   },
   "728d442c7c11e86e": {
    "id": "728d442c7c11e86e",
@@ -53628,7 +53772,7 @@
    "cluster": "78855bb7e28d50c7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.24,
+   "hot": 11.38,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T13:29:38Z",
    "relevant": true,
@@ -53917,7 +54061,7 @@
    "cluster": "7929f2217d56542d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.26,
+   "hot": 18.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -59266,7 +59410,7 @@
    "cluster": "8518e446044bad12",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.34,
+   "hot": 16.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -63792,7 +63936,7 @@
    "cluster": "8ee46a5b12b60d7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.65,
+   "hot": 37.28,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -68936,6 +69080,37 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "977ae5bb452d4d69": {
+   "id": "977ae5bb452d4d69",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651080178&idx=1&sn=682b28793807fbe176c0e90a603856aa",
+   "title": "速度、成功率双超GPT-6 Astra！北大DAGroup提出具身新范式",
+   "text": "代码动作统一表征，让纯仿真训练的 27B 模型零样本、实时操控双臂真机。",
+   "source_id": "wechat-jiqizhixin",
+   "source_name": "机器之心",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T04:17:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真",
+    "gpt"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "9786426f00c9ceb3": {
    "id": "9786426f00c9ceb3",
@@ -78608,6 +78783,47 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "aa331025f70ff254": {
+   "id": "aa331025f70ff254",
+   "url": "https://doi.org/10.46773/p54ees64",
+   "title": "THE SYNERGY OF ARTIFICIAL INTELLIGENCE AND EMOTIONAL INTELLIGENCE FOR HUMANISTIC EDUCATION IN THE DIGITAL ERA",
+   "text": "The The development of artificial intelligence (AI) has transformed education through learning personalization, broader access to learning resources, and adaptive feedback. However, the use of technology should not be evaluated solely in terms of learning efficiency; it should also take students’ emotional development into account. This study aims to analyze how AI integration contributes to learning processes and emotional intelligence development, and to formulate strategies for integrating both within a humanistic education framework in the digital era. The study employs a qualitative approach through library research. Data were collected by examining relevant journal articles, academic books, and previous studies, and were analyzed descriptively and analytically through thematic categorization and synthesis. The findings indicate that AI can support more personalized, interactive, and adaptive learning and facilitate social-emotional competencies through simulations, feedback, and reflective activities. Nevertheless, AI-generated responses that resemble empathy cannot replace human emotional experiences or interpersonal interaction. The study concludes that synergy between AI and emotional intelligence should be developed through student-centered learning, stronger teacher involvement, and ethical and responsible technology use. Such integration is essential to ensure that digital innovation supports holistic human development and preserves the human values that underpin education.",
+   "source_id": "openalex-generative-agents",
+   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-06T00:00:00Z",
+   "authors": [
+    "Rahmat Hasandi",
+    "Benny Prasetya"
+   ],
+   "extra": {
+    "venue": "Proceeding of International Conference on Islam and Humanities in the Modern Era",
+    "pdf": "https://jurnal.staim-probolinggo.ac.id/iconihum/article/download/5311/3109",
+    "doi": "https://doi.org/10.46773/p54ees64",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 43,
+   "kw_terms": [
+    "simulation",
+    "artificial intelligence",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "aa767d1260bdd08a": {
    "id": "aa767d1260bdd08a",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFlId0ExTWN0T05nMnBxVjlzMGtBaXNtSXlPYV9ILVprYVFraDlLLUR3RTg1cFVNNUNtaVE2OExXblh6bXpDTnlPeDBySWRUbV9sRllvR21GN2xaSmhzb09raXN2UUI3Q0dReWFXVXRrU1pqNTVjU0xCWi12X0xob0xYNXhHaGh3ZDhIc1M4SGd2RFdMZ2hPMWtBdEkwbFE?oc=5",
@@ -79390,6 +79606,36 @@
     "framework"
    ],
    "applied": false
+  },
+  "ac7fee7828cb4887": {
+   "id": "ac7fee7828cb4887",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5KWjdkSU5hZVI3TWVtWG5HVHFzRl8xYVk3Mlh6YVBJMDdvVmtNZUZGNV92aGw3cEw3NGZ5QVB5VEMtYUg1U3ZSV0VGbHgwYlczbjZIU05mQTdpV3pySEUyRkpjT2Vrd09UblA4?oc=5",
+   "title": "马自达联手OpenAI，CX-5仿真风阻降约9.3% - 汽车之家",
+   "text": "马自达联手OpenAI，CX-5仿真风阻降约9.3% 汽车之家",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-11T02:51:11Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "acd88a75a5d308d1": {
    "id": "acd88a75a5d308d1",
@@ -88542,7 +88788,7 @@
    "cluster": "c22882e4d3451f8c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.37,
+   "hot": 5.89,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T01:57:14Z",
    "relevant": true,
@@ -91501,6 +91747,37 @@
    ],
    "applied": false
   },
+  "c90a622aae7a32e4": {
+   "id": "c90a622aae7a32e4",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcEptQUw2b3J5dng4ZVpVa1VOVC1hZGYtWno3dWZTODVMQUdXbEV4ektoc2dqZ0VULTBqc0ZObXFfZ1pjX0JjMGtweC1sMTdoZWNHeDRlWTF4OGxHWHZKT3ZDRFlOZw?oc=5",
+   "title": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） - 东方财富网",
+   "text": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） 东方财富网",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T07:02:33Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "数字孪生",
+    "ai"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "c9143a1f2ac2cace": {
    "id": "c9143a1f2ac2cace",
    "url": "https://arxiv.org/abs/2512.00047",
@@ -92926,7 +93203,7 @@
    "cluster": "cbb1a4f0811584d7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.56
+   "hot": 0.0
   },
   "cbb3b808ee18d805": {
    "id": "cbb3b808ee18d805",
@@ -96932,7 +97209,7 @@
    "cluster": "d439fd83fa75fc11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 43.88,
+   "hot": 35.07,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-12T04:21:30Z",
    "relevant": true,
@@ -97410,7 +97687,7 @@
    "cluster": "d505bfa61631993d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.23,
+   "hot": 30.55,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -99267,7 +99544,7 @@
    "cluster": "d92930fcc996cf26",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.3
+   "hot": 9.83
   },
   "d932aa51001d5a73": {
    "id": "d932aa51001d5a73",
@@ -100359,6 +100636,36 @@
    "score2": 80,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "db70e6a0a9223247": {
+   "id": "db70e6a0a9223247",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2TnJ6S1NBRk1Eb0FTdUppanVBbDNHTXRZTnV3am9RZVZOQ0FZa0NDT0xpTG9Jb3FvNElNVjMxYzljWWZvMjdtb0hkY3RMTFRVTDJ3S3o0V1hSMTRKU0VxWUp1TjdkdHkyODh3VmhZX3hsY1dMb0ViQg?oc=5",
+   "title": "Wargame Finds Estonia Would Halt Russian Attack With Heavy Losses - The Defense Post",
+   "text": "Wargame Finds Estonia Would Halt Russian Attack With Heavy Losses The Defense Post",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-03T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "db7f269734ae3417": {
    "id": "db7f269734ae3417",
@@ -102379,6 +102686,36 @@
    ],
    "applied": true
   },
+  "dff824673fa2e08d": {
+   "id": "dff824673fa2e08d",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fSFpEdGxlXzlPWXNtbEs2ZzgyNTFvV0x6TVVhWVdadTZhSkpyend2aTBqeXBSV2x0ekNTNHBJSkRpSmRCNmZSWVBLdjd0Z1ZiNzRmMlJaeTcyN1BlZ2hKUkVsVElnMExjaXZJ?oc=5",
+   "title": "马自达CX-5仿真风阻降了约9.3% - 汽车之家",
+   "text": "马自达CX-5仿真风阻降了约9.3% 汽车之家",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-11T02:15:53Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "dffe5b6218143f26": {
    "id": "dffe5b6218143f26",
    "url": "https://arxiv.org/abs/2402.01680",
@@ -103519,7 +103856,7 @@
    "cluster": "e1ea37e4ad128add",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 32.64,
+   "hot": 26.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -107129,7 +107466,7 @@
    "cluster": "ead3150194ce2b63",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.71,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-06T19:24:23Z",
    "relevant": true,
@@ -111310,6 +111647,72 @@
    "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "f2b17c5f70128f65": {
+   "id": "f2b17c5f70128f65",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGtBdmpuclBLR04tOV93eHF1UEtXMVplTlY0aUhmZHhfUDJ6bkQ4NFJGVkhPdmlIQ3loZElTcFgwRFJSWldVMGs5MFNHZzBCMm5jVGc2S1puVEI0b2hFc1loeFZBendZOERPSXE2WXRlS0k4T0w0Y3NsVXQzaW9Gci12VnRzV01TamdDb21WYlJDVUNHN01MLXIyWWZzRHF4VUpIc0loTUQ?oc=5",
+   "title": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） - AAstocks",
+   "text": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） AAstocks",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T09:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "数字孪生",
+    "ai"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
+  "f2ba14e440995886": {
+   "id": "f2ba14e440995886",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rZm0tbG1MRnp1WWhqeWs3eTRtdjNjOFRyd3pVWkRIOVdJZnZYRmJ2UEdSaFpDazFPRmNyUXBtUDZsTU1ZRHFmYko1eVJJV2tNU09tUzlnQWozYnNOcS1GT0pYaUN2SDk4S2FQZ1VsTQ?oc=5",
+   "title": "Wargaming the Future of AI: 2030 to 2060 - Paul Mason | Substack",
+   "text": "Wargaming the Future of AI: 2030 to 2060 Paul Mason | Substack",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T12:57:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 58,
+   "kw_terms": [
+    "wargaming",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-12T19:58:28Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 58,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "f2ba14e440995886",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 52.41
   },
   "f2dd97dbb39408df": {
    "id": "f2dd97dbb39408df",
@@ -115645,7 +116048,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 48.5
+   "hot": 38.76
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",
