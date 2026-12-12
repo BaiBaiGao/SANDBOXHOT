@@ -1465,6 +1465,20 @@
    "topics": [],
    "applied": false
   },
+  "0845b64e0b270500": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:33Z",
+   "domain": "game",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "0856c29adf22c46d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3129,6 +3143,20 @@
    "tags": [],
    "status": "filtered"
   },
+  "154c86c87f8413ce": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:25Z",
+   "domain": "business",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "155d933bb4d81e76": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3261,6 +3289,20 @@
    "score1": 52,
    "score2": 30,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "167e56eca32c3eab": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:30Z",
+   "domain": "business",
+   "score": 28,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "16da77bdefb1feb7": {
@@ -10298,6 +10340,26 @@
    "topics": [],
    "applied": false
   },
+  "4627b4af5fa4d73c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:30Z",
+   "domain": "application",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "大鹏发布全国首个城市级三维高斯模型数据标准，用于数字孪生建设",
+   "summary_zh": "大鹏发布城市级三维高斯模型数据标准，定位为数字孪生建设的数据规范。材料只有标题，未见AI智能体或仿真推演的具体内容。",
+   "tags": [
+    "数字孪生",
+    "城市仿真",
+    "数据标准"
+   ],
+   "status": "filtered",
+   "topics": [
+    "urban"
+   ],
+   "applied": true
+  },
   "466c6ef01463dc55": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -11734,6 +11796,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "4f0be4d4dee704a6": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:30Z",
+   "domain": "academic",
+   "score": 58,
+   "relevant": true,
+   "title_zh": "伯克利、英伟达等提出 Real2Worlds2Real：让智能体自建仿真世界并练出真机可用的策略",
+   "summary_zh": "伯克利、英伟达等机构提出 Real2Worlds2Real。智能体先自主构建高保真的仿真世界，再在这个自己搭建的世界里采集数据、训练策略并不断迭代，目标是让练出的策略能直接用到真机上。",
+   "tags": [
+    "世界模型",
+    "机器人仿真",
+    "具身智能"
+   ],
+   "status": "selected",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 58,
+   "score2": 88,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "4f3478ffa33165fa": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -12514,6 +12599,20 @@
    "score1": 58,
    "score2": 80,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "534a8da26f1c343d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:25Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "537aa3c2025edc52": {
@@ -13913,6 +14012,20 @@
    "topics": [],
    "applied": false
   },
+  "5c5dfdb26d8135d6": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:33Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "5c674a806a042351": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -14644,6 +14757,20 @@
    "topics": [],
    "applied": false
   },
+  "61a55e1f91c63914": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:33Z",
+   "domain": "platform",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "61c209643dc0c7ef": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -15051,6 +15178,20 @@
     "eval"
    ],
    "applied": true
+  },
+  "657edea7478d9c78": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:30Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "6594c16813c47409": {
    "llm": true,
@@ -15516,6 +15657,29 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "685e48d647b6c3e5": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:25Z",
+   "domain": "application",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "英国拟在兵棋推演中模拟恐袭场景，担忧 AI 被用于策划袭击",
+   "summary_zh": "据《太阳报》报道，英国将在兵棋推演中模拟恐怖袭击场景，背景是对 AI 可能被用于实施袭击的担忧。材料只有标题，未披露推演规模、参与机构与 AI 的具体角色。",
+   "tags": [
+    "兵棋推演",
+    "反恐演练",
+    "危机模拟"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 62,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "68629790b6213956": {
    "llm": true,
@@ -17225,6 +17389,20 @@
    "score1": 42,
    "score2": 40,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "72c8a0dd04955d48": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:30Z",
+   "domain": "game",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "73162cc682fb44bb": {
@@ -21189,6 +21367,20 @@
    "triaged": "2026-11-21T09:59:41Z",
    "domain": "academic",
    "score": 30,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "8e1fc6504c905e3b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:25Z",
+   "domain": "game",
+   "score": 15,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -25938,6 +26130,20 @@
     "eval"
    ],
    "applied": true
+  },
+  "a7fc6743bd1a020a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:25Z",
+   "domain": "business",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "a809332edc384a98": {
    "llm": true,
@@ -31579,6 +31785,29 @@
    "topics": [],
    "applied": false
   },
+  "cdab4a057c3298fa": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:30Z",
+   "domain": "application",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "英国财政大臣Healey宣布针对银行业的网络攻击兵棋演练，测试对AI威胁的防御",
+   "summary_zh": "英国宣布为银行业组织网络黑客兵棋演练，检验银行体系面对AI驱动攻击的防御能力。材料仅有标题，未披露演练规模、参与机构与AI的具体角色。",
+   "tags": [
+    "兵棋推演",
+    "网络安全",
+    "金融"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "cdaff7db1b0526dc": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -32601,6 +32830,28 @@
    "score1": 45,
    "score2": 20,
    "model2": "Qwen3.8-27B",
+   "applied": true
+  },
+  "d439fd83fa75fc11": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:30Z",
+   "domain": "academic",
+   "score": 66,
+   "relevant": true,
+   "title_zh": "南洋理工开源RoMA：仿真训练零样本上真机，LIBERO-Pro成功率56%",
+   "summary_zh": "南洋理工S-Lab开源RoMA-27B，全程在SAPIEN合成仿真里训练，没用一条真机数据，零样本迁移到真机桌面平台完成套胶带、叠罐等任务。在MuJoCo的LIBERO-Pro上零样本成功率56.07%，Spatial子集达70.8%。核心做法是把3D操作拆成2D像素定位加显式数学计算，靠相机标定换算坐标。",
+   "tags": [
+    "机器人仿真",
+    "零样本迁移",
+    "开源框架",
+    "具身智能"
+   ],
+   "status": "selected",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
    "applied": true
   },
   "d44c0b7ad257769c": {
@@ -34309,6 +34560,20 @@
    ],
    "applied": true
   },
+  "dea6bff21fda2619": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:25Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "debf91ae68788884": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -35085,6 +35350,29 @@
    ],
    "brief_fail": 1,
    "applied": false
+  },
+  "e32f17c7f8e2d8f8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:25Z",
+   "domain": "application",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "TechCrunch：数字孪生可能改变抗癌药物的测试方式",
+   "summary_zh": "TechCrunch 报道称，数字孪生技术可能改变抗癌药物的测试方式。材料只有标题，未给出具体机构、方法或数据。",
+   "tags": [
+    "数字孪生",
+    "医疗仿真",
+    "药物测试"
+   ],
+   "status": "filtered",
+   "topics": [
+    "health"
+   ],
+   "score1": 58,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "e330d7ac8c0ab8d0": {
    "llm": true,
@@ -37461,6 +37749,29 @@
    "topics": [],
    "applied": false
   },
+  "f29008867e646cfd": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:30Z",
+   "domain": "application",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "英国将推出面向银行的网络攻击兵棋演练",
+   "summary_zh": "City AM报道英国财政大臣Healey将为英国银行引入网络黑客兵棋演练。与同日另一条报道为同一事件，材料只有标题，缺少演练设计与AI作用细节。",
+   "tags": [
+    "兵棋推演",
+    "网络安全",
+    "金融"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 50,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "f2dd97dbb39408df": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -37771,6 +38082,29 @@
     "urban"
    ],
    "applied": false
+  },
+  "f5185a19a5d407c1": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-12T04:21:25Z",
+   "domain": "application",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "北约兵棋推演模拟俄罗斯进攻爱沙尼亚，报道披露推演结果",
+   "summary_zh": "Around Prague 报道了北约一场以俄罗斯进攻爱沙尼亚为想定的兵棋推演，并介绍推演所显示的结果。材料只有标题，未说明推演时间、参与方与是否使用 AI 智能体。",
+   "tags": [
+    "兵棋推演",
+    "北约",
+    "地缘政治"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 60,
+   "score2": 25,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "f51b1a25cbc11509": {
    "llm": true,
@@ -45231,6 +45565,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-28T04:03:26Z"
+  },
+  "4f0be4d4dee704a6": {
+   "title_zh": "伯克利、英伟达等提出 Real2Worlds2Real：让智能体自建仿真世界并练出真机可用的策略",
+   "summary_zh": "伯克利、英伟达等机构提出 Real2Worlds2Real。智能体先自主构建高保真的仿真世界，再在这个自己搭建的世界里采集数据、训练策略并不断迭代，目标是让练出的策略能直接用到真机上。",
+   "abstract_zh": "伯克利、英伟达等机构提出了 Real2Worlds2Real。这项工作要回答的问题是：智能体能不能在自己搭建的仿真世界里，练出真机可用的策略。做法上，智能体先自主构建高保真的仿真世界，然后在这个世界里采集数据、训练策略，并对策略进行迭代。材料没有给出具体的实验数字、验证方式或与已有方法的对比结果，也没有说明覆盖了哪些任务和机器人平台。从标题的提问式表述看，作者主张这条路线是可行的，即仿真里练出的策略可以迁移到真实环境，但材料本身没有提供支撑这一结论的细节。",
+   "why": "它提出了一条“自建世界、自采数据、自练策略”的路线，对做具身智能仿真训练的研究者是一个值得关注的新方向，但本条材料信息量很少，需要找原文确认细节。",
+   "topics": [
+    "world-env"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-12T04:21:53Z"
   },
   "4f3478ffa33165fa": {
    "title_zh": "Air & Space Forces Magazine：AI 将改变美国空军兵棋推演的方式",
@@ -56289,6 +56637,37 @@
    "model": "GLM-5.3",
    "at": "2026-11-25T15:51:37Z"
   },
+  "d439fd83fa75fc11": {
+   "title_zh": "南洋理工开源RoMA：仿真训练零样本上真机，LIBERO-Pro成功率56%",
+   "summary_zh": "南洋理工S-Lab开源RoMA-27B，全程在SAPIEN合成仿真里训练，没用一条真机数据，零样本迁移到真机桌面平台完成套胶带、叠罐等任务。在MuJoCo的LIBERO-Pro上零样本成功率56.07%，Spatial子集达70.8%。核心做法是把3D操作拆成2D像素定位加显式数学计算，靠相机标定换算坐标。",
+   "abstract_zh": "南洋理工大学S-Lab开源了RoMA，一套在合成仿真中训练、零样本迁移到真机的机器人操作系统。训练没用真机数据，也没见过真实相机画面。团队让编程智能体GPT-6Astra在SAPIEN里写可执行的Python任务脚本，调用3,115个扫描3D物体和105种家具，自动验收入库5,000个训练环境。每个环境自带check()函数读取仿真状态判定成败，同一个函数用于环境验收、轨迹筛选和RL奖励，86.1%的环境还构造了看似完成实则未完成的反例。团队筛出6,835条成功轨迹对Qwen3.8-27B做SFT，再用在线GRPO训练，check()直接给出0/1奖励。20步GRPO后，SAPIEN训练成功率从47.1%升到62.6%，LIBERO-Pro成功率从53.30%升至56.07%。\n\n方法上，RoMA把3D操作拆成2D定位与数学计算：模型读入固定相机和腕部相机画面，先报出目标像素(u, v)，沿标定视线（p = C + t · R · K⁻¹ [u, v, 1]ᵀ）结合估计高度算出三维坐标，再输出厘米级位移和夹爪指令，执行后读反馈修正。每轮平均输出378个token，远少于做RL的PEAR-27B的3,258个；每轮可输出多个动作，成功回合中平均每轮执行2.08个动作，减少52.0%的VLM调用。定位精度方面，2,189个回合的物体水平定位误差中位数1.5cm，72.9%在3cm以内；581次抓取的指尖离物体中心距离中位数0.7cm。\n\n评测分仿真和真机两部分。仿真上，Isaac Sim的RoboLab-120（含训练没见过的Robotiq夹爪）零样本整体成功率39.3%，17项Complex任务22.9%；MuJoCo的LIBERO-Pro零样本成功率56.07%，Spatial子集70.8%，7项通用基准与原始底座逐题对照未见显著下降。真机测试在PiPER+Pika平台进行，两路384×384画面配相机标定。套胶带任务用了13轮闭环执行，第9轮8cm抬升失败后模型读反馈改为只上抬3cm脱开；暗光下（亮度约正常的20%）放网球用了34轮，其中约20轮用于绕开球对手腕相机视野的遮挡、重测罐盖高度。原始Qwen3.8-27B接相同标定接口在LIBERO-Pro零样本成功率只有3.3%，说明后训练是关键。局限方面，RoboLab-120的Complex任务成功率仍只有22.9%，复杂任务表现有限。",
+   "why": "它给出了一条不采真机数据就跨硬件迁移的路线：用编程智能体批量生成带check()判定的可验证仿真环境，再让VLM显式写出像素到坐标的换算过程。5,000个环境、轨迹和权重全部开源，做仿真环境和具身智能训练的人可以直接复用。",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "项目主页",
+     "url": "https://vlm-as-policy.github.io/RoMA/"
+    },
+    {
+     "type": "code",
+     "name": "GitHub 代码仓库",
+     "url": "https://github.com/vlm-as-policy/RoMA"
+    },
+    {
+     "type": "model",
+     "name": "HuggingFace 模型权重",
+     "url": "https://huggingface.co/collections/h-siyuan/roma"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-12T04:21:48Z"
+  },
   "d4547f073da0afdd": {
    "title_zh": "开源项目 CarMaker-LLM-Agent：用 Claude 在 IPG CarMaker 里做自动驾驶仿真决策",
    "summary_zh": "这是一个 GitHub 开源仓库，作者 wlrudxo 把大模型智能体接进了自动驾驶仿真软件 IPG CarMaker。智能体负责监听仿真中的触发事件，用 Claude CLI 做决策，再输出车辆控制指令。仓库本身没有给出实验结果或验证数据。",
@@ -66214,6 +66593,15 @@
    "limits": "未说明。",
    "reuse": "可借鉴的组件包括画像抽取 schema、条件监督微调加循环一致性强化学习的训练流程、多样画像采样器；代码和数据未说明是否公开。"
   },
+  "d439fd83fa75fc11": {
+   "question": "不采真机数据，让VLM在合成仿真中学会机器人操作并零样本迁移到真机和跨硬件平台。",
+   "setup": "底座模型Qwen3.8-27B，由GPT-6Astra在SAPIEN里编写任务脚本，自动生成5,000个带check()成败判定的训练环境，使用3,115个扫描3D物体和105种家具，只用Franka和PiPER+Pika两种机器人本体，训练数据全部来自仿真。",
+   "method": "把3D操作拆成2D定位与数学计算：模型读入固定相机和腕部相机画面及标定参数，先报目标2D像素(u,v)再估计高度，沿视线用p = C + t·R·K⁻¹[u,v,1]ᵀ算出坐标，输出厘米级位移和夹爪指令，闭环读反馈修正。训练流程为6,835条成功轨迹SFT加在线GRPO，check()直接给0/1奖励。",
+   "findings": "真机PiPER+Pika平台实测10项任务，胶带套罐用13轮闭环完成，第9轮8cm抬升失败后改为上抬3cm；暗光（亮度约20%）下放网球用34轮完成。Isaac Sim的RoboLab-120零样本成功率39.3%（17项复杂任务22.9%），MuJoCo的LIBERO-Pro零样本56.07%（Spatial子集70.8%）。定位误差中位数1.5cm，72.9%在3cm内；抓取时指尖离物体中心中位数0.7cm。每轮平均输出378个token（PEAR-27B为3,258），每轮可输出多个动作，减少52.0%的VLM调用。",
+   "validation": "与原始Qwen3.8-27B底座逐题对照，7项通用基准未见显著下降；原始底座接相同标定接口在LIBERO-Pro零样本成功率仅3.3%，说明后训练有效。定位精度在LIBERO-Pro上用2,189个回合和581次抓取实测统计。",
+   "limits": "17项复杂任务成功率仅22.9%；暗光和遮挡场景需要大量额外轮次（34轮 vs 正常10轮）；单视角定位有±1.5cm不确定度，需腕部相机二次确认。",
+   "reuse": "代码开源于github.com/vlm-as-policy/RoMA，模型权重在HuggingFace（h-siyuan/roma），论文arXiv:2611.41797，项目主页vlm-as-policy.github.io/RoMA。"
+  },
   "d49a28d2bcc3bca0": {
    "question": "LLM 智能体在社交仿真中做行动决策时，能否忠实执行研究者定义的显式行为策略，还是会产生偏离。",
    "setup": "在线社交网络（OSN）仿真，1000 个智能体，共 10000 次行动决策。参考策略是一个一阶 Markov 模型实现的有限状态机，转移概率取决于用户类型。测试三个开源权重模型：LLaMA 3.1、GPT-OSS、Mistral 24B。",
@@ -68198,10 +68586,10 @@
   ],
   "1112027d5901b6f1": [
    "12f6125c2b6f37b3",
+   "4f0be4d4dee704a6",
    "765bdccb9324ca7b",
    "50edd38fb888a3f0",
-   "7d4c4c361809b7ce",
-   "5620a73c87bd97ec"
+   "7d4c4c361809b7ce"
   ],
   "1146fe24388c1baa": [
    "836a4191a63b4fea",
@@ -68256,8 +68644,8 @@
    "7d4c4c361809b7ce",
    "9882d1af5aaeedfa",
    "c77f3861f45a1958",
-   "cc26a72944a48fb4",
-   "a0b87ee6810ec6fe"
+   "4f0be4d4dee704a6",
+   "cc26a72944a48fb4"
   ],
   "12f6125c2b6f37b3": [
    "1112027d5901b6f1",
@@ -69739,9 +70127,9 @@
   "3835f20732890a7d": [
    "045163ecd1444c47",
    "a4ed1dfafff3f816",
+   "4f0be4d4dee704a6",
    "5b87ca4e67aa0ad6",
-   "820b760474ac0dbd",
-   "7d4c4c361809b7ce"
+   "820b760474ac0dbd"
   ],
   "3893b1ae0bef8c52": [
    "aaf4634d52196ac0",
@@ -70687,6 +71075,13 @@
    "00d9f407e28f62f8",
    "ea45479b566e851a",
    "31ae75f36948c88b"
+  ],
+  "4f0be4d4dee704a6": [
+   "3835f20732890a7d",
+   "1112027d5901b6f1",
+   "c77f3861f45a1958",
+   "12f6125c2b6f37b3",
+   "fd6fae5db083032c"
   ],
   "4f3478ffa33165fa": [
    "979b0111a3cd4e96",
@@ -75599,9 +75994,9 @@
   "c5a70dd0609bfa7e": [
    "444706051de0471a",
    "ec973f9004e2c79c",
+   "d439fd83fa75fc11",
    "5620a73c87bd97ec",
-   "ddc765104147e571",
-   "56532dce8567fc86"
+   "ddc765104147e571"
   ],
   "c5ea418997695a4e": [
    "f033d2df81ed6a4d",
@@ -75738,10 +76133,10 @@
   ],
   "ca29e3bae1447b07": [
    "537aa3c2025edc52",
+   "4f0be4d4dee704a6",
    "a6f3c45fa068f434",
    "a117eac2d4c4b1fb",
-   "7431d8270d6ee38f",
-   "8f310a7c5f55947b"
+   "7431d8270d6ee38f"
   ],
   "ca337debda67995d": [
    "dffe5b6218143f26",
@@ -76169,6 +76564,13 @@
    "3202349524168e9a",
    "a941594bd77c34eb",
    "a6fdcc4a5b8eaaa4"
+  ],
+  "d439fd83fa75fc11": [
+   "c5a70dd0609bfa7e",
+   "ddc765104147e571",
+   "4f0be4d4dee704a6",
+   "ec973f9004e2c79c",
+   "0599676be458de0d"
   ],
   "d4547f073da0afdd": [
    "765bdccb9324ca7b",
@@ -77849,10 +78251,10 @@
   ],
   "fd6fae5db083032c": [
    "66498e8af0920e25",
+   "4f0be4d4dee704a6",
    "fc1180f0851654b3",
    "6fae7a1f202935b0",
-   "12f6125c2b6f37b3",
-   "765bdccb9324ca7b"
+   "12f6125c2b6f37b3"
   ],
   "fd7af38072f26e9a": [
    "c1b9fbd2cde58eb2",
@@ -77942,6 +78344,26 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-11",
+    "label": "12 月 11 日日报",
+    "markdown": "## 沙盒小镇里的长期模拟出了问题，具身评测开始给“时间”计费\n\n这期两条主线：一是生成式智能体评估从单次实验走向长期沙盒生活，Concordia Island 给出了心理测量方法，也点出状态坍缩的风险；二是具身评测开始把真实时间流逝算进成绩，RoboClock 让顶尖模型全员跌破 9%。\n\n### 今日必读\n\n- Concordia Island 构建了一个开放沙盒世界，让数百个智能体自主生活、工作和社交，再用一套合成心理学评估套件检验其内在体验。结果显示部分模型组合的自我报告与人类情绪结构部分相似，对失业等生活事件有情境化的情绪反应，但长期模拟中会出现不真实吸引子盆地这类系统性失败。它把评估从单次实验推进到整个小镇的长期生活，方法可直接复用 [来源](https://arxiv.org/abs/2612.16981)。\n- UCSD 团队发布 RoboClock 基准，覆盖 5 大领域 60 项高时效任务，把模型推理延迟计入环境时钟后，所有顶尖模型成绩跌破 9%。真机实验与仿真榜单排序高度一致，Spearman 相关系数超过 0.85，这等于给仿真榜单的可信度提供了直接证据 [来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747888&idx=3&sn=aecf2cfda9d6b5976aa25cddb1c79d49)。\n- 反思式数字孪生框架把用户画像当作可编辑的自然语言结构，每步预测后与真实行为对比并生成针对性修改。在 256 名真实用户、52 万条帖子的六个月纵向数据上，全部九项指标超过四个基线，36 组消融对比全部呈正效应，做舆论传播仿真的人可以直接对照复现 [来源](https://arxiv.org/abs/2612.16747)。\n\n### 学术前沿\n\n- Robot Daily Exam 让多模态大模型智能体在家庭、办公室、医院等六个场景连续工作 10 个工作日，考察持续交互和跨天自我改进。GPT-6.2 两个版本在纯运动控制模式下得分约 31.7%，跨天记忆平均带来 13.2% 的提升；用户模拟器验证与物理验证的模型排名基本一致，但会系统性高估子任务完成情况 [来源](https://arxiv.org/abs/2612.15352)。\n- 几何感知框架用于比较多智能体轨迹集合，判断轨迹差异是策略不同还是自然波动。在星际争霸多智能体挑战（SMAC）上，它在混合策略场景中识别出攻击性追击子群，全程不需要单个智能体的策略标签，对从观测数据反推对手意图的兵棋推演有直接参考价值 [来源](https://doi.org/10.48550/arxiv.2612.12278)。\n\n### 方法动向\n\n- 时间正在成为具身评测的一等公民。RoboClock 用延迟对齐协议和四层指标把“不会做”和“来不及做”分开度量，Robot Daily Exam 则把考察周期拉长到 10 个工作日，两者都在拆掉“模型思考时世界暂停”这个隐藏假设。\n- 长期模拟的失败模式开始被系统记录。Concordia Island 发现智能体状态会坍缩到不真实吸引子盆地，这提示做长周期社会仿真时需要配套的定性审计，不能只看单点指标。\n- 画像即文本、反思即更新。数字孪生框架把用户画像做成可编辑的自然语言结构，用反思循环持续修正，配六个月真实数据验证，这条路线对信息级联仿真里“画像怎么维护”的老问题给出了一个可操作的答案。\n\n### 可复用资源\n\n- RoboClock 基准，含项目页与代码 [来源](https://github.com/roboclockai/roboclock)\n- Concordia Island 论文 [来源](https://arxiv.org/pdf/2612.16981)\n- 反思式数字孪生框架论文 [来源](https://arxiv.org/pdf/2612.16747)",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "1bb3936b158dde39",
+     "8ee46a5b12b60d7a",
+     "444706051de0471a",
+     "1c3b9b32b25c608e",
+     "e1ea37e4ad128add",
+     "4f0be4d4dee704a6",
+     "6e7e908a03c9b4d0",
+     "d505bfa61631993d",
+     "fd6fae5db083032c",
+     "3d9de61a3afac4d1"
+    ],
+    "created": "2026-12-12T04:22:11Z"
+   },
    {
     "key": "2026-12-10",
     "label": "12 月 10 日日报",
@@ -78704,10 +79126,15 @@
    "window_days": 30
   },
   "urban": {
-   "markdown": "### 这段时间发生了什么\n大模型智能体正在进入出行选择、驾驶评测和基础设施控制，几条代表工作都给出了具体验证。[DynaDrive-Bench](https://arxiv.org/abs/2611.39889)让八个智能体管理全天出行，发现高完成率会掩盖糟糕体验；[GAMA 出行仿真](https://hal.science/hal-05797948v1)用 1000 名合成居民对照 3299 次真实出行；[排水控制研究](https://arxiv.org/abs/2611.32046)在 10 场实际降雨事件仿真中减涝与溢流 69.1%–90.6%。另一条较独立的路径是[城市有效温度](https://doi.org/10.21203/rs.3.rs-11541700/v1)，用六城道路负载寻找统一的宏观规律。\n\n### 方法在往哪走\n- 评测拉长到全天，并按执行结果打分。[DynaDrive-Bench](https://arxiv.org/abs/2611.39889)暴露了次日能量补给失败，再用先仿真后行动的 SimAct 改善表现。\n- 生成式智能体与传统模型分工。[GAMA 出行仿真](https://hal.science/hal-05797948v1)中，常规场景下两者接近，语言模型的优势主要出现在地铁臭虫新闻这类计划外事件。\n- 给智能体补上记忆和外部信息。[XMind](https://arxiv.org/abs/2611.32209)先决策再与历史经验核对；[AgenticAI-Control](https://arxiv.org/abs/2611.32046)把气象预警和排水工程经验接入实时控制。\n- 用宏观统计量校准仿真。[城市有效温度](https://doi.org/10.21203/rs.3.rs-11541700/v1)可从路网负载分布预测拥堵道路数量随需求的增长。\n\n### 可信度与分歧\n这批材料里，真实数据主要用于路网校准、出行调查对照和降雨事件回放，尚未看到真实城市部署或真人对照。XMind 有闭环仿真和 K-Risk 数据集，有效温度规律还通过了 20 个美国城市的独立数据检验，证据相对完整。两个结论值得并置：任务完成率高不等于用户体验好；语言模型在常规方式选择上略偏且未必划算，却能消化突发事件。[公民数字孪生](https://doi.org/10.3389/fdata.2026.2042880)只有概念框架，CitySim、无人机配送和驾驶场景生成三条只有标题或获奖消息，目前收录的材料不足以判断其效果。\n\n### 接下来值得盯的\n- **推断：**常规场景用传统模型、突发事件调用语言模型的混合架构，是否能在更多城市复现。\n- **推断：**能耗、补给和用户体验能否成为驾驶与出行智能体的常规基准，而不只看任务完成率。\n- **推断：**有效温度能否成为不同仿真器对齐真实路网负载的通用校验量。",
-   "created": "2026-12-04T19:18:18Z",
+   "markdown": "### 这段时间发生了什么\n大模型智能体开始从单次驾驶决策扩展到全天出行、城市排水和灾害疏散。[Seoul Drive Model](https://arxiv.org/abs/2612.11222)把城市级交通仿真、视频生成和自然语言 what-if 请求接在一起，[RESPOND](https://arxiv.org/abs/2612.06788)则耦合洪水预报与人群行为。与此同时，[DynaDrive-Bench](https://arxiv.org/abs/2611.39889)和[UrbanAgentBench](https://arxiv.org/abs/2612.07105)用更长、更交互的任务暴露了智能体的实际能力缺口。\n\n### 方法在往哪走\n- 物理仿真与生成式智能体耦合。Seoul Drive Model 同时生成街道外观和交通动态，RESPOND 让智能体根据警报、道路封闭和水位变化推理。\n- 评测转向长时程执行和主动交互。[DynaDrive-Bench](https://arxiv.org/abs/2611.39889)考察一整天出行，发现高完成率掩盖糟糕体验；[UrbanAgentBench](https://arxiv.org/abs/2612.07105)要求检索缺失信息、多轮澄清和组合工具，八个模型的端到端成功率仅35%至50%。\n- 混合架构比全程交给语言模型更有针对性。[GAMA 出行仿真](https://hal.science/hal-05797948v1)让传统模型处理常规选择、语言模型应对突发事件；[排水控制](https://arxiv.org/abs/2611.32046)用双智能体把气象预警接入实时控制，在10场实际降雨事件的仿真中减涝和溢流总量69.1%至90.6%。\n- 宏观规律开始用于对齐仿真与真实城市。[有效温度](https://doi.org/10.21203/rs.3.rs-11541700/v1)用统一指数分布描述六城道路负载，并能无参数预测拥堵道路数量随需求的增长。\n\n### 可信度与分歧\n真实数据验证已有几例：GAMA 对照3299次真实出行调查，排水研究使用真实汇水区和降雨事件，有效温度研究还在20个美国城市数据上复核。不过这些都主要是仿真对照，不是真人在环或实际运营。LLM 交通综述的66篇研究中只有2篇报告真实部署证据。结论也有清楚分工：常规方式选择上，生成式智能体接近传统模型但略偏；面对地铁臭虫新闻等计划外事件，它才能逐渐调整并消化影响。RESPOND 没有验证结果，公民数字孪生是立场文章，另有四条新闻只有标题，无法判断方法和效果。\n\n### 接下来值得盯的\n- **推断：**常规场景用传统模型、突发事件调用语言模型的混合方案，可能比统一替换更值得复现。\n- **推断：**下一阶段的关键证据是人在环受限试点和真实运营记录，尤其是综述认为目前只适合受限试点的控制器角色。",
+   "created": "2026-12-12T04:22:12Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "fd6fae5db083032c",
+    "6f92e125de72515f",
+    "66498e8af0920e25",
+    "b0518dd9386e624b",
+    "75aeec2a61b44c0e",
     "18182722a6d19915",
     "967c9f335350f7e8",
     "005659fa6599b1f6",
@@ -78721,11 +79148,24 @@
    "window_days": 30
   },
   "world-env": {
-   "markdown": "### 这段时间发生了什么\n评测正向长流程、物理操作和真实工作流推进，低成功率成为共同结果。[RoboWild](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746280&idx=3&sn=c12d5e80d999646b8efd34a9ab1f48a6) 中最佳模型成功率仅 13.28%，[模拟开发岗位](https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace) 中最好的编程智能体完整解决任务不足一成。环境构建也有两条进展，[FuzzyDecisionBench](https://arxiv.org/abs/2612.02437) 用 LLM 裁判开放式长期决策，[ARGO](https://arxiv.org/abs/2612.01946) 从果园视频重建可物理仿真、随季节生长的场景。经济仿真和 B2B 沙盒则开始用真实数据校准，并进入在线测试。\n\n### 方法在往哪走\n- 把 LLM 移出高频仿真循环。[CrowdDirector](https://doi.org/10.1145/3828647.3857300) 只在指令变化时调用 LLM，逐帧动作交给 GNN；[生态系统数字孪生](https://arxiv.org/abs/2611.36169) 把科学计算交给预定义流程，模型负责语言层。\n- 用真实数据约束智能体仿真。[经济世界模型](https://arxiv.org/abs/2611.32663) 分别用微观和宏观数据学习家庭决策、校准转移动态；[MAS4BE](https://arxiv.org/abs/2611.36894) 将运营日志转成可执行沙盒，并做随机在线 A/B 测试。\n- 把记忆和经验改成需要核对的证据。[StaleWorld](https://arxiv.org/abs/2611.40585) 在读取记忆时验证前提证书，[XMind](https://arxiv.org/abs/2611.32209) 让驾驶智能体检索历史经验，发现冲突后重新决策。\n\n### 可信度与分歧\n核心论文大多有可执行基准，EWM、MAS4BE 使用真实数据，[RoboRisk](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652743616&idx=3&sn=64e09d3633f69f3da34221ae4288b037) 还做了真机验证。没有直接相互矛盾的结论，但多组结果暴露了评测口径造成的落差：[ICLWorld](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652746541&idx=3&sn=50f9879d647089341b597a0fd374ac1f) 中电脑操作成功率为 76%–82%，机器人仅 24%–26%；[EFE](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652744025&idx=3&sn=281581d8045dcf2a69ab7a550d1c1f47) 的特权模式为 80%，标准模式降至 47%。多条商业和平台条目只有标题，目前收录的材料不足以判断其技术能力。\n\n### 接下来值得盯的\n- **推断**：同一批智能体跨 RoboWild、EFE、ICLWorld 复测，比单榜排名更能区分感知、规则执行和长流程问题。\n- **推断**：LLM 裁判环境需要持续公布真人校准结果，重点看模型进步后裁判与效用估计是否仍稳定。\n- **推断**：[RoboScopeKit](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652745183&idx=3&sn=eaf3306d057eab82672904a997f934f7) 这类统一评测工具若被更多基准采用，跨环境复现会更容易。",
-   "created": "2026-12-04T19:18:18Z",
+   "markdown": "### 这段时间发生了什么\n这批收录里，具身智能评测最密集，多个基准把任务完成率压到很低。[RoboClock](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747888&idx=3&sn=aecf2cfda9d6b5976aa25cddb1c79d49)计入推理延迟后，顶尖模型全部跌破9%；[WorldLeague](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e)中，279个主动宣布完成的回合只有41个通过物理验收。环境构建也在向真实数据推进，RoMA、ARGO和Seoul Drive Model分别覆盖操作训练、果园重建和城市交通推演。\n\n### 方法在往哪走\n- 从真实数据生成可训练环境。[RoMA](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652748306&idx=3&sn=a8507be6a0466ea5e7d0ceb3a981a767)用编程智能体生成5,000个可验证仿真环境，不采真机数据，LIBERO-Pro零样本成功率56.07%；[ARGO](https://arxiv.org/abs/2612.01946)从视频重建带物理和季节生长的果园。\n- 把LLM放到逐帧控制之外。[CrowdDirector](https://doi.org/10.1145/3828647.3857300)让LLM只解析指令，GNN逐帧决策；[Seoul Drive Model](https://arxiv.org/abs/2612.11222)用LLM把what-if请求转成程序，再耦合交通仿真与视频生成。\n- 评测开始覆盖时间、记忆和环境变化。[Robot Daily Exam](https://arxiv.org/abs/2612.15352)连续考察10个工作日，跨天记忆平均提升13.2%；[StaleWorld](https://arxiv.org/abs/2611.40585)专门测试无提示的环境漂移，检索式记忆准确率从0.834跌到0.184。\n\n### 可信度与分歧\n多数工作有仿真基准，真机或真实业务验证仍少。RoboClock的真机与仿真排序相关系数超过0.85，MAS4BE做了在线A/B测试，经济世界模型用真实数据校准，消费分布重合度达94.9%。Robot Daily Exam同时发现，用户模拟器虽能保住模型排名，却会高估子任务完成情况。RoMA的56.07%与RoboWild的13.28%、EFE标准模式的47%差距很大，但任务、接口和训练条件不同，不能直接判定路线优劣。RESPOND没有验证结果，首尔世界模型2、Mundo等条目只有标题，目前收录的材料不足以判断其实际能力。\n\n### 接下来值得盯的\n- **推断**：物理验收、真实时钟和跨天记忆可能进入更多具身基准，单次成功率会继续失去代表性。\n- **推断**：环境接口安全值得单独跟踪。BadCoEvo已能只改观测与动作接口植入后门，MA-STITM则显示工具级授权能拦住提示词加固没挡住的外泄。",
+   "created": "2026-12-12T04:22:12Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "fd6fae5db083032c",
+    "4f0be4d4dee704a6",
+    "d439fd83fa75fc11",
     "97d20f0e1995d57f",
+    "1c3b9b32b25c608e",
+    "444706051de0471a",
+    "7929f2217d56542d",
+    "66498e8af0920e25",
+    "2aff094b6b060ecc",
+    "ead3150194ce2b63",
+    "6af879439337f5d5",
+    "b0518dd9386e624b",
+    "75aeec2a61b44c0e",
+    "4a142e7b22bc3c77",
     "5620a73c87bd97ec",
     "990b7476d704f163",
     "a47bbaaf2e4b3aab",
@@ -78744,38 +79184,39 @@
     "1112027d5901b6f1",
     "c0a18809d198e887",
     "ec973f9004e2c79c",
-    "eda5b4c9be66c4fd",
-    "f8cc32a5cb386b75",
-    "2fb652d640aecad3",
-    "1ad03e628f4cb359",
-    "e6d65daa2397dd51",
-    "ca29e3bae1447b07"
+    "eda5b4c9be66c4fd"
    ],
    "window_days": 30
   },
   "eval": {
-   "markdown": "### 这段时间发生了什么\n收录材料集中在两条线上。一条用真实调查、实验和会话检验硅基受访者，[Chiron](https://arxiv.org/abs/2611.24830) 和 [KEV](https://arxiv.org/abs/2611.31613) 报告了训练后的明显改进，多项现成模型审计则继续发现群体与个体失真。另一条开始审查基准本身，[CAGE 4 审计](https://doi.org/10.48550/arxiv.2611.14068)、[ODD+LLM](https://arxiv.org/abs/2611.08932) 和 [SocCogEval](https://arxiv.org/abs/2611.29581) 分别暴露模拟器实现、复现文档和样本独立性问题。\n\n### 方法在往哪走\n- 从通用提示转向数据训练和认知结构。Chiron 联合优化测量、预测与分布对齐，KEV 用历史选择微数据训练小模型，[COGENT](https://arxiv.org/abs/2611.31559) 则把感知、记忆和意图拆成可干预模块。\n- 校准指标从逐题答案扩展到关系结构和宏观分布。[信念网络研究](https://arxiv.org/abs/2612.03791) 检查显著关联能否同号恢复，[经济世界模型](https://arxiv.org/abs/2611.32663) 同时对照消费分布与 GDP 动态。\n- 基准评测开始覆盖长时程执行和协议漏洞。[DynaDrive-Bench](https://arxiv.org/abs/2611.39889) 用执行结果发现高完成率掩盖差体验，[TradeGauntlet](https://arxiv.org/abs/2611.18493) 说明零警报不能证明合规。\n\n### 可信度与分歧\n真实数据对照已经较多，覆盖 ESS、WVS、Pew、Facebook、CANDOR 和临床预约；真人实验对照仍偏少。结论也有明显条件差异：GPT-4 估计全国民意的误差约 4%–8.5%，优于历史均值等基线，但[分组答题](https://arxiv.org/abs/2612.04885) 不如直接套用调查均值，弱势群体失真最重。[欧洲社会调查研究](https://arxiv.org/abs/2611.27449) 进一步发现，合成回答贴近条件均值，与匹配个体的相关却只有 0.26–0.28。共同短板包括党派偏差、群体差异被抹平、愤怒低估，以及交互后的同源智能体不能继续当独立样本。\n\n### 接下来值得盯的\n- 推断：Chiron 和 KEV 的跨领域收益能否同时改善弱势群体与个体预测，而不只降低平均效应误差。\n- 推断：CAGE 4 与 ODD+LLM 暴露的问题会推动基准公开策略采样、提示词和模拟器异常处理细节。\n- 推断：[FuzzyDecisionBench](https://arxiv.org/abs/2612.02437) 的 LLM 裁判校准能否被独立复现，值得继续跟踪。",
-   "created": "2026-12-04T19:18:18Z",
+   "markdown": "### 这段时间发生了什么\n这批收录里，真实数据对照和负面反例最密集。[Chiron](https://arxiv.org/abs/2611.24830) 用 78 个社会科学实验联合训练测量与预测，个体行为准确率最多提升 28.4%；但[政治人设研究](https://arxiv.org/abs/2612.10342)发现，十款模型全部反转了真人在敏感议题上的分歧分布。具身评测也在收紧验收，[WorldLeague](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e) 中 279 个自报完成回合只有 41 个通过物理验收。\n\n### 方法在往哪走\n- 从提示人设转向数据训练和认知结构。[KEV](https://arxiv.org/abs/2611.31613) 用历史选择微数据训练小模型，在四个留出领域把处理效应误差降低 22% 到 89%；[反思式数字孪生](https://arxiv.org/abs/2612.16747)则根据真实行为持续修改用户画像。\n- 从最终答案转向长期过程审计。[Concordia Island](https://arxiv.org/abs/2612.16981)发现长期模拟会坍缩到不真实吸引子，[SocCogEval](https://arxiv.org/abs/2611.29581)进一步表明交互会破坏同源智能体的独立性。\n- 从自报完成转向物理验收和真实时钟。[RoboClock](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747888&idx=3&sn=aecf2cfda9d6b5976aa25cddb1c79d49)计入推理延迟后，顶尖模型成绩全部跌破 9%。\n- 用真实数据和因果模型约束仿真。[ABSClaw](https://arxiv.org/abs/2611.24517)把调查、普查和地理数据编译成仿真，[Laal](https://arxiv.org/abs/2612.06607)让系统动力学模型约束智能体行动。\n\n### 可信度与分歧\n真人对照已经给出相当一致的警告：合成受访者可能[不如调查均值](https://arxiv.org/abs/2612.04885)，只恢复[28.6% 到 53.4%](https://arxiv.org/abs/2612.03791)的人类显著信念关联，还会抹平群体差异。改进方法有效，但尚不能据此推断通用 LLM 人设已经可靠。[DEBATE](https://arxiv.org/abs/2612.12613)也显示，合成交互不优于安慰剂交互，真实讨论记录才有更好预测。仿真与现实的对应仍有限：RoboClock 的真机与仿真排序相关超过 0.85，[Robot Daily Exam](https://arxiv.org/abs/2612.15352)的用户模拟器却系统性高估子任务完成。大量兵棋和市场条目仍只有仿真基准，缺少外部验证。\n\n### 接下来值得盯的\n- **推断：**跨领域留出、弱势群体误差和个体层面相关，可能成为合成受访者研究的最低校准要求。\n- **推断：**长期交互后的样本独立性、状态坍缩和仿真到真机的排名稳定性，会比单次平均分更值得复查。",
+   "created": "2026-12-12T04:22:12Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "1bb3936b158dde39",
+    "8ee46a5b12b60d7a",
+    "1c3b9b32b25c608e",
+    "444706051de0471a",
+    "8518e446044bad12",
+    "e1ea37e4ad128add",
+    "5d32b0be687356b7",
+    "78855bb7e28d50c7",
+    "20c65377ad84dad8",
+    "ead3150194ce2b63",
+    "4a142e7b22bc3c77",
+    "1a1a4a97d82d0501",
     "836a4191a63b4fea",
     "974cb13d3112f479",
-    "990b7476d704f163",
     "af23aee867d82d9d",
     "14456bbcd189934a",
     "ddc765104147e571",
-    "9b3a113a53bfffb1",
     "005659fa6599b1f6",
-    "909cf98459a6c189",
     "e329687194d79e0a",
-    "65a6177cefba9d11",
-    "3c8e24170a0e4ee2",
     "bcbc6e9ed72f9565",
     "13a0c3ba04fb07c9",
     "87097a060214af63",
     "0c62bc20e5192e24",
     "4b55c71e9cce2644",
-    "84b21af4658669d8",
     "3eefc5d18a4ade26",
     "971375198b0419b1",
     "29a1de3b43f527d5",
@@ -78784,7 +79225,6 @@
     "0856c29adf22c46d",
     "e9b4f62a38c35c8e",
     "0073f7aaf98ffa6d",
-    "a6e7e91569fce679",
     "2ecdb64c16bbd36d",
     "80469b978b756760",
     "b2017a81e5e5c532",
@@ -78792,24 +79232,18 @@
     "408457c46f4c7f25",
     "777cd1e779dc04f4",
     "3f6c8be79bdf323c",
-    "6f304b36be9257fd",
-    "e6d65daa2397dd51",
-    "fc97273e83d39f85",
-    "2a7c337d3195182a",
-    "5aca4c38bba36ada",
-    "5b498f7753f9a6d0"
+    "6f304b36be9257fd"
    ],
    "window_days": 30
   },
   "game": {
-   "markdown": "### 这段时间发生了什么\n两条论文给出了较具体的系统方案。[GARP](https://arxiv.org/abs/2611.11064) 在 Godot 中用本地 3B 模型实时运行生成式智能体，[ChatNPC](https://arxiv.org/abs/2611.29372) 则根据玩家情绪调整 NPC 伴侣的回复。产业侧，动视专利涉及学习玩家聊天内容并生成 NPC 语音，育碧被报道成立游戏 AI 子公司，方向包括 NPC 行为与记忆，但这两条都缺少技术细节。\n\n### 方法在往哪走\n- 生成式智能体开始压到本地小模型上。[GARP](https://arxiv.org/abs/2611.11064) 用一个 3B 开源模型承担规划、记忆、反思和情绪循环，再用可调游戏时钟、多层缓存和异步执行维持实时运行，不依赖云服务。\n- NPC 对话系统被拆成情绪、记忆和规划几个模块。[ChatNPC](https://arxiv.org/abs/2611.29372) 由哨兵引导智能体、记忆能力和聊天规划工具组成，通过工具调用提取记忆、识别约束，让回复贴近当前游戏情境。\n\n### 可信度与分歧\nGARP 的验证最具体，九个场景共运行 27 次，25 次通过日志检查。不过日志通过只能说明系统按预期运行，不能证明 NPC 行为有趣或玩家长期体验更好。ChatNPC 在新建的游戏对话数据集上得到更自然、更贴近情境的回复，但摘要没有给出指标、基线细节或真人对照。两项工作的评价口径也不同，目前无法横向比较。动视和育碧两条均没有验证数据，目前收录的材料不足以判断其技术成熟度。材料中也没有相互矛盾的实验结论。\n\n### 接下来值得盯的\n- **推断：** GARP 后续若在更多智能体、更长运行时间下测试，帧率稳定性和日志通过率是否还能维持，会比单次演示更能说明本地方案的边界。\n- **推断：** ChatNPC 的数据集是否开放，以及是否补充真人玩家评价，会决定它能否成为可复用的测试床。\n- **推断：** 动视和育碧若披露后续方案，重点可看聊天数据如何用于生成，以及 NPC 行为、记忆和语音是否有实际游戏测试。",
-   "created": "2026-12-04T19:18:18Z",
+   "markdown": "### 这段时间发生了什么\n最近 30 天收录的 3 条里，只有 [ChatNPC](https://arxiv.org/abs/2611.29372) 给出了系统设计和实验：它实时感知玩家情绪，结合记忆与聊天规划工具调整回复，并在新构建的游戏对话数据集上得到更自然、更贴近情境的结果。另外两条是产业线索，[动视专利](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05jbjREUVBwYUp1Tk5UWnUyZzJfZVI5UVo1cHRHWThRMUNlWG1teTE3YlBxZ0V6d2swVERPd0RZMTBhcXZueXlsN0VGUHNJM3RqQlpKTUNrTWhMX1gwNURRdjdiZEY3Z2tJcnlBR1FkWENsYmh0RUpNeV8tRHNHNVlleWhjMHk3Y2hzU2lzQWhWZ0hDR0Fod29VOXJDNkVuMGRNckRBNjZpZw?oc=5)涉及学习玩家聊天内容、为 NPC 生成语音，[育碧子公司](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yaFcyOFVNTUVUNm8zZ2E2b3ctRUpVcHNISThqTU9JX1JadllHV3U4NUliTHpDdVE4WWxHZjhYRTZ4STZjVGRQUDRnRXdzUGJvd0p5bDVkQmRnWGRX?oc=5)则指向 NPC 行为与记忆。两者都只有标题层面的信息，不能据此判断技术进展或落地情况。\n\n### 方法在往哪走\n- 对话系统开始把玩家情绪、长期记忆和回复规划拆开处理。[ChatNPC](https://arxiv.org/abs/2611.29372) 由哨兵引导智能体、记忆能力和聊天规划工具组成，再用大模型的工具调用提取记忆、识别约束。这是目前材料里唯一具体、可复用的系统拆法。\n- 玩家聊天和游戏内上下文同时成为数据来源，但用途不同。[动视专利](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05jbjREUVBwYUp1Tk5UWnUyZzJfZVI5UVo1cHRHWThRMUNlWG1teTE3YlBxZ0V6d2swVERPd0RZMTBhcXZueXlsN0VGUHNJM3RqQlpKTUNrTWhMX1gwNURRdjdiZEY3Z2tJcnlBR1FkWENsYmh0RUpNeV8tRHNHNVlleWhjMHk3Y2hzU2lzQWhWZ0hDR0Fod29VOXJDNkVuMGRNckRBNjZpZw?oc=5)把玩家聊天用于 NPC 语音生成，[ChatNPC](https://arxiv.org/abs/2611.29372)则构建了带游戏上下文的对话数据集。前者没有技术细节，暂时无法比较两条路线。\n\n### 可信度与分歧\n验证基础偏弱。ChatNPC 有基准实验，但收录材料没有给出指标数值、对照系统或真人评价，“更自然”的结论缺少可核对的幅度。动视和育碧两条均无验证，也没有相互矛盾的结论。目前收录的材料不足以判断情绪感知能否持续改善真实玩家体验，也不足以判断两家厂商是否已有可运行系统。\n\n### 接下来值得盯的\n- **推断：**盯 ChatNPC 的数据集、代码和完整评测是否公开，尤其是否补充真人对照与明确基线。\n- **推断：**盯动视专利全文和育碧子公司的正式披露，看是否出现技术方案、实验结果或实际游戏应用。",
+   "created": "2026-12-12T04:22:12Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
     "c5fad41f7b61d2ec",
     "7db283e3aa9596cf",
-    "b1a8d7dbad71f0b4",
-    "7e1e75eafc2eabaf"
+    "b1a8d7dbad71f0b4"
    ],
    "window_days": 30
   },
