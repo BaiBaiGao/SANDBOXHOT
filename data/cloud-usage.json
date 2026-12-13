@@ -23439,6 +23439,66 @@
    "completion": 1122,
    "reasoning": 496,
    "credits": 3.19044
+  },
+  {
+   "at": "2026-12-13T08:45:54Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 3950,
+   "cached": 0,
+   "completion": 710,
+   "reasoning": 0,
+   "credits": 0.1358
+  },
+  {
+   "at": "2026-12-13T08:45:58Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 2565,
+   "cached": 0,
+   "completion": 446,
+   "reasoning": 0,
+   "credits": 0.08698
+  },
+  {
+   "at": "2026-12-13T08:46:01Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 755,
+   "cached": 0,
+   "completion": 44,
+   "reasoning": 0,
+   "credits": 0.05586
+  },
+  {
+   "at": "2026-12-13T08:46:07Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1792,
+   "cached": 1024,
+   "completion": 492,
+   "reasoning": 0,
+   "credits": 0.43936
+  },
+  {
+   "at": "2026-12-13T08:46:09Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 109,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 5e-05
+  },
+  {
+   "at": "2026-12-13T08:46:17Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1133,
+   "cached": 0,
+   "completion": 304,
+   "reasoning": 0,
+   "credits": 0.35152
   }
  ]
 }

@@ -7442,6 +7442,26 @@
    ],
    "applied": false
   },
+  "3359f0caa4500c59": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:58Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）。材料只有标题，没有平台功能、智能体能力或落地案例的细节。",
+   "tags": [
+    "数字孪生",
+    "企业软件",
+    "产品发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "33619379929b6855": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -16737,6 +16757,26 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "6e74c8faf85b611d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:58Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）。材料只有标题，没有平台功能、智能体能力或落地案例的细节。",
+   "tags": [
+    "数字孪生",
+    "企业软件",
+    "产品发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "6e7e908a03c9b4d0": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -16919,6 +16959,30 @@
     "urban",
     "eval"
    ],
+   "applied": false
+  },
+  "6f7a74dc6e287ace": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "domain": "academic",
+   "score": 58,
+   "relevant": true,
+   "title_zh": "角色扮演仿真的概念界定：五个构成性属性与可变维度",
+   "summary_zh": "León 和 Lipuma 给角色扮演仿真（RPS）下了跨领域的定义：参与者在有边界的情境中扮演角色并行使情境化能动性。作者归纳出有界情境、角色扮演、扮演协议、情境化能动性和可重演性五个构成性属性，并指出协作程度、世界依托、仿真保真度等维度在不同实现中差异很大。",
+   "tags": [
+    "角色扮演模拟",
+    "概念框架",
+    "仿真保真度"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame",
+    "framework"
+   ],
+   "score1": 52,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "6f7d7b4549099b4d": {
@@ -17329,6 +17393,20 @@
     "framework"
    ],
    "applied": true
+  },
+  "727a44fac28c6bc9": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "domain": "business",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "728d442c7c11e86e": {
    "llm": true,
@@ -23239,6 +23317,29 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "977ae5bb452d4d69": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "domain": "academic",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "北大 DAGroup 用代码动作统一表征，纯仿真训练的 27B 模型零样本操控双臂真机",
+   "summary_zh": "北京大学 DAGroup 提出一种具身新范式，把代码与动作统一表征，让只在仿真中训练的 27B 模型零样本、实时操控双臂真机，速度和成功率都超过 GPT-6 Astra。材料未给出具体基准数字。",
+   "tags": [
+    "具身智能",
+    "仿真训练",
+    "零样本迁移"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 58,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "9786426f00c9ceb3": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -26490,6 +26591,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "aa331025f70ff254": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "aa767d1260bdd08a": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -26757,6 +26872,20 @@
     "urban",
     "framework"
    ],
+   "applied": false
+  },
+  "ac7fee7828cb4887": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "acd88a75a5d308d1": {
@@ -30926,6 +31055,26 @@
    ],
    "applied": false
   },
+  "c90a622aae7a32e4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:58Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）。材料只有标题，没有平台功能、智能体能力或落地案例的细节。",
+   "tags": [
+    "数字孪生",
+    "企业软件",
+    "产品发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "c9143a1f2ac2cace": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -34040,6 +34189,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "db70e6a0a9223247": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "domain": "application",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "兵棋推演显示爱沙尼亚能挡住俄军进攻但损失惨重",
+   "summary_zh": "据 The Defense Post 报道，一场兵棋推演得出结论：爱沙尼亚可以阻止俄罗斯的进攻，但自身会付出重大损失。材料只有标题，没有说明推演由谁组织、是否使用 AI 智能体以及具体设定。",
+   "tags": [
+    "兵棋推演",
+    "地缘冲突",
+    "爱沙尼亚"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 55,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "db7f269734ae3417": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -34703,6 +34875,20 @@
     "world-env"
    ],
    "applied": true
+  },
+  "dff824673fa2e08d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "dffe5b6218143f26": {
    "llm": true,
@@ -37771,6 +37957,45 @@
    "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "f2b17c5f70128f65": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:58Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）。材料只有标题，没有平台功能、智能体能力或落地案例的细节。",
+   "tags": [
+    "数字孪生",
+    "企业软件",
+    "产品发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
+  "f2ba14e440995886": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "domain": "application",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "Paul Mason 在 Substack 上推演 2030 至 2060 年 AI 发展",
+   "summary_zh": "Paul Mason 在 Substack 发布《Wargaming the Future of AI: 2030 to 2060》，用兵棋推演方式讨论 AI 未来三十年的走向。材料只有标题，没有推演方法、参与方和结论。",
+   "tags": [
+    "兵棋推演",
+    "AI 预测"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "applied": false
   },
   "f2dd97dbb39408df": {
    "llm": true,
@@ -48071,6 +48296,27 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-21T01:44:24Z"
+  },
+  "6f7a74dc6e287ace": {
+   "title_zh": "角色扮演仿真的概念界定：五个构成性属性与可变维度",
+   "summary_zh": "León 和 Lipuma 给角色扮演仿真（RPS）下了跨领域的定义：参与者在有边界的情境中扮演角色并行使情境化能动性。作者归纳出有界情境、角色扮演、扮演协议、情境化能动性和可重演性五个构成性属性，并指出协作程度、世界依托、仿真保真度等维度在不同实现中差异很大。",
+   "abstract_zh": "这篇百科条目式论文给角色扮演仿真（Role-Playing Simulation, RPS）下了一个跨领域的定义：RPS 是一种有边界、可重演的活动，一名或多名参与者承担或建构角色，在结构化情境中行使情境化的能动性。情境设定了初始条件、可能的行动和约束，一份明示或默示的扮演协议让情境成为行动的操作框架。参与者的选择和回应会改变展开的体验，人与非人的行动者都会中介可能性和后果。作者把 RPS 的学术与实践谱系追溯到心理剧、教育性角色扮演、仿真游戏、战略决策环境和娱乐性角色扮演游戏，并归纳出五个构成性属性：有界情境、角色扮演、扮演协议、情境化且有后果的能动性、可重演性。这五个属性把 RPS 与相邻实践区分开，但协作程度、世界依托、仿真保真度、情境开放度、评估方式和技术中介等维度在不同实现中各不相同。在内部机制上，RPS 通过情境化行动和有后果的回应运作，这些回应可能修改情境条件、影响后续决策，或在一次扮演中形成终局结果。作者还指出，RPS 把可重复的结构与可变的扮演结合起来，但不要求人际互动、写实性、教育目标或正式的游戏机制。",
+   "why": "它为用大模型智能体做沙盘推演和仿真提供了一个清晰的概念框架，五个构成性属性可以直接用来界定和比较不同 AI 角色扮演仿真的边界与保真度。",
+   "topics": [
+    "wargame",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "MDPI 百科条目 PDF",
+     "url": "https://www.mdpi.com/2673-8392/6/12/287/pdf"
+    }
+   ],
+   "validation": "none",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-13T08:46:07Z"
   },
   "6f92e125de72515f": {
    "title_zh": "从聊天机器人到交通控制器：LLM 在交通系统管理中的三角色综述",
@@ -63425,6 +63671,15 @@
    "limits": "人与 LLM 之间经济权衡的幅度可能错位，模型间存在异质性，因此应用前需要严格验证和额外条件化（conditioning）。",
    "reuse": "全因子实验设计测量 LLM 出行行为敏感性的方法可作为 LLM 人类代理开发的基准（benchmark）。代码和数据未说明。"
   },
+  "6f7a74dc6e287ace": {
+   "question": "界定什么是 Role-Playing Simulation（RPS），给出一个能覆盖心理剧、教育角色扮演、仿真博弈、战略决策环境和娱乐性角色扮演游戏的统一定义框架。",
+   "setup": "未说明。这是概念性框架研究，不涉及具体的智能体数量、环境或时间尺度。",
+   "method": "提出 RPS 的五个构成属性：bounded scenario（有界情境）、role enactment（角色扮演）、enactment agreement（扮演协议）、situated and consequential agency（情境化且有后果的能动性）、re-enactability（可重演性）。情境设定初始条件、可选行动和约束，扮演协议使情境成为行动的操作框架。",
+   "findings": "RPS 是一种有界、可重演的活动，参与者的选择能改变展开过程，人和非人行动者都会中介可能性与后果。RPS 不要求人际互动、现实主义、教育目标或正式游戏机制。协作程度、世界接地、仿真保真度、情境开放度、评估方式和技术中介等维度在不同实现中各有差异。",
+   "validation": "未说明。材料为百科条目式定义，未提供与真实数据或人类对比的验证。",
+   "limits": "未说明。材料只提到各实现维度存在差异，未讨论框架本身的局限。",
+   "reuse": "五个构成属性和若干可变维度的清单，可直接用作设计或分析 AI 智能体仿真、沙盘推演场景时的结构化检查表。"
+  },
   "6f92e125de72515f": {
    "question": "LLM 在交通系统管理与运营（TSMO）中能扮演什么角色、各角色离实际部署有多远，以及每个角色需要什么样的安全与验证要求。",
    "setup": "叙述性综述，不涉及仿真设定。覆盖 66 篇已发表研究，视角从自动驾驶研究转向基础设施运营方，包括交通管理流程、信号运营、事件管理和高速公路运营。",
@@ -72461,6 +72716,13 @@
    "26ec496f58ca58e3",
    "6d8a2b95881427f1",
    "f0ddcf45ea76dfc5"
+  ],
+  "6f7a74dc6e287ace": [
+   "1086e772026ac543",
+   "58b649a84f87fa06",
+   "12f64111a08d91c8",
+   "a946d990e04e3f53",
+   "0e49a6658f6e7e5f"
   ],
   "6f92e125de72515f": [
    "90d95cad3128e268",
