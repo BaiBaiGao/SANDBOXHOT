@@ -12263,7 +12263,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.94,
+   "hot": 33.71,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -12599,7 +12599,7 @@
    "cluster": "1c3b9b32b25c608e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.62,
+   "hot": 20.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -15118,7 +15118,7 @@
    "cluster": "e1ea37e4ad128add",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 25.04,
+   "hot": 21.67,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -16546,6 +16546,37 @@
    "score1": 45,
    "score2": 75,
    "model2": "Qwen3.8-27B"
+  },
+  "25f04be317e9d020": {
+   "id": "25f04be317e9d020",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQelU3TkNwYXAwUFluYkVEci1OLTJlRzVKRW9xOHJoSzZUMmRMaHB3S0EyZFgtbVJJUDBwaG93NjNFVnBXWDJTZGJDQzF0NjZIZ0c1ZzNZMXpVQzE3SFBRS21ua2F3amRIaWktOFc3ZDNLTzBxcFlqT09WWlFlUTFPSUdXT0trdw?oc=5",
+   "title": "AI Models Succeed 87% of the Time in Simulation but Only 7% on Physical Lab Platforms - Wisevoter",
+   "text": "AI Models Succeed 87% of the Time in Simulation but Only 7% on Physical Lab Platforms Wisevoter",
+   "source_id": "gnews-app-policy-sim",
+   "source_name": "Google 新闻 · 政策/城市/应急推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-13T06:44:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 33,
+   "kw_terms": [
+    "simulation",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-13T08:48:30Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 33,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "2644e5af4629c531": {
    "id": "2644e5af4629c531",
@@ -18938,7 +18969,7 @@
    "cluster": "2aff094b6b060ecc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.94,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-06T19:24:23Z",
    "relevant": true,
@@ -22043,12 +22074,23 @@
    "domain_guess": "platform",
    "added": "2026-12-12T19:58:28Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "数字孪生",
+    "企业软件",
+    "产品发布"
+   ],
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）。材料只有标题，没有平台功能、智能体能力或落地案例的细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:58Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "33619379929b6855": {
    "id": "33619379929b6855",
@@ -26740,7 +26782,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.11
+   "hot": 26.92
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -29515,7 +29557,7 @@
    "cluster": "42e3321c3032dfca",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.83,
+   "hot": 10.24,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T00:51:33Z",
    "relevant": true,
@@ -30298,7 +30340,7 @@
    "cluster": "444706051de0471a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.45,
+   "hot": 21.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:44Z",
    "relevant": true,
@@ -35011,7 +35053,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.29
+   "hot": 27.08
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -41926,7 +41968,7 @@
    "cluster": "5d32b0be687356b7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.0
+   "hot": 8.65
   },
   "5d4417870bf7d5df": {
    "id": "5d4417870bf7d5df",
@@ -43712,6 +43754,40 @@
    "topics": [],
    "applied": false
   },
+  "61b12aa14f6ed0b8": {
+   "id": "61b12aa14f6ed0b8",
+   "url": "https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0",
+   "title": "TinyTroupe Release 0.9.0: GPT-6 Luna and improved action sampling",
+   "text": "Release 0.9.0: GPT-6 Luna and improved action sampling Highlights GPT-6 Luna is now the default model for generation, evaluation, and analysis. Agent turns separate action proposals from sampled-choice realization, with optional semantic verification and bounded repairs. Optional presentation pipelines translate displayed speech and thoughts without changing simulation behavior. Population sampling preserves probability mass and applies cohort eligibility before planning. All 22 maintained example notebooks include saved Luna executions, including new coupon and Parmigiano Reggiano empirical comparisons. Includes a Dungeons & Dragons vision example and web-grounding security improvements. Upgrading This release changes both the default model and the action-generation path. Review existing config.ini overrides, restart your kernel, and use a new simulation cache when changing models or sampling settings. Remove REASONING_MODEL from configuration and use_reasoning_model from Proposition(...) calls; evaluations now use MODEL . For custom Azure deployment names, configure MODEL and AZURE_CHAT_DEPLOYMENT separately. Important: Saved examples demonstrate functionality; they do not establish calibrated human prediction or universal parity with previous models. Full changelog: v0.7.0...v0.9.0",
+   "source_id": "gh-release-tinytroupe",
+   "source_name": "GitHub Releases · TinyTroupe（微软）",
+   "source_group": "platform",
+   "kind": "rss",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": true,
+   "domain_hint": "platform",
+   "published": "2026-12-12T23:59:40Z",
+   "authors": [
+    "paulosalem"
+   ],
+   "extra": {},
+   "kw_score": 41,
+   "kw_terms": [
+    "simulation",
+    "agent",
+    "gpt"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-13T08:48:30Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 41,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHdNQlBCTTFOSnE3WGFMZVhOT1lBX29qbWViaFJJcXlvcUE3dzdwS0NEZE9fRUxtZDdBUFlkNDk1THRtaVFsbEREQ1R6ak9lQlFWRkJBeXJyVm9ocXNjaWJMOE9oTUZSbzNlc2NFQ2dwQTFQR1M5enVTbWdTZ0F5VnAySXVNekVRQ0hrS0daUkVyRC1fS1ptUjNveDVtOVJPNXNGUXlsSElzcUNnOVBXMg?oc=5",
@@ -44902,6 +44978,36 @@
    "topics": [],
    "applied": false
   },
+  "64f3ec7d400194e3": {
+   "id": "64f3ec7d400194e3",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdTNRWDJQUl9nZVYyREZHTHkxQlpralNWdUphSTh5d1dMbGg0aTlXbjZ0OEZhSWNWc1d4TGpJcERxc2xjaUppLWNEVTJZS2NxYUg4V21zYjJCRTFOS1AtVzhQOUpzOFhMZUoweHo0ZXo3QS1QaDNRclR1Um04WWw3cFdaTUlDR3R6VHY4MnZWSHg2UTBjUnJQbWZJN1ltTVpJc1FaelpSeGxkbEFuOHI5ZzR3MFRWTkxJM0pPYkFienVFYkRLc2t0bGNETTBibGxUSk1DMGlNSDFWQWNuN1Bv?oc=5",
+   "title": "Rhea Ripley 在 Grand Theft Auto 6 里吗？相似NPC说明 - games.gg",
+   "text": "Rhea Ripley 在 Grand Theft Auto 6 里吗？相似NPC说明 games.gg",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T10:36:23Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-13T08:48:30Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "652a9d2fbd18140a": {
    "id": "652a9d2fbd18140a",
    "url": "https://arxiv.org/abs/2605.00555",
@@ -45264,7 +45370,7 @@
    "cluster": "65b1d9fdbd016b08",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.68
+   "hot": 10.97
   },
   "65b2b307699344f2": {
    "id": "65b2b307699344f2",
@@ -45641,7 +45747,7 @@
    "cluster": "66498e8af0920e25",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.92,
+   "hot": 11.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T13:29:38Z",
    "relevant": true,
@@ -49634,12 +49740,23 @@
    "domain_guess": "platform",
    "added": "2026-12-12T19:58:28Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "数字孪生",
+    "企业软件",
+    "产品发布"
+   ],
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）。材料只有标题，没有平台功能、智能体能力或落地案例的细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:58Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "6e7e908a03c9b4d0": {
    "id": "6e7e908a03c9b4d0",
@@ -49687,7 +49804,7 @@
    "cluster": "6e7e908a03c9b4d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.76
+   "hot": 19.7
   },
   "6e8c6a95712b4a3c": {
    "id": "6e8c6a95712b4a3c",
@@ -50190,13 +50307,32 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-12T19:58:28Z",
-   "status": "filtered",
-   "llm": false,
+   "status": "selected",
+   "llm": true,
    "domain": "academic",
-   "score": 45,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 58,
+   "tags": [
+    "角色扮演模拟",
+    "概念框架",
+    "仿真保真度"
+   ],
+   "title_zh": "角色扮演仿真的概念界定：五个构成性属性与可变维度",
+   "summary_zh": "León 和 Lipuma 给角色扮演仿真（RPS）下了跨领域的定义：参与者在有边界的情境中扮演角色并行使情境化能动性。作者归纳出有界情境、角色扮演、扮演协议、情境化能动性和可重演性五个构成性属性，并指出协作程度、世界依托、仿真保真度等维度在不同实现中差异很大。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "relevant": true,
+   "topics": [
+    "wargame",
+    "framework"
+   ],
+   "score1": 52,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false,
+   "cluster": "6f7a74dc6e287ace",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 18.06
   },
   "6f7d7b4549099b4d": {
    "id": "6f7d7b4549099b4d",
@@ -50296,7 +50432,7 @@
    "cluster": "6f92e125de72515f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.61,
+   "hot": 10.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -51471,17 +51607,22 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-12T19:58:28Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "game",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 12,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "727a44fac28c6bc9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 42.96
+   "hot": 42.96,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "728d442c7c11e86e": {
    "id": "728d442c7c11e86e",
@@ -53325,6 +53466,41 @@
    "topics": [],
    "applied": false
   },
+  "76c9990bd4125924": {
+   "id": "76c9990bd4125924",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ONWQ5alJQMVp6TjBCYVF1b3hIb2pZMjZBMjZCN0hTTWNSbWJ4TkhCeGtXdmlNd2o5TW5nTGhjMi1yVVNvRmxOS2FJb0JmdEJFWHdKRUZfcWJpbzhROHc?oc=5",
+   "title": "当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit - InfoQ.cn",
+   "text": "当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit InfoQ.cn",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-07T08:02:17Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "推演",
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-13T08:48:30Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "76c9990bd4125924",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 7.42
+  },
   "76d9ca73ef00c4d5": {
    "id": "76d9ca73ef00c4d5",
    "url": "https://arxiv.org/abs/2602.22222",
@@ -53772,7 +53948,7 @@
    "cluster": "78855bb7e28d50c7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.92,
+   "hot": 9.45,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T13:29:38Z",
    "relevant": true,
@@ -54061,7 +54237,7 @@
    "cluster": "7929f2217d56542d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.84,
+   "hot": 15.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -59410,7 +59586,7 @@
    "cluster": "8518e446044bad12",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.6,
+   "hot": 13.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -63936,7 +64112,7 @@
    "cluster": "8ee46a5b12b60d7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 35.78,
+   "hot": 30.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -69105,12 +69281,26 @@
    "domain_guess": "application",
    "added": "2026-12-12T19:58:28Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 20,
+   "tags": [
+    "具身智能",
+    "仿真训练",
+    "零样本迁移"
+   ],
+   "title_zh": "北大 DAGroup 用代码动作统一表征，纯仿真训练的 27B 模型零样本操控双臂真机",
+   "summary_zh": "北京大学 DAGroup 提出一种具身新范式，把代码与动作统一表征，让只在仿真中训练的 27B 模型零样本、实时操控双臂真机，速度和成功率都超过 GPT-6 Astra。材料未给出具体基准数字。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "relevant": false,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 58,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "9786426f00c9ceb3": {
    "id": "9786426f00c9ceb3",
@@ -78817,12 +79007,17 @@
    "domain_guess": "academic",
    "added": "2026-12-12T19:58:28Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 43,
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "aa767d1260bdd08a": {
    "id": "aa767d1260bdd08a",
@@ -79630,12 +79825,17 @@
    "domain_guess": "application",
    "added": "2026-12-12T19:58:28Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "acd88a75a5d308d1": {
    "id": "acd88a75a5d308d1",
@@ -88788,7 +88988,7 @@
    "cluster": "c22882e4d3451f8c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.66,
+   "hot": 4.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T01:57:14Z",
    "relevant": true,
@@ -91771,12 +91971,23 @@
    "domain_guess": "platform",
    "added": "2026-12-12T19:58:28Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "数字孪生",
+    "企业软件",
+    "产品发布"
+   ],
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）。材料只有标题，没有平台功能、智能体能力或落地案例的细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:58Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "c9143a1f2ac2cace": {
    "id": "c9143a1f2ac2cace",
@@ -97209,7 +97420,7 @@
    "cluster": "d439fd83fa75fc11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 33.66,
+   "hot": 29.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-12T04:21:30Z",
    "relevant": true,
@@ -97687,7 +97898,7 @@
    "cluster": "d505bfa61631993d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.33,
+   "hot": 25.39,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -98102,6 +98313,36 @@
    "score1": 52,
    "score2": 65,
    "model2": "Qwen3.8-27B"
+  },
+  "d59009fa29c0929a": {
+   "id": "d59009fa29c0929a",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtZkpfN1VydjlxSzUzRTM3ZjBuaW5FNzBISHNrTEZvUENIdEs3WnBGc3J0VVhLRWxqSzgxTWFRamdzeTN0WWhaTHlVdlFOWXkyQU5tSDF0N1dYUXZuRVBaWGZQbGlqLW0t?oc=5",
+   "title": "“其实大家心里都有落差，我当时也有，本来是一个演员，现在要扮小丑逗大家笑，但我慢慢习惯了，也爱上了这份工作。” 24岁的山东小伙孙会鑫毕业于北京联合大学艺术学院表演专业，去年来到有“中国好莱坞”之称的横店找工作，现在是横店影视城众多NPC中的一 - 早晨报",
+   "text": "“其实大家心里都有落差，我当时也有，本来是一个演员，现在要扮小丑逗大家笑，但我慢慢习惯了，也爱上了这份工作。” 24岁的山东小伙孙会鑫毕业于北京联合大学艺术学院表演专业，去年来到有“中国好莱坞”之称的横店找工作，现在是横店影视城众多NPC中的一 早晨报",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T23:36:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-13T08:48:30Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "d5bc6e71334e58c7": {
    "id": "d5bc6e71334e58c7",
@@ -99544,7 +99785,7 @@
    "cluster": "d92930fcc996cf26",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.44
+   "hot": 8.17
   },
   "d932aa51001d5a73": {
    "id": "d932aa51001d5a73",
@@ -100660,12 +100901,26 @@
    "domain_guess": "application",
    "added": "2026-12-12T19:58:28Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 10,
+   "tags": [
+    "兵棋推演",
+    "地缘冲突",
+    "爱沙尼亚"
+   ],
+   "title_zh": "兵棋推演显示爱沙尼亚能挡住俄军进攻但损失惨重",
+   "summary_zh": "据 The Defense Post 报道，一场兵棋推演得出结论：爱沙尼亚可以阻止俄罗斯的进攻，但自身会付出重大损失。材料只有标题，没有说明推演由谁组织、是否使用 AI 智能体以及具体设定。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 55,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "db7f269734ae3417": {
    "id": "db7f269734ae3417",
@@ -102709,12 +102964,17 @@
    "domain_guess": "application",
    "added": "2026-12-12T19:58:28Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "dffe5b6218143f26": {
    "id": "dffe5b6218143f26",
@@ -103856,7 +104116,7 @@
    "cluster": "e1ea37e4ad128add",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 25.04,
+   "hot": 21.67,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -111672,12 +111932,23 @@
    "domain_guess": "platform",
    "added": "2026-12-12T19:58:28Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "数字孪生",
+    "企业软件",
+    "产品发布"
+   ],
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）。材料只有标题，没有平台功能、智能体能力或落地案例的细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:58Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "f2ba14e440995886": {
    "id": "f2ba14e440995886",
@@ -111702,17 +111973,27 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-12T19:58:28Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "application",
-   "score": 58,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 38,
+   "tags": [
+    "兵棋推演",
+    "AI 预测"
+   ],
+   "title_zh": "Paul Mason 在 Substack 上推演 2030 至 2060 年 AI 发展",
+   "summary_zh": "Paul Mason 在 Substack 发布《Wargaming the Future of AI: 2030 to 2060》，用兵棋推演方式讨论 AI 未来三十年的走向。材料只有标题，没有推演方法、参与方和结论。",
    "cluster": "f2ba14e440995886",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 50.31
+   "hot": 50.31,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-13T08:45:54Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "applied": false
   },
   "f2dd97dbb39408df": {
    "id": "f2dd97dbb39408df",
@@ -116048,7 +116329,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.2
+   "hot": 32.2
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",
