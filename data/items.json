@@ -12263,7 +12263,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 33.21,
+   "hot": 26.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -12599,7 +12599,7 @@
    "cluster": "1c3b9b32b25c608e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.14,
+   "hot": 16.11,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -15118,7 +15118,7 @@
    "cluster": "e1ea37e4ad128add",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 21.35,
+   "hot": 17.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -16571,12 +16571,17 @@
    "domain_guess": "application",
    "added": "2026-12-13T08:48:30Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 33,
+   "llm": true,
+   "domain": "academic",
+   "score": 30,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-14T01:08:49Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "2644e5af4629c531": {
    "id": "2644e5af4629c531",
@@ -26782,7 +26787,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.53
+   "hot": 21.22
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -29557,7 +29562,7 @@
    "cluster": "42e3321c3032dfca",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.09,
+   "hot": 8.07,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T00:51:33Z",
    "relevant": true,
@@ -30340,7 +30345,7 @@
    "cluster": "444706051de0471a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.85,
+   "hot": 16.68,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:44Z",
    "relevant": true,
@@ -35053,7 +35058,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.68
+   "hot": 21.34
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -41968,7 +41973,7 @@
    "cluster": "5d32b0be687356b7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.52
+   "hot": 6.82
   },
   "5d4417870bf7d5df": {
    "id": "5d4417870bf7d5df",
@@ -43780,13 +43785,30 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-13T08:48:30Z",
-   "status": "filtered",
-   "llm": false,
+   "status": "selected",
+   "llm": true,
    "domain": "platform",
-   "score": 41,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 72,
+   "tags": [
+    "生成式智能体",
+    "开源框架",
+    "用户模拟",
+    "动作采样"
+   ],
+   "title_zh": "微软 TinyTroupe 发布 0.9.0 版本：默认切换 GPT-6 Luna 并改进动作采样",
+   "summary_zh": "微软的 LLM 智能体仿真库 TinyTroupe 发布 0.9.0，默认生成、评估与分析模型切换为 GPT-6 Luna。智能体回合把动作提议与采样选择分开，支持可选的语义校验和有界修复，人群采样在规划前保留概率质量并应用队列资格条件。22 个示例 notebook 全部附带 Luna 的已保存执行结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-14T01:08:49Z",
+   "relevant": true,
+   "topics": [
+    "framework",
+    "human-behavior"
+   ],
+   "applied": false,
+   "cluster": "61b12aa14f6ed0b8",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 49.96
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -45001,12 +45023,17 @@
    "domain_guess": "game",
    "added": "2026-12-13T08:48:30Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-14T01:08:49Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "652a9d2fbd18140a": {
    "id": "652a9d2fbd18140a",
@@ -45370,7 +45397,7 @@
    "cluster": "65b1d9fdbd016b08",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.81
+   "hot": 8.65
   },
   "65b2b307699344f2": {
    "id": "65b2b307699344f2",
@@ -45747,7 +45774,7 @@
    "cluster": "66498e8af0920e25",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.01,
+   "hot": 8.81,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T13:29:38Z",
    "relevant": true,
@@ -49804,7 +49831,7 @@
    "cluster": "6e7e908a03c9b4d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.41
+   "hot": 15.52
   },
   "6e8c6a95712b4a3c": {
    "id": "6e8c6a95712b4a3c",
@@ -50332,7 +50359,7 @@
    "cluster": "6f7a74dc6e287ace",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.79
+   "hot": 14.23
   },
   "6f7d7b4549099b4d": {
    "id": "6f7d7b4549099b4d",
@@ -50432,7 +50459,7 @@
    "cluster": "6f92e125de72515f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.9,
+   "hot": 7.92,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -53489,17 +53516,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-13T08:48:30Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 25,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "76c9990bd4125924",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.31
+   "hot": 7.31,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-14T01:08:49Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "76d9ca73ef00c4d5": {
    "id": "76d9ca73ef00c4d5",
@@ -53948,7 +53980,7 @@
    "cluster": "78855bb7e28d50c7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.31,
+   "hot": 7.45,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T13:29:38Z",
    "relevant": true,
@@ -54237,7 +54269,7 @@
    "cluster": "7929f2217d56542d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.21,
+   "hot": 12.17,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -59586,7 +59618,7 @@
    "cluster": "8518e446044bad12",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.3,
+   "hot": 10.64,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -64112,7 +64144,7 @@
    "cluster": "8ee46a5b12b60d7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.51,
+   "hot": 24.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -65052,17 +65084,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-13T09:50:23Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 78,
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "90ac845ccd28cb87",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 33.83
+   "hot": 33.83,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-14T01:08:49Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "90d0a7da4684c500": {
    "id": "90d0a7da4684c500",
@@ -76944,6 +76981,37 @@
    "topics": [],
    "applied": false
   },
+  "a57dbc9408e6f0ef": {
+   "id": "a57dbc9408e6f0ef",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYmZPT3h4WjVmbm9qX3NQRVJ5Rm9jOExudDVGX0FCUEhURVIzUW5HdTFzUDJiQmhHX0QybWNOd25qdVJYa0dydWlrQmwxc041VkNocXJXbjFfZVMzdGZMSDFUUTBRakFWNkJSMlVWa2tfQnQ0RVVJNlVweUVyR3I2Zg?oc=5",
+   "title": "Vinci将其物理仿真求解器引入Supermicro本地部署服务器 - Unite.AI",
+   "text": "Vinci将其物理仿真求解器引入Supermicro本地部署服务器 Unite.AI",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-09T15:43:13Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "仿真",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-14T01:17:46Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "a5906db19f56395c": {
    "id": "a5906db19f56395c",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqY0o4aTl3cVV3WXdZNmVkOVIwUVhobkJaMnhzSFJyQUVIZnNtV0hudHFuVmNEWF9hR1lERFRKRG5TTWNRQVdXa3kwZm8?oc=5",
@@ -83636,6 +83704,37 @@
    ],
    "applied": false
   },
+  "b434787ed8f3ea8b": {
+   "id": "b434787ed8f3ea8b",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JeDBkU2M2ZEQ3VGJzQVdoOW0zVlhCZDZaQjFLTXBwdGoxaERiWEVDZ2JjQ2NmOEE0N3RQY1JhUkZZUFMxeV9aVEZxbUdLVEo5Mmp1TVJrSzNXX195WUtzTEVTMXBNVjNh?oc=5",
+   "title": "谋先飞联合国机数科、金杯股份，将物理AI 仿真引入汽车产线 - 盖世汽车",
+   "text": "谋先飞联合国机数科、金杯股份，将物理AI 仿真引入汽车产线 盖世汽车",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-10T02:40:18Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "仿真",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-14T01:17:46Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "b461c6e693303a9d": {
    "id": "b461c6e693303a9d",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNko5UGRnV1k4ZjY5c1RuMnZKVVd4U3h3YUJsMFdsRDVZcHJ0TVRlbElSa3VlczlmbExNSFNNUExfV0t5d1M3WkhUZFVWZENPRFY4OHoxcjhWM09YZmlnaDBDeFZvaEo4ekNEV0o3Y29sdTBST1l2UTRqMm9qTFRsOEZocGhTYU9ud09GczZqX0t4Z2RBTTd3SWlMRC1DYnlMUFVPTmFCb0tINXp2LXEwV010dEdRVUVwVk1kcEJzajMzTFJkcVRnbDNRYXR3T1V4OG01YTJZdkc1VWR1YWVCdTIxWQ?oc=5",
@@ -83953,6 +84052,37 @@
    "score2": 88,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "b510585a0eb4d8c8": {
+   "id": "b510585a0eb4d8c8",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcDhCQjdIcWQ2SDRmNWlKZG9JWGx5alh4VFo3a2hEQlhLa0ZicnNHOW1pdUEwR3BSeS1HOG5mWFJyLXRqdGZjRGctRHR5U3p0ZmlnTHpBaFgxNHBSVDV6Z251OGNRbzk5LXYtTExkVUs4c2JzN25YZUlWOFF4QTZwcVhsUThmeFVuN3NpRDJaNmdnZEE1OFlJTEQ5eDVrSTVOSWRySXRNWHU?oc=5",
+   "title": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） - AAstocks",
+   "text": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） AAstocks",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T09:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "数字孪生",
+    "ai"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-14T01:17:46Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "b5176282f285fe97": {
    "id": "b5176282f285fe97",
@@ -89036,7 +89166,7 @@
    "cluster": "c22882e4d3451f8c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.82,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T01:57:14Z",
    "relevant": true,
@@ -97468,7 +97598,7 @@
    "cluster": "d439fd83fa75fc11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.7,
+   "hot": 22.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-12T04:21:30Z",
    "relevant": true,
@@ -97946,7 +98076,7 @@
    "cluster": "d505bfa61631993d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.01,
+   "hot": 20.01,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -98385,12 +98515,17 @@
    "domain_guess": "game",
    "added": "2026-12-13T08:48:30Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 8,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-14T01:08:49Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "d5bc6e71334e58c7": {
    "id": "d5bc6e71334e58c7",
@@ -99833,7 +99968,7 @@
    "cluster": "d92930fcc996cf26",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.05
+   "hot": 6.44
   },
   "d932aa51001d5a73": {
    "id": "d932aa51001d5a73",
@@ -104164,7 +104299,7 @@
    "cluster": "e1ea37e4ad128add",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 21.35,
+   "hot": 17.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -116377,7 +116512,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.72
+   "hot": 25.38
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",
