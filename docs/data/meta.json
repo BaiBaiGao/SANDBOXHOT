@@ -4,15 +4,15 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-14T15:52:29Z",
+ "generated": "2026-12-14T18:03:20Z",
  "counts": {
-  "platform": 8,
+  "platform": 9,
   "academic": 930,
   "application": 212,
   "business": 18,
   "game": 1
  },
- "total": 985,
+ "total": 986,
  "reads": 977,
  "research": 12,
  "ai_items": 979,
@@ -408,7 +408,7 @@
    "group": "community",
    "tier": "T2",
    "enabled": true,
-   "items": 0,
+   "items": 1,
    "home": "",
    "query": "agent simulation",
    "ok": true
@@ -483,7 +483,7 @@
    "items": 1,
    "home": "https://news.google.com/rss/search?q=%22synthetic+users%22+OR+%22synthetic+personas%22+OR+%22synthetic+respondents%22+AI+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "query": "",
-   "ok": true
+   "ok": false
   },
   {
    "id": "gnews-biz-sim-startups",
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-14T15:52:29Z",
+  "at": "2026-12-14T18:03:20Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1198,
-  "kept_7d": 146,
-  "selected_7d": 31,
-  "digests_7d": 8
+  "collected_7d": 1222,
+  "kept_7d": 148,
+  "selected_7d": 32,
+  "digests_7d": 9
  }
 }

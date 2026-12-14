@@ -1,6 +1,22 @@
 {
  "daily": [
   {
+   "key": "2026-12-14",
+   "label": "12 月 14 日日报",
+   "markdown": "## 12 月 14 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- Less Effort, More Gains: Back-Briefing for Efficient Human-AI Collaboration [来源](https://arxiv.org/abs/2612.18539)\n- RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents [来源](https://arxiv.org/abs/2612.18054)\n\n### 落地应用\n- Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents - alphaXiv [来源](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GRy1OVW9ZYWh2XzVRZ0hOd2t3VnFGd29YVVBXaXNudXN3OU8zd2JVWFp6YVltT19NUWVBTlBmMkRtcXdwUjFzNlBMekRPRU1J?oc=5)\n- 13 December 2026 - Defilade RTS Out December 15, Steel Wolverines For 10 Dollars, Wargame Design Studio Winter Sale and More - Strategy and Wargaming [来源](https://news.google.com/rss/articles/CBMingJBVV95cUxQS19pZFI4ejRrUjFGeUxWZFRJWG8waU5jVGJyS2sxMnVOdGNnU2FSLXNRc3F2eHE4MzM5V2Q2UnRZX0laR2JVUk12NlpIWk9kWkNHUGdza2RXa1RzeFVmQUxxVHpYT1dXb2tudGdQV2NRREpFejFMQng5Rjd0S0FOZVFRR1pLSlFnLTFNclNHMml4MGNqc0hZNFpidGRMLUNIU3RuZzZPd2RSZWdhZ3ZfUE82QkswbFE5bWFSMHMxTGJFaDlWbTU3TE5UcFJZRnY3amkxdDFROG96TDFhMEwxbWdZNlJlTnRfaURteHQ1d0xWUjRYbDJwM0hOVWZnUzBXZmp5eWNpeEFWMkNlMXlESFkyRnZ3YkxhS2VJY3lB?oc=5)\n\n### 商业 · 游戏 · 平台\n- enkerewpo/EmbodiedOSWorld [来源](https://github.com/enkerewpo/EmbodiedOSWorld)\n- 不靠喂题，全自动推进优化领域！北大推出前沿自主科研系统 [来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652748782&idx=3&sn=d970150fd3f9a9f4c5312ec25b1e79da)",
+   "ai": false,
+   "model": null,
+   "item_ids": [
+    "87e2ca92db28368f",
+    "b779dd73e7ae4534",
+    "d9d4a0edccca69bb",
+    "3267ae0c43ad144a",
+    "f870b89a780b2d46",
+    "8bf1dc9a0f62d4c3"
+   ],
+   "created": "2026-12-14T18:03:20Z"
+  },
+  {
    "key": "2026-12-13",
    "label": "12 月 13 日日报",
    "markdown": "## TinyTroupe 换引擎与角色扮演仿真的定义学\n\n今天两条新内容：微软 TinyTroupe 发了 0.9.0，另外有一篇给角色扮演仿真下跨领域定义的论文。条目不多，重点放在头脑风暴上。\n\n### 今日新闻\n\n- 微软 TinyTroupe 发布 0.9.0，默认生成、评估与分析模型切换为 GPT-6 Luna，智能体回合把动作提议与采样选择分开，支持可选的语义校验和有界修复，人群采样在规划前保留概率质量并应用队列资格条件。发布者自己提示保存的示例执行结果不构成校准验证，做人群仿真复现性评估时要留意这点 [来源](https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0)。\n- León 和 Lipuma 给角色扮演仿真（RPS）下了跨领域定义：参与者在有边界的情境中扮演角色并行使情境化能动性。他们归纳出有界情境、角色扮演、扮演协议、情境化能动性和可重演性五个构成性属性，并指出协作程度、世界依托、仿真保真度等维度在不同实现中差异很大 [来源](https://doi.org/10.3390/encyclopedia6120287)。\n\n### 头脑风暴\n\n- **用五个属性给现有系统打分**：拿 RPS 的五个构成性属性做成编码手册，给 Concordia Island、TinyTroupe、MERLIN、Seoul Drive Model 各打一遍分，看“仿真保真度”和“可重演性”两个维度上各家差在哪。TinyTroupe 发布者自己说保存的示例不构成校准验证，正好是可重演性维度上的一个低分样本 [来源](https://doi.org/10.3390/encyclopedia6120287)、[来源](https://arxiv.org/abs/2612.16981)、[来源](https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0)。\n- **提议与采样分离能否救回分歧分布**：十款模型扮演政治人设后，敏感议题上的分歧分布与真人完全反转。TinyTroupe 0.9.0 把动作提议与采样选择拆开，可以试试这个机制是否让人设间的态度差距随议题敏感度正常放大，还是偏差出在提议阶段就救不回来 [来源](https://arxiv.org/abs/2612.10342)、[来源](https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0)。\n- **语义校验对上“嘴上知道却照样犯错”**：Laal 在啤酒游戏里发现智能体能口头复述牛鞭风险，行为上照样触发。TinyTroupe 的可选语义校验加有界修复是同一类问题的工程解，可以在啤酒游戏上跑一版带校验的 TinyTroupe，量一下校验到底拦住多少“知行不一” [来源](https://arxiv.org/abs/2612.06607)、[来源](https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0)。\n- **RPS 属性当偏差探针的分层轴**：RAIL 诊断出多智能体组装会重塑骨干模型的认知偏差。可以按 RPS 的“协作程度”和“世界依托”维度分层采样系统配置，看偏差重塑是否随这两个维度有规律变化，给 RAIL 的归因加一层结构 [来源](https://arxiv.org/abs/2612.10404)、[来源](https://doi.org/10.3390/encyclopedia6120287)。\n\n### 值得追问\n\n- TinyTroupe 的队列资格条件保留了多少原始人群分布，发布方没给校准数字，这个缺口谁来补？\n- RPS 定义里的“可重演性”对 LLM 仿真意味着什么，温度固定够不够？\n- 提议与采样分离后，人设偏差到底住在哪一层？",
