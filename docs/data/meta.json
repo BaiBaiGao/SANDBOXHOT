@@ -4,7 +4,7 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-14T01:17:46Z",
+ "generated": "2026-12-14T02:16:29Z",
  "counts": {
   "academic": 928,
   "platform": 6,
@@ -291,7 +291,7 @@
    "items": 270,
    "home": "",
    "query": "(abs:\"simulate human\" OR abs:\"human behavior simulation\" OR abs:\"user simulation\" OR abs:\"synthetic respondents\" OR abs:\"silicon sampling\" OR abs:\"market simulation\" OR abs:\"economic simulation\" OR abs:\"persona simulation\") AND (abs:LLM OR abs:\"large language model\")",
-   "ok": false
+   "ok": true
   },
   {
    "id": "arxiv-sandbox-env",
@@ -303,7 +303,7 @@
    "items": 105,
    "home": "",
    "query": "(abs:sandbox OR abs:\"open-ended environment\" OR abs:\"world simulator\" OR abs:\"simulation environment\" OR abs:\"digital twin\") AND (abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"LLM-based agents\" OR abs:\"multi-agent\")",
-   "ok": false
+   "ok": true
   },
   {
    "id": "arxiv-econ-finance",
@@ -375,7 +375,7 @@
    "items": 10,
    "home": "",
    "query": "large language model agent-based simulation",
-   "ok": false
+   "ok": true
   },
   {
    "id": "openalex-generative-agents",
@@ -387,7 +387,7 @@
    "items": 9,
    "home": "",
    "query": "generative agents social simulation",
-   "ok": false
+   "ok": true
   },
   {
    "id": "openalex-wargame-llm",
@@ -895,14 +895,14 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-14T01:17:46Z",
+  "at": "2026-12-14T02:16:29Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1187,
-  "kept_7d": 146,
+  "collected_7d": 1188,
+  "kept_7d": 145,
   "selected_7d": 31,
   "digests_7d": 8
  }
