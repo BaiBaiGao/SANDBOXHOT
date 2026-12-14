@@ -1133,6 +1133,37 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "028238aff3f908a3": {
+   "id": "028238aff3f908a3",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HOEg1MHFXWFBJQ1ZObHVQSDNCbGlBTmdJQ2JhaFlPWEk5T3dPUUVqQkh6d0tiajk4dG5iWEhFa2N3eHBqUFlhOFItU09sMnhwbXRhczlNOWVKUnYyYzdV?oc=5",
+   "title": "AI技能竞赛虚拟仿真系统：环境、算力与评分设计 - CSDN",
+   "text": "AI技能竞赛虚拟仿真系统：环境、算力与评分设计 CSDN",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-13T04:00:30Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "仿真",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "030b5e5da1112309": {
    "id": "030b5e5da1112309",
    "url": "https://arxiv.org/abs/2509.14546",
@@ -12263,7 +12294,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.19,
+   "hot": 21.52,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -12599,7 +12630,7 @@
    "cluster": "1c3b9b32b25c608e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.88,
+   "hot": 13.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -15118,7 +15149,7 @@
    "cluster": "e1ea37e4ad128add",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 16.84,
+   "hot": 13.84,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -21799,6 +21830,53 @@
    ],
    "applied": false
   },
+  "3267ae0c43ad144a": {
+   "id": "3267ae0c43ad144a",
+   "url": "https://github.com/enkerewpo/EmbodiedOSWorld",
+   "title": "enkerewpo/EmbodiedOSWorld",
+   "text": "Embodied AI benchmark and robot simulator for LLM agents, coding agents, agentic operating systems, VLA and VLN. Build streets, buildings and working devices from blocks, change instructions and break sensors mid-run, score with BDDL. MuJoCo simulation environment with MCP, Python and gRPC. No GPU needed. Topics: agentic-os, ai-agents, bddl, benchmark, coding-agents, embodied-agent, embodied-ai, fault-injection, llm-agents, mcp, mobile-manipulation, mujoco, robot-learning, robot-manipulation, robot-operating-system, robotics, simulation, simulator, vision-language-action, vision-language-navigation",
+   "source_id": "github-llm-agent-sim",
+   "source_name": "GitHub · 新的 LLM 智能体仿真项目",
+   "source_group": "platform",
+   "kind": "repo",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T08:34:02Z",
+   "authors": [
+    "enkerewpo"
+   ],
+   "extra": {
+    "stars": 5,
+    "language": "Python",
+    "pushed": "2026-12-14T13:12:29Z"
+   },
+   "kw_score": 92,
+   "kw_terms": [
+    "simulation environment",
+    "simulation",
+    "simulator",
+    "llm",
+    "agentic",
+    "agents",
+    "agent",
+    "ai"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "3267ae0c43ad144a",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 35.99
+  },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWEtdFJsNmFvdi1CVHlEbUE1Y0w2M1psUHZWX2J2TDVxZzBsMWVNWVFVdDNVNHBQOUtnTEJDTGlPQXRjdlQ3eV9iTTdHZG1TSzRUUE1Hb1lzcVFkaFZKOGVnTDhGeFQ5Q01BQmVKWGM2QnAzS0g1V01HZVlRNnNDbHFxaTNQVkRnYXpn?oc=5",
@@ -26787,7 +26865,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.92
+   "hot": 17.19
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -29562,7 +29640,7 @@
    "cluster": "42e3321c3032dfca",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.96,
+   "hot": 6.54,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T00:51:33Z",
    "relevant": true,
@@ -30345,7 +30423,7 @@
    "cluster": "444706051de0471a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.44,
+   "hot": 13.51,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:44Z",
    "relevant": true,
@@ -35058,7 +35136,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.04
+   "hot": 17.29
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -41973,7 +42051,7 @@
    "cluster": "5d32b0be687356b7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.72
+   "hot": 0.0
   },
   "5d4417870bf7d5df": {
    "id": "5d4417870bf7d5df",
@@ -43663,6 +43741,36 @@
    "topics": [],
    "applied": false
   },
+  "6170a685b976b440": {
+   "id": "6170a685b976b440",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LMHkzOGN1bjdnNmR3THFpZHBqRGprYk16UUl3ZlNYdkVHTEdZVXNPVDFqVHFvcld3VFdZbk8weHFQS1VrRnlqVTJINzc4aklRbFZaT3g4MkdIRVV4WlI4LXFRUnY?oc=5",
+   "title": "How to Play the God of War Games in Order - IGN",
+   "text": "How to Play the God of War Games in Order IGN",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-08T19:53:37Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "6184e292008539d7": {
    "id": "6184e292008539d7",
    "url": "https://arxiv.org/abs/2602.09892",
@@ -43808,7 +43916,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 49.26
+   "hot": 40.48
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -45397,7 +45505,7 @@
    "cluster": "65b1d9fdbd016b08",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.52
+   "hot": 7.0
   },
   "65b2b307699344f2": {
    "id": "65b2b307699344f2",
@@ -45774,7 +45882,7 @@
    "cluster": "66498e8af0920e25",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.69,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T13:29:38Z",
    "relevant": true,
@@ -49831,7 +49939,7 @@
    "cluster": "6e7e908a03c9b4d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.31
+   "hot": 12.58
   },
   "6e8c6a95712b4a3c": {
    "id": "6e8c6a95712b4a3c",
@@ -50359,7 +50467,7 @@
    "cluster": "6f7a74dc6e287ace",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.03
+   "hot": 11.53
   },
   "6f7d7b4549099b4d": {
    "id": "6f7d7b4549099b4d",
@@ -50459,7 +50567,7 @@
    "cluster": "6f92e125de72515f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.81,
+   "hot": 6.42,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -53980,7 +54088,7 @@
    "cluster": "78855bb7e28d50c7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.35,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-08T13:29:38Z",
    "relevant": true,
@@ -54269,7 +54377,7 @@
    "cluster": "7929f2217d56542d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.0,
+   "hot": 9.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -59618,7 +59726,7 @@
    "cluster": "8518e446044bad12",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.49,
+   "hot": 8.62,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
    "relevant": true,
@@ -60534,6 +60642,61 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "87e2ca92db28368f": {
+   "id": "87e2ca92db28368f",
+   "url": "https://arxiv.org/abs/2612.18539",
+   "title": "Less Effort, More Gains: Back-Briefing for Efficient Human-AI Collaboration",
+   "text": "With the development of LLMs, human-AI collaboration has become ubiquitous, now predominantly occurring through text-based chat interfaces. However, because AI interaction dynamics differ fundamentally from human communication, optimal collaboration paradigms remain under-explored. This paper examines two dominant paradigms, direct answering and proactive questioning, revealing that both introduce distinct interaction inefficiencies. Users are frequently forced to either meticulously verify task completion states or navigate unhelpful conversational turns. To bridge this gap, we introduce Back-Briefing, a paradigm that delivers answers alongside a concise task brief. This brief allows users to instantly gauge progress toward task completion, bypassing exhaustive reading and redundant questioning. To automate evaluation, we develop a decision-aware user simulation framework that mirrors human information processing: skimming the brief before deciding whether to read the full response. We use this simulator to construct interaction trajectories and verify efficiency, subsequently optimizing the underlying model via Rejection Fine-Tuning (RFT) and Direct Preference Optimization (DPO). Evaluating on two typical collaborative tasks, coding and document editing, we show that Back-Briefing simultaneously maximizes task performance and minimizes user effort. Finally, a comprehensive human study confirms its substantial utility for real users.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-11T14:04:56Z",
+   "authors": [
+    "Hongyong Zeng",
+    "Ante Wang",
+    "Yaoxiang Wang",
+    "Yujie Lin",
+    "Jingyao Liu",
+    "Hongyao Tu",
+    "Derek F. Wong",
+    "Jinsong Su",
+    "Shuangyuan Yang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.18539",
+    "categories": [
+     "cs.CL"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 98,
+   "kw_terms": [
+    "user simulation",
+    "simulation",
+    "simulator",
+    "llms",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "87e2ca92db28368f",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 27.56
   },
   "881f070e7004c803": {
    "id": "881f070e7004c803",
@@ -62600,6 +62763,43 @@
    ],
    "applied": true
   },
+  "8bf1dc9a0f62d4c3": {
+   "id": "8bf1dc9a0f62d4c3",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652748782&idx=3&sn=d970150fd3f9a9f4c5312ec25b1e79da",
+   "title": "不靠喂题，全自动推进优化领域！北大推出前沿自主科研系统",
+   "text": "新智元 2026-12-14 16:43 北京 新智元报道 当下的 AI 数学研究，大多仍停留在「人类出题、AI 解题」的竞赛模式——由人类专家精准定义好一道猜想，再让大模型充当超级推导机去寻找证明。 但真正的科学突破从来不止于解题，更在于 看清整个学科的版图、识别悬而未决的开放问题，并在每一次突破后重新定义下一轮探索的起点 。 近日，北京大学林宙辰教授团队正式发布了面向预言机优化（Oracle-Based Optimization）领域的自主科研系统 昆仑博 （ Colombo: Frontier-to-Frontier Autoresearch System ）。 论文： https://arxiv.org/abs/2611.23080v2 项目主页： https://colombo-frontier.github.io/ 代码： https://github.com/Colombo-frontier/Colombo_Code 与传统单一任务求解器不同，昆仑博 能够自主感知学科前沿、发现理论缺口、提出猜想、完成证明并沉淀为可复用的科学记忆，实现「从前沿到前沿」的持续自主演进。 截至目前，昆仑博已在单目标优化、双层优化、极小极大问题、变分不等式、矩阵计算以及在线学习六大方向上，建立了 逾50项最优或近最优复杂度速率（即上下界在常数或多项式对数因子内匹配） ， 针对精确函数值零阶光滑凸优化首次给出下界分析、实质性推进了悬置四十余年的经典理论问题， 正面解决COLT公开猜想，并推进多篇STOC、COLT、ICML等顶会论文中遗留的长期未解决复杂度缺口至最优/近最优。 尤为关键的是，系统产出的论文结论（见github项目主页）均通过 Lean 机器检验，在形式化层面排除推理错误，并辅以独立评审与语义对齐校验，显著降低大模型「幻觉证明」的风险。 此外，尽管论文主体实验基于闭源前沿推理模型验证了架构能力，团队进一步证明了该范式的底座普适性—— 接入 Kimi K3.1 Pro、腾讯混元 Hy4等国产开源模型作为推理底座，Colombo 同样解决了 3 项通过 Lean 形式化检验的前沿优化问题 。 图1： 昆仑博系统，在优化复杂度的未知疆域中完成「感知前沿—提出并解决问题—沉淀知识—重绘前沿」的持续闭环。 「预言机 」 优化是现代AI的数学地基？ 要理解昆仑博所深耕的 预言机优化 ，可以想象一幅画面： 浓雾中蒙眼探谷 。 图2： 基于函数局部信息的预言机优化，如同在浓雾中蒙眼探谷。 无论是经典的工程规划，还是如今动辄千亿甚至万亿参数的大模型训练，本质上都是在超高维的复杂损失地形（Loss Landscape）中寻找最低点。算法没有俯瞰全局的上帝视角，手里只有一个「局部探测器」——即预言机（Oracle）。每探测一次，算法只能读取当前位置有限的局部信息：可能是脚下的海拔（ 零阶函数值 ）、脚下的坡度（ 一阶梯度 ），或是地形的弯曲程度（ 二阶Hessian与高阶导数 ）。 围绕这个受限的信息接口，预言机 优化领域追问着两个贯穿现代计算科学的核心问题： 算法 上界（我们最快能走多快？）： 仅靠这些局部探测信息，如何设计最聪明的迭代策略，用最少的探测次数逼近谷底？ 反例下界（理论极限究竟在哪？）： 无论算法多么精妙，如果大自然存心在浓雾中隐藏最刁钻的「陷阱地形」，任何合法的算法至少必须探测多少次，才能保证逼近谷底？ 一旦上界与下界重合，我们就彻底摸清了这一类问题的 理论最优极限 。 从最基础的梯度下降、借用物理惯性冲出平缓山谷的重球法/动量法，到Nesterov加速，再到如今驱动神经网络训练的各类自适应优化器、在线决策与强化学习控制算法， 预言机优化理论正是人类求解一切复杂函数最小值的数学根源，也是指导新优化器设计的性能标尺 。 从「AI解题机」到「前沿自组织」 昆仑博的四大核心突破 过去半个世纪里，填补预言机优化版图上的每一处空白，都需要人类数学家耗费数月乃至数年的心血：先从浩如烟海的文献中比对不同假设下的上下界，发现尚存差距（Gap）的角落，再凭借直觉设计新算法或构造极端困难的「对抗函数」来逼近极限。 昆仑博 的核心突破，在于将这一整套人类理论科研的组织方式与创造动力，重构为由 Self-Organization（自组织） 与 Adversarial Co-Ascent（对抗协同演进） 双轮驱动的自主系统。 图3： 上：系统架构图，中：双轮驱动的自组织机制，下：双轮驱动的对抗协同演进机制。 先绘「复杂度航海图」 传统AI数学工具需要人类把题目喂到嘴边，而昆仑博的感知层 Sensorium（感知器） 首先为整个领域绘制了一张动态连通的 Complexity Atlas（复杂度图谱） 。 图谱上的每个节点都是一个数学定义严密的复杂度设定，完整记录其任务形式、函数类、预言机接口、参数区间以及当前最优上下界组成的 复杂度现状（Complexity Bracket） 。 通过 文献对齐挖掘、设定结构外推、科学记忆回溯 三种模式，昆仑博 能像经验丰富的领域专家一样扫视整张地图，自动识别出「上界与下界尚未闭合」或「相邻设定尚未被刻画」的高价值缺口。 图4： 昆仑博维护的复杂度图谱（含 6 大方向、445 项独立复杂度设定；图中绿点代表常数或对数因子内最优/近最优，红圈标注昆仑博产出结果）。 「感知器—大脑—细胞」三级自组织演化 锁定目标设定后，昆仑博 启动类似生物体的 领域—项目—问题 三级自组织架构： Brain（大脑）负责项目级统筹：研判缺口、猜想最优复杂度阶、拆解技术路线，并在多轮研究中实时维护动态更新的动态复杂度现状（Live Complexity Bracket） ，根据一线传回的新证据或反例随时叫停、纠偏或重新规划。 Cells（研究细胞）是具体攻坚单元，可根据任务需求动态分化为上界专家、下界专家、实验专家与通用探索细胞 。每个细胞内部由五类智能体协同作战：prove（构造证明）、disprove（专门找茬与寻找反例）、experiment（数值仿真探测规律与边界）、explore（文献与技巧检索）以及 orchestrate（局部调度）。 矛与盾的「对抗协同演进」（Adversarial Co-Ascent） 如何让 AI 真正产生新的数学洞见？昆仑博 的核心知识引擎在于 让 算法 设计与困难函数构造展开「攻防演练」 ： 当下界端构造出一族候选「困难函数」时，上界端会主动攻击它——一旦算法能以更低代价攻破这族函数，就暴露了其中可利用的隐蔽结构，迫使下界端隐藏得更深； 当上界端提出一个新算法时，下界端则会针对其信息获取与利用方式的盲区构造反例，直接倒逼算法升级。 在这种双向施压的螺旋上升中，上下界被一步步夹逼到紧致，甚至会从中提炼出全新的结构假设，衍生出图谱上从未出现过的新研究问题。 Lean 形式化检验与「语义对齐」双重把关，沉淀活的科学记忆 针对学术界最担心的「大模型胡编证明」痛点，昆仑博 建立了严苛的验真防线： 独立自然语言评审： 由未参与推导的独立评审模型逐条核查前提、量词、参数区间与跨设定迁移的合法性，一旦发现漏洞立即打回 Brain 开启新一轮攻坚； Lean 形式化认证与语义对齐： 通过评审的证明会被拆解为模块化任务，首先在固定版本下接受Lean机器检验，严禁任何未完成占位符或非法自定义公理，在形式化层面排除逻辑推理错误；同时配套语义对齐校验，核查形式化命题与自然语言定理在前提假设、量词及参数边界上的一致性，显著降低「命题译错但证明通过」的错位风险。 通过认证的定理、算法、困难函数族会被连同适用条件一并存入 长期科学记忆（Long-Term Memory） ，反向更新 Complexity Atlas 以开启下一轮未知前沿探索；同时由 Paper Composer 整合通过形式化检验与对齐校验的证明及补充数值实验，生成完整的结论报告。 实验结果 检验一个自主科研系统的唯一标准，不是它能产出多少「玩具题」，而是它能否在人类研究者真正卡壳的硬骨头上取得实质性突破。 从论文与项目主页公开的成果来看，昆仑博 的 50 余项最优或近最优复杂度速率并非低水平重复，而是横跨多个核心子领域的成建制推进： 核心代表性成果一览 不只是「解题」：原创证明技巧的涌现与跨题迁移 外界对 AI 科研最常见的质疑是：「它是不是只是把人类已有定理做了一下排列组合？」 昆仑博的长期科学记忆机制给出了最有力的回击—— 系统在攻克一道难题时提炼出的全新证明技术与 算法 结构，成功实现了跨问题的自主迁移与复用 ： 从「隐藏子空间」跨界到「梯度-Hessian 权衡」： 在攻克 低秩矩阵逼近 难题时，昆仑博 发展出了一套针对秩亏 Wishart 矩阵中隐藏子空间的后验信息分析技巧，将前人加性下界 推进为乘性下界 。随后，系统将这一后验信息界跨题迁移至 非凸优化的序列任务分析 中，结合平滑层级构造，直接刻画出了梯度查询预算 与 Hessian 查询预算 之间的精确权衡下界，匹配了前沿上界。 从「独立样本」演化到「样本持续复用」： 在 随机二阶驻点问题 中，昆仑博 提出了一种「二进梯度追踪（dyadic gradient tracking）+ 可预测漂移与随机符号负曲率运动分离」的新分析框架，一举消除 COLT 2020 遗留的混合误差代价项，将复杂度推进至紧致的 。随后，系统将该机制进一步扩展至 样本持续复用场景 ，并构建出在样本复用下依然成立的下界信息核算方法，将最优总复杂度进一步推进至 。 这种「组合已有结构洞察 催生原创机制 跨设定迁移验证」的能力，意味着系统已经开始具备理论科研中最",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T08:43:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "仿真",
+    "ai",
+    "大模型",
+    "智能体"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "8bf1dc9a0f62d4c3",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 54.11
+  },
   "8c4de74a68224d03": {
    "id": "8c4de74a68224d03",
    "url": "https://arxiv.org/abs/2510.01179",
@@ -64144,7 +64344,7 @@
    "cluster": "8ee46a5b12b60d7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.07,
+   "hot": 19.78,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -77005,12 +77205,17 @@
    "domain_guess": "application",
    "added": "2026-12-14T01:17:46Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 43,
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-14T15:51:00Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a5906db19f56395c": {
    "id": "a5906db19f56395c",
@@ -83728,12 +83933,17 @@
    "domain_guess": "application",
    "added": "2026-12-14T01:17:46Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 43,
+   "llm": true,
+   "domain": "business",
+   "score": 24,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-14T15:51:00Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "b461c6e693303a9d": {
    "id": "b461c6e693303a9d",
@@ -84077,12 +84287,17 @@
    "domain_guess": "platform",
    "added": "2026-12-14T01:17:46Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
+   "llm": true,
+   "domain": "business",
+   "score": 26,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-14T15:51:00Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "b5176282f285fe97": {
    "id": "b5176282f285fe97",
@@ -85283,6 +85498,43 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "b779dd73e7ae4534": {
+   "id": "b779dd73e7ae4534",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GRy1OVW9ZYWh2XzVRZ0hOd2t3VnFGd29YVVBXaXNudXN3OU8zd2JVWFp6YVltT19NUWVBTlBmMkRtcXdwUjFzNlBMekRPRU1J?oc=5",
+   "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents - alphaXiv",
+   "text": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents alphaXiv",
+   "source_id": "gnews-app-policy-sim",
+   "source_name": "Google 新闻 · 政策/城市/应急推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-10T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 88,
+   "kw_terms": [
+    "generative agents",
+    "generative agent",
+    "sandbox",
+    "agents"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "b779dd73e7ae4534",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 17.85
   },
   "b780eead904f50ed": {
    "id": "b780eead904f50ed",
@@ -86668,6 +86920,37 @@
     "social-sim"
    ],
    "applied": false
+  },
+  "bc3676a7b97183ea": {
+   "id": "bc3676a7b97183ea",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZmNpSUs1Ml9qUFhrMGRsQjhFbTNwVjkxMS1raF9wSHhoYUNOd1B6NEpMSDF3ekV0eUd3MElVeXppUEJtLVJ6VDhWZDlCa2hldEpwT0IwVlRQa3UybDFTZk5uX1dQRnhoSTMtam1SOVhzNmxNVDFPWHBiZkF4Z0hLWV9HLUxaRTh6RDc4SU1MNmVhTW5kTFpFT2VpQWNUNnJITWlhbnBWcVhqeFU?oc=5",
+   "title": "Banks to face AI cyber attack ‘war game’ under government plan - Scottish Financial News",
+   "text": "Banks to face AI cyber attack ‘war game’ under government plan Scottish Financial News",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T09:51:05Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 53,
+   "kw_terms": [
+    "war game",
+    "ai"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 53,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "bc9654a8f1dba006": {
    "id": "bc9654a8f1dba006",
@@ -89124,6 +89407,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "c21d1441d82a340c": {
+   "id": "c21d1441d82a340c",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSUt5eWkwNndSa1VEQVR1RWZrUEFBX3dXWjNRN2NqN1ppQk5kS2wwaGpoOVZ3eUFiUkFtQjZuNlU1dnpIQnpwRlFkRngwRDdIQXZYNTBrZlF4LWpPckQyOUsxNkNKOEJ1eHhaWXpuX3Zoa1E3dWlVbnB3Ry1VaV9lVFRDVHNyMnZqa3plYUZvamFTUjdnVHk0eHVKTzIzWGN2eXU2aUlIUTlVNURy?oc=5",
+   "title": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win - WSFA",
+   "text": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win WSFA",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T07:05:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "c22882e4d3451f8c": {
    "id": "c22882e4d3451f8c",
@@ -97598,7 +97911,7 @@
    "cluster": "d439fd83fa75fc11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.64,
+   "hot": 18.6,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-12T04:21:30Z",
    "relevant": true,
@@ -98076,7 +98389,7 @@
    "cluster": "d505bfa61631993d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.73,
+   "hot": 16.21,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -99968,7 +100281,7 @@
    "cluster": "d92930fcc996cf26",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.35
+   "hot": 5.22
   },
   "d932aa51001d5a73": {
    "id": "d932aa51001d5a73",
@@ -100487,6 +100800,41 @@
     "eval"
    ],
    "applied": false
+  },
+  "d9d4a0edccca69bb": {
+   "id": "d9d4a0edccca69bb",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQS19pZFI4ejRrUjFGeUxWZFRJWG8waU5jVGJyS2sxMnVOdGNnU2FSLXNRc3F2eHE4MzM5V2Q2UnRZX0laR2JVUk12NlpIWk9kWkNHUGdza2RXa1RzeFVmQUxxVHpYT1dXb2tudGdQV2NRREpFejFMQng5Rjd0S0FOZVFRR1pLSlFnLTFNclNHMml4MGNqc0hZNFpidGRMLUNIU3RuZzZPd2RSZWdhZ3ZfUE82QkswbFE5bWFSMHMxTGJFaDlWbTU3TE5UcFJZRnY3amkxdDFROG96TDFhMEwxbWdZNlJlTnRfaURteHQ1d0xWUjRYbDJwM0hOVWZnUzBXZmp5eWNpeEFWMkNlMXlESFkyRnZ3YkxhS2VJY3lB?oc=5",
+   "title": "13 December 2026 - Defilade RTS Out December 15, Steel Wolverines For 10 Dollars, Wargame Design Studio Winter Sale and More - Strategy and Wargaming",
+   "text": "13 December 2026 - Defilade RTS Out December 15, Steel Wolverines For 10 Dollars, Wargame Design Studio Winter Sale and More Strategy and Wargaming",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-13T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 80,
+   "kw_terms": [
+    "wargame",
+    "wargaming"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "d9d4a0edccca69bb",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 50.49
   },
   "da1271c2169d2dc3": {
    "id": "da1271c2169d2dc3",
@@ -104299,7 +104647,7 @@
    "cluster": "e1ea37e4ad128add",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 16.84,
+   "hot": 13.84,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -106816,6 +107164,36 @@
     "game"
    ],
    "applied": false
+  },
+  "e7fb3bc3c19d7e75": {
+   "id": "e7fb3bc3c19d7e75",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pLUJ3azhyWWJZQmFfNjlLZ3poWl9aeFdXYS12czZNQkQ1Tm5mZk1LVGUxS2FRTHJhX09LSDZWVnU1eUJMLTFBQmJYMzE3OEJpZFNNejhETW8yMUVpTWRwMXl5U2ZwNWViLVJra0lZeS1pSFNSVnc?oc=5",
+   "title": "Wargaming can help defence founders, too - Resilience Media",
+   "text": "Wargaming can help defence founders, too Resilience Media",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T13:39:38Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargaming"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "e84b96a963496080": {
    "id": "e84b96a963496080",
@@ -114444,6 +114822,55 @@
    "topics": [],
    "applied": false
   },
+  "f870b89a780b2d46": {
+   "id": "f870b89a780b2d46",
+   "url": "https://arxiv.org/abs/2612.18054",
+   "title": "RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents",
+   "text": "Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports. However, achieving faithful data-bound artifact synthesis remains difficult because existing pipelines either copy raw tables through the token stream or execute unconstrained code in privileged containers. We propose RefCompiler, a reference-mediated compilation framework that enables exact, sandbox-free artifact synthesis over opaque data handles at constant prompt complexity in row count. Specifically, tool outputs remain in a session-scoped store behind unguessable handles exposing only compact column-schema digests, while the model authors declarative specifications and derivations in a total columnar language. An in-process compiler resolves authoring errors via privacy-preserving source-mapped diagnostics and lowers verified specifications one-way into target renderers without returning cell payloads to the model. Across multi-domain benchmarks and four LLM tiers, RefCompiler attains 97.9% exact numerical fidelity with zero transcription drift, cuts context tokens by up to 99.3%, and prevents cell-level prompt injection without container overhead.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-11T06:54:00Z",
+   "authors": [
+    "Xiangcheng Zhan",
+    "Zile Chen"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.18054",
+    "categories": [
+     "cs.AI",
+     "cs.CL"
+    ],
+    "venue": "arXiv",
+    "comment": "16 pages, 6 figures, 6 tables. Equal contribution by Xiangcheng Zhan and Zile Chen (listed in alphabetical order)"
+   },
+   "kw_score": 63,
+   "kw_terms": [
+    "sandbox",
+    "llm",
+    "large language model",
+    "language model",
+    "agents"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 63,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "f870b89a780b2d46",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 19.57
+  },
   "f88b32686a7aa762": {
    "id": "f88b32686a7aa762",
    "url": "https://arxiv.org/abs/2611.32046",
@@ -116512,7 +116939,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.02
+   "hot": 20.56
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",
@@ -117121,6 +117548,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "ff0261495c05f99e": {
+   "id": "ff0261495c05f99e",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUHI3c1lwV2FtQTRtbVVKa2NyT3JWN2ptRnNQY3FCQ1JCWW1kUVBLV3l3UzJZZm1tRm05OGlRcVVCeGk2bVN3dXVXaWRQNndQeHZfcGxKcm1JbmJNS3NvaXk4M25xSVB3clRZckdtTTRPbzBxc3oyVlpuX3VUb3VLVFo2aXRVQ2pWWS05OFdDem1iVmlKZEtyb3VZTzNic1lVSTVtcdIBuAFBVV95cUxQcFZqNUhwcjYtbUhfbjFZOF85emltLUdBaUp0T0Zrd2xTeEVGblQ3M2dobldGWkN5LTc5RmJhNFlYekxRLUg4eTBBRTl5ZHJBcUgzWUVHYmlURTVtNzBRWF9reHZzbWVmMEJjSmFDTzZBb3BmWFcwSWFKSVlMaHJTVTVMN2xLOWcxMEtGSHRqcmNHcHdtT3ZHUFlsZmNJaU5vckk5b0pTYlVsS2VnS2IwSHBvU291NDR3?oc=5",
+   "title": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win - KPTV",
+   "text": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win KPTV",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T07:06:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-14T15:52:29Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "ff26177fd40616af": {
    "id": "ff26177fd40616af",
