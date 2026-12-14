@@ -23499,6 +23499,56 @@
    "completion": 304,
    "reasoning": 0,
    "credits": 0.35152
+  },
+  {
+   "at": "2026-12-14T01:08:49Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 3252,
+   "cached": 0,
+   "completion": 371,
+   "reasoning": 0,
+   "credits": 0.09472
+  },
+  {
+   "at": "2026-12-14T01:08:56Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1762,
+   "cached": 1024,
+   "completion": 473,
+   "reasoning": 0,
+   "credits": 0.42392
+  },
+  {
+   "at": "2026-12-14T01:08:58Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 149,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 7e-05
+  },
+  {
+   "at": "2026-12-14T01:09:14Z",
+   "model": "GLM-5.3",
+   "purpose": "digest-brainstorm",
+   "prompt": 4870,
+   "cached": 0,
+   "completion": 894,
+   "reasoning": 19,
+   "credits": 1.27984
+  },
+  {
+   "at": "2026-12-14T01:10:38Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "digest-weekly",
+   "prompt": 8868,
+   "cached": 0,
+   "completion": 3216,
+   "reasoning": 735,
+   "credits": 6.67944
   }
  ]
 }
