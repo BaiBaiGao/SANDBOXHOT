@@ -3,18 +3,13 @@
   {
    "key": "2026-12-14",
    "label": "12 月 14 日日报",
-   "markdown": "## 12 月 14 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- Less Effort, More Gains: Back-Briefing for Efficient Human-AI Collaboration [来源](https://arxiv.org/abs/2612.18539)\n- RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents [来源](https://arxiv.org/abs/2612.18054)\n\n### 落地应用\n- Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents - alphaXiv [来源](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1GRy1OVW9ZYWh2XzVRZ0hOd2t3VnFGd29YVVBXaXNudXN3OU8zd2JVWFp6YVltT19NUWVBTlBmMkRtcXdwUjFzNlBMekRPRU1J?oc=5)\n- 13 December 2026 - Defilade RTS Out December 15, Steel Wolverines For 10 Dollars, Wargame Design Studio Winter Sale and More - Strategy and Wargaming [来源](https://news.google.com/rss/articles/CBMingJBVV95cUxQS19pZFI4ejRrUjFGeUxWZFRJWG8waU5jVGJyS2sxMnVOdGNnU2FSLXNRc3F2eHE4MzM5V2Q2UnRZX0laR2JVUk12NlpIWk9kWkNHUGdza2RXa1RzeFVmQUxxVHpYT1dXb2tudGdQV2NRREpFejFMQng5Rjd0S0FOZVFRR1pLSlFnLTFNclNHMml4MGNqc0hZNFpidGRMLUNIU3RuZzZPd2RSZWdhZ3ZfUE82QkswbFE5bWFSMHMxTGJFaDlWbTU3TE5UcFJZRnY3amkxdDFROG96TDFhMEwxbWdZNlJlTnRfaURteHQ1d0xWUjRYbDJwM0hOVWZnUzBXZmp5eWNpeEFWMkNlMXlESFkyRnZ3YkxhS2VJY3lB?oc=5)\n\n### 商业 · 游戏 · 平台\n- enkerewpo/EmbodiedOSWorld [来源](https://github.com/enkerewpo/EmbodiedOSWorld)\n- 不靠喂题，全自动推进优化领域！北大推出前沿自主科研系统 [来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652748782&idx=3&sn=d970150fd3f9a9f4c5312ec25b1e79da)",
-   "ai": false,
-   "model": null,
+   "markdown": "## 具身评测开始注入故障，仿真可信度这周攒了一堆反面证据\n\n今天有一条新条目，近几天围绕“怎么判断智能体仿真结果可不可信”的材料不少，这期头脑风暴主要从这条线展开。\n\n### 今日新闻\n\n- GitHub 上开源了 EmbodiedOSWorld，一个基于 MuJoCo 的具身智能体仿真与评测基准，面向 LLM 智能体、VLA、VLN 等场景。它支持运行中修改指令和注入传感器故障，用 BDDL 打分，不需要 GPU。故障注入加上中途改指令，把鲁棒性检验直接做进了具身评测流程，门槛也低，值得拿来先跑一遍自己的智能体。[来源](https://github.com/enkerewpo/EmbodiedOSWorld)\n\n### 头脑风暴\n\n- **给社会仿真也做一套“故障注入”协议**：EmbodiedOSWorld 的做法是中途改指令、破坏传感器。可以试试把同样的思路搬到 Concordia Island 这类沙盒小镇里，中途撤掉某个智能体的记忆、篡改社交关系、注入虚假生活事件，看哪些组合会触发它已经报告过的“不真实吸引子盆地”。如果故障注入能稳定复现状态坍缩，就多了一个诊断长期仿真失效的工具。[来源1](https://github.com/enkerewpo/EmbodiedOSWorld) [来源2](https://arxiv.org/abs/2612.16981)\n- **把政治人设反转实验扩展成校准清单**：十款模型在敏感议题上把分歧分布整个反转了。可以做一个系统性实验：拿这十款模型逐个填进舆论传播仿真，看合成人群的极化结果和真人数据差多少，产出一个“哪些模型能用于哪类议题仿真”的对照表。这比单点报告偏差更直接可用。[来源](https://arxiv.org/abs/2612.10342)\n- **延迟计入社会仿真**：RoboClock 证明推理延迟一计入时钟，顶尖模型成绩全跌破 9%。社会仿真里智能体“思考”同样是零耗时的。可以试试给仿真加一条规则：每次反思或对话占用若干仿真时钟，看舆论传播的时间结构会不会明显变形。如果会，现在所有零延迟社会仿真的时间维度都存疑。[来源](https://arxiv.org/abs/2611.32233)\n- **用反思式数字孪生修复啤酒游戏智能体**：Laal 发现智能体嘴上说出牛鞭风险却照样触发它。反思式框架在 256 名真实用户上每步预测后生成针对性修改。可以把后者套到前者：让啤酒游戏智能体在每轮订货后对照理想策略反思并更新画像，测试“知道说不等于做”的缺口能不能被反思循环补上。[来源1](https://arxiv.org/abs/2612.06607) [来源2](https://arxiv.org/abs/2612.16747)\n\n### 值得追问\n\n- DEBATE 的安慰剂交互设计能不能推广成社会仿真的标准对照：加了交互环节的仿真，是否都该先和算力匹配的独立基线比一次？\n- RAIL 说多智能体组装会重塑而非消除骨干模型的偏差，那么换骨干模型还是换拓扑结构，哪个对仿真可信度影响更大？",
+   "ai": true,
+   "model": "GLM-5.3",
    "item_ids": [
-    "87e2ca92db28368f",
-    "b779dd73e7ae4534",
-    "d9d4a0edccca69bb",
-    "3267ae0c43ad144a",
-    "f870b89a780b2d46",
-    "8bf1dc9a0f62d4c3"
+    "3267ae0c43ad144a"
    ],
-   "created": "2026-12-14T18:03:20Z"
+   "created": "2026-12-15T12:51:23Z"
   },
   {
    "key": "2026-12-13",
