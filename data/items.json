@@ -6838,7 +6838,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 50.39
+   "hot": 46.72
   },
   "0fa6272ca2cc0fa5": {
    "id": "0fa6272ca2cc0fa5",
@@ -12393,7 +12393,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 29.36,
+   "hot": 27.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -12729,7 +12729,7 @@
    "cluster": "1c3b9b32b25c608e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.41,
+   "hot": 8.73,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -21978,7 +21978,7 @@
    "cluster": "3267ae0c43ad144a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.09,
+   "hot": 19.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -27015,7 +27015,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.4
+   "hot": 11.49
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -27340,7 +27340,7 @@
    "cluster": "3e450a7571944657",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 56.22
+   "hot": 52.12
   },
   "3e487ed38f911029": {
    "id": "3e487ed38f911029",
@@ -29825,7 +29825,7 @@
    "cluster": "42e3321c3032dfca",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.71,
+   "hot": 4.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T00:51:33Z",
    "relevant": true,
@@ -30608,7 +30608,7 @@
    "cluster": "444706051de0471a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.75,
+   "hot": 9.03,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:44Z",
    "relevant": true,
@@ -35374,7 +35374,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.47
+   "hot": 11.56
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -36915,6 +36915,36 @@
    "score1": 42,
    "score2": 55,
    "model2": "Qwen3.8-27B"
+  },
+  "51b04a8fa1730e9b": {
+   "id": "51b04a8fa1730e9b",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRGNveFhHWHJSU3RYZTBMdFJOY1hkMi1YQWxpaDc3dDdxM0ZRQnJXclVUWDFzeTZmZkxTZ1RUR0xGZUplckxxM0VhLTNmZS01TF9FV2hRT0FDVTNINXh1YTVkWTh3NmVDVTk0ZWhWOHg4NEdpNlM4cUlTQ0RMaHRJaVZpeEpCQVNVblhfenlJY244cjBtSWhFc1J5Q1JMb2oxTDEtVTAzVDRyekFqaXBlVXU0Rlo3emMzdkw2MFJ0eXk?oc=5",
+   "title": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win - WTOC",
+   "text": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win WTOC",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T07:05:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-15T19:44:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "51b4ef58897edacf": {
    "id": "51b4ef58897edacf",
@@ -44189,7 +44219,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.2
+   "hot": 27.07
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -46300,6 +46330,41 @@
    "score2": 30,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "66e8a7209daf8feb": {
+   "id": "66e8a7209daf8feb",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObkFJT0JZLTN2azA5d1hINVBSOUdKZWFKc3RLTl96cXFGa0w3dm9Ja202S1ZKdlZjSW1PWGpPOUpRYmhwRF9ucmxQeDFVNGRvTm4tMVpmdTJjT0tQdDVycjA0WEMtMzM1SUt2dkFkdVRNZ2lIQVprUXd5Q0lKTGlYajNPUDlvYmdMRXp6U0NoUU1pMlJqUm8wa20xZ1VCWG1oRi1yMzdxWEZBVzhPSWNHZTM0TXQxYVk?oc=5",
+   "title": "The 10 Best Wargame Design Studio Games To Buy On The WDS Winter Sale - Strategy and Wargaming",
+   "text": "The 10 Best Wargame Design Studio Games To Buy On The WDS Winter Sale Strategy and Wargaming",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-11T22:59:12Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 80,
+   "kw_terms": [
+    "wargame",
+    "wargaming"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-15T19:44:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "f05f24c867b385c8",
+   "cluster_size": 1,
+   "is_lead": false,
+   "hot": 20.96
   },
   "66f1e888edf1c91d": {
    "id": "66f1e888edf1c91d",
@@ -50212,7 +50277,7 @@
    "cluster": "6e7e908a03c9b4d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.07
+   "hot": 8.41
   },
   "6e8c6a95712b4a3c": {
    "id": "6e8c6a95712b4a3c",
@@ -50740,7 +50805,7 @@
    "cluster": "6f7a74dc6e287ace",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.32
+   "hot": 7.71
   },
   "6f7d7b4549099b4d": {
    "id": "6f7d7b4549099b4d",
@@ -51121,6 +51186,36 @@
     "eval"
    ],
    "applied": false
+  },
+  "6fed7819fb11b0c8": {
+   "id": "6fed7819fb11b0c8",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1RNeDVyMnBJTGx1M2NIaFI0dGdfYVdjeFBYYnZHc2N6M0ZnQXlteFFUNTNxMXVVLUNla3dqMVAyZ2dxVk9ZZlhjVzQ5X0FLNDdZWGJvSUpFNUYyTE9JUGhHNlJkSWJCMktnYkJ2VTQwSDQxS292Z3ZjOEtiVGtqVzd0NDhzR2NPODR4T0NiR25OcUF1Nkt3NmRYSlZZeTJuenh6NDBjbEthYWJp?oc=5",
+   "title": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win - KTTC | Rochester, MN",
+   "text": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win KTTC | Rochester, MN",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T07:05:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-15T19:44:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "6ff4a7a90169157c": {
    "id": "6ff4a7a90169157c",
@@ -53021,7 +53116,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.41
+   "hot": 34.68
   },
   "745be6574136fa99": {
    "id": "745be6574136fa99",
@@ -54737,7 +54832,7 @@
    "cluster": "7929f2217d56542d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.11,
+   "hot": 6.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -64724,7 +64819,7 @@
    "cluster": "8ee46a5b12b60d7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.26,
+   "hot": 13.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -67878,7 +67973,7 @@
    "cluster": "94a3307e52cbd77d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 40.0
+   "hot": 37.08
   },
   "94b68aae463969ef": {
    "id": "94b68aae463969ef",
@@ -84819,7 +84914,7 @@
    "cluster": "b506d49fa5d5ca3e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.38
+   "hot": 15.19
   },
   "b510585a0eb4d8c8": {
    "id": "b510585a0eb4d8c8",
@@ -86096,7 +86191,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 29.36,
+   "hot": 27.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -87047,7 +87142,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 50.08
+   "hot": 46.43
   },
   "b9e66319622db342": {
    "id": "b9e66319622db342",
@@ -87174,6 +87269,42 @@
    "score2": 30,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "ba490cbc2be49b2b": {
+   "id": "ba490cbc2be49b2b",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IakFuZlV4TmpUb2lpN3NiXzJoZFE3WEdQRUpzQVo4cURsNlNOVGV4T01pcHBDd0xCYVFuY29Bb2tmN0VsaWVRbXgyUVU4bkpWdEZQcVhFSHhseHpZSEswZ0N4Q3U3anItaThmcVI5REgzTW5UUkE?oc=5",
+   "title": "[军事报道]第十届全国兵棋推演大赛总决赛举行 - CCTV节目官网",
+   "text": "[军事报道]第十届全国兵棋推演大赛总决赛举行 CCTV节目官网",
+   "source_id": "gnews-zh-wargame",
+   "source_name": "Google 新闻 · 中文：兵棋推演与人工智能",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-02T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 80,
+   "kw_terms": [
+    "推演",
+    "兵棋",
+    "兵棋推演"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-15T19:44:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "ba490cbc2be49b2b",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 0.0
   },
   "ba6342ba7cb10dd9": {
    "id": "ba6342ba7cb10dd9",
@@ -88651,7 +88782,7 @@
    "cluster": "beaaa11d79631902",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.48
+   "hot": 20.84
   },
   "bf25b21fed22e0df": {
    "id": "bf25b21fed22e0df",
@@ -92512,7 +92643,7 @@
    "cluster": "c6dcc8acac9b07f4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.49
+   "hot": 19.92
   },
   "c6e225ee1cfd54d7": {
    "id": "c6e225ee1cfd54d7",
@@ -98760,7 +98891,7 @@
    "cluster": "d439fd83fa75fc11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.42,
+   "hot": 12.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-12T04:21:30Z",
    "relevant": true,
@@ -99238,7 +99369,7 @@
    "cluster": "d505bfa61631993d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.69,
+   "hot": 10.84,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -101736,7 +101867,7 @@
    "cluster": "d9e866e53ed714f3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.79
+   "hot": 25.76
   },
   "da1271c2169d2dc3": {
    "id": "da1271c2169d2dc3",
@@ -102459,6 +102590,36 @@
    "score1": 55,
    "score2": 85,
    "model2": "Qwen3.8-27B"
+  },
+  "db9f55f5a6da5f45": {
+   "id": "db9f55f5a6da5f45",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFZqNUhwcjYtbUhfbjFZOF85emltLUdBaUp0T0Zrd2xTeEVGblQ3M2dobldGWkN5LTc5RmJhNFlYekxRLUg4eTBBRTl5ZHJBcUgzWUVHYmlURTVtNzBRWF9reHZzbWVmMEJjSmFDTzZBb3BmWFcwSWFKSVlMaHJTVTVMN2xLOWcxMEtGSHRqcmNHcHdtT3ZHUFlsZmNJaU5vckk5b0pTYlVsS2VnS2IwSHBvU291NDR30gG4AUFVX3lxTFBwVmo1SHByNi1tSF9uMVk4Xzl6aW0tR0FpSnRPRmt3bFN4RUZuVDczZ2huV0ZaQ3ktNzlGYmE0WVh6TFEtSDh5MEFFOXlkckFxSDNZRUdiaVRFNW03MFFYX2t4dnNtZWYwQmNKYUNPNkFvcGZYVzBJYUpJWUxoclNVNUw3bEs5ZzEwS0ZIdGpyY0dwd21PdkdQWWxmY0lpTm9ySTlvSlNiVWxLZWdLYjBIcG9Tb3U0NHc?oc=5",
+   "title": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win - KPTV",
+   "text": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win KPTV",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T07:06:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-15T19:44:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "dba007e148576570": {
    "id": "dba007e148576570",
@@ -106134,7 +106295,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 58.65
+   "hot": 54.37
   },
   "e2f384caa48c7c68": {
    "id": "e2f384caa48c7c68",
@@ -112287,7 +112448,7 @@
    "cluster": "f05f24c867b385c8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 36.42
+   "hot": 20.96
   },
   "f0acb4c9236d2fe3": {
    "id": "f0acb4c9236d2fe3",
@@ -117976,7 +118137,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.83
+   "hot": 13.75
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",

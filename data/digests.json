@@ -1,6 +1,26 @@
 {
  "daily": [
   {
+   "key": "2026-12-15",
+   "label": "12 月 15 日日报",
+   "markdown": "## 12 月 15 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation [来源](https://arxiv.org/abs/2612.21573)\n- Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation [来源](https://arxiv.org/abs/2612.20599)\n- From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment [来源](https://arxiv.org/abs/2612.21545)\n- Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models [来源](https://arxiv.org/abs/2612.19303)\n- MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset [来源](https://arxiv.org/abs/2612.22690)\n- Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car [来源](https://arxiv.org/abs/2612.19363)\n- Learning Libraries of Scheduling Heuristics with Verifiable Rewards [来源](https://arxiv.org/abs/2612.20271)\n- CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent [来源](https://arxiv.org/abs/2612.20859)\n\n### 落地应用\n- 13 December 2026 - Defilade RTS Out December 15, Steel Wolverines For 10 Dollars, Wargame Design Studio Winter Sale and More - Strategy and Wargaming [来源](https://news.google.com/rss/articles/CBMioAJBVV95cUxQWU45VE9OcE05YVAtYWxIdTNHMEpSUkJlaXFyVDB0ZHd5M21MbGhwVVk2ZGhJZGEzenM5VWNFQ2p5a2ZkX0I4U1N0Z1ZCcWgxNVFzajhTU205azdFcm9nYXlIZVZjTFN2TFF3TExKMG05dUl5b1EySDV1VEU2ZkhrVEs4alcxZEJnTENNMmNjZFIxU3JfMi1rS2JrbVBuNjA1VktBNjM5MUlPZUc1SHQ4VnhpRUZrVnFLOEJOTUItOHM5eWszVUl0M2JkX0JlZGYzNmc1eTNKcXN2Mnc1RTRwcjA4U2NIZW5zYmVuakdKNlVPUEttdXF6Z05Bc2VxbHBCQ1ZJbDRmQ2I4LWFSazY3ZS1GVzBtWHBiZWF6NjBhdXk?oc=5)\n- Pocket Memory Optimizes 3D Data for Digital Twins and Verifies What Stays Intact - 동아일보 [来源](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OZVF4MUw1d0RPSURTYmphemNJMWNnV2ktYzZzdjNBbW5WMzEtNWxsc1BhN1Y0TlBUXzRITG1NcXFVX1NGTTk5bHRZMDlORHQ5dVlNVzllbkVEQVBPZHdWWVZ0SUhnZw?oc=5)",
+   "ai": false,
+   "model": null,
+   "item_ids": [
+    "0f7dc95c65968084",
+    "744027e9c36633ac",
+    "b9c72c3f634fd94b",
+    "c6dcc8acac9b07f4",
+    "e2f22621263b2a98",
+    "f05f24c867b385c8",
+    "3e450a7571944657",
+    "b506d49fa5d5ca3e",
+    "beaaa11d79631902",
+    "d9e866e53ed714f3"
+   ],
+   "created": "2026-12-15T19:44:43Z"
+  },
+  {
    "key": "2026-12-14",
    "label": "12 月 14 日日报",
    "markdown": "## 具身评测开始注入故障，仿真可信度这周攒了一堆反面证据\n\n今天有一条新条目，近几天围绕“怎么判断智能体仿真结果可不可信”的材料不少，这期头脑风暴主要从这条线展开。\n\n### 今日新闻\n\n- GitHub 上开源了 EmbodiedOSWorld，一个基于 MuJoCo 的具身智能体仿真与评测基准，面向 LLM 智能体、VLA、VLN 等场景。它支持运行中修改指令和注入传感器故障，用 BDDL 打分，不需要 GPU。故障注入加上中途改指令，把鲁棒性检验直接做进了具身评测流程，门槛也低，值得拿来先跑一遍自己的智能体。[来源](https://github.com/enkerewpo/EmbodiedOSWorld)\n\n### 头脑风暴\n\n- **给社会仿真也做一套“故障注入”协议**：EmbodiedOSWorld 的做法是中途改指令、破坏传感器。可以试试把同样的思路搬到 Concordia Island 这类沙盒小镇里，中途撤掉某个智能体的记忆、篡改社交关系、注入虚假生活事件，看哪些组合会触发它已经报告过的“不真实吸引子盆地”。如果故障注入能稳定复现状态坍缩，就多了一个诊断长期仿真失效的工具。[来源1](https://github.com/enkerewpo/EmbodiedOSWorld) [来源2](https://arxiv.org/abs/2612.16981)\n- **把政治人设反转实验扩展成校准清单**：十款模型在敏感议题上把分歧分布整个反转了。可以做一个系统性实验：拿这十款模型逐个填进舆论传播仿真，看合成人群的极化结果和真人数据差多少，产出一个“哪些模型能用于哪类议题仿真”的对照表。这比单点报告偏差更直接可用。[来源](https://arxiv.org/abs/2612.10342)\n- **延迟计入社会仿真**：RoboClock 证明推理延迟一计入时钟，顶尖模型成绩全跌破 9%。社会仿真里智能体“思考”同样是零耗时的。可以试试给仿真加一条规则：每次反思或对话占用若干仿真时钟，看舆论传播的时间结构会不会明显变形。如果会，现在所有零延迟社会仿真的时间维度都存疑。[来源](https://arxiv.org/abs/2611.32233)\n- **用反思式数字孪生修复啤酒游戏智能体**：Laal 发现智能体嘴上说出牛鞭风险却照样触发它。反思式框架在 256 名真实用户上每步预测后生成针对性修改。可以把后者套到前者：让啤酒游戏智能体在每轮订货后对照理想策略反思并更新画像，测试“知道说不等于做”的缺口能不能被反思循环补上。[来源1](https://arxiv.org/abs/2612.06607) [来源2](https://arxiv.org/abs/2612.16747)\n\n### 值得追问\n\n- DEBATE 的安慰剂交互设计能不能推广成社会仿真的标准对照：加了交互环节的仿真，是否都该先和算力匹配的独立基线比一次？\n- RAIL 说多智能体组装会重塑而非消除骨干模型的偏差，那么换骨干模型还是换拓扑结构，哪个对仿真可信度影响更大？",
