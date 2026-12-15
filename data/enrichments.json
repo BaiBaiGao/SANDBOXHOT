@@ -388,6 +388,27 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "028238aff3f908a3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:54Z",
+   "domain": "platform",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "CSDN 文章讨论 AI 技能竞赛虚拟仿真系统的环境、算力与评分设计",
+   "summary_zh": "CSDN 一篇标题为《AI技能竞赛虚拟仿真系统：环境、算力与评分设计》的文章，讨论竞赛用虚拟仿真系统的环境搭建、算力分配与评分机制设计。材料只有标题，无具体方法或数据。",
+   "tags": [
+    "虚拟仿真",
+    "竞赛评测",
+    "系统设计"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework",
+    "eval"
+   ],
+   "applied": false
+  },
   "030b5e5da1112309": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -7374,6 +7395,31 @@
    ],
    "applied": false
   },
+  "3267ae0c43ad144a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:41Z",
+   "domain": "platform",
+   "score": 65,
+   "relevant": true,
+   "title_zh": "EmbodiedOSWorld：MuJoCo 具身智能体仿真与评测基准，支持中途改指令和破坏传感器",
+   "summary_zh": "enkerewpo 在 GitHub 上开源了 EmbodiedOSWorld，一个面向 LLM 智能体、编码智能体、智能体操作系统、VLA 和 VLN 的具身 AI 基准与机器人仿真器。环境用 MuJoCo 搭建，可以用积木搭建街道、建筑和可运行的设备，支持运行中修改指令和注入传感器故障，用 BDDL 打分，无需 GPU。",
+   "tags": [
+    "具身智能",
+    "开源框架",
+    "评测基准"
+   ],
+   "status": "selected",
+   "topics": [
+    "world-env",
+    "eval",
+    "framework"
+   ],
+   "score1": 55,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "32b647726470b0e5": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -8390,6 +8436,20 @@
     "eval"
    ],
    "applied": true
+  },
+  "389496a37cb4303c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:54Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "38e3ba796562f74f": {
    "llm": true,
@@ -14777,6 +14837,20 @@
    "topics": [],
    "applied": false
   },
+  "6170a685b976b440": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:54Z",
+   "domain": "game",
+   "score": 8,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "6184e292008539d7": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -20459,6 +20533,30 @@
    "topics": [],
    "applied": false
   },
+  "87e2ca92db28368f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:41Z",
+   "domain": "academic",
+   "score": 30,
+   "relevant": false,
+   "title_zh": "Back-Briefing：用决策感知的用户模拟器评估人机协作效率",
+   "summary_zh": "论文提出 Back-Briefing 范式，在给出答案的同时附一份简短任务简报，让用户快速判断任务是否完成。作者构建了一个模拟人类信息处理的用户模拟器，先扫简报再决定是否读全文，并用它生成交互轨迹，再通过 RFT 和 DPO 优化模型。",
+   "tags": [
+    "用户模拟",
+    "人机协作",
+    "评测方法"
+   ],
+   "status": "filtered",
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "score1": 58,
+   "score2": 30,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "881f070e7004c803": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -21171,6 +21269,20 @@
     "human-behavior"
    ],
    "applied": true
+  },
+  "8bf1dc9a0f62d4c3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:41Z",
+   "domain": "academic",
+   "score": 30,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "8c4de74a68224d03": {
    "llm": true,
@@ -28841,6 +28953,31 @@
    "topics": [],
    "applied": false
   },
+  "b779dd73e7ae4534": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:41Z",
+   "domain": "academic",
+   "score": 62,
+   "relevant": true,
+   "title_zh": "Concordia Island：用生成式智能体做心理学评估的沙盒世界",
+   "summary_zh": "alphaXiv 收录的工作提出 Concordia Island，一个供生成式智能体活动的沙盒世界，用于心理学评估。材料只有标题，没有给出智能体规模、实验设计和验证结果。",
+   "tags": [
+    "生成式智能体",
+    "沙盒环境",
+    "心理学评测"
+   ],
+   "status": "selected",
+   "topics": [
+    "generative-agents",
+    "world-env",
+    "eval"
+   ],
+   "score1": 62,
+   "score2": 85,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "b780eead904f50ed": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -29294,6 +29431,30 @@
    "score2": 88,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "bc3676a7b97183ea": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:54Z",
+   "domain": "application",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "英国政府计划组织银行开展 AI 网络攻击兵棋推演",
+   "summary_zh": "据 Scottish Financial News 报道，按政府计划，银行将参与一场针对 AI 网络攻击的“war game”演练。材料仅有标题，未披露参与机构、时间与推演方式。",
+   "tags": [
+    "兵棋推演",
+    "网络安全",
+    "金融监管"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "score1": 62,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "bc9654a8f1dba006": {
    "llm": true,
@@ -30133,6 +30294,20 @@
    "triaged": "2026-11-22T07:11:28Z",
    "domain": "academic",
    "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "c21d1441d82a340c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:54Z",
+   "domain": "game",
+   "score": 5,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -31373,6 +31548,30 @@
    ],
    "score1": 50,
    "score2": 60,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "c9fc626f0c6e2d37": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:41Z",
+   "domain": "platform",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "Rsim：用生产轨迹回放快速验证智能体改动的 Rust 命令行工具",
+   "summary_zh": "Runtype 开源了 Rust 命令行工具 rsim，把智能体上下文窗口中的单点改动隔离出来，用生产环境回放的轨迹做验证和回归测试。它可作为 MITM 代理抓取开发服务器的轨迹，支持快速回放上千个场景，并尽量提高 KV 缓存命中率以控制成本。",
+   "tags": [
+    "智能体测试",
+    "轨迹回放",
+    "开源工具"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework",
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 25,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -34099,6 +34298,20 @@
    ],
    "applied": false
   },
+  "d9d4a0edccca69bb": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:41Z",
+   "domain": "game",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "da1271c2169d2dc3": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -36285,6 +36498,28 @@
    ],
    "score1": 58,
    "score2": 80,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "e7fb3bc3c19d7e75": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:41Z",
+   "domain": "application",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "Resilience Media：兵棋推演也能帮到国防创业者",
+   "summary_zh": "Resilience Media 发文讨论兵棋推演对国防领域创业者的用处。材料只有标题，没有给出具体方法、案例或 AI 参与情况。",
+   "tags": [
+    "兵棋推演",
+    "国防创业"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 42,
+   "score2": 10,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -38905,6 +39140,20 @@
    "topics": [],
    "applied": false
   },
+  "f870b89a780b2d46": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:41Z",
+   "domain": "academic",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "f88b32686a7aa762": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -39786,6 +40035,20 @@
    "triaged": "2026-11-22T07:10:14Z",
    "domain": "academic",
    "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "ff0261495c05f99e": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-15T12:50:54Z",
+   "domain": "game",
+   "score": 5,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -43748,6 +44011,28 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-26T00:35:53Z"
+  },
+  "3267ae0c43ad144a": {
+   "title_zh": "EmbodiedOSWorld：MuJoCo 具身智能体仿真与评测基准，支持中途改指令和破坏传感器",
+   "summary_zh": "enkerewpo 在 GitHub 上开源了 EmbodiedOSWorld，一个面向 LLM 智能体、编码智能体、智能体操作系统、VLA 和 VLN 的具身 AI 基准与机器人仿真器。环境用 MuJoCo 搭建，可以用积木搭建街道、建筑和可运行的设备，支持运行中修改指令和注入传感器故障，用 BDDL 打分，无需 GPU。",
+   "abstract_zh": "EmbodiedOSWorld 是一个新开源的 GitHub 项目，作者 enkerewpo，定位是具身 AI 的基准和机器人仿真器，评测对象包括 LLM 智能体、编码智能体、智能体操作系统，以及视觉-语言-动作（VLA）和视觉-语言导航（VLN）模型。环境基于 MuJoCo 搭建，用户可以用积木搭建街道、建筑和能正常工作的设备。项目支持在任务执行中途修改指令、破坏传感器这类故障注入，任务完成情况用 BDDL 目标描述语言打分。接口方面提供 MCP、Python 和 gRPC 三种方式，运行不需要 GPU。仓库标签覆盖 agentic-os、fault-injection、mobile-manipulation、mujoco、robot-learning、vision-language-action、vision-language-navigation 等，可见其覆盖范围从智能体操作系统到移动操作和机器人学习。",
+   "why": "它把故障注入和中途改指令做进了具身评测流程，这对检验智能体在开放世界沙盒里的鲁棒性是个可复用的做法，而且无需 GPU，门槛低。",
+   "topics": [
+    "world-env",
+    "eval",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "code",
+     "name": "EmbodiedOSWorld",
+     "url": "https://github.com/enkerewpo/EmbodiedOSWorld"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-15T12:51:04Z"
   },
   "3314461fbb1f6834": {
    "title_zh": "用目标状态跟踪框架让 LLM 用户模拟器在多轮对话中保持目标一致",
@@ -68991,9 +69276,9 @@
   "1112027d5901b6f1": [
    "12f6125c2b6f37b3",
    "4f0be4d4dee704a6",
+   "3267ae0c43ad144a",
    "765bdccb9324ca7b",
-   "50edd38fb888a3f0",
-   "7d4c4c361809b7ce"
+   "50edd38fb888a3f0"
   ],
   "1146fe24388c1baa": [
    "836a4191a63b4fea",
@@ -69409,11 +69694,11 @@
    "056cc7c28b21ff21"
   ],
   "1bb3936b158dde39": [
+   "b779dd73e7ae4534",
    "7fe0e43a6d379730",
    "9340b30660ad2496",
    "551842910b5fbf4b",
-   "971375198b0419b1",
-   "b0518dd9386e624b"
+   "971375198b0419b1"
   ],
   "1c0ea01c216bb948": [
    "b6469672b92c7679",
@@ -70276,6 +70561,13 @@
    "350cb8174bfa5832",
    "80469b978b756760"
   ],
+  "3267ae0c43ad144a": [
+   "5620a73c87bd97ec",
+   "7d4c4c361809b7ce",
+   "1112027d5901b6f1",
+   "c5a70dd0609bfa7e",
+   "12180247f6a5d271"
+  ],
   "32ff9538845c3b8a": [
    "e1cc72e8f9ed637e",
    "5161e9f679ba8559",
@@ -70725,11 +71017,11 @@
    "00d9f407e28f62f8"
   ],
   "3d348ffb9292490d": [
+   "3267ae0c43ad144a",
    "12e01c2583b1406c",
    "1c9556dec7157d23",
    "7d4c4c361809b7ce",
-   "e7f6a543c6212296",
-   "bcbc6e9ed72f9565"
+   "e7f6a543c6212296"
   ],
   "3d9de61a3afac4d1": [
    "13a0c3ba04fb07c9",
@@ -70867,9 +71159,9 @@
   "3ff3a56836e3598b": [
    "a6e4538a563b13e6",
    "a690c1c7cb0107d6",
+   "b779dd73e7ae4534",
    "5d59a3058f09285b",
-   "ea4ec8bb42c1fcbf",
-   "3cbcf6022a9093ab"
+   "ea4ec8bb42c1fcbf"
   ],
   "3ff50e885a24acda": [
    "86750a924e107414",
@@ -71798,9 +72090,9 @@
   "551842910b5fbf4b": [
    "7fe0e43a6d379730",
    "056049c248a6ef9d",
+   "b779dd73e7ae4534",
    "1bb3936b158dde39",
-   "f23f3f241ac47b98",
-   "a690c1c7cb0107d6"
+   "f23f3f241ac47b98"
   ],
   "5534ab33eb497186": [
    "86750a924e107414",
@@ -71824,11 +72116,11 @@
    "1a24db5859c90c27"
   ],
   "5620a73c87bd97ec": [
+   "3267ae0c43ad144a",
    "efbb2260ef22d9fc",
    "ead3150194ce2b63",
    "444706051de0471a",
-   "c5a70dd0609bfa7e",
-   "1112027d5901b6f1"
+   "c5a70dd0609bfa7e"
   ],
   "5624aabffcf09c9e": [
    "3189b851eff08dd8",
@@ -73367,8 +73659,8 @@
    "626cc73cba423579",
    "c15f7f2441e24011",
    "fca4351615a523ee",
-   "21cdddd171e04f50",
-   "07926ec76f99b571"
+   "b779dd73e7ae4534",
+   "21cdddd171e04f50"
   ],
   "7ce4fa3f72ceb6ba": [
    "cc26a72944a48fb4",
@@ -73410,7 +73702,7 @@
    "3835f20732890a7d",
    "9340b30660ad2496",
    "298164c97c8d55dc",
-   "05b5c8f08e2dd040"
+   "3267ae0c43ad144a"
   ],
   "7d798b71213f75ec": [
    "4ef246f38df29701",
@@ -73478,9 +73770,9 @@
   "7f16167cab3e5bdc": [
    "045163ecd1444c47",
    "9abfee5a01f3dabf",
+   "b779dd73e7ae4534",
    "a4ed1dfafff3f816",
-   "bde8d07ca49bc0d5",
-   "00ea8f9ea2f21b5d"
+   "bde8d07ca49bc0d5"
   ],
   "7f2d3ead9a4c28f4": [
    "48c9bb8e1b63877f",
@@ -73500,8 +73792,8 @@
    "34fef4aca9be81e9",
    "54469d0c8284233c",
    "551842910b5fbf4b",
-   "f4dcc7503327c052",
-   "80469b978b756760"
+   "b779dd73e7ae4534",
+   "f4dcc7503327c052"
   ],
   "80025ad6357df175": [
    "93830379823a1268",
@@ -75971,6 +76263,13 @@
    "ecf0cf06eb7657bf",
    "3e487ed38f911029"
   ],
+  "b779dd73e7ae4534": [
+   "1bb3936b158dde39",
+   "7fe0e43a6d379730",
+   "9340b30660ad2496",
+   "551842910b5fbf4b",
+   "045163ecd1444c47"
+  ],
   "b780eead904f50ed": [
    "00d9f407e28f62f8",
    "b527f71069261b75",
@@ -76411,10 +76710,10 @@
   ],
   "c5a70dd0609bfa7e": [
    "444706051de0471a",
+   "3267ae0c43ad144a",
    "ec973f9004e2c79c",
    "d439fd83fa75fc11",
-   "5620a73c87bd97ec",
-   "ddc765104147e571"
+   "5620a73c87bd97ec"
   ],
   "c5ea418997695a4e": [
    "f033d2df81ed6a4d",
@@ -76987,8 +77286,8 @@
    "c5a70dd0609bfa7e",
    "ddc765104147e571",
    "4f0be4d4dee704a6",
-   "ec973f9004e2c79c",
-   "0599676be458de0d"
+   "3267ae0c43ad144a",
+   "ec973f9004e2c79c"
   ],
   "d4547f073da0afdd": [
    "765bdccb9324ca7b",
@@ -77408,7 +77707,7 @@
    "1c3b26dbd944d5b2",
    "5d32b0be687356b7",
    "4b55c71e9cce2644",
-   "e50854750e3c8223"
+   "b779dd73e7ae4534"
   ],
   "decba790c1f8cc10": [
    "9abe06979694aaa2",
@@ -77762,10 +78061,10 @@
   ],
   "e7f6a543c6212296": [
    "05b5c8f08e2dd040",
+   "3267ae0c43ad144a",
    "efbb2260ef22d9fc",
    "93bd39d6037d71ca",
-   "12180247f6a5d271",
-   "fd6fae5db083032c"
+   "12180247f6a5d271"
   ],
   "e84b96a963496080": [
    "ec4f04ae23dd92c9",
@@ -78763,6 +79062,17 @@
  "digests": {
   "daily": [
    {
+    "key": "2026-12-14",
+    "label": "12 月 14 日日报",
+    "markdown": "## 具身评测开始注入故障，仿真可信度这周攒了一堆反面证据\n\n今天有一条新条目，近几天围绕“怎么判断智能体仿真结果可不可信”的材料不少，这期头脑风暴主要从这条线展开。\n\n### 今日新闻\n\n- GitHub 上开源了 EmbodiedOSWorld，一个基于 MuJoCo 的具身智能体仿真与评测基准，面向 LLM 智能体、VLA、VLN 等场景。它支持运行中修改指令和注入传感器故障，用 BDDL 打分，不需要 GPU。故障注入加上中途改指令，把鲁棒性检验直接做进了具身评测流程，门槛也低，值得拿来先跑一遍自己的智能体。[来源](https://github.com/enkerewpo/EmbodiedOSWorld)\n\n### 头脑风暴\n\n- **给社会仿真也做一套“故障注入”协议**：EmbodiedOSWorld 的做法是中途改指令、破坏传感器。可以试试把同样的思路搬到 Concordia Island 这类沙盒小镇里，中途撤掉某个智能体的记忆、篡改社交关系、注入虚假生活事件，看哪些组合会触发它已经报告过的“不真实吸引子盆地”。如果故障注入能稳定复现状态坍缩，就多了一个诊断长期仿真失效的工具。[来源1](https://github.com/enkerewpo/EmbodiedOSWorld) [来源2](https://arxiv.org/abs/2612.16981)\n- **把政治人设反转实验扩展成校准清单**：十款模型在敏感议题上把分歧分布整个反转了。可以做一个系统性实验：拿这十款模型逐个填进舆论传播仿真，看合成人群的极化结果和真人数据差多少，产出一个“哪些模型能用于哪类议题仿真”的对照表。这比单点报告偏差更直接可用。[来源](https://arxiv.org/abs/2612.10342)\n- **延迟计入社会仿真**：RoboClock 证明推理延迟一计入时钟，顶尖模型成绩全跌破 9%。社会仿真里智能体“思考”同样是零耗时的。可以试试给仿真加一条规则：每次反思或对话占用若干仿真时钟，看舆论传播的时间结构会不会明显变形。如果会，现在所有零延迟社会仿真的时间维度都存疑。[来源](https://arxiv.org/abs/2611.32233)\n- **用反思式数字孪生修复啤酒游戏智能体**：Laal 发现智能体嘴上说出牛鞭风险却照样触发它。反思式框架在 256 名真实用户上每步预测后生成针对性修改。可以把后者套到前者：让啤酒游戏智能体在每轮订货后对照理想策略反思并更新画像，测试“知道说不等于做”的缺口能不能被反思循环补上。[来源1](https://arxiv.org/abs/2612.06607) [来源2](https://arxiv.org/abs/2612.16747)\n\n### 值得追问\n\n- DEBATE 的安慰剂交互设计能不能推广成社会仿真的标准对照：加了交互环节的仿真，是否都该先和算力匹配的独立基线比一次？\n- RAIL 说多智能体组装会重塑而非消除骨干模型的偏差，那么换骨干模型还是换拓扑结构，哪个对仿真可信度影响更大？",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "3267ae0c43ad144a"
+    ],
+    "created": "2026-12-15T12:51:23Z"
+   },
+   {
     "key": "2026-12-13",
     "label": "12 月 13 日日报",
     "markdown": "## TinyTroupe 换引擎与角色扮演仿真的定义学\n\n今天两条新内容：微软 TinyTroupe 发了 0.9.0，另外有一篇给角色扮演仿真下跨领域定义的论文。条目不多，重点放在头脑风暴上。\n\n### 今日新闻\n\n- 微软 TinyTroupe 发布 0.9.0，默认生成、评估与分析模型切换为 GPT-6 Luna，智能体回合把动作提议与采样选择分开，支持可选的语义校验和有界修复，人群采样在规划前保留概率质量并应用队列资格条件。发布者自己提示保存的示例执行结果不构成校准验证，做人群仿真复现性评估时要留意这点 [来源](https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0)。\n- León 和 Lipuma 给角色扮演仿真（RPS）下了跨领域定义：参与者在有边界的情境中扮演角色并行使情境化能动性。他们归纳出有界情境、角色扮演、扮演协议、情境化能动性和可重演性五个构成性属性，并指出协作程度、世界依托、仿真保真度等维度在不同实现中差异很大 [来源](https://doi.org/10.3390/encyclopedia6120287)。\n\n### 头脑风暴\n\n- **用五个属性给现有系统打分**：拿 RPS 的五个构成性属性做成编码手册，给 Concordia Island、TinyTroupe、MERLIN、Seoul Drive Model 各打一遍分，看“仿真保真度”和“可重演性”两个维度上各家差在哪。TinyTroupe 发布者自己说保存的示例不构成校准验证，正好是可重演性维度上的一个低分样本 [来源](https://doi.org/10.3390/encyclopedia6120287)、[来源](https://arxiv.org/abs/2612.16981)、[来源](https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0)。\n- **提议与采样分离能否救回分歧分布**：十款模型扮演政治人设后，敏感议题上的分歧分布与真人完全反转。TinyTroupe 0.9.0 把动作提议与采样选择拆开，可以试试这个机制是否让人设间的态度差距随议题敏感度正常放大，还是偏差出在提议阶段就救不回来 [来源](https://arxiv.org/abs/2612.10342)、[来源](https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0)。\n- **语义校验对上“嘴上知道却照样犯错”**：Laal 在啤酒游戏里发现智能体能口头复述牛鞭风险，行为上照样触发。TinyTroupe 的可选语义校验加有界修复是同一类问题的工程解，可以在啤酒游戏上跑一版带校验的 TinyTroupe，量一下校验到底拦住多少“知行不一” [来源](https://arxiv.org/abs/2612.06607)、[来源](https://github.com/microsoft/TinyTroupe/releases/tag/v0.9.0)。\n- **RPS 属性当偏差探针的分层轴**：RAIL 诊断出多智能体组装会重塑骨干模型的认知偏差。可以按 RPS 的“协作程度”和“世界依托”维度分层采样系统配置，看偏差重塑是否随这两个维度有规律变化，给 RAIL 的归因加一层结构 [来源](https://arxiv.org/abs/2612.10404)、[来源](https://doi.org/10.3390/encyclopedia6120287)。\n\n### 值得追问\n\n- TinyTroupe 的队列资格条件保留了多少原始人群分布，发布方没给校准数字，这个缺口谁来补？\n- RPS 定义里的“可重演性”对 LLM 仿真意味着什么，温度固定够不够？\n- 提议与采样分离后，人设偏差到底住在哪一层？",
@@ -79341,6 +79651,15 @@
    ],
    "model": "GLM-5.3",
    "at": "2026-11-21T01:40:33Z"
+  },
+  "1bb3936b158dde39": {
+   "text": "arXiv 上的论文构建了沙盒世界 Concordia Island，让数百个生成式智能体在里面自主生活、工作和社交，再用一套合成心理学评估套件检验它们的内在体验。结果显示，部分模型组合的自我报告与人类情绪结构部分相似，智能体对失业这类生活事件也有情境化的情绪反应；但长期模拟中出现了不真实的吸引子盆地等系统性失败模式。Google 新闻只转载了标题，没有补充智能体规模、实验设计或验证结果。对 AI 智能体仿真领域，这项工作看起来提供了一条用心理学工具检验智能体内在状态的路径，同时提示长期模拟的稳定性是必须解决的问题。",
+   "members": [
+    "1bb3936b158dde39",
+    "b779dd73e7ae4534"
+   ],
+   "model": "GLM-5.3",
+   "at": "2026-12-15T12:51:12Z"
   },
   "2fb652d640aecad3": {
    "text": "Plurai 完成了一笔 1300 万美元的融资。Google 新闻的报道说，这家公司计划用类似自动驾驶汽车训练的仿真方式来训练 AI 智能体，但没有给出技术细节和结果数据。Yahoo Finance 的报道补充了定位信息，Plurai 做的是为可信、可自我改进的 AI 智能体提供仿真基础设施，具体方法和客户同样没有展开。两篇报道金额一致，差异只在侧重点，一个强调训练方法，一个强调基础设施。推测这件事意味着，智能体仿真正在从学术演示走向拿融资的商业基础设施，自动驾驶行业验证过的“仿真训练”路线被移植到通用智能体上，可信和自我改进成为投资人愿意付费的方向。",
