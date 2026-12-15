@@ -245,6 +245,8 @@ scripts/     Windows 脚本：保存密钥、一键更新、注册计划任务
 
 ## 密钥安全
 
+模型调用的细节，以及怎么换用另一个账号（比如同学）的 Key，见 [`LLM-GUIDE.md`](LLM-GUIDE.md)。
+
 - 仓库里没有任何真实 API Key。代码只从本地 `.env` 或环境变量 `TONGJI_API_KEY` 读取。
 - `.env` 和 `state/` 都在 `.gitignore` 里。`update.ps1` 提交前会运行 `py run.py guard`，发现 `sk-...` 格式的字符串就中止提交。GitHub Actions 每次推送也会再检查一遍。
 - 只提交 `docs/` 和 `data/` 两个目录。
