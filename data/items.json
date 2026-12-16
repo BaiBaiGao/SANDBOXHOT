@@ -6848,7 +6848,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.6,
+   "hot": 32.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -12411,7 +12411,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 23.06,
+   "hot": 19.69,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -12747,7 +12747,7 @@
    "cluster": "1c3b9b32b25c608e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.39,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -12893,6 +12893,47 @@
     "world-env"
    ],
    "applied": false
+  },
+  "1cbbda9106e68e63": {
+   "id": "1cbbda9106e68e63",
+   "url": "https://doi.org/10.30191/ets.202707_30(3).rp02",
+   "title": "Becoming the catalyst: Virtual embodiment, interaction, and gaze in enactive learning of biochemical mechanisms",
+   "text": "Immersive virtual reality (VR) affords novel sensorimotor experiences that can support embodied learning of complex STEM concepts requiring learners to imagine spatial and dynamic phenomena. However, our understanding of how to harness VR’s unique affordances to systematically implement embodied learning design principles, and how learners’ embodied interactions relate to learning, is still evolving. In this paper, we present the design and development of I, Enzyme, a VR simulation environment conceptualized to foster embodied and enactive learning of complex organic chemistry mechanisms in a biologically grounded enzymatic catalysis narrative. The environment integrates embodied interaction design, phenomenological inquiry, and multimodal learning analytics (interaction-and eye-tracking). We also report findings from a single-group pre–post study involving 41 undergraduates that investigated how learners’ interaction behavior, gaze patterns, and sense of embodiment during simulation use relate to their conceptual understanding of organic reaction mechanisms. We found significant overall pre–post gains in conceptual understanding, intrinsic motivation, and self-efficacy, as well as substantial differences between higher-and lower-gain learners in interaction metrics such as frequency and timing, but not in gaze behavior. The paper contributes to the literature on embodied and immersive learning technology design, and illustrates how multimodal analytics can reveal learning-relevant embodied engagement in VR environments, while also pointing to current methodological constraints of eyetracking in dynamic immersive …",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-01T00:00:00Z",
+   "authors": [
+    "Prajakt Pande",
+    "Morten Erik Moeller",
+    "Biljana Mojsoska"
+   ],
+   "extra": {
+    "venue": "RUCforsk (Roskilde University)",
+    "pdf": "https://rucforsk.ruc.dk/ws/files/129332987/ETS_30_3_RP02.pdf",
+    "doi": "https://doi.org/10.30191/ets.202707_30(3).rp02",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 45,
+   "kw_terms": [
+    "simulation environment",
+    "simulation"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-16T18:11:09Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "1d5347e76d90dfb7": {
    "id": "1d5347e76d90dfb7",
@@ -21996,7 +22037,7 @@
    "cluster": "3267ae0c43ad144a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.57,
+   "hot": 14.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -24314,17 +24355,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-16T06:45:20Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 55,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 25,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "37677f219d8a8b3d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 47.26
+   "hot": 47.26,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:09Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "3775d7600b0e6473": {
    "id": "3775d7600b0e6473",
@@ -27073,7 +27119,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.74
+   "hot": 8.31
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -27617,12 +27663,26 @@
    "domain_guess": "application",
    "added": "2026-12-16T06:45:20Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 20,
+   "tags": [
+    "兵棋推演",
+    "智库",
+    "地缘政治"
+   ],
+   "title_zh": "英国智库新兵棋推演把爱沙尼亚当作具备完整行动能力的参与方",
+   "summary_zh": "爱沙尼亚大使提到英国一家智库新做的兵棋推演，把爱沙尼亚设为具备完整能力的行动方，而非被动受援对象。材料只有标题和一句转述，没有推演设计、参与方和 AI 使用细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:16Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "3eb8d7c22fa598d1": {
    "id": "3eb8d7c22fa598d1",
@@ -28994,12 +29054,17 @@
    "domain_guess": "application",
    "added": "2026-12-16T06:45:20Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 43,
+   "llm": true,
+   "domain": "business",
+   "score": 25,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:16Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "40f378fd3bda92a7": {
    "id": "40f378fd3bda92a7",
@@ -29701,16 +29766,31 @@
    "domain_guess": "academic",
    "added": "2026-12-16T06:45:20Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 61,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 65,
+   "tags": [
+    "数字孪生",
+    "多智能体",
+    "机器人仿真",
+    "3DGS"
+   ],
+   "title_zh": "RSSS：用3D高斯泼溅数字孪生训练纯视觉机器人编队导航，单一策略零样本扩展到9台机器人",
+   "summary_zh": "作者提出RSSS框架，离线阶段用可编辑的3D高斯泼溅数字孪生随机化障碍布局，批量训练多智能体策略；在线阶段只用单目视觉，由一个领航机器人引导多个三角编队单元。678次仿真闭环测试中，同一冻结策略成功率达79.4%，对未见布局和3D资产分别取得80.0%和93.8%的成功率，并零样本泛化到9台机器人。",
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 47.9
+   "hot": 43.57,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:09Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 55,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "425f390be1d1e120": {
    "id": "425f390be1d1e120",
@@ -30782,7 +30862,7 @@
    "cluster": "444706051de0471a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.65,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:44Z",
    "relevant": true,
@@ -35561,7 +35641,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.8
+   "hot": 8.36
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -37939,8 +38019,8 @@
    ],
    "title_zh": "数字孪生联盟测试床：不同公司的 AI 智能体数秒内谈成协议",
    "summary_zh": "据 The Columbus Dispatch 报道，数字孪生联盟的谈判测试床中，来自不同公司的 AI 智能体在数秒内达成协议。报道未给出智能体数量、协议内容与验证方式。",
-   "cluster": "a6f3c45fa068f434",
-   "cluster_size": 3,
+   "cluster": "a117eac2d4c4b1fb",
+   "cluster_size": 2,
    "is_lead": false,
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
@@ -38344,12 +38424,26 @@
    "domain_guess": "application",
    "added": "2026-12-16T06:45:20Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 10,
+   "tags": [
+    "经济模拟",
+    "量化交易",
+    "世界模型"
+   ],
+   "title_zh": "CSDN 再发 Motus2 世界模型文章，讲统一策略仿真与评估的原理和实战",
+   "summary_zh": "同一系列的第二篇，侧重 Motus2 世界模型做策略仿真与评估的原理和实操步骤。与上一篇内容重叠，材料只有标题，缺少可核对的实验细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:16Z",
+   "relevant": false,
+   "topics": [
+    "economy"
+   ],
+   "score1": 50,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "542b9d15b34b2992": {
    "id": "542b9d15b34b2992",
@@ -44455,7 +44549,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.93
+   "hot": 19.57
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -50518,7 +50612,7 @@
    "cluster": "6e7e908a03c9b4d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.13
+   "hot": 6.08
   },
   "6e8c6a95712b4a3c": {
    "id": "6e8c6a95712b4a3c",
@@ -51046,7 +51140,7 @@
    "cluster": "6f7a74dc6e287ace",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.53
+   "hot": 5.58
   },
   "6f7d7b4549099b4d": {
    "id": "6f7d7b4549099b4d",
@@ -53367,7 +53461,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.24,
+   "hot": 20.69,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -61155,16 +61249,29 @@
    "domain_guess": "academic",
    "added": "2026-12-16T06:45:20Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 76,
+   "tags": [
+    "城市仿真",
+    "LLM 智能体",
+    "众包感知",
+    "出行数据"
+   ],
+   "title_zh": "CoSense：用大模型智能体协调城市参与式感知，覆盖率提升最高16.9%",
+   "summary_zh": "作者提出 CoSense 框架，用角色分工的大模型智能体在城市里协调参与式感知，负责路线生成、参与者招募和计划调整。基于五个城市车辆与共享单车数据的移动仿真显示，三种任务规模下覆盖率效用比对比方法高 6.8% 到 16.9%，中大规模场景优势更明显。框架还能在参与者可用性、路线约束和感知优先级变化时调整出可行的感知计划。",
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 42.82
+   "hot": 46.3,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:09Z",
+   "relevant": true,
+   "topics": [
+    "urban",
+    "framework"
+   ],
+   "applied": true
   },
   "87097a060214af63": {
    "id": "87097a060214af63",
@@ -62458,16 +62565,32 @@
    "domain_guess": "academic",
    "added": "2026-12-16T06:45:20Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 77,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 62,
+   "tags": [
+    "机器人仿真",
+    "物理沙盒",
+    "多智能体",
+    "任务预演"
+   ],
+   "title_zh": "RehearseBot：让机器人在物理沙盒里彩排程序再上真机，长程任务成功率 75%",
+   "summary_zh": "RehearseBot 是一个多智能体框架，把观测到的场景重建为与真实世界隔离的物理沙盒，机器人先在沙盒里彩排程序、预测结果并接收反馈，再去真实场景执行。在八个长程任务上它拿到 75% 成功率，最强基线只有 40%；在 ManiGuard 安全任务上安全成功率 68.3%，最好的微调策略只有 11.7%。",
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 63.14
+   "hot": 43.4,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:09Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 62,
+   "score2": 88,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "89b6dc79c43684f1": {
    "id": "89b6dc79c43684f1",
@@ -65195,7 +65318,7 @@
    "cluster": "8ee46a5b12b60d7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.2,
+   "hot": 9.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -74691,6 +74814,36 @@
    "score2": 10,
    "model2": "Qwen3.8-27B"
   },
+  "9ee50c398aa46576": {
+   "id": "9ee50c398aa46576",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rQjJDbVRUOG1CSmJQdVI3R3dlYjJEaEV1aERpUTNrb1hjSUkwSE50dHpaRDlBTmU1bFBWcEU4T2NCc0RHUEVLYS1tc2lkcklLUkJKYUIzU1piRHNUY2tONmpB?oc=5",
+   "title": "中科闻歌磐石·智研ScienceOra平台上线仿真实验室 - 证券之星",
+   "text": "中科闻歌磐石·智研ScienceOra平台上线仿真实验室 证券之星",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-16T12:28:21Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-16T18:11:09Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "9f127a34dde81167": {
    "id": "9f127a34dde81167",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15VlduUEJCazdjcnA5RS1YMzBORVp4QVE4RXVESUItWGUzR05laXRPczVLLXdZcUR6dEVrSnVnZGtOclhYTHNwV25Ua0xsekVkSi1jT2dqVQ?oc=5",
@@ -75576,18 +75729,17 @@
     "数字孪生",
     "智能体协作"
    ],
-   "title_zh": "Digital Twin Consortium 谈判测试床：不同公司的 AI 智能体数秒内达成协议",
-   "summary_zh": "Digital Twin Consortium 的谈判测试床中，来自不同公司的 AI 智能体在数秒内完成谈判并达成协议。材料未披露参与方、协议内容与验证方式。",
-   "cluster": "a6f3c45fa068f434",
-   "cluster_size": 3,
-   "is_lead": false,
+   "title_zh": "数字孪生联盟谈判测试床：不同公司的 AI 智能体数秒内达成协议",
+   "summary_zh": "数字孪生联盟（Digital Twin Consortium）发布消息，其谈判测试床中，来自不同公司的 AI 智能体在数秒内达成协议。新闻只有标题，未披露参与公司、智能体架构和测试细节。",
+   "cluster": "a117eac2d4c4b1fb",
+   "cluster_size": 2,
+   "is_lead": true,
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-05T01:56:24Z",
    "relevant": true,
    "topics": [
-    "org",
-    "economy"
+    "org"
    ],
    "score1": 62,
    "score2": 85,
@@ -78955,7 +79107,7 @@
    "title_zh": "数字孪生联盟谈判测试床：不同公司的 AI 智能体数秒内达成协议",
    "summary_zh": "数字孪生联盟发布了一个谈判测试床，来自不同公司的 AI 智能体在其中进行谈判，数秒内就达成协议。材料只有新闻标题，没有披露测试床的具体机制、参与公司、协议内容和验证方式。",
    "cluster": "a6f3c45fa068f434",
-   "cluster_size": 3,
+   "cluster_size": 1,
    "is_lead": true,
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
@@ -85334,7 +85486,7 @@
    "cluster": "b506d49fa5d5ca3e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.15,
+   "hot": 12.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:58Z",
    "relevant": true,
@@ -86619,7 +86771,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 23.06,
+   "hot": 19.69,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -87575,7 +87727,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.45,
+   "hot": 27.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -90125,12 +90277,17 @@
    "domain_guess": "application",
    "added": "2026-12-16T06:45:20Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "academic",
+   "score": 30,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:16Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "c0d2d29392d28385": {
    "id": "c0d2d29392d28385",
@@ -93142,7 +93299,7 @@
    "cluster": "c6dcc8acac9b07f4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.61,
+   "hot": 13.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -93386,12 +93543,17 @@
    "domain_guess": "application",
    "added": "2026-12-16T06:45:20Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 15,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:16Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "c7484d3c7d31bf44": {
    "id": "c7484d3c7d31bf44",
@@ -95005,12 +95167,17 @@
    "domain_guess": "platform",
    "added": "2026-12-16T06:45:20Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 45,
+   "llm": true,
+   "domain": "business",
+   "score": 20,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:16Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "cae0a3a8a8fe0eb8": {
    "id": "cae0a3a8a8fe0eb8",
@@ -99474,7 +99641,7 @@
    "cluster": "d439fd83fa75fc11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.54,
+   "hot": 9.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-12T04:21:30Z",
    "relevant": true,
@@ -99952,7 +100119,7 @@
    "cluster": "d505bfa61631993d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.18,
+   "hot": 7.84,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -102643,6 +102810,55 @@
     "eval"
    ],
    "applied": false
+  },
+  "da4b217de65d0fc0": {
+   "id": "da4b217de65d0fc0",
+   "url": "https://doi.org/10.1039/d6sm00640j",
+   "title": "Swimming-limited aggregation of bacteria in liquid crystals",
+   "text": "Aggregation and fragmentation processes are widespread in engineering and the natural world. Here, we investigate a distinct colloidal aggregation mechanism in an active system of motile bacteria in highly anisotropic environments. Specifically, we examine Escherichia coli bacteria swimming in one-dimensional confinement within nematic liquid crystals and observe long-lived chains of bacteria swimming along the nematic director. Crucially, we find that longer chains swim faster, in apparent contradiction to fundamental force-balance models that predict the swimming speed to be independent of chain length, as chains should swim at the average speed of their individual components. The seeming discrepancy is resolved by recognizing that chains do not form randomly but self-organize due to the relative velocities between bacteria. To elucidate the physical mechanism behind this active aggregation process, we combine our experimental findings with a minimal model of nearest-neighbour aggregation and agent-based simulations of active particles aggregating in one dimension. Consistent with experimental observations, our agent-based simulations reveal a positive correlation between the length and speed of dynamically self-assembled chains of active particles, with the correlation depending on the variance of the individual speed distribution and diminishing over time. Together, our experiments and theoretical models indicate a distinct regime of swimming-limited aggregation whose evolution is constrained by the intrinsic speed distribution of active agents, providing new insight into bacterial self-organization.",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-01T00:00:00Z",
+   "authors": [
+    "Guillaume Sintès",
+    "Martyna Goral",
+    "Teresa López‐León",
+    "Anke Lindner",
+    "Maria Tătulea-Codrean"
+   ],
+   "extra": {
+    "venue": "Soft Matter",
+    "pdf": "https://pubs.rsc.org/sm/article-pdf/doi/10.1039/d6sm00640j/15214711/d6sm00640j.pdf",
+    "doi": "https://doi.org/10.1039/d6sm00640j",
+    "cited_by": 1,
+    "type": "article"
+   },
+   "kw_score": 79,
+   "kw_terms": [
+    "agent-based simulation",
+    "simulation",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-16T18:11:09Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 79,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "da4b217de65d0fc0",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 79.0
   },
   "da5ccf7840d46d27": {
    "id": "da5ccf7840d46d27",
@@ -106747,17 +106963,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-16T06:45:20Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 80,
+   "score": 12,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "e2be922695da3bf2",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 55.94
+   "hot": 55.94,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:09Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "e2e0d2d5b8461a04": {
    "id": "e2e0d2d5b8461a04",
@@ -106943,7 +107164,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.46,
+   "hot": 35.39,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -109121,12 +109342,26 @@
    "domain_guess": "application",
    "added": "2026-12-16T07:13:33Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 10,
+   "tags": [
+    "经济模拟",
+    "量化交易",
+    "世界模型"
+   ],
+   "title_zh": "CSDN 介绍 Motus2 世界模型：把量化策略的仿真、评估与决策串成闭环",
+   "summary_zh": "文章讲 Motus2 世界模型如何统一量化策略的仿真、评估与决策流程，属于金融交易策略的模拟实践。材料只有标题，没有模型规模、回测数据和验证结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:16Z",
+   "relevant": false,
+   "topics": [
+    "economy"
+   ],
+   "score1": 55,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "e90a112adb83b530": {
    "id": "e90a112adb83b530",
@@ -114974,17 +115209,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-16T06:45:20Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 68,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 20,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "f3d41e4a709db0a3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 62.1
+   "hot": 62.1,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:09Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "f3e4fc8f2d931a08": {
    "id": "f3e4fc8f2d931a08",
@@ -115392,16 +115632,29 @@
    "domain_guess": "academic",
    "added": "2026-12-16T06:45:20Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 78,
+   "tags": [
+    "社会规范",
+    "多智能体仿真",
+    "ABM",
+    "社会学习"
+   ],
+   "title_zh": "用基于文化演化理论的 ABM 引导 LLM 智能体形成合作性社会规范",
+   "summary_zh": "作者提出一套理论驱动的流程，把基于文化演化理论构建的智能体模型（ABM）与 LLM 仿真结合，研究 LLM 智能体能否通过社会学习、制裁和沟通形成合作规范。在公共池塘资源博弈中，LLM 智能体经社会学习能维持合作；在就业市场信号博弈中，智能体能调整依赖市场的策略，但部分模型的表现与 ABM 预测不一致。",
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 63.09
+   "hot": 52.5,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:09Z",
+   "relevant": true,
+   "topics": [
+    "social-sim",
+    "generative-agents"
+   ],
+   "applied": false
   },
   "f5185a19a5d407c1": {
    "id": "f5185a19a5d407c1",
@@ -117093,7 +117346,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.48
+   "hot": 20.04
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
@@ -118941,7 +119194,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.65
+   "hot": 9.94
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",
@@ -119220,17 +119473,26 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-16T06:45:20Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 63,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "多智能体",
+    "工程仿真",
+    "汽车"
+   ],
+   "title_zh": "OpenAI 与马自达用多 AI 智能体仿真优化，把 CX-5 风阻降低 9.3%",
+   "summary_zh": "报道称 OpenAI 与马自达合作，用多 AI 智能体做仿真优化，将 CX-5 的风阻降低 9.3%。材料只有标题，没有方法、验证或数据细节。",
    "cluster": "fdee03918f5df971",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.33
+   "hot": 7.33,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T18:08:09Z",
+   "relevant": true,
+   "topics": [],
+   "applied": true
   },
   "fdf28120d80ba6ff": {
    "id": "fdf28120d80ba6ff",
