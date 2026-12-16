@@ -1,0 +1,43 @@
+name: Isolated synthetic probe
+on:
+  push:
+    branches: [metro/probe-v06-bh]
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+          /usr/bin/python3 -c 'import metro_probe'
+      - name: Connect
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.METRO_BH_KEY_V06 }}
+        run: |
+          test -n "$TONGJI_API_KEY"
+          scripts/cloud_vpn.sh up > /dev/null 2>&1
+      - name: One pass
+        env:
+          TONGJI_API_KEY: ${{ secrets.METRO_BH_KEY_V06 }}
+          PACK: ${{ secrets.METRO_PACK_V06 }}
+          ENC: ${{ secrets.METRO_ENC_V06 }}
+        run: /usr/bin/python3 metro_probe.py > /dev/null 2>&1
+      - if: always()
+        run: scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-probe
+          path: probe.enc
+          retention-days: 1
+          if-no-files-found: error
