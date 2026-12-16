@@ -3,22 +3,19 @@
   {
    "key": "2026-12-15",
    "label": "12 月 15 日日报",
-   "markdown": "## 12 月 15 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- HabitSim: Habit-Aware LLMs for User Simulation in Short-Video Recommendation [来源](https://arxiv.org/abs/2612.21573)\n- Algorithmic Platforms as Adaptive Agents in Social Systems: An LLM-Assisted Structured Review to Inform Agent-Based Simulation of Social Media Recommendation [来源](https://arxiv.org/abs/2612.20599)\n- From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment [来源](https://arxiv.org/abs/2612.21545)\n- Parametric Humans: A Psychologically Grounded Model of Human Personalities for Large Language Models [来源](https://arxiv.org/abs/2612.19303)\n- MARCS: Multi-Agent Reasoning for CARLA Simulations of Autonomous Driving from the Waymo Open Motion Dataset [来源](https://arxiv.org/abs/2612.22690)\n- Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car [来源](https://arxiv.org/abs/2612.19363)\n- Learning Libraries of Scheduling Heuristics with Verifiable Rewards [来源](https://arxiv.org/abs/2612.20271)\n- CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent [来源](https://arxiv.org/abs/2612.20859)\n\n### 落地应用\n- 13 December 2026 - Defilade RTS Out December 15, Steel Wolverines For 10 Dollars, Wargame Design Studio Winter Sale and More - Strategy and Wargaming [来源](https://news.google.com/rss/articles/CBMioAJBVV95cUxQWU45VE9OcE05YVAtYWxIdTNHMEpSUkJlaXFyVDB0ZHd5M21MbGhwVVk2ZGhJZGEzenM5VWNFQ2p5a2ZkX0I4U1N0Z1ZCcWgxNVFzajhTU205azdFcm9nYXlIZVZjTFN2TFF3TExKMG05dUl5b1EySDV1VEU2ZkhrVEs4alcxZEJnTENNMmNjZFIxU3JfMi1rS2JrbVBuNjA1VktBNjM5MUlPZUc1SHQ4VnhpRUZrVnFLOEJOTUItOHM5eWszVUl0M2JkX0JlZGYzNmc1eTNKcXN2Mnc1RTRwcjA4U2NIZW5zYmVuakdKNlVPUEttdXF6Z05Bc2VxbHBCQ1ZJbDRmQ2I4LWFSazY3ZS1GVzBtWHBiZWF6NjBhdXk?oc=5)\n- Pocket Memory Optimizes 3D Data for Digital Twins and Verifies What Stays Intact - 동아일보 [来源](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OZVF4MUw1d0RPSURTYmphemNJMWNnV2ktYzZzdjNBbW5WMzEtNWxsc1BhN1Y0TlBUXzRITG1NcXFVX1NGTTk5bHRZMDlORHQ5dVlNVzllbkVEQVBPZHdWWVZ0SUhnZw?oc=5)",
-   "ai": false,
-   "model": null,
+   "markdown": "## 习惯理论进模拟器，多智能体把真实场景自动搬进仿真\n\n这期 6 篇论文都指向同一件事：让 LLM 智能体在仿真里承担更重的建模工作。一边是把心理学、经济学的成熟理论写进模拟器的训练目标，另一边是用分工的多智能体流水线把真实数据自动转成可执行的仿真场景和数字孪生。\n\n### 今日必读\n\n- HabitSim 把经济学的习惯形成理论写进 LLM 用户模拟器，用会话内满足效用加历史习惯存量合成代理奖励，再以 GRPO 优化会话级观看时长轨迹，在两个真实短视频数据集上超过了传统时长预测器和代表性 LLM 模拟器。跨会话行为一致性是现有模拟器没建模的问题，做推荐策略离线评估可以直接借鉴 [来源](https://arxiv.org/abs/2612.21573)。\n- MARCS 用五个 LLM 智能体把 Waymo Open Motion Dataset 的真实驾驶场景自动转成 CARLA 里的 Scenic 程序：四个智能体分工填 YAML 模板，第五个调用已验证行为库写程序。46 个四路交叉口场景中，26 个需要让行的案例有 25 个仿真出了正确让行行为，优于直接一次或少样本生成 [来源](https://arxiv.org/abs/2612.22690)。\n- 一篇权重空间编程的工作让 LLM 智能体读取训练好的自动驾驶网络权重，理解各部分功能后直接改几个权重，不重训。nuScenes 上 UniAD 开环规划误差降 9%，1:6 真车回放里静止起步成功率从 17% 提到 92%。作者也如实报告了开环改进不迁移到闭环、跨交通类型迁移有限 [来源](https://arxiv.org/abs/2612.19363)。\n\n### 学术前沿\n\n- Parametric Humans 梳理了用大模型模拟人格的文献，发现人格、黑暗特质、认知能力、精神病理、记忆、动机与情绪各自被研究过但从未整合。作者提出参数化人模型，用稳定特质向量加随时间演化的状态，通过文本、激活引导和解码参数三条通道注入大模型，并给出验证人格真实性的协议 [来源](https://arxiv.org/abs/2612.19303)。\n- 一篇 LLM 辅助的结构化综述为社交媒体推荐系统的智能体仿真梳理了 41 篇文献，发现多数仿真模型把平台策展简化成单一排序规则，24 个仿真/观点动力学模型里 11 个只用合成数据。综述提出检索、相关性打分、多样性重排、策略过滤的四阶段平台抽象，可直接用来设计 ABM 里的平台智能体 [来源](https://arxiv.org/abs/2612.20599)。\n- 一个多智能体混合智能框架把机理模型与检索增强的工程知识库结合，自动生成污水处理厂数字孪生，用于仿真、诊断和控制策略优化。在进水扰动场景下它能诊断工艺异常，并找到保持出水达标同时降低能耗与温室气体排放的运行策略。有成熟机理模型的工业流程仿真可以照这套做法迁移 [来源](https://arxiv.org/abs/2612.21545)。\n\n### 方法动向\n\n- 理论显式进目标函数。HabitSim 和 Parametric Humans 都不满足于让 LLM 自由发挥，前者把习惯形成理论写进代理奖励，后者把人格结构拆成特质向量加演化状态再注入模型。看起来可信模拟的路线正在从提示工程转向理论约束下的训练与注入。\n- 多智能体分工加固定模板，比单智能体直接生成代码可靠。MARCS 的四个填表智能体加一个调用已验证行为库的写码智能体，污水处理框架用多智能体编排机理仿真加知识库，两条线都是同一个配方。\n- 诚实的负面结果开始出现。权重编程那篇明确写了开环改进不迁移到闭环，这类边界报告对判断方法适用范围比单纯涨点有用。\n\n### 可复用资源\n\n- HabitSim 论文与代码材料：[arXiv 2612.21573](https://arxiv.org/pdf/2612.21573)\n- MARCS 论文：[arXiv 2612.22690](https://arxiv.org/pdf/2612.22690)\n- Parametric Humans 论文：[arXiv 2612.19303](https://arxiv.org/pdf/2612.19303)\n- 污水处理数字孪生框架论文：[arXiv 2612.21545](https://arxiv.org/pdf/2612.21545)",
+   "ai": true,
+   "model": "GLM-5.3",
    "item_ids": [
     "0f7dc95c65968084",
-    "744027e9c36633ac",
-    "b9c72c3f634fd94b",
     "c6dcc8acac9b07f4",
     "e2f22621263b2a98",
-    "f05f24c867b385c8",
-    "3e450a7571944657",
+    "744027e9c36633ac",
     "b506d49fa5d5ca3e",
-    "beaaa11d79631902",
-    "d9e866e53ed714f3"
+    "b9c72c3f634fd94b",
+    "f93c621cb4c49edf"
    ],
-   "created": "2026-12-15T19:44:43Z"
+   "created": "2026-12-16T06:42:32Z"
   },
   {
    "key": "2026-12-14",

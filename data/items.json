@@ -4924,12 +4924,17 @@
    "domain_guess": "game",
    "added": "2026-12-15T12:54:22Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 5,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "09d02b5430319d20": {
    "id": "09d02b5430319d20",
@@ -6829,16 +6834,29 @@
    "domain_guess": "academic",
    "added": "2026-12-15T12:54:22Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 76,
+   "tags": [
+    "用户模拟",
+    "推荐系统",
+    "行为建模",
+    "LLM智能体"
+   ],
+   "title_zh": "HabitSim：把习惯形成理论嵌入大模型，模拟短视频用户跨会话观看行为",
+   "summary_zh": "作者提出 HabitSim，一个习惯感知的大模型用户模拟器，用于替代昂贵的在线实验来评估短视频推荐策略。它基于经济学习惯形成理论，把会话内的满足效用和由历史习惯存量驱动的会话级习惯加成合成代理奖励，并用 GRPO 优化会话级观看时长轨迹。在两个真实数据集上，它超越了传统观看时长预测器和代表性 LLM 模拟器。",
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.72
+   "hot": 37.86,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "economy"
+   ],
+   "applied": false
   },
   "0fa6272ca2cc0fa5": {
    "id": "0fa6272ca2cc0fa5",
@@ -12393,7 +12411,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 27.22,
+   "hot": 23.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -12729,7 +12747,7 @@
    "cluster": "1c3b9b32b25c608e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.73,
+   "hot": 7.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -21978,7 +21996,7 @@
    "cluster": "3267ae0c43ad144a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.56,
+   "hot": 16.68,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -24267,6 +24285,46 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "37677f219d8a8b3d": {
+   "id": "37677f219d8a8b3d",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
+   "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+   "text": "Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky Derby scale. With the AWS Generative AI Innovation Center, the team optimized throttling, prompts, caching, and tool calling, then designed the next version on Amazon Bedrock AgentCore with evaluation against ground truth and simulated players.",
+   "source_id": "rss-aws-ml",
+   "source_name": "AWS Machine Learning Blog",
+   "source_group": "aihot",
+   "kind": "rss",
+   "tier": "T1",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-15T20:43:18Z",
+   "authors": [
+    "Mariah Miller"
+   ],
+   "extra": {},
+   "kw_score": 55,
+   "kw_terms": [
+    "simulated",
+    "simulate",
+    "agentic",
+    "generative ai",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 55,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "37677f219d8a8b3d",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 47.58
   },
   "3775d7600b0e6473": {
    "id": "3775d7600b0e6473",
@@ -27015,7 +27073,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.49
+   "hot": 9.81
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -27330,17 +27388,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-15T12:54:22Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "3e450a7571944657",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 52.12
+   "hot": 52.12,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "3e487ed38f911029": {
    "id": "3e487ed38f911029",
@@ -27530,6 +27593,36 @@
    "score2": 70,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "3eb0055e9d3a2b58": {
+   "id": "3eb0055e9d3a2b58",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOemZDeWo4Rm1UbjJ6Y1lrdXlkUURkVlhDV0xOOWJxN18zejY5TUpxZzhSUGdFdzdHMHVUOGNFUWI2enNiRW9rM0Q4UW9EeEhHUTYyX2JHNmZ5TE9GbEt2eFlpamJnODl6RFBPaEZlZ0JtSEh2Y3I2eDIxQWxkd05WOWJXR3FvSndTWTNqMEUzN0tDeXdoYlEzYjluaGJUaHI3V0g0Y0toVU5WNVE?oc=5",
+   "title": "Ambassador: New UK think tank wargame treats Estonia as a fully capable actor - ERR",
+   "text": "Ambassador: New UK think tank wargame treats Estonia as a fully capable actor ERR",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-03T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "3eb8d7c22fa598d1": {
    "id": "3eb8d7c22fa598d1",
@@ -28877,6 +28970,37 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "40e4564d5e58c124": {
+   "id": "40e4564d5e58c124",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zNnFuZ19fUlAwTExZUDR0NUlwZUlMV1BMemZ4TlZjbWlaQnV0NVUxWkx5V3ZMVGNYMlJEdUtKdE5XNlFaZlhTYjIxSktndzI5VXptNk9LbTZxOHNDZjMtSnprdFlNVUVSUmdRc1VsNmprMlJncVE?oc=5",
+   "title": "South Korea's E8 Expands Push into Industrial Security Market with Ontology AI, Digital Twin - BigGo Finance",
+   "text": "South Korea's E8 Expands Push into Industrial Security Market with Ontology AI, Digital Twin BigGo Finance",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-16T02:35:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "digital twin",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "40f378fd3bda92a7": {
    "id": "40f378fd3bda92a7",
    "url": "https://arxiv.org/abs/2603.19791",
@@ -29538,6 +29662,56 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "42051bd3dc0dbcf7": {
+   "id": "42051bd3dc0dbcf7",
+   "url": "https://arxiv.org/abs/2612.24555",
+   "title": "RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation",
+   "text": "Navigating cluttered, changing workspaces requires robot teams to preserve formation while allowing each member to detour autonomously when its nominal position is blocked. Map-based pipelines depend on range sensors and frequent remapping, whereas learning-based visual methods struggle with multi-robot data scarcity, occlusion-induced tracking loss, and poor team-size scaling. We present RSSS, a strictly vision-only Real-to-Sim-to-Swarm framework for scalable elastic formation navigation. Offline, an editable 3D Gaussian Splatting (3DGS) digital twin randomizes obstacle layouts with consistent visual rendering and collision physics for batched multi-agent training. Online, an independent monocular leader guides modular triangular follower units that infer local traversability and inter-robot relative poses from shared visual features without requiring direct line of sight. A single shared policy trained with safe MAPPO coordinates autonomous detours and formation recovery, paired with a direction-preserving cascade brake that resolves peer conflicts solely through speed modulation. Across 678 simulated closed-loop trials, one frozen policy achieves 79.4% success(80.0% on held-out blind layouts, 93.8% on unseen 3D assets) and generalizes zero-shot up to 9 robots.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-15T14:28:46Z",
+   "authors": [
+    "Shiyuan Yang",
+    "Zhijia Tao",
+    "Borong Zhang",
+    "Zelin Wang",
+    "Qingbiao Li"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.24555",
+    "categories": [
+     "cs.RO"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 61,
+   "kw_terms": [
+    "digital twin",
+    "simulated",
+    "simulate",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 61,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "42051bd3dc0dbcf7",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 48.22
+  },
   "425f390be1d1e120": {
    "id": "425f390be1d1e120",
    "url": "https://arxiv.org/abs/2412.03563",
@@ -29825,7 +29999,7 @@
    "cluster": "42e3321c3032dfca",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.37,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T00:51:33Z",
    "relevant": true,
@@ -30608,7 +30782,7 @@
    "cluster": "444706051de0471a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.03,
+   "hot": 7.71,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:44Z",
    "relevant": true,
@@ -34428,16 +34602,29 @@
    "domain_guess": "academic",
    "added": "2026-12-15T12:54:22Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 65,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 72,
+   "tags": [
+    "出行选择",
+    "交通信号控制",
+    "LLM评测"
+   ],
+   "title_zh": "类型化决策大模型在交通中的实测：出行方式选择与信号灯控制的表现与边界",
+   "summary_zh": "作者评测了两类直接输出选项、概率和置信度的类型化决策大模型（Jev 与 GPT-6 Luna Decisions），覆盖出行方式预测和闭环交通信号控制。结果好坏参半：Swissmetro 上精度不如多项 logit，信号控制里部分场景有竞争力，难场景明显退化；与 MNL 做门控和概率融合可带来 2.3 和 5.8 个百分点的提升。",
    "cluster": "4d6e23e305f142a3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 0.0
+   "hot": 0.0,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "relevant": true,
+   "topics": [
+    "urban",
+    "eval",
+    "human-behavior"
+   ],
+   "applied": true
   },
   "4d713a090364fbf7": {
    "id": "4d713a090364fbf7",
@@ -35374,7 +35561,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.56
+   "hot": 9.86
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -36939,12 +37126,17 @@
    "domain_guess": "game",
    "added": "2026-12-15T19:44:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 8,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "51b4ef58897edacf": {
    "id": "51b4ef58897edacf",
@@ -38128,6 +38320,36 @@
    "score2": 80,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "540d5ab00dae7c55": {
+   "id": "540d5ab00dae7c55",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Va0FoTmstUWszalMxWjNLdndwd0lBdUZUb2lBTUg2OXNBMVI2WVBHZElEcUFubGNiaGFidGVRaFYxNGxUMTIzbzJfY0VaWnhidW1iaDlhQnRiMDhLNnB3?oc=5",
+   "title": "统一策略仿真与评估的Motus2世界模型：原理与实战 - CSDN",
+   "text": "统一策略仿真与评估的Motus2世界模型：原理与实战 CSDN",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T23:29:25Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "542b9d15b34b2992": {
    "id": "542b9d15b34b2992",
@@ -43940,12 +44162,26 @@
    "domain_guess": "application",
    "added": "2026-12-15T12:54:22Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 44,
+   "tags": [
+    "世界模型",
+    "仿真环境",
+    "技术综述"
+   ],
+   "title_zh": "CSDN 对比世界模型两大流派：DreamZero 规划派与 DreamDojo 仿真派",
+   "summary_zh": "CSDN 文章把世界模型分成规划派与仿真派，分别以 DreamZero 和 DreamDojo 为代表做对比。材料只有标题，没有给出方法细节、实验数据或开源情况。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 52,
+   "score2": 35,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "60c1880c6f103fa8": {
    "id": "60c1880c6f103fa8",
@@ -44219,7 +44455,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.07
+   "hot": 23.09
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -46354,17 +46590,22 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-15T19:44:43Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "game",
-   "score": 80,
+   "score": 12,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "f05f24c867b385c8",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 20.96
+   "hot": 20.96,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "66f1e888edf1c91d": {
    "id": "66f1e888edf1c91d",
@@ -50277,7 +50518,7 @@
    "cluster": "6e7e908a03c9b4d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.41
+   "hot": 7.17
   },
   "6e8c6a95712b4a3c": {
    "id": "6e8c6a95712b4a3c",
@@ -50805,7 +51046,7 @@
    "cluster": "6f7a74dc6e287ace",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.71
+   "hot": 6.58
   },
   "6f7d7b4549099b4d": {
    "id": "6f7d7b4549099b4d",
@@ -51210,12 +51451,17 @@
    "domain_guess": "game",
    "added": "2026-12-15T19:44:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 5,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "6ff4a7a90169157c": {
    "id": "6ff4a7a90169157c",
@@ -53107,16 +53353,30 @@
    "domain_guess": "academic",
    "added": "2026-12-15T12:54:22Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 66,
+   "tags": [
+    "社会仿真",
+    "推荐算法",
+    "文献综述",
+    "ABM"
+   ],
+   "title_zh": "LLM 辅助结构化综述：为社交媒体推荐系统的智能体仿真梳理 41 篇文献与四阶段平台抽象",
+   "summary_zh": "作者为构建社交媒体用户与平台交互的 ABM 做准备，用 LLM 辅助提取并人工核对了 41 篇横跨推荐系统、社交媒体、仿真与智能体的文献。他们发现多数仿真模型把平台策展简化成单一排序规则，24 个仿真/观点动力学模型里有 11 个只用合成数据。综述提出检索、相关性打分、多样性重排、策略过滤四阶段抽象，并给出五个研究缺口。",
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 34.68
+   "hot": 24.4,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "relevant": true,
+   "topics": [
+    "social-sim",
+    "framework",
+    "eval"
+   ],
+   "applied": false
   },
   "745be6574136fa99": {
    "id": "745be6574136fa99",
@@ -54767,17 +55027,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-15T12:54:22Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "application",
-   "score": 80,
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "790ecfcc4d7885b7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 0.0
+   "hot": 0.0,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "7929f2217d56542d": {
    "id": "7929f2217d56542d",
@@ -54832,7 +55097,7 @@
    "cluster": "7929f2217d56542d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.59,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-10T19:55:37Z",
    "relevant": true,
@@ -60847,6 +61112,60 @@
    "topics": [],
    "applied": false
   },
+  "86ce370c0c1d7bc5": {
+   "id": "86ce370c0c1d7bc5",
+   "url": "https://arxiv.org/abs/2612.23952",
+   "title": "Coordinated Participatory Sensing in Cities through Large Language Model Agents",
+   "text": "Participatory sensing can extend urban observation beyond fixed monitoring infrastructure, but coordinating sensing needs with distributed participant mobility under changing urban conditions remains challenging. We present CoSense, a framework for participatory sensing in cities, using role-specific large language model (LLM) agents to coordinate route generation, participant recruitment, and plan adaptation under explicit mobility and environmental constraints. We evaluate CoSense in mobility-grounded simulations using vehicle and bicycle-sharing data from five cities. Across three task scales, the framework improves coverage utility by 6.8--16.9% over comparison methods, with clearer gains in medium and large settings. Cross-city analyses indicate spatial coverage gains depend on available mobility opportunities, while repeated-task experiments reveal differences between recruitment balance and participant travel burden. CoSense also adapts feasible sensing plans to changing participant availability, route constraints and sensing priorities. These results suggest that LLM-agent coordination can support responsive participatory sensing by aligning system-level objectives with heterogeneous participant mobility.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-15T07:52:12Z",
+   "authors": [
+    "Xusen Guo",
+    "Mingxing Peng",
+    "Hai Yang",
+    "Fan Zhang",
+    "Flora Salim",
+    "Jun Ma",
+    "Yuxuan Liang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.23952",
+    "categories": [
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "61 pages, 37 figures"
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "large language model",
+    "language model",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "86ce370c0c1d7bc5",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 43.11
+  },
   "87097a060214af63": {
    "id": "87097a060214af63",
    "url": "https://arxiv.org/abs/2611.31851",
@@ -62092,6 +62411,63 @@
     "framework"
    ],
    "applied": false
+  },
+  "89921ab9d6407e0a": {
+   "id": "89921ab9d6407e0a",
+   "url": "https://arxiv.org/abs/2612.24939",
+   "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+   "text": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before acting. A shared formal task specification unifies task-relevant modeling, deterministic checks of task conditions and safety constraints during rehearsal, and vision-corroborated progress assessment; fast-slow synchronization updates object poses and asynchronously refines physics to curb drift; and repairs that work become skills for later episodes. We evaluate RehearseBot on eight long-horizon tasks and twelve safety tasks across three simulated benchmarks. On the long-horizon tasks, it achieves 75% task success versus 40% for the strongest baseline, while requiring 27% fewer robot executions per completed subtask than a no-sandbox variant. Formal task specifications improve rehearsal feedback and task success over natural-language specifications in these experiments. On ManiGuard, RehearseBot achieves 68.3% safe success versus 11.7% for the best fine-tuned policy.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-15T17:29:15Z",
+   "authors": [
+    "Jixin Yan",
+    "Simon Sinong Zhan",
+    "Yiyan Peng",
+    "Feishi Wang",
+    "Changhe Chen",
+    "Xiangyu Shi",
+    "Philip Wang",
+    "Ruohan Zhang",
+    "Manling Li",
+    "Qi Zhu"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.24939",
+    "categories": [
+     "cs.RO"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 77,
+   "kw_terms": [
+    "sandbox",
+    "simulated",
+    "simulate",
+    "agentic",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 77,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "89921ab9d6407e0a",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 63.57
   },
   "89b6dc79c43684f1": {
    "id": "89b6dc79c43684f1",
@@ -64819,7 +65195,7 @@
    "cluster": "8ee46a5b12b60d7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.22,
+   "hot": 11.28,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -66600,12 +66976,17 @@
    "domain_guess": "platform",
    "added": "2026-12-15T12:54:22Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "platform",
-   "score": 32,
+   "score": 15,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "922aefc032c3d951": {
    "id": "922aefc032c3d951",
@@ -67963,17 +68344,32 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-15T12:54:22Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 55,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "platform",
+   "score": 42,
+   "tags": [
+    "世界模型",
+    "多智能体",
+    "训练仿真"
+   ],
+   "title_zh": "CSDN 实战文：用世界模型统一多智能体策略的训练、仿真与评估",
+   "summary_zh": "材料只有标题，未给出具体框架、实验规模或结果。从标题看是讲用世界模型把多智能体策略的训练、仿真和评估放在同一套环境里做的设计与实践。",
    "cluster": "94a3307e52cbd77d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.08
+   "hot": 37.08,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 45,
+   "score2": 40,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "94b68aae463969ef": {
    "id": "94b68aae463969ef",
@@ -70848,12 +71244,27 @@
    "domain_guess": "platform",
    "added": "2026-12-15T14:30:02Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "platform",
-   "score": 25,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 20,
+   "tags": [
+    "机器人仿真",
+    "开源框架",
+    "仿真到真机"
+   ],
+   "title_zh": "InSpatio-R2S2R 开源真机到仿真再回真机的机器人操作学习系统",
+   "summary_zh": "alphaXiv 上出现 InSpatio-R2S2R，一个开源的 real-to-sim-to-real 系统，用于在仿真中学习机器人操作技能再迁回真机。材料只有标题，没有给出方法细节、实验规模或开源地址。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:16Z",
+   "relevant": false,
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 52,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "9882d1af5aaeedfa": {
    "id": "9882d1af5aaeedfa",
@@ -79935,12 +80346,17 @@
    "domain_guess": "game",
    "added": "2026-12-15T12:54:22Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 5,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "aa767d1260bdd08a": {
    "id": "aa767d1260bdd08a",
@@ -84905,16 +85321,28 @@
    "domain_guess": "academic",
    "added": "2026-12-15T12:54:22Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 66,
+   "tags": [
+    "自动驾驶",
+    "权重编辑",
+    "闭环仿真"
+   ],
+   "title_zh": "用大模型智能体直接改写自动驾驶网络权重：从基准到真车验证",
+   "summary_zh": "作者把权重空间编程（WSP）用在自动驾驶上：一个 LLM 智能体读取训练好的网络权重，理解各部分功能后直接改几个权重，不做梯度下降重训。在 nuScenes 上它把 UniAD 的开环规划误差降低 9%，在 HUGSIM 闭环里也能改善未见过的场景，最后在 1:6 真车回放测试中把静止起步成功率从 17% 提到 92%。",
    "cluster": "b506d49fa5d5ca3e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.19
+   "hot": 14.25,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "relevant": true,
+   "topics": [
+    "urban",
+    "eval"
+   ],
+   "applied": true
   },
   "b510585a0eb4d8c8": {
    "id": "b510585a0eb4d8c8",
@@ -86191,7 +86619,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 27.22,
+   "hot": 23.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -87133,16 +87561,32 @@
    "domain_guess": "academic",
    "added": "2026-12-15T12:54:22Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 66,
+   "tags": [
+    "数字孪生",
+    "多智能体",
+    "过程仿真",
+    "工程应用"
+   ],
+   "title_zh": "多智能体混合智能框架自动生成污水处理厂数字孪生并优化低碳运行",
+   "summary_zh": "作者提出一个多智能体混合智能框架，把机理模型与检索增强的工程知识库结合，自动生成污水处理厂数字孪生，用于仿真、诊断和控制策略优化。在进水扰动场景下，框架能诊断工艺异常，并找到保持出水达标同时降低能耗与温室气体排放的运行策略。",
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.43
+   "hot": 32.67,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 58,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "b9e66319622db342": {
    "id": "b9e66319622db342",
@@ -87294,17 +87738,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-15T19:44:43Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "application",
-   "score": 80,
+   "score": 20,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "ba490cbc2be49b2b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 0.0
+   "hot": 0.0,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "ba6342ba7cb10dd9": {
    "id": "ba6342ba7cb10dd9",
@@ -88772,17 +89221,32 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-15T12:54:22Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 57,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 15,
+   "tags": [
+    "调度启发式",
+    "可验证奖励",
+    "仿真打分"
+   ],
+   "title_zh": "RuleForge：用仿真器打分作可验证奖励，训练模型写出调度启发式规则库",
+   "summary_zh": "框架让写作模型针对当前规则库覆盖不到的调度目标生成优先级规则，在仿真器里用录制的负载轨迹打分，保留最能提升规则库的候选，并用 Shapley 值的 library credit 作为训练奖励，重复规则得零分。目标是得到一组互补的启发式而非单条通用规则。",
    "cluster": "beaaa11d79631902",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.84
+   "hot": 20.84,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "relevant": false,
+   "topics": [
+    "framework",
+    "eval"
+   ],
+   "score1": 58,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "bf25b21fed22e0df": {
    "id": "bf25b21fed22e0df",
@@ -89637,6 +90101,36 @@
     "world-env"
    ],
    "applied": false
+  },
+  "c0c39ee0d5cc120e": {
+   "id": "c0c39ee0d5cc120e",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KXzRaMTZQSjZvc0hUTktqbWFjbVExczlycF9kcEtXTWVxMENic2RkR2xEbVd1Y2NQNFVRMXZJUTU4Y3pxaGtSNmxUREhnT2ppYmNubDYydVdlV1pCTkRzdF9PTU9PUGJnazJ6cWtn?oc=5",
+   "title": "偏好对齐贝叶斯优化：以概率化专家数字孪生实现激光尾场加速器自主调谐 - 生物通",
+   "text": "偏好对齐贝叶斯优化：以概率化专家数字孪生实现激光尾场加速器自主调谐 生物通",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T23:58:31Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "数字孪生"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "c0d2d29392d28385": {
    "id": "c0d2d29392d28385",
@@ -92634,16 +93128,30 @@
    "domain_guess": "academic",
    "added": "2026-12-15T12:54:22Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 74,
+   "tags": [
+    "人格建模",
+    "生成式智能体",
+    "心理仿真",
+    "LLM"
+   ],
+   "title_zh": "Parametric Humans：把人格、认知与情绪状态整合成可注入大模型的参数化人模型",
+   "summary_zh": "作者梳理了用大模型模拟人格的文献，发现人格、黑暗特质、认知能力、精神病理、记忆、动机与情绪各自被研究过，但没有工作把它们整合成一个人模型。他们提出 parametric human，用稳定特质向量加随时间演化的状态，通过文本、激活引导和解码参数每一步注入大模型，并给出验证人格真实性的协议。",
    "cluster": "c6dcc8acac9b07f4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.92
+   "hot": 15.72,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "generative-agents",
+    "eval"
+   ],
+   "applied": false
   },
   "c6e225ee1cfd54d7": {
    "id": "c6e225ee1cfd54d7",
@@ -92854,6 +93362,36 @@
    "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "c726f8b6119caa45": {
+   "id": "c726f8b6119caa45",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XNU5nQkUwa3BOQV9YNGhIM2xfUnVKWHJnUFVHaTVLeG1UekxPR3RKVkpvYWdiRjM3UVE0dWt3RUFtaU9vVVhXNzF2ZDIzTmZRZ1N6LUpJQQ?oc=5",
+   "title": "COMSOL 荣膺 2026 全球电子成就奖\"年度优秀多物理场仿真软件公司\" - 美通社",
+   "text": "COMSOL 荣膺 2026 全球电子成就奖\"年度优秀多物理场仿真软件公司\" 美通社",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-16T03:02:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "c7484d3c7d31bf44": {
    "id": "c7484d3c7d31bf44",
@@ -93761,12 +94299,26 @@
    "domain_guess": "application",
    "added": "2026-12-15T12:54:22Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 25,
+   "tags": [
+    "具身智能",
+    "仿真环境",
+    "强化学习"
+   ],
+   "title_zh": "光轮智能发布具身智能强化学习仿真环境",
+   "summary_zh": "光轮智能发布面向具身智能强化学习的仿真环境，消息由证券之星转载。材料只有标题，没有环境规模、任务类型或开放方式的信息。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "relevant": false,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 45,
+   "score2": 25,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "c9ac33da06fdfcf8": {
    "id": "c9ac33da06fdfcf8",
@@ -94428,6 +94980,37 @@
     "org"
    ],
    "applied": false
+  },
+  "caa7e138ccab3fe7": {
+   "id": "caa7e138ccab3fe7",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmUEhaVk9lVGZHYU5nR0FQRHN1YUl1akN4a1c1Q2wxSVd4Q01OYk5kT0hFRS10QUdGUGlzWUtLdGJNUjBVQjZwREVoWVI?oc=5",
+   "title": "谷歌公布Gemini 4科研进展 蛋白质预测精度与开源仿真提速 - www.itsdw.cn",
+   "text": "谷歌公布Gemini 4科研进展 蛋白质预测精度与开源仿真提速 www.itsdw.cn",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-15T19:12:03Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "仿真",
+    "gemini"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "cae0a3a8a8fe0eb8": {
    "id": "cae0a3a8a8fe0eb8",
@@ -98891,7 +99474,7 @@
    "cluster": "d439fd83fa75fc11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.44,
+   "hot": 10.61,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-12T04:21:30Z",
    "relevant": true,
@@ -99369,7 +99952,7 @@
    "cluster": "d505bfa61631993d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.84,
+   "hot": 9.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -101857,17 +102440,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-15T12:54:22Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 55,
+   "score": 28,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "d9e866e53ed714f3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.76
+   "hot": 25.76,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "da1271c2169d2dc3": {
    "id": "da1271c2169d2dc3",
@@ -102614,12 +103202,17 @@
    "domain_guess": "game",
    "added": "2026-12-15T19:44:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 5,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "dba007e148576570": {
    "id": "dba007e148576570",
@@ -106116,6 +106709,56 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "e2be922695da3bf2": {
+   "id": "e2be922695da3bf2",
+   "url": "https://arxiv.org/abs/2612.23838",
+   "title": "PrivGate: On-Device Disclosure Control against Cumulative Privacy Leakage in LLM Conversations",
+   "text": "LLM-based conversational agents are increasingly used for diverse tasks via cloud-hosted services, exposing users to privacy risks when sensitive contextual information is disclosed. In multi-turn interactions, disclosures that pose limited risk in isolation can accumulate into identifying profiles and make sensitive information attributable to a specific user. Existing prompt-side data-minimization methods largely process each request independently and therefore overlook this cross-turn risk. To address this challenge, we present PrivGate, an on-device disclosure-control layer that performs task-grounded data minimization under cumulative privacy constraints. It evaluates candidate disclosures against a compact ledger of prior releases along two axes, identifiability and potential harm, producing a task-preserving minimized prompt or blocking transmission when no feasible release exists. In a controlled cross-turn attack evaluation over 170 six-turn conversations, PrivGate markedly delays identity resolution across turns and reduces final unique identity resolution and sensitive attribution from 91.% for both metrics in the unprotected setting to 9.4% and 7.1%, respectively, substantially outperforming two prompt-side baselines without cross-turn tracking. It preserves 97.2% of unprotected accuracy on MedQA and 90.2% of unprotected utility on PUPA while removing all annotated task-irrelevant privacy facts. Deployment experiments demonstrate reliable local semantic analysis across several compact models, with mean end-to-end pipeline latencies of 0.95--2.67 s per turn on a laptop GPU. In agent-based simulations, interventions occur in 10.4% of user turns, most affected sessions resume, and extended sessions reach their objectives. These results support the effectiveness and on-device feasibility of session-aware disclosure control under the evaluated settings.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-15T06:27:05Z",
+   "authors": [
+    "Yaxuan Xie",
+    "Pengcheng Xia",
+    "Liu Wang",
+    "Haoyu Wang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.23838",
+    "categories": [
+     "cs.CR"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 96,
+   "kw_terms": [
+    "agent-based simulation",
+    "simulation",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "e2be922695da3bf2",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 56.32
+  },
   "e2e0d2d5b8461a04": {
    "id": "e2e0d2d5b8461a04",
    "url": "https://arxiv.org/abs/2607.21642",
@@ -106286,16 +106929,33 @@
    "domain_guess": "academic",
    "added": "2026-12-15T12:54:22Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 72,
+   "tags": [
+    "自动驾驶",
+    "场景生成",
+    "多智能体",
+    "仿真环境"
+   ],
+   "title_zh": "MARCS：用多智能体推理把 Waymo 真实驾驶场景自动转成 CARLA 仿真",
+   "summary_zh": "作者提出 MARCS 流水线，把 Waymo Open Motion Dataset 的真实驾驶场景自动转成 CARLA 里的 Scenic 程序。四个基于 GPT 6 Luna 的 LLM 智能体分工填写 YAML 模板，第五个智能体调用已验证行为库写出 Scenic 程序。在 46 个四路交叉口场景上，26 个需要让行的案例里 25 个仿真出了正确让行行为，优于基线的一次和少样本生成方法。",
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 54.37
+   "hot": 41.74,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "relevant": true,
+   "topics": [
+    "urban",
+    "framework",
+    "world-env"
+   ],
+   "score1": 62,
+   "score2": 82,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "e2f384caa48c7c68": {
    "id": "e2f384caa48c7c68",
@@ -112438,17 +113098,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-15T12:54:22Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 80,
+   "status": "filtered",
+   "llm": true,
+   "domain": "game",
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "f05f24c867b385c8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.96
+   "hot": 20.96,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "f0acb4c9236d2fe3": {
    "id": "f0acb4c9236d2fe3",
@@ -114255,6 +114920,42 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "f3d41e4a709db0a3": {
+   "id": "f3d41e4a709db0a3",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9PUjNQZkJ6MHRNSXVuSmxmZVc1MzlsNFJBbVVTczlwZGgwS1JhVVcwRS1sVFl1ai1NMFJmS05KNUJNX2JBUm42TkFRcWxtbTQ?oc=5",
+   "title": "E8 Expands Industrial Security With Ontology AI, Digital Twins to Guard Against Equipment Damage - 매일경제",
+   "text": "E8 Expands Industrial Security With Ontology AI, Digital Twins to Guard Against Equipment Damage 매일경제",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-16T00:56:47Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 68,
+   "kw_terms": [
+    "digital twin",
+    "digital twins",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 68,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "f3d41e4a709db0a3",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 62.53
+  },
   "f3e4fc8f2d931a08": {
    "id": "f3e4fc8f2d931a08",
    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IbkxLMGFGTWpESWxrczZmakVjSDUxX0NHZW1OdWctVjlETjRibFFJOUZad3UtREZOMFpCam14YnJqSEhJVXJGSFdyV1o0NVp1RTk1YzNwSHdLdEE?oc=5",
@@ -114616,6 +115317,61 @@
     "urban"
    ],
    "applied": false
+  },
+  "f4ef69e157209383": {
+   "id": "f4ef69e157209383",
+   "url": "https://arxiv.org/abs/2612.24593",
+   "title": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
+   "text": "As artificial intelligence agents become embedded in social and organisational infrastructure, understanding how their collective behaviour emerges and whether cooperation can be sustained amid complex interactions becomes increasingly important. Human societies develop cooperative norms and behaviours through social learning, sanctioning, and communication. Building on that, we develop a theory-driven pipeline that combines an agent-based model (ABM) grounded in cultural evolutionary theory and organisational studies and LLM simulations to test how these mechanisms shape collective outcomes among artificial agents. In a common-pool resource game, ABMs identify ecological conditions that favor cooperation, while LLM simulations show that social learning and collective norm formation can support cooperation, providing mechanistic explanations for agents' normative beliefs and group behaviours beyond default behavioural tendencies of different models. We then apply the pipeline to a job-market signaling game, asking how social learning shapes technological competition. We find that LLM agents adapt their market-dependent strategies, and social learning facilitates this adaptation, although its effects diverge from ABMs in some LLMs. These experiments demonstrate how theory-driven ABMs can guide experimental design and interpretation of emergent LLM behaviours. Our findings also suggest social learning and norm formation as mechanisms for cooperative artificial societies.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-15T14:46:35Z",
+   "authors": [
+    "Qiankun Zhong",
+    "Hiromu Yakura",
+    "Prateek Gupta",
+    "Thomas Eisenmann",
+    "Iyad Rahwan"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.24593",
+    "categories": [
+     "cs.MA",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "agent-based model",
+    "agent-based modeling",
+    "abm",
+    "simulation",
+    "llm",
+    "llms",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "f4ef69e157209383",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 63.51
   },
   "f5185a19a5d407c1": {
    "id": "f5185a19a5d407c1",
@@ -116283,13 +117039,31 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-15T12:54:22Z",
-   "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "status": "selected",
+   "llm": true,
+   "domain": "academic",
+   "score": 45,
+   "tags": [
+    "世界模型",
+    "仿真评估",
+    "策略学习"
+   ],
+   "title_zh": "Motus2：用世界模型统一策略、仿真与评估闭环",
+   "summary_zh": "CSDN 报道了 Motus2，称其用世界模型把策略、仿真与评估统一在一个闭环里。原文只有标题，没有给出方法细节、实验结果或数据。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 50,
+   "score2": 40,
+   "model2": "Qwen3.8-27B",
+   "applied": false,
+   "cluster": "f93c621cb4c49edf",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 23.64
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
@@ -118137,7 +118911,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.75
+   "hot": 11.73
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",
@@ -118391,6 +119165,42 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "fdee03918f5df971": {
+   "id": "fdee03918f5df971",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9VNEZ6X2ZObndJR2lWb2ZGNkhtR2g1NkdEV2NhaVlYeWFUdUVpYlRlZjNZZGNtdFNnQVctY0F0OTdEQ09tV3ZrRU9CaXBGNWttbjlyd0pMMA?oc=5",
+   "title": "OpenAI 联合马自达：多 AI 智能体仿真优化，将 CX-5 风阻降低9.3% - 产业链 - 光通信Pro",
+   "text": "OpenAI 联合马自达：多 AI 智能体仿真优化，将 CX-5 风阻降低9.3% - 产业链 光通信Pro",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-10T02:13:16Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 63,
+   "kw_terms": [
+    "仿真",
+    "ai",
+    "智能体"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-16T06:45:20Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 63,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "fdee03918f5df971",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 7.38
   },
   "fdf28120d80ba6ff": {
    "id": "fdf28120d80ba6ff",
