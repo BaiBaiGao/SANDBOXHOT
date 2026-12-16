@@ -1705,6 +1705,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "09b57a5651db52ac": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "domain": "game",
+   "score": 5,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "09d02b5430319d20": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -2328,6 +2342,28 @@
     "org"
    ],
    "applied": true
+  },
+  "0f7dc95c65968084": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "domain": "academic",
+   "score": 76,
+   "relevant": true,
+   "title_zh": "HabitSim：把习惯形成理论嵌入大模型，模拟短视频用户跨会话观看行为",
+   "summary_zh": "作者提出 HabitSim，一个习惯感知的大模型用户模拟器，用于替代昂贵的在线实验来评估短视频推荐策略。它基于经济学习惯形成理论，把会话内的满足效用和由历史习惯存量驱动的会话级习惯加成合成代理奖励，并用 GRPO 优化会话级观看时长轨迹。在两个真实数据集上，它超越了传统观看时长预测器和代表性 LLM 模拟器。",
+   "tags": [
+    "用户模拟",
+    "推荐系统",
+    "行为建模",
+    "LLM智能体"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior",
+    "economy"
+   ],
+   "applied": false
   },
   "0fa6272ca2cc0fa5": {
    "llm": true,
@@ -9210,6 +9246,20 @@
    "topics": [],
    "applied": false
   },
+  "3e450a7571944657": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "3e487ed38f911029": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -11573,6 +11623,28 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "4d6e23e305f142a3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "domain": "academic",
+   "score": 72,
+   "relevant": true,
+   "title_zh": "类型化决策大模型在交通中的实测：出行方式选择与信号灯控制的表现与边界",
+   "summary_zh": "作者评测了两类直接输出选项、概率和置信度的类型化决策大模型（Jev 与 GPT-6 Luna Decisions），覆盖出行方式预测和闭环交通信号控制。结果好坏参半：Swissmetro 上精度不如多项 logit，信号控制里部分场景有竞争力，难场景明显退化；与 MNL 做门控和概率融合可带来 2.3 和 5.8 个百分点的提升。",
+   "tags": [
+    "出行选择",
+    "交通信号控制",
+    "LLM评测"
+   ],
+   "status": "selected",
+   "topics": [
+    "urban",
+    "eval",
+    "human-behavior"
+   ],
+   "applied": true
+  },
   "4d713a090364fbf7": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -12447,6 +12519,20 @@
    "score1": 42,
    "score2": 55,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "51b04a8fa1730e9b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "domain": "game",
+   "score": 8,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "51b4ef58897edacf": {
@@ -14809,6 +14895,29 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "60a7290887065d74": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "domain": "academic",
+   "score": 44,
+   "relevant": true,
+   "title_zh": "CSDN 对比世界模型两大流派：DreamZero 规划派与 DreamDojo 仿真派",
+   "summary_zh": "CSDN 文章把世界模型分成规划派与仿真派，分别以 DreamZero 和 DreamDojo 为代表做对比。材料只有标题，没有给出方法细节、实验数据或开源情况。",
+   "tags": [
+    "世界模型",
+    "仿真环境",
+    "技术综述"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 52,
+   "score2": 35,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "60c1880c6f103fa8": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -15584,6 +15693,20 @@
    "score1": 62,
    "score2": 30,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "66e8a7209daf8feb": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "66f1e888edf1c91d": {
@@ -17239,6 +17362,20 @@
    ],
    "applied": false
   },
+  "6fed7819fb11b0c8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "domain": "game",
+   "score": 5,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "6ff4a7a90169157c": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -17859,6 +17996,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "744027e9c36633ac": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "domain": "academic",
+   "score": 66,
+   "relevant": true,
+   "title_zh": "LLM 辅助结构化综述：为社交媒体推荐系统的智能体仿真梳理 41 篇文献与四阶段平台抽象",
+   "summary_zh": "作者为构建社交媒体用户与平台交互的 ABM 做准备，用 LLM 辅助提取并人工核对了 41 篇横跨推荐系统、社交媒体、仿真与智能体的文献。他们发现多数仿真模型把平台策展简化成单一排序规则，24 个仿真/观点动力学模型里有 11 个只用合成数据。综述提出检索、相关性打分、多样性重排、策略过滤四阶段抽象，并给出五个研究缺口。",
+   "tags": [
+    "社会仿真",
+    "推荐算法",
+    "文献综述",
+    "ABM"
+   ],
+   "status": "selected",
+   "topics": [
+    "social-sim",
+    "framework",
+    "eval"
+   ],
+   "applied": false
+  },
   "745be6574136fa99": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -18399,6 +18559,20 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "790ecfcc4d7885b7": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "domain": "application",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "7929f2217d56542d": {
    "llm": true,
@@ -22343,6 +22517,20 @@
    "topics": [],
    "applied": false
   },
+  "9225170b8e4b3397": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "domain": "platform",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "922aefc032c3d951": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -22775,6 +22963,30 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "94a3307e52cbd77d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "domain": "platform",
+   "score": 42,
+   "relevant": true,
+   "title_zh": "CSDN 实战文：用世界模型统一多智能体策略的训练、仿真与评估",
+   "summary_zh": "材料只有标题，未给出具体框架、实验规模或结果。从标题看是讲用世界模型把多智能体策略的训练、仿真和评估放在同一套环境里做的设计与实践。",
+   "tags": [
+    "世界模型",
+    "多智能体",
+    "训练仿真"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 45,
+   "score2": 40,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "94b68aae463969ef": {
@@ -23764,6 +23976,30 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "9866b716572f61b6": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:16Z",
+   "domain": "platform",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "InSpatio-R2S2R 开源真机到仿真再回真机的机器人操作学习系统",
+   "summary_zh": "alphaXiv 上出现 InSpatio-R2S2R，一个开源的 real-to-sim-to-real 系统，用于在仿真中学习机器人操作技能再迁回真机。材料只有标题，没有给出方法细节、实验规模或开源地址。",
+   "tags": [
+    "机器人仿真",
+    "开源框架",
+    "仿真到真机"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 52,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "9882d1af5aaeedfa": {
@@ -26809,6 +27045,20 @@
    "topics": [],
    "applied": false
   },
+  "aa46b901005207ed": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "domain": "game",
+   "score": 5,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "aa767d1260bdd08a": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -28525,6 +28775,27 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "b506d49fa5d5ca3e": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "domain": "academic",
+   "score": 66,
+   "relevant": true,
+   "title_zh": "用大模型智能体直接改写自动驾驶网络权重：从基准到真车验证",
+   "summary_zh": "作者把权重空间编程（WSP）用在自动驾驶上：一个 LLM 智能体读取训练好的网络权重，理解各部分功能后直接改几个权重，不做梯度下降重训。在 nuScenes 上它把 UniAD 的开环规划误差降低 9%，在 HUGSIM 闭环里也能改善未见过的场景，最后在 1:6 真车回放测试中把静止起步成功率从 17% 提到 92%。",
+   "tags": [
+    "自动驾驶",
+    "权重编辑",
+    "闭环仿真"
+   ],
+   "status": "selected",
+   "topics": [
+    "urban",
+    "eval"
+   ],
+   "applied": true
+  },
   "b510585a0eb4d8c8": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -29255,6 +29526,31 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "b9c72c3f634fd94b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "domain": "academic",
+   "score": 66,
+   "relevant": true,
+   "title_zh": "多智能体混合智能框架自动生成污水处理厂数字孪生并优化低碳运行",
+   "summary_zh": "作者提出一个多智能体混合智能框架，把机理模型与检索增强的工程知识库结合，自动生成污水处理厂数字孪生，用于仿真、诊断和控制策略优化。在进水扰动场景下，框架能诊断工艺异常，并找到保持出水达标同时降低能耗与温室气体排放的运行策略。",
+   "tags": [
+    "数字孪生",
+    "多智能体",
+    "过程仿真",
+    "工程应用"
+   ],
+   "status": "selected",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 58,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "b9e66319622db342": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -29291,6 +29587,20 @@
    "score1": 58,
    "score2": 30,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "ba490cbc2be49b2b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "domain": "application",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "ba6342ba7cb10dd9": {
@@ -29780,6 +30090,30 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "beaaa11d79631902": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "domain": "academic",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "RuleForge：用仿真器打分作可验证奖励，训练模型写出调度启发式规则库",
+   "summary_zh": "框架让写作模型针对当前规则库覆盖不到的调度目标生成优先级规则，在仿真器里用录制的负载轨迹打分，保留最能提升规则库的候选，并用 Shapley 值的 library credit 作为训练奖励，重复规则得零分。目标是得到一组互补的启发式而非单条通用规则。",
+   "tags": [
+    "调度启发式",
+    "可验证奖励",
+    "仿真打分"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework",
+    "eval"
+   ],
+   "score1": 58,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "bf25b21fed22e0df": {
@@ -31118,6 +31452,29 @@
    "topics": [],
    "applied": false
   },
+  "c6dcc8acac9b07f4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "domain": "academic",
+   "score": 74,
+   "relevant": true,
+   "title_zh": "Parametric Humans：把人格、认知与情绪状态整合成可注入大模型的参数化人模型",
+   "summary_zh": "作者梳理了用大模型模拟人格的文献，发现人格、黑暗特质、认知能力、精神病理、记忆、动机与情绪各自被研究过，但没有工作把它们整合成一个人模型。他们提出 parametric human，用稳定特质向量加随时间演化的状态，通过文本、激活引导和解码参数每一步注入大模型，并给出验证人格真实性的协议。",
+   "tags": [
+    "人格建模",
+    "生成式智能体",
+    "心理仿真",
+    "LLM"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior",
+    "generative-agents",
+    "eval"
+   ],
+   "applied": false
+  },
   "c6e225ee1cfd54d7": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -31499,6 +31856,29 @@
    ],
    "score1": 58,
    "score2": 72,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "c98539eb78a19afa": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "domain": "business",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "光轮智能发布具身智能强化学习仿真环境",
+   "summary_zh": "光轮智能发布面向具身智能强化学习的仿真环境，消息由证券之星转载。材料只有标题，没有环境规模、任务类型或开放方式的信息。",
+   "tags": [
+    "具身智能",
+    "仿真环境",
+    "强化学习"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 45,
+   "score2": 25,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -34312,6 +34692,20 @@
    "topics": [],
    "applied": false
   },
+  "d9e866e53ed714f3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:58Z",
+   "domain": "academic",
+   "score": 28,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "da1271c2169d2dc3": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -34595,6 +34989,20 @@
    "score1": 55,
    "score2": 85,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "db9f55f5a6da5f45": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "domain": "game",
+   "score": 5,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "dba007e148576570": {
@@ -35819,6 +36227,32 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "e2f22621263b2a98": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "domain": "academic",
+   "score": 72,
+   "relevant": true,
+   "title_zh": "MARCS：用多智能体推理把 Waymo 真实驾驶场景自动转成 CARLA 仿真",
+   "summary_zh": "作者提出 MARCS 流水线，把 Waymo Open Motion Dataset 的真实驾驶场景自动转成 CARLA 里的 Scenic 程序。四个基于 GPT 6 Luna 的 LLM 智能体分工填写 YAML 模板，第五个智能体调用已验证行为库写出 Scenic 程序。在 46 个四路交叉口场景上，26 个需要让行的案例里 25 个仿真出了正确让行行为，优于基线的一次和少样本生成方法。",
+   "tags": [
+    "自动驾驶",
+    "场景生成",
+    "多智能体",
+    "仿真环境"
+   ],
+   "status": "selected",
+   "topics": [
+    "urban",
+    "framework",
+    "world-env"
+   ],
+   "score1": 62,
+   "score2": 82,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "e2f384caa48c7c68": {
    "llm": true,
@@ -37911,6 +38345,20 @@
    ],
    "applied": true
   },
+  "f05f24c867b385c8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:40:38Z",
+   "domain": "game",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "f0acb4c9236d2fe3": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -39233,6 +39681,29 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "f93c621cb4c49edf": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-16T06:41:11Z",
+   "domain": "academic",
+   "score": 45,
+   "relevant": true,
+   "title_zh": "Motus2：用世界模型统一策略、仿真与评估闭环",
+   "summary_zh": "CSDN 报道了 Motus2，称其用世界模型把策略、仿真与评估统一在一个闭环里。原文只有标题，没有给出方法细节、实验结果或数据。",
+   "tags": [
+    "世界模型",
+    "仿真评估",
+    "策略学习"
+   ],
+   "status": "selected",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 50,
+   "score2": 40,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "f941a1a14faa0113": {
@@ -41366,6 +41837,27 @@
    "applied": true,
    "model": "GLM-5.3",
    "at": "2026-11-24T21:28:02Z"
+  },
+  "0f7dc95c65968084": {
+   "title_zh": "HabitSim：把习惯形成理论嵌入大模型，模拟短视频用户跨会话观看行为",
+   "summary_zh": "作者提出 HabitSim，一个习惯感知的大模型用户模拟器，用于替代昂贵的在线实验来评估短视频推荐策略。它基于经济学习惯形成理论，把会话内的满足效用和由历史习惯存量驱动的会话级习惯加成合成代理奖励，并用 GRPO 优化会话级观看时长轨迹。在两个真实数据集上，它超越了传统观看时长预测器和代表性 LLM 模拟器。",
+   "abstract_zh": "大模型让用户模拟成为评估推荐策略的一种可行方式，可以省去昂贵的在线实验。短视频推荐尤其难模拟：用户在一次访问中连续观看视频序列，跨会话又表现出持续的消费模式。现有基于 LLM 的模拟器靠提示或 token 级微调来建模单次交互或单会话响应，训练目标里没有考虑跨会话的行为一致性。\n\n作者先分析纵向短视频日志，发现用户的消费强度存在明显的跨会话持续性。据此他们借用经济学中的习惯形成理论，即过去的消费会累积成习惯存量并影响当前效用，提出 HabitSim。它构造一个代理奖励，把会话内的凹性满足效用和由用户历史习惯存量决定的会话级习惯加成结合在一起。为了让参数估计在真实交互日志上可靠，作者加了多任务去噪模块，从带噪声的点击和完播反馈中提取校准过的参与度目标，并设计了可靠性加权的混合奖励，按用户级数据量在群体级和个性化效用参数之间插值。\n\n训练上，HabitSim 先做监督微调初始化，再用 Group Relative Policy Optimization（GRPO）优化会话级观看时长轨迹。在两个真实数据集上的实验表明，它在视频级、会话级和分布级指标上都优于传统观看时长预测器和代表性 LLM 模拟器，同时能为下游策略分析和冷启动推荐提供有信息量的信号。",
+   "why": "它把经济学习惯形成理论显式地写进 LLM 用户模拟器的训练目标，解决了跨会话行为一致性这个现有模拟器没建模的问题，对做推荐系统仿真和策略评估的人是可直接借鉴的思路。",
+   "topics": [
+    "human-behavior",
+    "economy"
+   ],
+   "resources": [
+    {
+     "type": "model",
+     "name": "HabitSim 论文",
+     "url": "https://arxiv.org/pdf/2612.21573"
+    }
+   ],
+   "validation": "real_data",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-16T06:41:26Z"
   },
   "0fc6fd9e1ddf0bb2": {
    "title_zh": "HIPPO-Video：用大模型模拟观看历史构建个性化视频高亮数据集",
@@ -46017,6 +46509,28 @@
    "model": "GLM-5.3",
    "at": "2026-11-27T22:08:40Z"
   },
+  "4d6e23e305f142a3": {
+   "title_zh": "类型化决策大模型在交通中的实测：出行方式选择与信号灯控制的表现与边界",
+   "summary_zh": "作者评测了两类直接输出选项、概率和置信度的类型化决策大模型（Jev 与 GPT-6 Luna Decisions），覆盖出行方式预测和闭环交通信号控制。结果好坏参半：Swissmetro 上精度不如多项 logit，信号控制里部分场景有竞争力，难场景明显退化；与 MNL 做门控和概率融合可带来 2.3 和 5.8 个百分点的提升。",
+   "abstract_zh": "类型化决策模型是一类大语言模型，不生成长篇文字解释，直接返回选中的选项、概率分布和置信度，为交通决策提供了一个轻量接口。作者搭建了一个评测框架，覆盖两个任务：出行方式选择预测和闭环交通信号控制，把 Jev 和 GPT-6 Luna Decisions 两个类型化模型与传统的交通方法、强化学习以及四个聊天式大模型做对比。\n\n在 Swissmetro 数据集上，采用观测选择（observed-choice）的表述方式时，类型化模型的精度低于多项 logit（MNL），而且精度对输入表示、问题措辞和选项顺序非常敏感，波动很大。在四个模拟交通网络中，Jev 在两个场景里取得了有竞争力的车辆等待时间，GPT Decisions 在一个真实地图的单路口上拿到了最低的等待时间和停车车辆数；但在更难的三路口网络中，两个模型的表现都明显变差。推理延迟和 API 成本低于测试的聊天式大模型。\n\n作者又在 London Passenger Mode Choice 数据集上检验置信度能否区分正确与错误的决策，并评测了两种与 MNL 结合的策略：门控回退（gated fallback）和加权概率融合，分别带来 2.3 和 5.8 个百分点的提升。研究贡献了一个跨任务基准和一个利用概率信息的评测框架，说明了通用类型化决策模型在交通领域能做什么、做不到什么、在什么条件下可用。",
+   "why": "它给想用大模型做交通仿真的从业者划了清晰的可用边界：类型化模型单独用不如传统方法，但置信度加概率融合的组合策略有实测增益，且延迟和成本更低，这套跨任务基准和评测框架可以直接复用。",
+   "topics": [
+    "urban",
+    "eval",
+    "human-behavior"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "arXiv 论文 PDF",
+     "url": "https://arxiv.org/pdf/2611.22926"
+    }
+   ],
+   "validation": "real_data",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-16T06:41:48Z"
+  },
   "4d736c9334603d12": {
    "title_zh": "DGDPO：用诊断加治疗循环动态优化 LLM 用户画像，让推荐系统仿真更贴近真人",
    "summary_zh": "作者提出 DGDPO 框架，解决 LLM 用户模拟器的两个问题：画像静态单步构建不准、交互只有单轮不真实。框架在每轮循环里先用诊断模块找出画像缺陷，再用治疗模块生成针对性修改建议。它还首次把用户画像与序列推荐器结合，让两者在多轮交互中互相适应。三个真实数据集上的实验验证了有效性。",
@@ -49133,6 +49647,28 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-26T00:35:04Z"
+  },
+  "744027e9c36633ac": {
+   "title_zh": "LLM 辅助结构化综述：为社交媒体推荐系统的智能体仿真梳理 41 篇文献与四阶段平台抽象",
+   "summary_zh": "作者为构建社交媒体用户与平台交互的 ABM 做准备，用 LLM 辅助提取并人工核对了 41 篇横跨推荐系统、社交媒体、仿真与智能体的文献。他们发现多数仿真模型把平台策展简化成单一排序规则，24 个仿真/观点动力学模型里有 11 个只用合成数据。综述提出检索、相关性打分、多样性重排、策略过滤四阶段抽象，并给出五个研究缺口。",
+   "abstract_zh": "社交媒体的信息流由推荐系统生成，而推荐系统又从它自己塑造的用户行为中学习，所以信息流算法的效果没法靠短期实验或把算法当成固定过滤器的模型读出来。智能体模型（ABM）能表达这种耦合，但相关文献分成两派：观点动力学模型用风格化的算法，推荐系统模拟器则用简单的用户。作者在 Web of Science 和 Scopus 上检索了推荐系统、社交媒体、仿真与智能体交叉领域的 41 篇论文，用大语言模型从每篇中提取信息，再对照全文人工核查。语料被组织成五个主题，作者还记录了各模型如何使用实证数据：在 24 篇主要贡献是仿真或观点动力学模型的论文里，有 11 篇只依赖合成数据。基于已发表的工业推荐系统描述，作者提出平台策展的四阶段抽象：候选检索、相关性打分、多样性重排和策略过滤。被综述的模型没有一个同时包含全部四个阶段，大多数把策展简化为单一的排序或选择规则。综述最后列出五个研究缺口、由此得出的设计准则，以及这些准则在配套模型构建过程中如何被修订。局限在于这是为后续 ABM 做的准备工作，配套模型本身不在本文范围内。",
+   "why": "它给想建模平台推荐与用户行为耦合的研究者提供了一份经过 LLM 提取加人工核对的文献地图，四阶段策展抽象可以直接拿来设计 ABM 里的平台智能体，五个缺口也指明了哪里值得做。",
+   "topics": [
+    "social-sim",
+    "framework",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "arXiv 论文 PDF",
+     "url": "https://arxiv.org/pdf/2612.20599"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-16T06:42:02Z"
   },
   "748a0788900c8286": {
    "title_zh": "人流数字孪生框架预测引入移动服务对公园游客流动的影响",
@@ -54991,6 +55527,21 @@
    "model": "GLM-5.3",
    "at": "2026-11-28T13:20:37Z"
   },
+  "b506d49fa5d5ca3e": {
+   "title_zh": "用大模型智能体直接改写自动驾驶网络权重：从基准到真车验证",
+   "summary_zh": "作者把权重空间编程（WSP）用在自动驾驶上：一个 LLM 智能体读取训练好的网络权重，理解各部分功能后直接改几个权重，不做梯度下降重训。在 nuScenes 上它把 UniAD 的开环规划误差降低 9%，在 HUGSIM 闭环里也能改善未见过的场景，最后在 1:6 真车回放测试中把静止起步成功率从 17% 提到 92%。",
+   "abstract_zh": "神经网络在特定场景失效时，常规做法是收集更多该场景的数据再重训。这篇论文尝试另一条路：权重空间编程（WSP）。一个大语言模型智能体读取已训练网络的权重，弄清网络各部分在做什么，然后直接编辑少量权重，不经过梯度下降。\n\n作者把 WSP 用到自动驾驶网络的开环和闭环测试上。研究对象选了两个：UniAD，因为它是最常用的端到端规划器之一；Qwen-Drive，因为视觉语言驾驶是自动驾驶领域的新方向。在 nuScenes 基准上，WSP 把 UniAD 的开环规划误差降低 9%，但这个改进没有迁移到 HUGSIM 模拟器的闭环驾驶上。当智能体改为在 HUGSIM 闭环环境里直接编辑 UniAD 时，驾驶在留出场景上也有改善，这些场景是别的街道但同类交通。\n\n接着作者问了一个更难的问题：编辑能否迁移到智能体从未见过的交通状况？做法是让智能体只在 HUGSIM 四种交通类型（easy、medium、hard、extreme）之一里调 UniAD，然后在其余三种里测试。结果是增益能迁移到相似的交通类型，迁移不到差异大的类型。\n\n最后作者把 WSP 用到 Qwen-Drive 上，在一辆真实的 1:6 模型车上验证。在录制驾驶的回放中，编辑让车辆在 92% 的帧里能从静止起步（原来只有 17%），红灯时停在停止线后的比例从 79% 提到 81%。他们还在车本身上做了闭环测试。",
+   "why": "它展示了一条不重训就修复网络失效的路径，并且诚实地报告了开环改进不迁移到闭环、跨交通类型迁移有限这些负面结果，对做仿真推演和模型修复的人都值得看。",
+   "topics": [
+    "urban",
+    "eval"
+   ],
+   "resources": [],
+   "validation": "real_data",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-16T06:42:10Z"
+  },
   "b5176282f285fe97": {
    "title_zh": "Plurai 融资 1300 万美元，为可信自改进 AI 智能体搭建仿真基础设施",
    "summary_zh": "Plurai 完成 1300 万美元融资，目标是搭建仿真基础设施，用于训练和验证可信、能自我改进的 AI 智能体。消息来自 Yahoo Finance 的报道，目前只有标题信息，具体技术方案和产品细节尚未披露。",
@@ -55341,6 +55892,27 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-24T11:10:59Z"
+  },
+  "b9c72c3f634fd94b": {
+   "title_zh": "多智能体混合智能框架自动生成污水处理厂数字孪生并优化低碳运行",
+   "summary_zh": "作者提出一个多智能体混合智能框架，把机理模型与检索增强的工程知识库结合，自动生成污水处理厂数字孪生，用于仿真、诊断和控制策略优化。在进水扰动场景下，框架能诊断工艺异常，并找到保持出水达标同时降低能耗与温室气体排放的运行策略。",
+   "abstract_zh": "污水处理厂面临两重压力：既要满足严格的出水标准，又要降低能耗和温室气体排放。机理工艺模型为评估处理性能与排放提供了严谨基础，但在非线性动态、扰动和多目标冲突下，缺少可扩展的决策框架把模型输出、运行数据和工程知识转化为可执行策略，实际应用受限。作者为此开发了一个多智能体混合智能框架，首次实现通过自动生成污水处理数字孪生来完成知识引导的自动化仿真、诊断和控制策略优化。框架把机理建模与检索增强的工程知识库结合，支撑数字孪生生成和领域一致的推理。多个配备专门领域技能和工具的智能体在人类监督下协同工作，负责编排仿真、解读输出并评估运行调整方案。作者用三个场景演示框架能力：生成数字孪生、在进水扰动下诊断工艺异常并实施纠正控制、以及多目标控制优化。结果表明框架能诊断工艺异常，并找到保持出水达标同时降低能耗与温室气体排放的运行策略。作者认为，通过在机理仿真之上进行透明、知识引导的推理，该框架把污水处理建模从传统的情景分析推向更高效、更有韧性、更低碳的运行。材料未报告与真实厂数据的定量对比，验证强度不明。",
+   "why": "它示范了如何用多智能体编排机理仿真加检索增强知识库，自动生成领域数字孪生并做多目标运行优化，这套做法可迁移到其他有成熟机理模型的工业流程仿真场景。",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文",
+     "url": "https://arxiv.org/pdf/2612.21545"
+    }
+   ],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-16T06:41:55Z"
   },
   "bae246750698a18e": {
    "title_zh": "LLM 消费者行为理论：为智能体市场中的消费决策建立新的研究框架",
@@ -56113,6 +56685,28 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-30T11:55:41Z"
+  },
+  "c6dcc8acac9b07f4": {
+   "title_zh": "Parametric Humans：把人格、认知与情绪状态整合成可注入大模型的参数化人模型",
+   "summary_zh": "作者梳理了用大模型模拟人格的文献，发现人格、黑暗特质、认知能力、精神病理、记忆、动机与情绪各自被研究过，但没有工作把它们整合成一个人模型。他们提出 parametric human，用稳定特质向量加随时间演化的状态，通过文本、激活引导和解码参数每一步注入大模型，并给出验证人格真实性的协议。",
+   "abstract_zh": "大模型越来越多地被用来模拟人：社会科学实验里的虚拟被试、游戏和训练场景里的角色、仿真社会里的智能体。但大多数工作里，一个人只是一段简短的 prompt 描述，心理学层面完全隐含在语言模型内部。作者先综述了用大模型建模人格的文献，指出人格、黑暗特质、认知能力、精神病理、记忆、动机和情绪都各自被研究过，却没有一项工作把它们整合成统一的人模型。\n\n他们提出 parametric human 来填补这个空缺。一个 persona 是一组稳定特质构成的向量，包括 HEXACO 六个人格维度、黑暗四联征、一般认知能力和分裂质（一种精神病倾向特质），这些特质从一个带人口相关结构的分布中采样。同时 persona 还有一个随仿真时间演化的状态，包括稳态动机、核心情绪、记忆和状态层面的分裂程度。一个控制层用来自心理学的显式方程更新状态，并在每一步把它编译成语言模型的条件输入，途径有三种：文本、激活引导（activation steering）和解码参数。作者还设计了一个基于项目反应理论（IRT）的门控机制，让 persona 的认知表现与同等能力的人类一致。\n\n论文最后提出了一个验证协议，用来检验生成 persona 的真实性，但摘要中没有报告验证结果。",
+   "why": "它把散落在各处的人格、认知、情绪建模整合成一个可计算的人模型，并给出文本、激活引导、解码参数三条注入大模型的具体通道，对需要更可信虚拟被试或仿真社会智能体的研究者是可直接借鉴的方案。",
+   "topics": [
+    "human-behavior",
+    "generative-agents",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文 PDF",
+     "url": "https://arxiv.org/pdf/2612.19303"
+    }
+   ],
+   "validation": "none",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-16T06:41:34Z"
   },
   "c6fd0694b18109c4": {
    "title_zh": "用统计模型检测评估在 Mesa ABM 中引入 LLM 智能体决策的可行性",
@@ -58567,6 +59161,33 @@
    "model": "GLM-5.3",
    "at": "2026-11-30T02:04:27Z"
   },
+  "e2f22621263b2a98": {
+   "title_zh": "MARCS：用多智能体推理把 Waymo 真实驾驶场景自动转成 CARLA 仿真",
+   "summary_zh": "作者提出 MARCS 流水线，把 Waymo Open Motion Dataset 的真实驾驶场景自动转成 CARLA 里的 Scenic 程序。四个基于 GPT 6 Luna 的 LLM 智能体分工填写 YAML 模板，第五个智能体调用已验证行为库写出 Scenic 程序。在 46 个四路交叉口场景上，26 个需要让行的案例里 25 个仿真出了正确让行行为，优于基线的一次和少样本生成方法。",
+   "abstract_zh": "自动驾驶系统在仿真里测试，前提是场景要贴近真实交通，但手写场景费时且覆盖面窄。作者提出端到端流水线 MARCS，从 Waymo Open Motion Dataset 出发生成 CARLA 仿真。做法上，流水线先把带标注的真实驾驶场景转成 Scenic 程序，用的是 WOMD-Reasoning 数据集，它把每个场景用自然语言问答描述出来。四个基于 GPT 6 Luna 的 LLM 智能体分别负责环境、自车、周围车辆和交互，各自通过固定的 YAML 模板逐步填写仿真要素。之后一个规则步骤把填好的 YAML 转成仿真器可用的规格，第五个智能体再调用一个已验证驾驶行为库，据此写出 Scenic 程序。评估在 46 个四路交叉口案例上进行，包含左转、右转和让行这类复杂自车动作。26 个需要车辆让行的案例里，25 个仿真出了正确的让行行为。作者还把 MARCS 和用前沿 LLM 的一次、少样本基线做了对比，基线的 Scenic 代码生成连一些简单场景都跑不起来，MARCS 表现更好。作者认为这说明多智能体流水线能生成可靠、经过验证的真实驾驶场景 3D 仿真。局限方面材料未展开讨论。",
+   "why": "它给仿真推演从业者一个可复用的思路：用多个分工的 LLM 智能体加固定模板和已验证行为库，把真实数据自动转成可执行的仿真场景，比直接让 LLM 生成代码可靠得多。",
+   "topics": [
+    "urban",
+    "framework",
+    "world-env"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "WOMD-Reasoning 数据集",
+     "url": "https://arxiv.org/pdf/2612.22690"
+    },
+    {
+     "type": "project",
+     "name": "MARCS 论文",
+     "url": "https://arxiv.org/pdf/2612.22690"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-16T06:41:41Z"
+  },
   "e32658318982011d": {
    "title_zh": "用大模型智能体模拟居民参与式城市规划，在北京两个真实片区生成用地方案",
    "summary_zh": "作者提出一个基于大模型的多智能体协作框架，用 LLM 扮演规划师和数千名背景各异的居民，通过社区讨论和鱼缸式发言机制迭代修改用地规划。方法部署在北京两个真实片区，居民满意度和包容性指标达到最优，服务可达性和生态指标上超过人类专家。",
@@ -60520,6 +61141,20 @@
    "model": "GLM-5.3",
    "at": "2026-11-22T07:13:21Z"
   },
+  "f93c621cb4c49edf": {
+   "title_zh": "Motus2：用世界模型统一策略、仿真与评估闭环",
+   "summary_zh": "CSDN 报道了 Motus2，称其用世界模型把策略、仿真与评估统一在一个闭环里。原文只有标题，没有给出方法细节、实验结果或数据。",
+   "abstract_zh": "这条材料来自 CSDN，标题为“Motus2：用世界模型统一策略、仿真与评估闭环”。材料正文没有内容，只有标题本身，无法确认 Motus2 的具体做法、实验设置和结果。从标题看，它主张用世界模型把策略生成、仿真推演和评估三个环节接成一个闭环，但这是标题层面的表述，细节需要看原始论文或项目页。",
+   "why": "标题指向“世界模型统一策略、仿真与评估”这一方向，与沙盘推演的仿真和评估环节直接相关，但材料只有标题，需要找到原文才能判断是否值得跟进。",
+   "topics": [
+    "world-env"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-16T06:42:15Z"
+  },
   "f941a1a14faa0113": {
    "title_zh": "计算图灵测试显示：校准后的大模型文本仍与人类语言存在系统性差异",
    "summary_zh": "作者提出“计算图灵测试”验证框架，用可检测性、语义相似度和可解释语言特征评估大模型文本的人类相似度。他们比较九个开源大模型和五种校准策略，任务是复现 X、Bluesky 和 Reddit 上的用户互动。结果显示校准后大模型输出仍能被清晰区分，尤其在情感表达上。",
@@ -61386,6 +62021,15 @@
    "validation": "与智能体的真实原型做行为对齐评估，并报告利率预测准确率，具体对比方式和误差数字未说明。",
    "limits": "未说明",
    "reuse": "作者称这是少数用 LLM 智能体模拟大规模真实会议的工作，可作为后续研究的 benchmark。代码和数据是否公开未说明。"
+  },
+  "0f7dc95c65968084": {
+   "question": "如何用 LLM 模拟短视频推荐场景下的用户行为，尤其是跨 session 的消费习惯一致性问题，以替代昂贵的在线实验来评估推荐策略。",
+   "setup": "构建 habit-aware 的 LLM 用户模拟器 HabitSim，在两个真实短视频数据集上实验，模拟用户在单次访问内连续观看视频序列、跨多次访问保持消费强度。模型先经 supervised fine-tuning 初始化，未说明具体基座模型和数据规模。",
+   "method": "基于经济学习惯形成理论，把过去消费累积为 habit stock 影响当前效用；代理奖励由凹的 session 内满足效用加由历史 habit stock 决定的 session 级习惯加成构成。引入多任务去噪模块从噪声化的点击和完播反馈中提取校准的 engagement 目标，并用可靠性加权混合奖励在群体级和个性化效用参数间按用户数据量插值。训练用 GRPO 优化 session 级观看时长轨迹。",
+   "findings": "对纵向短视频日志的实证分析发现用户消费强度存在显著的跨 session 持续性。在两个真实数据集上，HabitSim 在 video 级、session 级和分布性指标上均超过传统观看时长预测器和代表性 LLM 模拟器，并为下游策略分析和冷启动推荐提供有效信号。",
+   "validation": "与两个真实数据集上的传统 watch-time 预测器和代表性 LLM 模拟器在 video 级、session 级、分布性指标上对比，未说明具体误差数字或消融强度。",
+   "limits": "未说明。",
+   "reuse": "可借鉴的方法包括 habit stock 代理奖励设计、多任务去噪提取 engagement 目标、可靠性加权混合奖励，以及用 GRPO 优化 session 级观看轨迹的训练流程。代码和数据未说明是否公开。"
   },
   "0fc6fd9e1ddf0bb2": {
    "question": "解决个性化视频高亮（personalized video highlighting）任务中数据缺乏个性化的问题：现有视频数据集多为孤立视频或简单文本查询，无法刻画用户行为的复杂性。",
@@ -63106,6 +63750,15 @@
    "limits": "未说明。",
    "reuse": "价值诱导（value prompting）加心理问卷测量的方法，以及将人类价值分布注入人群级仿真的做法，可直接借鉴。代码和数据未说明。"
   },
+  "4d6e23e305f142a3": {
+   "question": "通用 typed decision models（直接输出选项、概率分布和置信度、不生成长文本解释的 LLM）在交通决策任务里到底能不能用，在什么条件下能用。",
+   "setup": "覆盖出行方式选择预测和闭环交通信号控制两类任务。测试了两个 typed 模型 Jev 和 GPT-6 Luna Decisions，对比对象包括传统交通方法、强化学习、四个 chat LLM。数据集有 Swissmetro、London Passenger Mode Choice 和四个仿真交通路网（含一个真实地图单交叉口和一个三交叉口路网）。",
+   "method": "构建跨任务 benchmark，考察输入表示、问题表述和选项顺序对 typed 模型准确率的影响；在 London 数据集上检验置信度能否区分对错决策，并测试两种与 MNL 结合的机制：gated fallback 和加权概率融合。",
+   "findings": "在 Swissmetro 的 observed-choice 设定下，typed 模型准确率低于 MNL，且随输入表示、问题表述、选项顺序大幅波动。信号控制上，Jev 在两个场景取得有竞争力的等待时间，GPT Decisions 在一个真实地图单交叉口上取得最低等待时间和停车数，但两个模型在三交叉口路网上性能都下降。推理延迟和 API 成本低于测试的 chat LLM。与 MNL 结合时，gating 提升 2.3 个百分点，融合提升 5.8 个百分点。",
+   "validation": "与 MNL、强化学习、chat LLM 等基线在真实数据集（Swissmetro、London Passenger Mode Choice）和四个仿真路网上对比；置信度区分对错决策的检验也在 London 数据集上完成。未说明具体误差数值以外的统计强度。",
+   "limits": "typed 模型在 observed-choice 设定下不如 MNL，对输入表示、问题表述、选项顺序敏感；在更难的三交叉口路网上性能退化。",
+   "reuse": "作者提供了跨任务 benchmark 和概率感知评估框架，可直接用于评估 typed decision models 在交通任务中的表现；gated fallback 和概率融合两种与 MNL 结合的方法可复用。未说明是否开源代码。"
+  },
   "4d736c9334603d12": {
    "question": "解决 LLM 用户模拟器在推荐系统场景下的两个问题：用户画像构建静态且单步推理导致不准确不完整；推荐-反馈交互只有单轮，不符合真实场景。",
    "setup": "材料未说明具体智能体数量、环境细节和时间尺度。模拟器基于 LLM，与序列推荐器结合，在三个真实数据集上实验，数据集名称未说明。",
@@ -64248,6 +64901,15 @@
    "validation": "未说明。论文是定义与议程性质，未报告实验或与真实数据的对比。",
    "limits": "作者自述本文只定义对象、给出架构和议程，供后续系统、基准和实证研究使用，本身不含实证结果；具体局限未说明。",
    "reuse": "可直接借鉴的是其模块化多智能体架构设计、four-zones 四零评估框架，以及对网络安全 AI 评估应基于 digital twins、cyber ranges 和可审计证据的主张，可作为后续系统与基准设计的参考。"
+  },
+  "744027e9c36633ac": {
+   "question": "为构建社交媒体用户与平台推荐算法交互的智能体仿真（ABM）做文献准备，梳理推荐系统、社交媒体、仿真与智能体交叉领域的已有模型如何刻画平台内容策展。",
+   "setup": "综述性研究，非仿真实验。检索 Web of Science 和 Scopus，得到 41 篇论文，用 LLM 从每篇论文抽取信息，再人工对照全文核查。",
+   "method": "把语料按五个主题组织，记录各模型对实证数据的使用情况；并提出平台策展的四阶段抽象：candidate retrieval、relevance scoring、diversity re-ranking、policy filtering，依据是已发表的工业推荐系统描述。",
+   "findings": "在 24 篇主要贡献为仿真或观点动力学模型的论文中，11 篇仅依赖合成数据。没有任何被综述的模型同时包含四阶段策展，大多数把策展简化为单一排序或选择规则。综述最后给出五个研究空白及对应设计指南，并说明配套模型构建时如何修订这些指南。",
+   "validation": "LLM 抽取的信息经人工对照论文全文核查；四阶段抽象以已发表的工业推荐系统描述为依据。未说明其他定量验证。",
+   "limits": "材料未说明。",
+   "reuse": "四阶段平台策展抽象（candidate retrieval、relevance scoring、diversity re-ranking、policy filtering）可直接用作 ABM 中平台智能体的设计框架；五个研究空白和设计指南可指导后续建模。代码或数据集未说明。"
   },
   "748a0788900c8286": {
    "question": "预测引入新的移动设施（mobility introduction）后，公园等场所内游客流动和人数分布会如何变化。",
@@ -66454,6 +67116,15 @@
    "limits": "小模型上可信度可能下降；情绪感知会轻微削弱社会规范遵守。",
    "reuse": "未说明（材料未提及代码或数据发布）。"
   },
+  "b506d49fa5d5ca3e": {
+   "question": "神经网络在特定场景下失效时，传统做法是收集更多数据再训练。本文推演另一种方案：让 LLM 智能体直接读取并编辑已训练网络的少量权重，不用梯度下降，看这种权重空间编程（WSP）能否修复自动驾驶规划网络的失效行为。",
+   "setup": "研究对象是两个自动驾驶网络：端到端规划器 UniAD 和视觉语言驾驶模型 Qwen-Drive。评测环境包括 nuScenes 基准（开环）、HUGSIM 仿真器（闭环，含 easy、medium、hard、extreme 四种交通类型）以及一辆真实的 1:6 模型车。材料未说明使用的具体 LLM 型号和智能体数量。",
+   "method": "LLM 智能体读取训练好的网络权重，分析各部分网络的功能，然后直接编辑少量权重，不经过梯度下降再训练。",
+   "findings": "在 nuScenes 上，WSP 把 UniAD 的开环规划误差降低 9%，但该改进没有迁移到 HUGSIM 的闭环驾驶。改为在 HUGSIM 闭环中直接编辑 UniAD 后，驾驶在 held-out 场景（不同街道、同类交通）也有改善。智能体只在四种交通类型之一上调整 UniAD 时，增益能迁移到相似的交通类型，不能迁移到不相似的类型。在真实 1:6 模型车上对 Qwen-Drive 应用 WSP，回放已录驾驶数据时，车辆从静止起步的帧比例从 17% 提升到 92%，红灯时停在停止线后的比例从 79% 提升到 81%。编辑后的网络也在实车上做了闭环测试。",
+   "validation": "开环结果与 nuScenes 基准对比，闭环结果在 HUGSIM 的 held-out 场景和未见交通类型上测试，实车结果用回放对比编辑前后比例（17% 对 92%，79% 对 81%），并做了实车闭环验证。材料未说明统计显著性或重复次数。",
+   "limits": "开环改进（9%）不能迁移到闭环；编辑增益只在相似交通类型间迁移，不能泛化到差异大的交通条件；红灯停车提升幅度很小（79% 到 81%）。",
+   "reuse": "WSP 方法本身可借鉴：用 LLM 智能体读取网络权重、定位功能、直接编辑少量权重。实验设置（UniAD、Qwen-Drive、nuScenes、HUGSIM 四档交通类型）可作为复现框架。材料未说明是否公开代码或数据。"
+  },
   "b527f71069261b75": {
    "question": "研究 LLM 智能体在社交博弈中的行为，用桌游 Avalon 作为测试环境，考察智能体之间的协作与对抗行为。",
    "setup": "材料未说明智能体数量、环境细节和时间尺度。智能体是 LLM，通过 system prompt 引导其在 Avalon 游戏中行动，作者提出了一个专为 Avalon 设计的多智能体系统框架。",
@@ -66597,6 +67268,15 @@
    "validation": "通过激活分析确认用户方向可识别、与助手特质不同，并观察到激活强度与仿真真实度的关联，但未说明与真实用户数据或人类评估的定量对比。",
    "limits": "steering 会夸大用户行为，并覆盖个体用户画像；材料未说明其他局限。",
    "reuse": "user role vector 的提取方法（对比同对话双视角激活）和用该向量做 steering 的思路，未说明是否开源代码或数据。"
+  },
+  "b9c72c3f634fd94b": {
+   "question": "污水处理厂需要在满足严格出水标准的同时降低能耗和温室气体排放，但机理模型难以在非线性动态、扰动和多目标冲突下转化为可执行的操作策略，作者要解决这个问题。",
+   "setup": "多智能体混合智能框架，配备专门的领域技能和工具，在人类监督下协调工作；环境是自动生成的污水处理厂数字孪生；智能体数量和使用的具体大模型未说明。",
+   "method": "把机理过程模型与检索增强的工程知识库结合，支持数字孪生生成和领域一致的推理；协调的智能体负责编排仿真、解读输出、评估操作调整。",
+   "findings": "演示了数字孪生生成、进水扰动下的过程异常诊断与纠正控制、多目标控制优化；框架能诊断过程异常，找到保持出水达标同时降低能耗和温室气体排放的操作策略。具体数字未说明。",
+   "validation": "未说明。材料只提到通过数字孪生生成、异常诊断和多目标优化三个场景演示，没有与真实厂数据对比或消融实验的描述。",
+   "limits": "未说明。材料提到智能体在人类监督下工作，暗示需要人工介入，但没有明确列出局限。",
+   "reuse": "可借鉴的是机理模型加检索增强知识库生成数字孪生的框架设计，以及多智能体编排仿真、诊断、控制优化的工作流。代码和数据是否公开未说明。"
   },
   "bbc9b4d66e7e40f5": {
    "question": "LLM 驱动的智能体在日常决策场景中会表现出哪些基于社会人口学假设的隐性偏见，以及众包评审者会如何决定哪些偏见场景值得优先审查。",
@@ -66831,6 +67511,15 @@
    "validation": "CB 的内容臂用真实网页分析数据校准，但 PID controller 未针对真实人类的不可预测性校准，也未在真实流量上验证，作者称在 live traffic 上验证 EO 是关键下一步。",
    "limits": "所有结论仅基于 LLM-to-LLM 仿真，未经过真实人类用户验证。",
    "reuse": "EO 的三层治理架构（Contextual Bandit 选内容、PID 控制行为一致性、POMDP 信念追踪）可作为多智能体对话治理的参考设计，代码和数据未说明是否公开。"
+  },
+  "c6dcc8acac9b07f4": {
+   "question": "现有 LLM 模拟人的方法把人格隐含在提示词的简短描述里，心理学特征没有被整合成一个完整的人的模型。作者要提出一个把人格、黑暗特质、认知能力、精神病理、记忆、动机和情绪整合起来的参数化人类模型。",
+   "setup": "未说明具体智能体数量和环境。模型设定为：人格是一个稳定特质向量，包括 HEXACO 六个维度、Dark Tetrad、一般认知能力和分裂特质（disintegration，精神病倾向），从人群相关结构中采样得到；再加上随模拟时间演化的状态层，包括稳态动机、核心情感、记忆和状态层面的分裂特质。",
+   "method": "一个控制层用来自心理学的显式方程更新状态，每一步把状态编译为语言模型的条件输入，通过文本、activation steering 和解码参数三种方式注入；另有一个基于项目反应理论（item response theory）的门控机制，让人格的认知表现跟随同等能力人类的水平。",
+   "findings": "文献综述发现人格、黑暗特质、认知能力、精神病理、记忆、动机和情绪各自都被研究过，但没有现有工作把它们整合进同一个人模型。作者据此提出 parametric human 模型，并提出了验证人格真实性的协议。",
+   "validation": "作者提出了一个验证生成人格真实性的协议，但材料未说明该协议的具体内容和验证结果，也没有给出与真实数据的对比数字。",
+   "limits": "未说明。",
+   "reuse": "可借鉴的是人格向量的构成方式（HEXACO、Dark Tetrad、认知能力、disintegration 从人群相关结构采样）、用显式心理学方程驱动状态更新、以及通过文本、activation steering 和解码参数三层注入语言模型的机制。代码和数据未说明是否公开。"
   },
   "c6fd0694b18109c4": {
    "question": "在 ABM（agent-based models）中引入 LLM 驱动的智能体决策，会如何影响仿真的可靠性、计算成本和行为？",
@@ -67731,6 +68420,15 @@
    "validation": "未说明。论文只提出了评估方法，作为未来通过仿真和真实实现进行实证验证的基础，未报告实际验证结果。",
    "limits": "作者自己说明实证验证尚未完成，目前仅通过 3D mobility 案例展示潜力，缺少仿真和真实世界的实验数据。",
    "reuse": "可借鉴的是 holon 的三层架构设计（reasoning、communication、capabilities）和四类专用 holon 的划分方式，以及将 LLM 嵌入推理层做决策的做法。代码和数据未说明。"
+  },
+  "e2f22621263b2a98": {
+   "question": "手工编写自动驾驶仿真场景耗时且覆盖面窄，如何把真实驾驶数据自动转成 CARLA 仿真场景。",
+   "setup": "从 Waymo Open Motion Dataset 的标注真实驾驶场景出发，用 WOMD-Reasoning 数据集的自然语言问答描述场景。基于 GPT 6 Luna 设计四个 LLM 智能体（环境、自车、周围车辆、交互），各按固定 YAML 模板分步填写，再加一个规则步骤和第五个智能体生成 Scenic 程序。",
+   "method": "多智能体分工：四个智能体各自负责 CARLA 仿真的关键要素，逐步操作 YAML 模板；规则步骤把完成的 YAML 转成仿真器可用的规格，第五个智能体调用已验证驾驶行为库写出 Scenic 程序。",
+   "findings": "在 WOMD-Reasoning 的 46 个四路交叉口案例（含左转、右转、让行等复杂自车机动）上运行成功。26 个需要让行的案例中有 25 个仿真出正确的让行行为。与 one-shot 和 few-shot 基线相比，MARCS 优于基线的 Scenic 代码生成，基线在若干简单场景上仿真失败。",
+   "validation": "与使用前沿 LLM 的 one-shot 和 few-shot 基线管线在相同场景集上对比，MARCS 在多个基线失败的案例上仿真成功；未说明与真实交通数据的定量误差对比。",
+   "limits": "评估只覆盖 46 个四路交叉口案例，场景类型范围有限；未说明其他局限。",
+   "reuse": "WOMD-Reasoning 数据集、固定 YAML 模板加多智能体分步填写的流程、已验证驾驶行为库，可直接借鉴用于场景生成管线。"
   },
   "e32658318982011d": {
    "question": "传统参与式城市规划依赖经验丰富的规划专家，耗时且成本高，能否用 LLM 智能体模拟居民参与过程来生成城市地块的土地利用方案。",
@@ -68801,8 +69499,8 @@
    "a4ed1dfafff3f816",
    "3835f20732890a7d",
    "3775d7600b0e6473",
-   "f712dad26d4def88",
-   "a9a85fcb41e84458"
+   "744027e9c36633ac",
+   "f712dad26d4def88"
   ],
   "04a560ef92b97705": [
    "c327ff1c60ab9a79",
@@ -69210,6 +69908,13 @@
    "3b4f92832d18160f",
    "182e71ca4f407794"
   ],
+  "0f7dc95c65968084": [
+   "2ad3f59f9bf9c34f",
+   "04ec9875fe98aa04",
+   "1413a4ddc72a2582",
+   "0fc6fd9e1ddf0bb2",
+   "a325dd6e0ced6f34"
+  ],
   "0fa6272ca2cc0fa5": [
    "2406366e4b2e93b7",
    "5f14acf985c55152",
@@ -69220,9 +69925,9 @@
   "0fc6fd9e1ddf0bb2": [
    "0541b4d3134738d8",
    "a295251fe41cc0da",
+   "0f7dc95c65968084",
    "1465a55bff71e654",
-   "aaf4634d52196ac0",
-   "1413a4ddc72a2582"
+   "aaf4634d52196ac0"
   ],
   "0ff2720effe500f4": [
    "dffe5b6218143f26",
@@ -69324,17 +70029,17 @@
   ],
   "1259c1a3d97b125d": [
    "228357f33e93d541",
+   "c6dcc8acac9b07f4",
    "380cd9d6e38b5a37",
    "dd899f014d5ffd18",
-   "31ae75f36948c88b",
-   "a6e4538a563b13e6"
+   "31ae75f36948c88b"
   ],
   "12e01c2583b1406c": [
    "7d4c4c361809b7ce",
+   "f93c621cb4c49edf",
    "9882d1af5aaeedfa",
    "c77f3861f45a1958",
-   "4f0be4d4dee704a6",
-   "cc26a72944a48fb4"
+   "4f0be4d4dee704a6"
   ],
   "12f6125c2b6f37b3": [
    "1112027d5901b6f1",
@@ -70086,11 +70791,11 @@
    "d7e85a3c38702b15"
   ],
   "25efd8e8466dfd90": [
+   "744027e9c36633ac",
    "377e5c4fae95eae9",
    "1244abc79f2a8731",
    "8a958ebbb1c54eac",
-   "4d736c9334603d12",
-   "d92930fcc996cf26"
+   "4d736c9334603d12"
   ],
   "2644e5af4629c531": [
    "9d25417a3d92c202",
@@ -70118,7 +70823,7 @@
    "3775d7600b0e6473",
    "f802782cdb8d6f5d",
    "337e3a4a5a7bc05f",
-   "5d4d9019747b098f"
+   "744027e9c36633ac"
   ],
   "26ec496f58ca58e3": [
    "8134719a84a07917",
@@ -70290,10 +70995,10 @@
   ],
   "2ad3f59f9bf9c34f": [
    "45ec7679b69222da",
+   "0f7dc95c65968084",
    "93bd39d6037d71ca",
    "4751ecf297a616b0",
-   "965fbf68a01424fe",
-   "005659fa6599b1f6"
+   "965fbf68a01424fe"
   ],
   "2afe8c6941d4d2ab": [
    "d9cd081eaeb919b3",
@@ -70563,10 +71268,10 @@
   ],
   "3267ae0c43ad144a": [
    "5620a73c87bd97ec",
+   "f93c621cb4c49edf",
    "7d4c4c361809b7ce",
    "1112027d5901b6f1",
-   "c5a70dd0609bfa7e",
-   "12180247f6a5d271"
+   "c5a70dd0609bfa7e"
   ],
   "32ff9538845c3b8a": [
    "e1cc72e8f9ed637e",
@@ -70636,7 +71341,7 @@
    "31fde3164d228b7c",
    "18a0dc9a34751113",
    "3e955f2e5d3f38ca",
-   "922aefc032c3d951"
+   "744027e9c36633ac"
   ],
   "343827b25d121b9d": [
    "a12608633abde048",
@@ -70775,8 +71480,8 @@
    "045163ecd1444c47",
    "a03bc65bf1651083",
    "26cf1ab046ac0375",
-   "e134df5d6c9df5fb",
-   "34fef4aca9be81e9"
+   "744027e9c36633ac",
+   "e134df5d6c9df5fb"
   ],
   "3778a88ed217de5b": [
    "0e7a6e6b6f0e960f",
@@ -71017,11 +71722,11 @@
    "00d9f407e28f62f8"
   ],
   "3d348ffb9292490d": [
+   "f93c621cb4c49edf",
    "3267ae0c43ad144a",
    "12e01c2583b1406c",
    "1c9556dec7157d23",
-   "7d4c4c361809b7ce",
-   "e7f6a543c6212296"
+   "7d4c4c361809b7ce"
   ],
   "3d9de61a3afac4d1": [
    "13a0c3ba04fb07c9",
@@ -71601,8 +72306,8 @@
    "68629790b6213956",
    "ef1fba0c494d4d22",
    "07926ec76f99b571",
-   "31fde3164d228b7c",
-   "5c9655c70349b71b"
+   "744027e9c36633ac",
+   "31fde3164d228b7c"
   ],
   "4bb55e147cb05850": [
    "36419b1d54bddb36",
@@ -71651,7 +72356,7 @@
    "dae935835b9c9345",
    "07926ec76f99b571",
    "9e31cdca70a0d0e5",
-   "c9143a1f2ac2cace"
+   "744027e9c36633ac"
   ],
   "4c619e81ccd04b8c": [
    "63581cc1ecc301d8",
@@ -71687,6 +72392,13 @@
    "b0518dd9386e624b",
    "26cf1ab046ac0375",
    "8c8e4c55e91356cf"
+  ],
+  "4d6e23e305f142a3": [
+   "cd7179b5c2f9fb19",
+   "0a2a1a58a413f97e",
+   "3eefc5d18a4ade26",
+   "fe57e8b5ade2c0ca",
+   "0c62bc20e5192e24"
   ],
   "4d713a090364fbf7": [
    "372fc5aa33adca1e",
@@ -71742,7 +72454,7 @@
    "5b498f7753f9a6d0",
    "f3a3a0f38c500129",
    "3fdfaefe563e882e",
-   "80469b978b756760"
+   "744027e9c36633ac"
   ],
   "4e885124d2f26194": [
    "dcc0d8bc854f767c",
@@ -71777,7 +72489,7 @@
    "1112027d5901b6f1",
    "c77f3861f45a1958",
    "12f6125c2b6f37b3",
-   "fd6fae5db083032c"
+   "f93c621cb4c49edf"
   ],
   "4f3478ffa33165fa": [
    "979b0111a3cd4e96",
@@ -72021,8 +72733,8 @@
    "80469b978b756760",
    "ea45479b566e851a",
    "8ad5220a89a9bd3a",
-   "31fde3164d228b7c",
-   "68629790b6213956"
+   "744027e9c36633ac",
+   "31fde3164d228b7c"
   ],
   "54469d0c8284233c": [
    "fb4e465d56d30de8",
@@ -72903,8 +73615,8 @@
    "8ee46a5b12b60d7a",
    "e1cc72e8f9ed637e",
    "d9884887bed5bbbe",
-   "fb7c1f95d7ee4ea7",
-   "4a74f3a1283d0947"
+   "b9c72c3f634fd94b",
+   "fb7c1f95d7ee4ea7"
   ],
   "6a4cf305f5f066a3": [
    "68629790b6213956",
@@ -73346,6 +74058,13 @@
    "8f310a7c5f55947b",
    "69c6bd5ab39923dd",
    "79a1ae92a4bebdf4"
+  ],
+  "744027e9c36633ac": [
+   "425f390be1d1e120",
+   "4b946d69f7e1b002",
+   "045163ecd1444c47",
+   "31fde3164d228b7c",
+   "b27f075fff46c7e5"
   ],
   "748a0788900c8286": [
    "ab8228fc46b2b0a2",
@@ -74471,8 +75190,8 @@
    "68629790b6213956",
    "3cbcf6022a9093ab",
    "425f390be1d1e120",
-   "3dcbc9122540a129",
-   "4b946d69f7e1b002"
+   "744027e9c36633ac",
+   "3dcbc9122540a129"
   ],
   "902144a7871cce60": [
    "cede7a528cd7c566",
@@ -74744,8 +75463,8 @@
    "f75b26067d3e8b16",
    "d355813e90b240cf",
    "37ceeabda38f73d0",
-   "836a4191a63b4fea",
-   "94fa74c7b9f0e060"
+   "c6dcc8acac9b07f4",
+   "836a4191a63b4fea"
   ],
   "96774bbe3664238d": [
    "030b5e5da1112309",
@@ -74995,9 +75714,9 @@
   "997646c103788486": [
    "e134df5d6c9df5fb",
    "a6e4538a563b13e6",
+   "c6dcc8acac9b07f4",
    "1259c1a3d97b125d",
-   "31ae75f36948c88b",
-   "bdd0167d50d92395"
+   "31ae75f36948c88b"
   ],
   "99eb8cb0fc2787c8": [
    "95400c766d84df02",
@@ -75508,7 +76227,7 @@
    "a4ed1dfafff3f816",
    "4d736c9334603d12",
    "f712dad26d4def88",
-   "04ec9875fe98aa04"
+   "0f7dc95c65968084"
   ],
   "a43a5cc75852444f": [
    "69206418dc564336",
@@ -76061,11 +76780,11 @@
    "ed0cddb711ad36d3"
   ],
   "b27f075fff46c7e5": [
+   "744027e9c36633ac",
    "425f390be1d1e120",
    "3dcbc9122540a129",
    "12180247f6a5d271",
-   "34fef4aca9be81e9",
-   "31fde3164d228b7c"
+   "34fef4aca9be81e9"
   ],
   "b2c485b53a59b6fb": [
    "b6469672b92c7679",
@@ -76143,6 +76862,13 @@
    "b2c485b53a59b6fb",
    "922aefc032c3d951",
    "cea495165a6b9629"
+  ],
+  "b506d49fa5d5ca3e": [
+   "07a258f8bcaa38ef",
+   "ab0f072af991b697",
+   "bcb357fb3381eb40",
+   "cd2db2ca93f8c455",
+   "e2f22621263b2a98"
   ],
   "b5176282f285fe97": [
    "1ad03e628f4cb359",
@@ -76339,6 +77065,13 @@
    "c3808aacf816453d",
    "b1fd6335c69a72e0",
    "b5d6734182857bca"
+  ],
+  "b9c72c3f634fd94b": [
+   "f88b32686a7aa762",
+   "6a0e10d4cd044515",
+   "1244abc79f2a8731",
+   "bde8d07ca49bc0d5",
+   "e1cc72e8f9ed637e"
   ],
   "b9e66319622db342": [
    "5139d6f099bface2",
@@ -76749,6 +77482,13 @@
    "0fa6272ca2cc0fa5",
    "1a24db5859c90c27",
    "193041a31e1a203e"
+  ],
+  "c6dcc8acac9b07f4": [
+   "9661adbdf38f0036",
+   "b09bbd94bc8c2f68",
+   "228357f33e93d541",
+   "1259c1a3d97b125d",
+   "5d057ae8fcc2e58a"
   ],
   "c6e225ee1cfd54d7": [
    "9cf2e125a25991f9",
@@ -77290,11 +78030,11 @@
    "ec973f9004e2c79c"
   ],
   "d4547f073da0afdd": [
+   "e2f22621263b2a98",
    "765bdccb9324ca7b",
    "dc224069e53154fd",
    "990b7476d704f163",
-   "4d1a503f066ff4ee",
-   "a690c1c7cb0107d6"
+   "4d1a503f066ff4ee"
   ],
   "d4679ce7baf39e07": [
    "45b3ce91455f3edf",
@@ -77593,9 +78333,9 @@
   "dc224069e53154fd": [
    "b26520b5a9125200",
    "765bdccb9324ca7b",
+   "e2f22621263b2a98",
    "5c34f0d165508dbe",
-   "3189b851eff08dd8",
-   "fd6f27d8dedabcb4"
+   "3189b851eff08dd8"
   ],
   "dc2a8ca54310bc66": [
    "4e3343caef269cad",
@@ -77876,6 +78616,13 @@
    "dffe5b6218143f26",
    "425f390be1d1e120",
    "a41b08fb5ee5b141"
+  ],
+  "e2f22621263b2a98": [
+   "bcb357fb3381eb40",
+   "b9226356760a196a",
+   "765bdccb9324ca7b",
+   "938fa5940d38797a",
+   "ef0a6b5980c5e160"
   ],
   "e32658318982011d": [
    "66963406b3bba2b9",
@@ -78779,10 +79526,10 @@
   ],
   "f88b32686a7aa762": [
    "1244abc79f2a8731",
+   "b9c72c3f634fd94b",
    "75aeec2a61b44c0e",
    "6a0e10d4cd044515",
-   "4d814ad9f2097257",
-   "4a142e7b22bc3c77"
+   "4d814ad9f2097257"
   ],
   "f89e61b266b78ea2": [
    "d63f03e2dcb1fcf4",
@@ -78797,6 +79544,13 @@
    "4c1924c740aaadaa",
    "73f80cc99c6921f6",
    "12f6125c2b6f37b3"
+  ],
+  "f93c621cb4c49edf": [
+   "12e01c2583b1406c",
+   "3267ae0c43ad144a",
+   "4f0be4d4dee704a6",
+   "67ba56434d4a8cfe",
+   "fd6fae5db083032c"
   ],
   "f941a1a14faa0113": [
    "178b4f9c6d9aa673",
@@ -78970,8 +79724,8 @@
    "66498e8af0920e25",
    "4f0be4d4dee704a6",
    "fc1180f0851654b3",
-   "6fae7a1f202935b0",
-   "12f6125c2b6f37b3"
+   "f93c621cb4c49edf",
+   "6fae7a1f202935b0"
   ],
   "fd7af38072f26e9a": [
    "c1b9fbd2cde58eb2",
@@ -79061,6 +79815,23 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-15",
+    "label": "12 月 15 日日报",
+    "markdown": "## 习惯理论进模拟器，多智能体把真实场景自动搬进仿真\n\n这期 6 篇论文都指向同一件事：让 LLM 智能体在仿真里承担更重的建模工作。一边是把心理学、经济学的成熟理论写进模拟器的训练目标，另一边是用分工的多智能体流水线把真实数据自动转成可执行的仿真场景和数字孪生。\n\n### 今日必读\n\n- HabitSim 把经济学的习惯形成理论写进 LLM 用户模拟器，用会话内满足效用加历史习惯存量合成代理奖励，再以 GRPO 优化会话级观看时长轨迹，在两个真实短视频数据集上超过了传统时长预测器和代表性 LLM 模拟器。跨会话行为一致性是现有模拟器没建模的问题，做推荐策略离线评估可以直接借鉴 [来源](https://arxiv.org/abs/2612.21573)。\n- MARCS 用五个 LLM 智能体把 Waymo Open Motion Dataset 的真实驾驶场景自动转成 CARLA 里的 Scenic 程序：四个智能体分工填 YAML 模板，第五个调用已验证行为库写程序。46 个四路交叉口场景中，26 个需要让行的案例有 25 个仿真出了正确让行行为，优于直接一次或少样本生成 [来源](https://arxiv.org/abs/2612.22690)。\n- 一篇权重空间编程的工作让 LLM 智能体读取训练好的自动驾驶网络权重，理解各部分功能后直接改几个权重，不重训。nuScenes 上 UniAD 开环规划误差降 9%，1:6 真车回放里静止起步成功率从 17% 提到 92%。作者也如实报告了开环改进不迁移到闭环、跨交通类型迁移有限 [来源](https://arxiv.org/abs/2612.19363)。\n\n### 学术前沿\n\n- Parametric Humans 梳理了用大模型模拟人格的文献，发现人格、黑暗特质、认知能力、精神病理、记忆、动机与情绪各自被研究过但从未整合。作者提出参数化人模型，用稳定特质向量加随时间演化的状态，通过文本、激活引导和解码参数三条通道注入大模型，并给出验证人格真实性的协议 [来源](https://arxiv.org/abs/2612.19303)。\n- 一篇 LLM 辅助的结构化综述为社交媒体推荐系统的智能体仿真梳理了 41 篇文献，发现多数仿真模型把平台策展简化成单一排序规则，24 个仿真/观点动力学模型里 11 个只用合成数据。综述提出检索、相关性打分、多样性重排、策略过滤的四阶段平台抽象，可直接用来设计 ABM 里的平台智能体 [来源](https://arxiv.org/abs/2612.20599)。\n- 一个多智能体混合智能框架把机理模型与检索增强的工程知识库结合，自动生成污水处理厂数字孪生，用于仿真、诊断和控制策略优化。在进水扰动场景下它能诊断工艺异常，并找到保持出水达标同时降低能耗与温室气体排放的运行策略。有成熟机理模型的工业流程仿真可以照这套做法迁移 [来源](https://arxiv.org/abs/2612.21545)。\n\n### 方法动向\n\n- 理论显式进目标函数。HabitSim 和 Parametric Humans 都不满足于让 LLM 自由发挥，前者把习惯形成理论写进代理奖励，后者把人格结构拆成特质向量加演化状态再注入模型。看起来可信模拟的路线正在从提示工程转向理论约束下的训练与注入。\n- 多智能体分工加固定模板，比单智能体直接生成代码可靠。MARCS 的四个填表智能体加一个调用已验证行为库的写码智能体，污水处理框架用多智能体编排机理仿真加知识库，两条线都是同一个配方。\n- 诚实的负面结果开始出现。权重编程那篇明确写了开环改进不迁移到闭环，这类边界报告对判断方法适用范围比单纯涨点有用。\n\n### 可复用资源\n\n- HabitSim 论文与代码材料：[arXiv 2612.21573](https://arxiv.org/pdf/2612.21573)\n- MARCS 论文：[arXiv 2612.22690](https://arxiv.org/pdf/2612.22690)\n- Parametric Humans 论文：[arXiv 2612.19303](https://arxiv.org/pdf/2612.19303)\n- 污水处理数字孪生框架论文：[arXiv 2612.21545](https://arxiv.org/pdf/2612.21545)",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "0f7dc95c65968084",
+     "c6dcc8acac9b07f4",
+     "e2f22621263b2a98",
+     "744027e9c36633ac",
+     "b506d49fa5d5ca3e",
+     "b9c72c3f634fd94b",
+     "f93c621cb4c49edf"
+    ],
+    "created": "2026-12-16T06:42:32Z"
+   },
    {
     "key": "2026-12-14",
     "label": "12 月 14 日日报",
