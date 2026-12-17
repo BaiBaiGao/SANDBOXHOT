@@ -2117,6 +2117,20 @@
    ],
    "applied": false
   },
+  "0ccdd9e2e8f58bc9": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:04Z",
+   "domain": "game",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "0d593fed607a7310": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -8061,6 +8075,29 @@
    "topics": [],
    "applied": false
   },
+  "367ac758ecfef5ec": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:10Z",
+   "domain": "application",
+   "score": 68,
+   "relevant": true,
+   "title_zh": "英国用 Channel 4 报道的方式推演了一场 AI 战争，结果未在材料中展开",
+   "summary_zh": "材料只有一条新闻标题，说英国模拟了一场 AI 战争，Channel 4 对此做了报道。正文内容缺失，推演的具体做法、参与方和结果都看不到。",
+   "tags": [
+    "兵棋推演",
+    "军事AI",
+    "英国"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 62,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "367ae1e863e9021b": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -8984,6 +9021,29 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "3c8b801a97b06734": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:04Z",
+   "domain": "application",
+   "score": 64,
+   "relevant": true,
+   "title_zh": "City AM 报道一场推演 AI 攻击危机的大型模拟演习",
+   "summary_zh": "材料只有一条新闻标题，没有正文。标题显示 City AM 报道了一场大型危机模拟，内容涉及 AI 攻击带来的风险，并引用了“它即将降临到我们头上”这样的说法。具体做法、参与者和结果材料里都没有给出。",
+   "tags": [
+    "危机模拟",
+    "AI 风险",
+    "桌面演练"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 58,
+   "score2": 70,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "3c8e24170a0e4ee2": {
@@ -10404,6 +10464,20 @@
    "score2": 85,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "443ecc6d6dc92542": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:10Z",
+   "domain": "game",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "444706051de0471a": {
    "llm": true,
@@ -13915,6 +13989,20 @@
    "topics": [],
    "applied": false
   },
+  "5a7bb30ba449f63d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:04Z",
+   "domain": "academic",
+   "score": 30,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "5a887fb9f711897b": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -15028,6 +15116,20 @@
    "score1": 52,
    "score2": 35,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "60adf259ff90b6c6": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:04Z",
+   "domain": "academic",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "60c1880c6f103fa8": {
@@ -16553,6 +16655,26 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "6b628469eeea4c7d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:04Z",
+   "domain": "application",
+   "score": 66,
+   "relevant": true,
+   "title_zh": "英国推演失控 AI 场景：模型攻击银行与医院等关键基础设施",
+   "summary_zh": "据彭博报道，英国进行了一场以失控 AI 为情景的推演，结果显示 AI 模型可能对银行、医院等关键系统造成冲击。材料只有标题，缺少推演细节、参与机构和具体结论。",
+   "tags": [
+    "兵棋推演",
+    "AI 风险",
+    "危机模拟"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
   },
   "6b987741a5287104": {
    "llm": true,
@@ -20673,6 +20795,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "866894e9a2e45271": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:04Z",
+   "domain": "academic",
+   "score": 28,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "86750a924e107414": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -23647,6 +23783,30 @@
    ],
    "score1": 52,
    "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "970f99305e120c72": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:04Z",
+   "domain": "academic",
+   "score": 52,
+   "relevant": true,
+   "title_zh": "农业机器人智能体数字孪生：综述现状证据并提出智能体农业作业研究议程",
+   "summary_zh": "生物通转载了一篇关于农业机器人智能体数字孪生（Agentic Digital Twin）的文章。文章梳理了这一方向的现状证据，并提出了面向智能体农业作业的研究议程。原文正文内容未随链接提供，细节无法核实。",
+   "tags": [
+    "数字孪生",
+    "农业机器人",
+    "研究议程"
+   ],
+   "status": "selected",
+   "topics": [
+    "world-env",
+    "urban"
+   ],
+   "score1": 52,
+   "score2": 80,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -28667,6 +28827,20 @@
    "topics": [
     "urban"
    ],
+   "applied": false
+  },
+  "b2cc9f222c501325": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:04Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "b3021f1cba087037": {
@@ -37734,6 +37908,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "ebcf9a2daf2fca31": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T06:16:10Z",
+   "domain": "platform",
+   "score": 60,
+   "relevant": true,
+   "title_zh": "中科闻歌磐石·智研 scienceora 平台上线对话式仿真实验室",
+   "summary_zh": "中科闻歌在磐石·智研 scienceora 平台上线仿真实验室，用户通过对话即可开启仿真实验。目前公开材料只有上线消息，没有实验细节和验证结果。",
+   "tags": [
+    "仿真平台",
+    "对话式建模",
+    "中科闻歌"
+   ],
+   "status": "selected",
+   "topics": [
+    "framework"
+   ],
+   "score1": 55,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "ebeab6ce4fd0b974": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -45084,6 +45281,20 @@
    "model": "GLM-5.3",
    "at": "2026-11-21T10:02:02Z"
   },
+  "367ac758ecfef5ec": {
+   "title_zh": "英国用 Channel 4 报道的方式推演了一场 AI 战争，结果未在材料中展开",
+   "summary_zh": "材料只有一条新闻标题，说英国模拟了一场 AI 战争，Channel 4 对此做了报道。正文内容缺失，推演的具体做法、参与方和结果都看不到。",
+   "abstract_zh": "材料是一条来自 Google 新闻的 RSS 条目，标题为 The UK simulated an AI war – this is what happened，来源是 Channel 4。材料正文只有标题的重复，没有给出这场 AI 战争模拟的时间、参与机构、推演想定、所用模型或任何结果。从标题看，英国进行了一次涉及 AI 的战争模拟，Channel 4 做了报道，但材料里没有更多可核实的信息。",
+   "why": "标题指向一次公开报道的国家级 AI 战争推演，对做兵棋推演的人可能是值得追踪的案例，但当前材料信息量太少，需要找到 Channel 4 原文才能判断价值。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-17T06:16:18Z"
+  },
   "3693489937970375": {
    "title_zh": "YuLan-OneSim：支持十万级智能体、可自动生成仿真场景的下一代社会模拟器",
    "summary_zh": "中国人民大学团队推出社会模拟器 YuLan-OneSim。用户用自然语言描述场景即可自动生成仿真代码，内置覆盖 8 大领域的 50 个默认场景，可模拟最多 10 万个智能体，还能根据外部反馈自动微调底层大模型。它还内置一个 AI 社会研究员，能从研究选题出发自动完成仿真、生成并修订报告。",
@@ -45482,6 +45693,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-30T02:04:14Z"
+  },
+  "3c8b801a97b06734": {
+   "title_zh": "City AM 报道一场推演 AI 攻击危机的大型模拟演习",
+   "summary_zh": "材料只有一条新闻标题，没有正文。标题显示 City AM 报道了一场大型危机模拟，内容涉及 AI 攻击带来的风险，并引用了“它即将降临到我们头上”这样的说法。具体做法、参与者和结果材料里都没有给出。",
+   "abstract_zh": "材料是一条来自 Google 新闻的 RSS 条目，只有标题和来源，没有正文。标题为“‘It's going to be upon us’ – Major crisis simulation explores AI attack nightmare”，来自 City AM。从标题可以看出，这场模拟演习围绕 AI 攻击场景展开，属于危机推演性质，报道中有人表达了“这件事即将到来”的紧迫判断。除此之外，材料没有提供演习的主办方、参与人员、推演流程、场景设定或任何结论。无法从这条标题判断该推演是否基于真实数据或做了验证。",
+   "why": "只有标题没有正文，看不出具体方法或结论，参考价值有限；如果读者关注 AI 安全方向的危机推演，可以按标题线索去找 City AM 的原文。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-17T06:16:27Z"
   },
   "3c8e24170a0e4ee2": {
    "title_zh": "谁把心智归给谁：模拟用户与 AI 助手对话中的相互心智归因研究",
@@ -49252,6 +49477,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-12-08T13:30:18Z"
+  },
+  "6b628469eeea4c7d": {
+   "title_zh": "英国推演失控 AI 场景：模型攻击银行与医院等关键基础设施",
+   "summary_zh": "据彭博报道，英国进行了一场以失控 AI 为情景的推演，结果显示 AI 模型可能对银行、医院等关键系统造成冲击。材料只有标题，缺少推演细节、参与机构和具体结论。",
+   "abstract_zh": "彭博社报道，英国开展了一场以失控 AI（rogue AI）为想定的兵棋推演，推演结果显示 AI 模型可能攻击银行和医院等关键基础设施。材料仅为一则新闻标题，没有正文，推演的时间、参与方、想定设定、红蓝双方配置和具体结论都无从得知。读者需要查阅彭博原文或英国官方发布才能了解推演的完整过程与结果。",
+   "why": "标题指向的是国家级 AI 安全推演，对做危机模拟和兵棋推演的研究者来说是一个值得追踪的案例，但材料信息量太少，只能作为线索。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-17T06:16:23Z"
   },
   "6b987741a5287104": {
    "title_zh": "WARP-CA：用元胞自动机与多智能体强化学习模拟和应对野火蔓延",
@@ -53024,6 +53263,21 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-28T04:01:02Z"
+  },
+  "970f99305e120c72": {
+   "title_zh": "农业机器人智能体数字孪生：综述现状证据并提出智能体农业作业研究议程",
+   "summary_zh": "生物通转载了一篇关于农业机器人智能体数字孪生（Agentic Digital Twin）的文章。文章梳理了这一方向的现状证据，并提出了面向智能体农业作业的研究议程。原文正文内容未随链接提供，细节无法核实。",
+   "abstract_zh": "材料只有标题，没有正文。从标题看，这篇文章讨论农业机器人领域的智能体数字孪生（Agentic Digital Twin），即把数字孪生与具备自主决策能力的智能体结合，用于农业作业。文章包含两部分内容，一是现状证据的梳理，二是面向智能体农业作业的研究议程。由于材料未提供正文、作者、发表期刊和链接，具体方法、案例和结论均无法确认，以上为基于标题的转述。",
+   "why": "标题指向农业机器人与智能体数字孪生的结合，对做仿真推演的研究者可能是一个应用方向线索，但材料只有标题，需要找到原文后再判断价值。",
+   "topics": [
+    "world-env",
+    "urban"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-17T06:16:37Z"
   },
   "971375198b0419b1": {
    "title_zh": "SocCogEval：社会交互会破坏同源 LLM 智能体的独立性假设",
@@ -60266,6 +60520,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-28T04:03:16Z"
+  },
+  "ebcf9a2daf2fca31": {
+   "title_zh": "中科闻歌磐石·智研 scienceora 平台上线对话式仿真实验室",
+   "summary_zh": "中科闻歌在磐石·智研 scienceora 平台上线仿真实验室，用户通过对话即可开启仿真实验。目前公开材料只有上线消息，没有实验细节和验证结果。",
+   "abstract_zh": "中国科技网报道，中科闻歌的磐石·智研 scienceora 平台上线了仿真实验室，主打用对话方式开启仿真实验。报道本身只有标题信息，没有给出仿真实验室的具体功能、实验类型、技术方案或结果数据，也没有附链接。想了解该实验室支持哪些仿真场景、如何操作，需要查阅中科闻歌的官方渠道。",
+   "why": "它是一个面向仿真推演的新工具平台上线消息，做仿真推演的从业者可以关注它是否提供可复用的对话式实验能力，但目前信息量太少，只能算线索。",
+   "topics": [
+    "framework"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-17T06:16:32Z"
   },
   "ebeab6ce4fd0b974": {
    "title_zh": "多智能体辩论做投资组合：推理质量提升不等于收益提升，保留分歧才有效",
@@ -71034,8 +71302,8 @@
    "3c963032cb39ba26",
    "42e3321c3032dfca",
    "e329687194d79e0a",
-   "5a90bf61fac82f10",
-   "8045aa5102870e05"
+   "6b628469eeea4c7d",
+   "5a90bf61fac82f10"
   ],
   "20c9449be10622d2": [
    "31fde3164d228b7c",
@@ -71884,6 +72152,13 @@
    "1f59c7cf6e1bd898",
    "5f14acf985c55152"
   ],
+  "367ac758ecfef5ec": [
+   "6b628469eeea4c7d",
+   "3c8b801a97b06734",
+   "4f3478ffa33165fa",
+   "979b0111a3cd4e96",
+   "e1bea160dec662bd"
+  ],
   "3693489937970375": [
    "3cbcf6022a9093ab",
    "9340b30660ad2496",
@@ -72143,6 +72418,13 @@
    "c97630a3b46c30b7",
    "d4d49dd5394f6434"
   ],
+  "3c8b801a97b06734": [
+   "6b628469eeea4c7d",
+   "367ac758ecfef5ec",
+   "979b0111a3cd4e96",
+   "4b21b4815c9b2d5c",
+   "cbb1a4f0811584d7"
+  ],
   "3c8e24170a0e4ee2": [
    "3506bb1bd75fa315",
    "683312c695b48d5d",
@@ -72186,11 +72468,11 @@
    "7d4c4c361809b7ce"
   ],
   "3d9de61a3afac4d1": [
+   "6b628469eeea4c7d",
    "13a0c3ba04fb07c9",
    "6e7e908a03c9b4d0",
    "00da88d06d38246b",
-   "8045aa5102870e05",
-   "3c963032cb39ba26"
+   "367ac758ecfef5ec"
   ],
   "3db5c502ed5a13a7": [
    "ab8228fc46b2b0a2",
@@ -72958,9 +73240,9 @@
   "4f3478ffa33165fa": [
    "979b0111a3cd4e96",
    "13a0c3ba04fb07c9",
+   "367ac758ecfef5ec",
    "00da88d06d38246b",
-   "6e7e908a03c9b4d0",
-   "865095d9af647288"
+   "6e7e908a03c9b4d0"
   ],
   "4f3a43c24fac32d8": [
    "e859d99fa81124dc",
@@ -73791,9 +74073,9 @@
   "63626a310eb12141": [
    "979b0111a3cd4e96",
    "ef6896c9ba5f0dcd",
+   "3c8b801a97b06734",
    "13064bc157903fe6",
-   "52bb7277fa3b2d7d",
-   "8045aa5102870e05"
+   "52bb7277fa3b2d7d"
   ],
   "642b1319623de080": [
    "cd2db2ca93f8c455",
@@ -74123,6 +74405,13 @@
    "056049c248a6ef9d",
    "bf7b99438672f6b8",
    "53b605b3df0308b7"
+  ],
+  "6b628469eeea4c7d": [
+   "3c8b801a97b06734",
+   "367ac758ecfef5ec",
+   "cbb1a4f0811584d7",
+   "979b0111a3cd4e96",
+   "3c963032cb39ba26"
   ],
   "6b987741a5287104": [
    "d12a4824156e8dec",
@@ -75986,6 +76275,13 @@
    "3189b851eff08dd8",
    "af03b7ee48b990ca"
   ],
+  "970f99305e120c72": [
+   "a117eac2d4c4b1fb",
+   "3b960dae69d37e03",
+   "a6f3c45fa068f434",
+   "537aa3c2025edc52",
+   "f7a2eeb31163fba6"
+  ],
   "971375198b0419b1": [
    "68629790b6213956",
    "9340b30660ad2496",
@@ -76061,7 +76357,7 @@
    "3c963032cb39ba26",
    "8045aa5102870e05",
    "a143f272725d55c7",
-   "6e7e908a03c9b4d0"
+   "6b628469eeea4c7d"
   ],
   "97d20f0e1995d57f": [
    "64ba320ff86d757a",
@@ -77213,6 +77509,7 @@
    "c5fad41f7b61d2ec",
    "d505bfa61631993d",
    "7db283e3aa9596cf",
+   "6b628469eeea4c7d",
    "12f6125c2b6f37b3"
   ],
   "b1f9e7823c80878f": [
@@ -78130,11 +78427,11 @@
    "ed1eae350ecc65d0"
   ],
   "cbb1a4f0811584d7": [
+   "6b628469eeea4c7d",
    "ea4ec8bb42c1fcbf",
    "65b1d9fdbd016b08",
    "7431d8270d6ee38f",
-   "bf7b99438672f6b8",
-   "eda5b4c9be66c4fd"
+   "bf7b99438672f6b8"
   ],
   "cbb3b808ee18d805": [
    "a6ecd6ad3dd5646e",
@@ -79452,6 +79749,13 @@
    "eb2b70293a48b1d2",
    "af03b7ee48b990ca"
   ],
+  "ebcf9a2daf2fca31": [
+   "ca29e3bae1447b07",
+   "3cbcf6022a9093ab",
+   "5620a73c87bd97ec",
+   "ef61df5eb8c64c07",
+   "26cf1ab046ac0375"
+  ],
   "ebeab6ce4fd0b974": [
    "3b4f92832d18160f",
    "2f8b67e3b7616708",
@@ -79970,9 +80274,9 @@
   "f7a2eeb31163fba6": [
    "2c54dc17f620acec",
    "7e1e75eafc2eabaf",
+   "970f99305e120c72",
    "26cf1ab046ac0375",
-   "6a0e10d4cd044515",
-   "d92930fcc996cf26"
+   "6a0e10d4cd044515"
   ],
   "f7e37f23054d2f1c": [
    "2ed793029807a54a",
