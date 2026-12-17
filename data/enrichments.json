@@ -4416,6 +4416,20 @@
    ],
    "applied": false
   },
+  "1cbbda9106e68e63": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T00:21:52Z",
+   "domain": "academic",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "1d5347e76d90dfb7": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -25284,6 +25298,25 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "9ee50c398aa46576": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T00:21:52Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "中科闻歌磐石·智研ScienceOra平台上线仿真实验室",
+   "summary_zh": "中科闻歌在磐石·智研ScienceOra平台上新增仿真实验室模块，具体功能、面向场景与是否由大模型智能体驱动，材料中未提及。",
+   "tags": [
+    "仿真平台",
+    "产品发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework"
+   ],
+   "applied": false
+  },
   "9f127a34dde81167": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -34959,6 +34992,20 @@
     "human-behavior",
     "eval"
    ],
+   "applied": false
+  },
+  "da4b217de65d0fc0": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-17T00:21:52Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "da5ccf7840d46d27": {
