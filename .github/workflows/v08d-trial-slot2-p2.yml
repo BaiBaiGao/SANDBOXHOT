@@ -1,0 +1,45 @@
+name: v08d trial slot 2 pass 2
+on:
+  push:
+    branches: [metro/v08d-trial-slot2-p2]
+permissions:
+  contents: read
+jobs:
+  trial:
+    if: github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 115
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.ZDM_APIKEY }}
+          METRO_PACK: ${{ secrets.METRO_V08D_S2_PACK }}
+        run: /usr/bin/python3 -B -I cloud_trial.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.ZDM_APIKEY }}
+        run: bash scripts/cloud_vpn.sh up > /dev/null 2>&1
+      - name: One pass
+        timeout-minutes: 95
+        env:
+          TONGJI_API_KEY: ${{ secrets.ZDM_APIKEY }}
+          METRO_PACK: ${{ secrets.METRO_V08D_S2_PACK }}
+        run: /usr/bin/python3 -B -I cloud_trial.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial
+          path: trial.enc
+          retention-days: 1
+          if-no-files-found: ignore
