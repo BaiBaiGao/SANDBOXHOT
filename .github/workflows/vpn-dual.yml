@@ -1,0 +1,30 @@
+name: VPN dual-login test (connect only, no paid requests)
+on:
+  push:
+    branches: [metro/vpn-dual-login-test]
+permissions:
+  contents: read
+jobs:
+  probe:
+    if: github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - role: A
+            at: "1797494347 1797494887 1797494947"
+          - role: B
+            at: "1797494527 1797494747 1797494947"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq > /dev/null && sudo apt-get install -y -qq openconnect dnsutils > /dev/null
+      - name: Probe
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+        run: bash vpn_dual.sh ${{ matrix.role }} ${{ matrix.at }}
