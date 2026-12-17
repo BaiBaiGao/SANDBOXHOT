@@ -1,0 +1,53 @@
+name: v08e parallel pass 33
+on:
+  push:
+    branches: [metro/v08e-parallel-033]
+permissions:
+  contents: read
+jobs:
+  trial:
+    if: github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 115
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check package, state and key binding before any network step
+        env:
+          S1P0: ${{ secrets.METRO_V08E_899589A10B_0 }}
+          S1KEY: ${{ secrets.WBX_APIKEY }}
+          S2P0: ${{ secrets.METRO_V08E_3DC94F5E40_0 }}
+          S2KEY: ${{ secrets.ZDM_APIKEY }}
+          S3P0: ${{ secrets.METRO_V08E_C32B7CBEDB_0 }}
+          S3KEY: ${{ secrets.XWD_APIKEY }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.XWD_APIKEY }}
+        run: bash scripts/cloud_vpn.sh up > /dev/null 2>&1
+      - name: One pass
+        timeout-minutes: 95
+        env:
+          S1P0: ${{ secrets.METRO_V08E_899589A10B_0 }}
+          S1KEY: ${{ secrets.WBX_APIKEY }}
+          S2P0: ${{ secrets.METRO_V08E_3DC94F5E40_0 }}
+          S2KEY: ${{ secrets.ZDM_APIKEY }}
+          S3P0: ${{ secrets.METRO_V08E_C32B7CBEDB_0 }}
+          S3KEY: ${{ secrets.XWD_APIKEY }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial
+          path: trial.enc
+          retention-days: 1
+          if-no-files-found: ignore
