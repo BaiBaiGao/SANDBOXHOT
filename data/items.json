@@ -6913,7 +6913,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.94,
+   "hot": 24.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -12476,7 +12476,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 16.52,
+   "hot": 7.83,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -22137,7 +22137,7 @@
    "cluster": "3267ae0c43ad144a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.87,
+   "hot": 10.64,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -23971,7 +23971,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 58.66
+   "hot": 52.61
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -26823,7 +26823,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 58.43,
+   "hot": 52.4,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -27319,7 +27319,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.98
+   "hot": 6.26
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -29980,7 +29980,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 36.56,
+   "hot": 32.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -30579,6 +30579,44 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "43b0bd381c573db7": {
+   "id": "43b0bd381c573db7",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPV01QSExYZHl5LTQxUDRLSng4RGR5R1Q3TGhsUUtSQTZmSHZUYTI4WTAzRGJlLTVBeXJZbUlQU3RaMkQxa1NNSjh5cXpMNzBPdXV0SHVlWnY4UFdWWU9zUFB1RTRMTnJmWXlkaTBObkx5Yl9kcnF1N2N2bDVxNHp5c0tMZEFnQnFDZ1NwQ2VxT0NDNF92a2hwOWxQckQ5TFh5aG5CN0gzTkR4MDhkVUFOOXpHMTlpR0c2REpYNDcwVW5PWlNZRXAtNnhqa0dyQXlHQ01NTnVSMEdSa2lfWngtNXBWcVZneWM5aHdMaF9qUW9pXzVI0gH6AUFVX3lxTE1fb29Mbk0zYTJWTTZmY2dTcGg5czlFYk5vS2tncEIwaTR1czBCZnRXRUpLQ2cxTWhfUWprQ3J6VGJObVRFODlmVlZpZ2dYN216V2RzU3hYZFFhclFjWkJWTW5BLVB1aDNQYzRpNUFZX09fVmdGbk9kZDBaeVBMa0w3UEQyajliOTBDdjFoUnRlb28yRndLWVpzckxCNThWNGZOcTBwYWFiMUEzRFhyaFVvUWpmUjVoY1RhU25PeElOWTBFZmpaUVl6NHktN3NEaFBjZG9rSlJBUzhPMHY3Um4ydmhETlktS05oaUlHMDctd2hlWHMxSDNGYkE?oc=5",
+   "title": "Britain lets AI agents go rogue in war-like simulation, gets reality check on cyber preparedness - India Today",
+   "text": "Britain lets AI agents go rogue in war-like simulation, gets reality check on cyber preparedness India Today",
+   "source_id": "gnews-app-policy-sim",
+   "source_name": "Google 新闻 · 政策/城市/应急推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-17T09:19:32Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "ai agent",
+    "ai agents",
+    "agents",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-17T13:52:02Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "43b0bd381c573db7",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 56.19
   },
   "43cd5c60162d6562": {
    "id": "43cd5c60162d6562",
@@ -31451,7 +31489,7 @@
    "cluster": "45dc04e6ee6fe9bc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 61.27
+   "hot": 54.95
   },
   "45ec7679b69222da": {
    "id": "45ec7679b69222da",
@@ -35912,7 +35950,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.02
+   "hot": 6.29
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -44912,7 +44950,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.43
+   "hot": 14.73
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -49216,7 +49254,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 60.26
+   "hot": 54.04
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -53870,7 +53908,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.37,
+   "hot": 15.57,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -61721,7 +61759,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.86,
+   "hot": 34.85,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -63037,7 +63075,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 36.42,
+   "hot": 32.66,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -65776,7 +65814,7 @@
    "cluster": "8ee46a5b12b60d7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.03,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -70461,7 +70499,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 47.46,
+   "hot": 42.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -86047,7 +86085,7 @@
    "cluster": "b506d49fa5d5ca3e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.14,
+   "hot": 9.09,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:58Z",
    "relevant": true,
@@ -87332,7 +87370,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 16.52,
+   "hot": 7.83,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -88288,7 +88326,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.25,
+   "hot": 20.85,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -93860,7 +93898,7 @@
    "cluster": "c6dcc8acac9b07f4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.19,
+   "hot": 10.03,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -97943,6 +97981,36 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "d00eb34faae86357": {
+   "id": "d00eb34faae86357",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUy1LWDZaU1VuWXptYUJBZFhPUkR6R0t0ZkZZSjNBMDJ6NkpJODVMd1d4eXZVbzNleUZ5RXRPWjNUSG5Bd00tZ3QzT3lfTXQ4R3g5UXNyTWlheWt0alBrQWhJOHFrakxsc0Nqd0FBZ3NNN1JVa1cyY2VRTVpVck1yWWtQM0dwdGwxZE1NZ0tScDdCV0ktbl82YUFvald3bDRJcVoxRTR3TnZaMzVE?oc=5",
+   "title": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win - WTVA",
+   "text": "Ducks and Beavers battle it out in 115th civil war game; OSU claims 74-72 win WTVA",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T07:05:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-17T13:52:02Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "d0515552c15a2699": {
    "id": "d0515552c15a2699",
    "url": "https://arxiv.org/abs/2310.10436",
@@ -100202,7 +100270,7 @@
    "cluster": "d439fd83fa75fc11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.55,
+   "hot": 6.77,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-12T04:21:30Z",
    "relevant": true,
@@ -100680,7 +100748,7 @@
    "cluster": "d505bfa61631993d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.58,
+   "hot": 5.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -107730,7 +107798,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.7,
+   "hot": 26.64,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -111385,7 +111453,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.16
+   "hot": 41.4
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -116260,7 +116328,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 44.06,
+   "hot": 39.52,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -117960,7 +118028,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.82
+   "hot": 15.08
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
@@ -119808,7 +119876,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.34
+   "hot": 7.48
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",
