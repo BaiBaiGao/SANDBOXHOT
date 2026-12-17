@@ -6108,6 +6108,36 @@
    ],
    "applied": false
   },
+  "0ccdd9e2e8f58bc9": {
+   "id": "0ccdd9e2e8f58bc9",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5SWlNyY3VOTHBlSG56dGl4MEJ0NHplODlJQjl2bUc1M0F4aUllM096RDg3a01iTUN2Ql93VDhWZncxcWoydFJOc1RGR01TdzZPNG0xNkNyclFLc3hUdHR3SHdLbkQ0MXVRLXE3QzFhcGx1cDlIanc?oc=5",
+   "title": "Epic sci-fi wargame Age of Tyrants relaunching after years in limbo - Wargamer",
+   "text": "Epic sci-fi wargame Age of Tyrants relaunching after years in limbo Wargamer",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-14T14:56:53Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-17T02:54:37Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "0d593fed607a7310": {
    "id": "0d593fed607a7310",
    "url": "https://arxiv.org/abs/2509.14711",
@@ -6848,7 +6878,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.34,
+   "hot": 28.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -12411,7 +12441,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 17.99,
+   "hot": 17.36,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -22042,7 +22072,7 @@
    "cluster": "3267ae0c43ad144a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.93,
+   "hot": 12.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -26706,7 +26736,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 67.61
+   "hot": 65.22
   },
   "3c8e24170a0e4ee2": {
    "id": "3c8e24170a0e4ee2",
@@ -27192,7 +27222,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.6
+   "hot": 7.33
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -29853,7 +29883,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.82,
+   "hot": 38.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -35744,7 +35774,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.64
+   "hot": 7.37
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -41046,6 +41076,57 @@
    "topics": [],
    "applied": false
   },
+  "5a7bb30ba449f63d": {
+   "id": "5a7bb30ba449f63d",
+   "url": "https://arxiv.org/abs/2612.25795",
+   "title": "RAMP: Risk-Aware Memory-Guided Planning for Embodied Agents",
+   "text": "Embodied agents operating under partial observability must decide when to act, acquire information, or stop. Past experience can inform these decisions only when its applicability is established and its evidence is connected to execution constraints. We present RAMP, a risk-aware memory-guided planning framework for embodied navigation. RAMP organizes source records, risk memory cards, and cross-case rules into a traceable hierarchy that preserves applicability conditions, action outcomes, and mitigation measures. Under a fixed context budget, role-conditioned retrieval supplies complementary evidence to an Advocate, a Critic, and a Decision agent. Scene- and memory-based risk assessments and deliberation-informed uncertainty constrain deterministic skill selection, followed by an independent pre-execution check. On a 160-scenario simulated authorization benchmark, RAMP reduces violation episodes from 13 to zero and increases zero-violation completion from 70.6% to 80.0% relative to a single-agent planner. In a 12-building curriculum with supplied failure records, RAMP avoids the hidden hazard in 78% of the 36 building-attempt pairs, against 42% for a planner given raw history and 8% for a single planner with no history. Across deployment snapshots, RAMP records fewer violation episodes than the single-agent planner, while completion gains remain snapshot-dependent.",
+   "source_id": "arxiv-wargame",
+   "source_name": "arXiv · 兵棋/推演/危机模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-16T03:00:19Z",
+   "authors": [
+    "Ziyang Sun",
+    "Rundong Jia",
+    "Yuhang Wang",
+    "Yaxuan Wang",
+    "Bowen Ye",
+    "Yifan Xiang",
+    "Yitong Peng",
+    "Yuanjing Lin",
+    "Wenming Zhou",
+    "Tong Yang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.25795",
+    "categories": [
+     "cs.RO"
+    ],
+    "venue": "arXiv",
+    "comment": "9 pages, 4 figures"
+   },
+   "kw_score": 44,
+   "kw_terms": [
+    "simulated",
+    "simulate",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-17T02:54:37Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 44,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "5a887fb9f711897b": {
    "id": "5a887fb9f711897b",
    "url": "https://arxiv.org/abs/2607.22400",
@@ -44380,6 +44461,37 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "60adf259ff90b6c6": {
+   "id": "60adf259ff90b6c6",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIM3h4d00wdnc0MlNvOE9FN0dZRXJaM2F5ZWc0UjNTbXc1U3QtemNiNXBWZXB0WnIxbzZOX0t1dFZ3aEZ6bmwwSkQwRFQtQ3lucl9tU0hB?oc=5",
+   "title": "Claude Opus 5接入活体小鼠脑电信号，三晚构建出数字孪生体-yeeyi - yeeyi",
+   "text": "Claude Opus 5接入活体小鼠脑电信号，三晚构建出数字孪生体-yeeyi yeeyi",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-03T04:31:21Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "数字孪生",
+    "claude"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-17T02:54:37Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "60c1880c6f103fa8": {
    "id": "60c1880c6f103fa8",
    "url": "https://news.google.com/rss/articles/CBMinAZBVV95cUxQRTNOZm84VC1oTkpYdkVpOWo2bGtzaDFXckhWRXpYbkJUVkRxeVFkSk5qZnF5by13Wmx1TUhLbzRnLTJQX0c1dUlqbHVwM3ZyLW9ZQVg3b0pBdzhMZHhtYk5xMTlUb0hxMHNIWnc4bzNwNm5NNjVKaGpXRUROd1NNc0NqT0U4RF9CSU5UZ1JsbDRscEFoU1BnVUxyTGtvT3A3bklwMS1IZjVRTENWZ2lhYlg1SjhOdWdYTlpfUk41TmZxd2pNWURTQjlqMnFwU1hsRG5HTWdyZFdFZjFKeDV0cWhFNElGRHBuZl9XZUNMSEFzVWtHU2EySTFwYjE1aXc1dGw3R0FfWklXdnhwaUg3b1cyeEtZbVdiY2NEX1k1bGRZRGF2TnRHRGE4ZHNwRlY2UDhlbG5PbGE5cks1SlhGeGZQOVZPNFBiakYxNHhXNFYtMVpPNnNQcEhWNWstVUJkdFV2X2hPdGpodDRyVEYwMlV4RnVhdnhjd1NEU3h2Ymg3VnhuaG5RRWpZNnZRMFhFYnNiamFFbGNaektPVlFfWXVSMGNCVzhkNzh6eVRZYTM3UDZDQkhjbGlyNXVMVFZ3V0M4LWpzNjUtNjRGYUIwbzJ6OHZWb3pWTGczLWFUdGlqaU5uX3VVZnRkZHpxU0pqamNadlJZZ1J0QlVhSlFDQy1zR2FlX1FUNnNTRV94SFFUZnUyeTEyWXhzcWV6V3E0OGJjMXpiMm01dFdMZXVHUW5VV2pwbEhzYS1pb2o5ZngzMEplOVZ1SDdoTTRYWEloaEkxbGRhaXpNT25VQUZlTGJ5Vk1ZUTBMSTRJZVB4SnowLXN3Qk9peldaR1A1U3ZsZDU1a3N6TFBVMUsxYnh2elY5Sm5LWGE4eU5Jcng4UDhHSHBMcWtSTFFONHpJNDNUanJJY0FPa2kweUI3eGtEN0dJQk4tcmpMcjdjZTlrbXVIUTh0dTAydm5OS3NQcDNCMXYxaE1BeFgzT1Y1SHBsZndjMzkyVWhRZlJqZHBFZDJienBzWWU0bzBvU01KMjBab0xHckJIU3ZUUm1m?oc=5",
@@ -44652,7 +44764,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.89
+   "hot": 17.26
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -50746,7 +50858,7 @@
    "cluster": "6e7e908a03c9b4d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.56
+   "hot": 5.36
   },
   "6e8c6a95712b4a3c": {
    "id": "6e8c6a95712b4a3c",
@@ -53595,7 +53707,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.91,
+   "hot": 18.24,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -61126,6 +61238,50 @@
    "score2": 80,
    "model2": "Qwen3.8-27B"
   },
+  "866894e9a2e45271": {
+   "id": "866894e9a2e45271",
+   "url": "https://arxiv.org/abs/2612.25607",
+   "title": "A cloud-based scientific agentic system for geophysics analysis",
+   "text": "Interpreting a spectral induced polarization (SIP) experiment chains many computations, from spectral quality checks and relaxation fits to pore-fluid chemistry, transport and pore-scale models, that are usually run by hand with unrecorded defaults and exclusions. Large-language-model (LLM) agents could carry out such chains, but they can produce numbers that no tool computed. We describe a deployed cloud agent for SIP laboratory data built on one rule: the language model plans, calls tools and explains, and every number comes from a tool. The system comprises a web frontend, event-driven ingest that keeps raw data immutable and records provenance, a curated store, a ReAct agent with a code sandbox, three separately deployed tool services (characterization, mechanistic modeling with PHREEQC and OpenPNM, and literature retrieval over 1,652 documents) behind schema-validated contracts, and a self-hosted tracing stack that records every model and tool call. \"Undetermined\" is an allowed answer, and data exclusions are logged. We verify the system with 583 unit and contract tests, 131 mutation tests that each remove one guardrail, a synthetic column with known truth, and live regression on the deployment. We then validate it on open data against an independent published reactive-transport model, with data held out. For the ZnBr$_2$ injection of Strobel et al. (2025), the model built from the agent's tools reproduces the measured imaginary-conductivity change spectra over 0.1-50 Hz with root-mean-square errors of 0.076, 0.086 and 0.117 $μ$S/cm for the three electrode pairs, against 0.213, 0.236 and 0.149 for the published model; the errors are the same at frequencies left out of the fit, and the agent's model is also better in a flush window it never saw. Scientific agents should be held to the standard of scientific models: measured data, an independent reference and held-out evidence.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-15T23:15:53Z",
+   "authors": [
+    "Chao Zeng"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.25607",
+    "categories": [
+     "physics.geo-ph"
+    ],
+    "venue": "arXiv",
+    "comment": "19 pages, 9 figures, 3 tables. Code: https://github.com/ChaoZeng-pnnl/Geophysics-Agent"
+   },
+   "kw_score": 48,
+   "kw_terms": [
+    "sandbox",
+    "llm",
+    "language model",
+    "agentic",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-17T02:54:37Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 48,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "86750a924e107414": {
    "id": "86750a924e107414",
    "url": "https://arxiv.org/abs/2504.03601",
@@ -61397,7 +61553,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 42.32,
+   "hot": 40.82,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -62713,7 +62869,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.67,
+   "hot": 38.26,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -65452,7 +65608,7 @@
    "cluster": "8ee46a5b12b60d7a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.74,
+   "hot": 8.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -70133,7 +70289,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 79.52
+   "hot": 76.71
   },
   "970f9ee1c910e231": {
    "id": "970f9ee1c910e231",
@@ -84856,7 +85012,7 @@
    "cluster": "b2cc9f222c501325",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 48.15
+   "hot": 46.45
   },
   "b3021f1cba087037": {
    "id": "b3021f1cba087037",
@@ -85703,7 +85859,7 @@
    "cluster": "b506d49fa5d5ca3e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.04,
+   "hot": 10.65,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:58Z",
    "relevant": true,
@@ -86988,7 +87144,7 @@
    "cluster": "1bb3936b158dde39",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 17.99,
+   "hot": 17.36,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -87944,7 +88100,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.32,
+   "hot": 24.42,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -93516,7 +93672,7 @@
    "cluster": "c6dcc8acac9b07f4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.18,
+   "hot": 11.75,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -99858,7 +100014,7 @@
    "cluster": "d439fd83fa75fc11",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.22,
+   "hot": 7.93,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-12T04:21:30Z",
    "relevant": true,
@@ -100336,7 +100492,7 @@
    "cluster": "d505bfa61631993d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.16,
+   "hot": 6.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:49Z",
    "relevant": true,
@@ -107386,7 +107542,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.35,
+   "hot": 31.2,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -115898,7 +116054,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 47.99,
+   "hot": 46.29,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -117598,7 +117754,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.32
+   "hot": 17.67
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
@@ -119446,7 +119602,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.09
+   "hot": 8.77
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",
