@@ -6913,7 +6913,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.35,
+   "hot": 16.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -11085,7 +11085,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.66
+   "hot": 40.9
   },
   "193041a31e1a203e": {
    "id": "193041a31e1a203e",
@@ -11221,6 +11221,44 @@
     "generative-agents"
    ],
    "applied": false
+  },
+  "193fbeb564035d9a": {
+   "id": "193fbeb564035d9a",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ%3D%3D&mid=2247624457&idx=1&sn=58388cb52a3ac8acdcb9d789879aa62b",
+   "title": "神秘Model 7 首次出手！Anthropic推出「Claude生物猜想」，悬赏1亿美元！",
+   "text": "原创 阿雅 2026-12-18 10:44 浙江 前阵子，AI 还在帮人类证明数学猜想，这回，它自己提出了生物学猜想。 今天凌晨，Anthropic 公开了 270 条由 Claude 找出来的生物学猜想，起名叫 Claude 猜想（Claude Conjectures） 。 因为数量太多，Anthropic 自家实验室发现压根验不过来。干脆拿出最高 1 亿美元，明码标价请全世界的高校和非营利实验室来帮忙验货。 连 CEO Dario Amodei 都一早发长文说，以前自己干生物研究时，就一直感慨科学家攒了海量数据却看不过来，如今 AI 发现规律的能力终于强到能提出真正好的科研想法了 ◽ Model 7上场仅4周，找出75%的猜想 以前找新基因，得靠人类写好规则的生信软件去筛已知模式。这次 Anthropic 进行了创新并给这种做法起了名字，叫“凝视基因组”（genome gazing）。 专业软件全撤掉，他们把约 53 万个基因组和序列片段切成一个个最多 6.4 万碱基的窗口，直接把原始 DNA 序列发给Claude ，让它自己盯。 就像在夜空里认星座一样，模型得靠自己从字母串里揪出异常结构，甚至直接反推出蛋白质长什么样、干什么用。 论文共同一作 Jonah Kallenbach 在 X 上自己都承认，几个月前刚试这招时，压根不管用。。换谁看都像在瞎折腾。 结果第 8 周，团队把底层模型换成了上周刚在 Anthropic 风险报告里露过面的神秘内部模型Model 7，画风突然就变了。 前 7 周用 Model 4 吭哧吭哧跑，换上 Model 7 只跑了 4 周，每十亿输出 token 产出的高分线索直接翻了 10 倍； 把实验里跨六代的模型放一块比，单位 token 的发现效率足足差了 50 倍。 而且不是一个模型在单干，是数千个 Claude 组团进公开数据库，自己分工、互相挑刺、翻论文防撞车。 遇到趁手工具不够用，它们甚至自己造。 甚至有了新的发现，智能体会把线索发到内部论坛，主动去 @ 最可能感兴趣的人类科学家。 ◽ 270条生物学猜想，4条已获初步实验支持 点开 Claude猜想网站 conjectures.claude.com，你会发现 Claude 专挑生物学常识里的“刺头”下手。 比如打破“三个字母一读”的铁律， 中学生物咱们常常背到吐的常识：DNA 四个碱基、三个一组读取，对应常见的 20 种氨基酸（算上两个罕见特例也就 22 种）。 结果 Claude 在病毒数据里翻出可能一次读 4 个、8 个甚至 16 个碱基的遗传密码。 还在土壤细菌里找到了 2002 年以来首个可能存在的第 23 种天然氨基酸候选。 如果后续实验坐实，生命编码的底层规则就比人类以为的灵活得多，生物课本的基础章节都得跟着改写。 另一个直接关乎人类自己和治病。 哪怕人类基因组已经被反复研究了几十年，Claude 还是标出了一个此前被漏掉、在大脑里活跃的基因；它还猜测，人类细胞在对抗病毒时切碎的 RNA 并没有被当垃圾扔掉，而是被重新拼起来造新蛋白。 这说不定能帮医学界解开一个老难题，为什么不少人得完一场病毒感染，免疫系统会突然失控、反过来攻击自己，引发自身免疫病。 不过上面这两条都还只是基于公开数据的推演，暂时没有实验成果。 真正已经进实验室、拿到初步结果的，是 Anthropic 自己先挑出来测的 4 条（都在体外或无细胞体系获得了支持）。 它们直接证明了 AI 挖出来的线索真的能帮人类找新工具、破老悬案。 我觉得最拿得出手的，是这套全新的 DNA 切割酶 FRIDGE ，你可以把它理解成一种新的“基因剪刀”。 当年彻底改变生物医药的 CRISPR，最初就是科学家从自然界微生物里挖出来的；这次 Claude 不仅找到了 FRIDGE，还提前把它的切割规则全算准了。 团队第一次实验、只花两周就在体外测通了靶向切割。如果后续能做成实用工具，就有望成为下一代基因治疗的新武器。 另一条则直接帮学界解开了困扰 50 年的老悬案。大肠杆菌里有一个研究了几十年、一直搞不清在自然界里到底用来干嘛的酶，Claude 结合周边基因猜它专门分解动物胶原蛋白碎片，进实验室一测真对上了。 另外两条初验，也分别在石珊瑚和海蛞蝓等动物里测出了新的 DNA 切割酶和能自我剪接的蛋白。 ◽ 最高1亿美元，请科学家验证Claude的猜想 Claude 两个月一下子找出 270 条，实验室彻底验证不过来，所以Anthropic 干脆掏1 亿美元，请全球高校和非营利实验室一起下场验。 条件开得也是相当有诱惑力： 每条猜想原则上资助一个团队，先给 12 万美元现金（含最高 2 万间接费用），再送 10 万美元 Claude 额度，6 个月内公开进展还能申请追加。 当然现在已经有不少顶级高校提前下场了。 芝加哥大学、约翰斯·霍普金斯大学等都已经进入早期探索阶段。 不过话说回来，270 条里目前也就自家测的那 4 条拿到了体外初步支持，剩下 266 条真假全靠验，官方自己也老实认了，肯定有不少会翻车。 但就算这 270 条最后翻车大半，只要能站住几条，人类对生命规则的认知就得刷新一轮。 过去几十年，生物学攒下了天文数字般的基因数据，我们总以为自己读懂了不少，现在才发现，生命这本厚书里，可能还藏着大片人类连目录都没翻到的空白页。 [1] Anthropic 官方公告： https://www.anthropic.com/conjectures [2] Anthropic 技术论文： https://www.anthropic.com/document/scaling-agentic-discovery-reveals-anomalous-biological-phenomena – END – AI 的世界变化很快， 不用着急，我们一起慢慢看懂。 保持好奇，也别忘了相信自己的想象力。 喜欢我们的分享，欢迎星标夕小瑶， 一起发现 AI 的更多可能。 投稿或爆料，请联系邮箱：tougao@xiaoyaoai.com 跳转微信打开",
+   "source_id": "wechat-xixiaoyao",
+   "source_name": "夕小瑶科技说",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T02:44:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "推演",
+    "agentic",
+    "claude",
+    "ai",
+    "智能体"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-18T16:32:32Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "193fbeb564035d9a",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 49.15
   },
   "196a5fd4cf955308": {
    "id": "196a5fd4cf955308",
@@ -22237,7 +22275,7 @@
    "cluster": "3267ae0c43ad144a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.08,
+   "hot": 7.24,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -24102,7 +24140,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.95
+   "hot": 35.79
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -24554,6 +24592,56 @@
    "score1": 52,
    "score2": 50,
    "model2": "Qwen3.8-27B"
+  },
+  "373ea6144145cba8": {
+   "id": "373ea6144145cba8",
+   "url": "https://doi.org/10.1039/d6sc05551f",
+   "title": "Ai2-Kit: Streamlining AI-Accelerated Ab Initio Workflows for Complex Chemical Systems",
+   "text": "Molecular simulations of complex chemical systems, such as catalysis, electrochemistry, and energy storage, often need to capture the interplay of effects such as electronic structure, finite-temperature fluctuations, and electric-field response....",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-01T00:00:00Z",
+   "authors": [
+    "Sheng Bi",
+    "Weihong Xu",
+    "Yong‐Bin Zhuang",
+    "Jiaxin Zhu",
+    "Jiang-Peng Qiu",
+    "Yuhang Tang",
+    "Xiang-Long Du",
+    "Xuanjie Chen",
+    "Qi You",
+    "Yunpei Liu",
+    "Fu‐Qiang Gong",
+    "Yu-Xin Guo"
+   ],
+   "extra": {
+    "venue": "Chemical Science",
+    "pdf": "https://doi.org/10.1039/d6sc05551f",
+    "doi": "https://doi.org/10.1039/d6sc05551f",
+    "cited_by": 2,
+    "type": "article"
+   },
+   "kw_score": 33,
+   "kw_terms": [
+    "simulation",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-18T16:32:32Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 33,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "374a0283682d2333": {
    "id": "374a0283682d2333",
@@ -26954,7 +27042,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.8,
+   "hot": 35.65,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -30111,7 +30199,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.9,
+   "hot": 22.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -30747,7 +30835,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 42.68
+   "hot": 38.23
   },
   "43cd5c60162d6562": {
    "id": "43cd5c60162d6562",
@@ -31620,7 +31708,7 @@
    "cluster": "45dc04e6ee6fe9bc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.73
+   "hot": 37.38
   },
   "45ec7679b69222da": {
    "id": "45ec7679b69222da",
@@ -43486,7 +43574,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 61.15
+   "hot": 54.78
   },
   "5d91d657e7a29e3b": {
    "id": "5d91d657e7a29e3b",
@@ -45199,7 +45287,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.19
+   "hot": 10.02
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -49503,7 +49591,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.04
+   "hot": 36.76
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -53497,6 +53585,38 @@
    ],
    "applied": true
   },
+  "7335986c297ed2ae": {
+   "id": "7335986c297ed2ae",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZERRaGZxbjM4aGtEM1l6VjJOSmd4RzBWMjJFaDlULUJIazk0WlpYendGYVY3NDJXQ2Ewa1JqVzhnU2xERWRUYlU2VVZzYUdsa3dndnBSQzg0RmFFOUdXcUlFa09vaFNoU1lBVm82N2lqRGcwRjRlSmk1aVA0c3hZTEl2Z3c5dV80TnlKYVVDT0F0VUh1aUltMERPZUl3dw?oc=5",
+   "title": "Watch an AI simulated cyberattack on US National Security - CNN",
+   "text": "Watch an AI simulated cyberattack on US National Security CNN",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T16:14:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 38,
+   "kw_terms": [
+    "simulated",
+    "simulate",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T16:32:32Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 38,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "7379d2d200eb7b49": {
    "id": "7379d2d200eb7b49",
    "url": "https://arxiv.org/abs/2609.21154",
@@ -54154,7 +54274,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 50.71
+   "hot": 45.42
   },
   "744027e9c36633ac": {
    "id": "744027e9c36633ac",
@@ -54210,7 +54330,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.83,
+   "hot": 10.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -62061,7 +62181,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.47,
+   "hot": 23.71,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -63408,7 +63528,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.81,
+   "hot": 22.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -70832,7 +70952,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.33,
+   "hot": 28.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -79032,7 +79152,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.06
+   "hot": 41.26
   },
   "a4ecdc49ce458f14": {
    "id": "a4ecdc49ce458f14",
@@ -86508,7 +86628,7 @@
    "cluster": "b506d49fa5d5ca3e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.91,
+   "hot": 6.19,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:58Z",
    "relevant": true,
@@ -87433,6 +87553,45 @@
     "eval"
    ],
    "applied": false
+  },
+  "b6bd24c987119bc4": {
+   "id": "b6bd24c987119bc4",
+   "url": "https://doi.org/10.1037/ebs0000397",
+   "title": "The evolutionary functions of imaginative-narrative simulation and how they may contribute to psychological well-being.",
+   "text": "What are the evolutionary functions of imaginative-narrative simulation as evident in fiction and other expressions of imagination, and how do they influence psychological well-being? We propose an integrative and multifunctional framework for understanding imaginative-narrative simulation—the mental, imaginative simulation of events, sourced from memory and fiction, and structured through narrative—as a key adaptive capacity. Drawing from evolutionary psychology, cognitive science, and media studies, we identify four core functions of this capacity: functions that support (a) planning and future thought, (b) coping and emotion regulation, (c) bonding and social needs, and (d) identity and worldviews. We argue that these functions can importantly support psychological well-being, and we review a range of empirical studies that have investigated imagination, fiction, and psychological well-being during the period of lockdown restrictions of the COVID-19 pandemic that speak to these effects. We suggest that despite its potential, there is a significant gap in the literature on the adaptive value of imagination and fiction, especially in the context of crises, and offer concrete directions for future empirical work.",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-01T00:00:00Z",
+   "authors": [
+    "Valerie van Mulukom",
+    "Mathias Clasen"
+   ],
+   "extra": {
+    "venue": "Evolutionary Behavioral Sciences",
+    "pdf": "https://pure.au.dk/ws/files/476878636/The_Evolutionary_Functions_of_Imaginative-Narrativ.pdf",
+    "doi": "https://doi.org/10.1037/ebs0000397",
+    "cited_by": 1,
+    "type": "article"
+   },
+   "kw_score": 25,
+   "kw_terms": [
+    "simulation"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-18T16:32:32Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "b6cb6a51c1b54da6": {
    "id": "b6cb6a51c1b54da6",
@@ -88749,7 +88908,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.83,
+   "hot": 14.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -94321,7 +94480,7 @@
    "cluster": "c6dcc8acac9b07f4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.62,
+   "hot": 6.82,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -96910,7 +97069,7 @@
    "cluster": "cca9a46ac1f399cc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 74.46
+   "hot": 66.7
   },
   "cccc886ccd27d113": {
    "id": "cccc886ccd27d113",
@@ -106792,6 +106951,37 @@
    ],
    "applied": false
   },
+  "e07378bac738d11b": {
+   "id": "e07378bac738d11b",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5QUzhLTnBHdkRWOVR4UWhGY3ZHN0dSRjRBUXFiaXVVam82bWNORlB5TmFReExKOEFqT0JZdW51YVBmT2RyQXk5dU1VZXI?oc=5",
+   "title": "AMD收购机器人仿真企业，补齐物理AI工具链 - 具身之家",
+   "text": "AMD收购机器人仿真企业，补齐物理AI工具链 具身之家",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T10:32:53Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "仿真",
+    "ai"
+   ],
+   "domain_guess": "business",
+   "added": "2026-12-18T16:32:32Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "business",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "e0ae39bac689cfee": {
    "id": "e0ae39bac689cfee",
    "url": "https://arxiv.org/abs/2508.19463",
@@ -107105,6 +107295,36 @@
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-19T15:42:09Z",
    "relevant": false
+  },
+  "e16b8a7a22949cad": {
+   "id": "e16b8a7a22949cad",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EY1B4NlJ0RkphbmtwWFB5djhITmVkT2x6N2FvNE52a0FwMTVIbl9RTVRuN2o5YlVfVnhIMTBMZG1wcEpDcTJZSndEbWw?oc=5",
+   "title": "从仿真到真机，我们把机器人的遥操台交给了 Skydive - 具身之家",
+   "text": "从仿真到真机，我们把机器人的遥操台交给了 Skydive 具身之家",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T13:22:03Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T16:32:32Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "e16c6b1fdad58c74": {
    "id": "e16c6b1fdad58c74",
@@ -108289,7 +108509,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.23,
+   "hot": 18.12,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -111944,7 +112164,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.44
+   "hot": 28.16
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -116819,7 +117039,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.01,
+   "hot": 26.88,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -118519,7 +118739,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.46
+   "hot": 10.26
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
