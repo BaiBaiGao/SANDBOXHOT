@@ -569,6 +569,20 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "039c5de551dfe6d3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "domain": "game",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "03a64b8de7fbbbf8": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3301,6 +3315,20 @@
    "topics": [],
    "applied": false
   },
+  "163e70bab49c9ab3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "1646a84bab386c53": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3793,6 +3821,30 @@
    ],
    "applied": false
   },
+  "190a44380307393e": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "domain": "platform",
+   "score": 68,
+   "relevant": true,
+   "title_zh": "Litmus 发布开源工厂模拟器 Miravo，用于测试工业 AI 智能体",
+   "summary_zh": "Litmus 发布了开源的工厂模拟器 Miravo，用来测试工业场景中的 AI 智能体。目前材料只有这条发布消息，没有性能数据或案例细节。",
+   "tags": [
+    "开源框架",
+    "工业智能体",
+    "模拟器"
+   ],
+   "status": "selected",
+   "topics": [
+    "framework",
+    "world-env"
+   ],
+   "score1": 60,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "193041a31e1a203e": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3827,6 +3879,20 @@
     "social-sim",
     "generative-agents"
    ],
+   "applied": false
+  },
+  "193fbeb564035d9a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "196a5fd4cf955308": {
@@ -5260,6 +5326,20 @@
    "score1": 58,
    "score2": 85,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "22855b8e1dc3a35e": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "domain": "business",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "2293c1497b521d19": {
@@ -7187,6 +7267,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "305e12e9bf7b2167": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "domain": "platform",
+   "score": 54,
+   "relevant": true,
+   "title_zh": "中科闻歌磐石·智研 scienceora 上线仿真实验室，用对话发起仿真实验",
+   "summary_zh": "中科闻歌在磐石·智研 scienceora 平台上线仿真实验室，用户通过对话即可开启仿真实验。材料只有标题，未说明仿真对象、所用模型与验证方式。",
+   "tags": [
+    "仿真平台",
+    "对话式建模",
+    "科学计算"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework"
+   ],
+   "score1": 48,
+   "score2": 60,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "308489dd4bf04037": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -7483,6 +7586,29 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "32ab069b240695ab": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "domain": "application",
+   "score": 61,
+   "relevant": true,
+   "title_zh": "英国银行与医院在AI兵棋推演中“断网”，explainx.ai 报道",
+   "summary_zh": "explainx.ai 报道了一场以失控 AI 为设定的兵棋推演，推演中英国银行与医院系统陷入瘫痪。材料只有标题，推演的组织方、参与者和结果细节均未给出。",
+   "tags": [
+    "兵棋推演",
+    "危机模拟",
+    "AI 风险"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 70,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "32b647726470b0e5": {
    "llm": true,
@@ -8254,6 +8380,20 @@
    "score1": 52,
    "score2": 50,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "373ea6144145cba8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "374a0283682d2333": {
@@ -10342,6 +10482,29 @@
    "topics": [],
    "applied": false
   },
+  "43b0bd381c573db7": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "domain": "application",
+   "score": 52,
+   "relevant": true,
+   "title_zh": "英国在类战争仿真中让 AI 智能体失控行动，检验网络防御准备情况",
+   "summary_zh": "据 India Today 报道，英国在一场类战争仿真中允许 AI 智能体采取失控行动，以此检验本国的网络防御准备水平。报道标题称这次推演给英国敲了警钟。材料只有标题，具体做法和结果细节未知。",
+   "tags": [
+    "兵棋推演",
+    "网络安全",
+    "应急演练"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 80,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "43cd5c60162d6562": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10609,6 +10772,29 @@
    "status": "filtered",
    "topics": [],
    "applied": false
+  },
+  "45dc04e6ee6fe9bc": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "domain": "application",
+   "score": 54,
+   "relevant": true,
+   "title_zh": "英国皇家国际事务研究所兵棋推演：前政要在沙盘中模拟失控 AI 攻击瘫痪英国医院与银行",
+   "summary_zh": "据新闻标题，英国皇家国际事务研究所（Chatham House）组织了一场兵棋推演，由前政要参与，模拟失控 AI 对英国医院和银行发动攻击并使其瘫痪。正文内容缺失，具体推演过程与结论无法核实。",
+   "tags": [
+    "兵棋推演",
+    "危机模拟",
+    "AI 风险"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 54,
+   "score2": 85,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "45ec7679b69222da": {
    "llm": true,
@@ -12965,8 +13151,8 @@
    "domain": "business",
    "score": 52,
    "relevant": true,
-   "title_zh": "数字孪生联盟测试床：不同公司的 AI 智能体数秒内谈成协议",
-   "summary_zh": "据 The Columbus Dispatch 报道，数字孪生联盟的谈判测试床中，来自不同公司的 AI 智能体在数秒内达成协议。报道未给出智能体数量、协议内容与验证方式。",
+   "title_zh": "数字孪生联盟谈判测试床：不同公司的 AI 智能体数秒内达成协议",
+   "summary_zh": "据 The Columbus Dispatch 报道，在数字孪生联盟（Digital Twin Consortium）的谈判测试床中，来自不同公司的 AI 智能体在数秒内达成协议。材料只有这条标题，没有更多细节。",
    "tags": [
     "数字孪生",
     "多智能体",
@@ -13444,6 +13630,29 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "55bd82550e27be73": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "domain": "application",
+   "score": 55,
+   "relevant": true,
+   "title_zh": "英国在一场 AI 兵棋推演中的表现：Channel 4 新闻报道",
+   "summary_zh": "材料只有一条 Channel 4 新闻的标题，讲英国如何应对一场被称为“终极 AI 兵棋推演”的演练。正文没有给出推演的组织方、场景设定、参与者和结果，无法从材料本身还原细节。",
+   "tags": [
+    "兵棋推演",
+    "危机模拟",
+    "英国"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 55,
+   "score2": 80,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "55cb8f96f66d12fc": {
@@ -14671,6 +14880,29 @@
    "topics": [],
    "applied": false
   },
+  "5d8c0d46382670ec": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "domain": "academic",
+   "score": 62,
+   "relevant": true,
+   "title_zh": "用智能体仿真评估大语言模型广告变现：混合策略长期收益更优",
+   "summary_zh": "作者从收入管理角度研究 LLM 服务的广告变现，提出十二种收入模型的分类体系，并构建智能体仿真比较纯广告、订阅与混合策略。仿真显示广告能成为重要收入来源，但过度投放会推高用户流失，广告加订阅的混合策略长期表现最好。",
+   "tags": [
+    "经济模拟",
+    "智能体仿真",
+    "商业模式"
+   ],
+   "status": "selected",
+   "topics": [
+    "economy"
+   ],
+   "score1": 58,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "5d91d657e7a29e3b": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -14691,6 +14923,20 @@
    "triaged": "2026-11-21T10:00:35Z",
    "domain": "academic",
    "score": 28,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "5e5e87072d07606a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "domain": "business",
+   "score": 25,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -18025,6 +18271,29 @@
    ],
    "applied": true
   },
+  "7335986c297ed2ae": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "domain": "application",
+   "score": 50,
+   "relevant": true,
+   "title_zh": "CNN 报道：观看一次针对美国国家安全的 AI 模拟网络攻击",
+   "summary_zh": "CNN 发布了一条关于 AI 模拟网络攻击美国国家安全的报道，材料只有标题，没有正文内容，无法确认模拟的具体做法和结果。",
+   "tags": [
+    "网络攻击模拟",
+    "危机推演",
+    "国家安全"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 50,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "7379d2d200eb7b49": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -18228,6 +18497,28 @@
    "score1": 58,
    "score2": 75,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "7432b440937e54f8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "domain": "academic",
+   "score": 66,
+   "relevant": true,
+   "title_zh": "NPCBank：面向游戏 NPC 的角色数据生态与三项能力挑战",
+   "summary_zh": "作者发布了 NPCBank，一个构建可交互游戏角色的生态：包含 37 个 NPC、7 款游戏、20655 条对话案例，覆盖 21 种对话能力，并提供网页端检查标注和一款演示游戏。基于此他们提出三项挑战，发现模型在不同能力上各有短板，消费级 GPU 推理存在质量与内存、延迟的权衡，长对话中角色扮演仍然脆弱。",
+   "tags": [
+    "AI NPC",
+    "评测基准",
+    "数据集"
+   ],
+   "status": "selected",
+   "topics": [
+    "game",
+    "eval",
+    "framework"
+   ],
    "applied": false
   },
   "744027e9c36633ac": {
@@ -20961,6 +21252,20 @@
     "economy",
     "human-behavior"
    ],
+   "applied": false
+  },
+  "87a92e28ccc8364f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "87b5b51fc30be24b": {
@@ -25703,6 +26008,28 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "a075f37b00ddf654": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "domain": "academic",
+   "score": 72,
+   "relevant": true,
+   "title_zh": "AlphaPoké不改模型参数，靠自我复盘改进决策框架拿下宝可梦双打天梯第一",
+   "summary_zh": "南洋理工大学和北京交通大学团队的AlphaPoké用GPT-6.2 Sol打宝可梦双打对战，模型权重全程不动，只靠AI自己复盘对局、修改提示词和技能，2026年12月5日登上Pokémon Showdown朱紫双打OU天梯第一（1948分），同日又拿下Champions双打OU第一。它只用一千多场实战就达到这个成绩，而此前工作Metamon用了47.5万场回放才进单打前10%。",
+   "tags": [
+    "游戏智能体",
+    "大模型智能体",
+    "评测基准",
+    "自我改进"
+   ],
+   "status": "selected",
+   "topics": [
+    "game",
+    "framework"
+   ],
+   "applied": true
+  },
   "a07cd8e85bf896de": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -26544,6 +26871,28 @@
    "status": "filtered",
    "topics": [],
    "applied": false
+  },
+  "a4b1c87ebdc54e86": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "domain": "academic",
+   "score": 76,
+   "relevant": true,
+   "title_zh": "LLM 人格模拟在电商广告场景外的压力测试：单场景准确不代表行为有效",
+   "summary_zh": "作者用真实 Google Ads 点击数据做基准，测试 LLM 人格模拟器在时间与产品迁移下的表现。同一产品四个月后仍较稳健，MAE 比最好的非 LLM 冷启动基线低 53%；但换到两个新产品上误差分别是基线的约 16 倍和 1.8 倍。结论是单场景准确不能证明行为有效性。",
+   "tags": [
+    "用户模拟",
+    "评测基准",
+    "合成样本",
+    "广告"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "applied": true
   },
   "a4ecdc49ce458f14": {
    "llm": true,
@@ -29472,6 +29821,20 @@
    ],
    "applied": false
   },
+  "b6bd24c987119bc4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "b6cb6a51c1b54da6": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -32030,6 +32393,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "c7ffb10beeb5d6a3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "domain": "application",
+   "score": 28,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "c82e0e361a143dc1": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -32764,6 +33141,20 @@
    "topics": [],
    "applied": false
   },
+  "cca9a46ac1f399cc": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "cccc886ccd27d113": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -33323,6 +33714,20 @@
    "score2": 30,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "d00eb34faae86357": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "domain": "game",
+   "score": 5,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "d0515552c15a2699": {
    "llm": true,
@@ -36153,6 +36558,20 @@
    ],
    "applied": false
   },
+  "e07378bac738d11b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "domain": "business",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "e0ae39bac689cfee": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -36247,6 +36666,20 @@
    "summary_zh": "",
    "tags": [],
    "status": "filtered"
+  },
+  "e16b8a7a22949cad": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "domain": "platform",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "e16c6b1fdad58c74": {
    "llm": true,
@@ -43108,6 +43541,21 @@
    "model": "GLM-5.3",
    "at": "2026-11-24T01:05:53Z"
   },
+  "190a44380307393e": {
+   "title_zh": "Litmus 发布开源工厂模拟器 Miravo，用于测试工业 AI 智能体",
+   "summary_zh": "Litmus 发布了开源的工厂模拟器 Miravo，用来测试工业场景中的 AI 智能体。目前材料只有这条发布消息，没有性能数据或案例细节。",
+   "abstract_zh": "这是一条来自 ACCESS Newswire 的新闻标题：Litmus 发布了 Miravo，一个开源的工厂模拟器，用途是测试工业 AI 智能体。材料只有标题本身，没有正文，因此无法确认 Miravo 的具体功能范围、支持的工业场景、技术架构，也没有任何测试结果或用户案例。从标题可以确定的信息有三点：发布方是 Litmus，形式是开源，定位是给工业 AI 智能体提供仿真测试环境。其余细节需要查阅原文或项目仓库才能补充。",
+   "why": "工业仿真环境是智能体评测里相对稀缺的一类沙盒，如果 Miravo 确实开源可用，做智能体仿真推演的研究者可以拿它当测试床，但当前材料信息太少，建议先找到项目仓库核实。",
+   "topics": [
+    "framework",
+    "world-env"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:12:32Z"
+  },
   "1935913e72aeda5e": {
    "title_zh": "TrendSim：用大模型多智能体系统仿真社交媒体热搜话题中的投毒攻击",
    "summary_zh": "作者提出了 TrendSim，一个基于大模型的多智能体系统，用来仿真社交媒体热搜话题在投毒攻击下的传播过程。系统包含带时间感知的交互机制、集中式消息传播和拟人化用户智能体，并用基于原型的攻击者复现投毒攻击。作者基于该系统开展了针对四个社会性关键问题的仿真实验。",
@@ -46440,6 +46888,20 @@
    "model": "GLM-5.3",
    "at": "2026-11-24T11:10:30Z"
   },
+  "43b0bd381c573db7": {
+   "title_zh": "英国在类战争仿真中让 AI 智能体失控行动，检验网络防御准备情况",
+   "summary_zh": "据 India Today 报道，英国在一场类战争仿真中允许 AI 智能体采取失控行动，以此检验本国的网络防御准备水平。报道标题称这次推演给英国敲了警钟。材料只有标题，具体做法和结果细节未知。",
+   "abstract_zh": "这条材料来自 Google 新闻，是 India Today 的一篇报道，标题为“英国在类战争仿真中让 AI 智能体失控行动，获得网络防御的现实检验”。从标题看，英国方面组织了一场带有战争色彩的仿真推演，在其中允许 AI 智能体以失控或对抗的方式行动，用来测试本国的网络安全准备情况，推演结果暴露了准备上的不足。材料正文没有提供更多内容，推演的时间、参与机构、AI 智能体的具体设置、暴露了哪些网络防御短板，这些细节都无法从材料中确认。",
+   "why": "标题指向一次用失控 AI 智能体做红蓝对抗式的国家级网络防御推演，对做危机模拟和兵棋推演的人可能是一个真实案例，但材料只有标题，需要找到原文报道才能判断价值。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:12:58Z"
+  },
   "442531c9eef4b7e1": {
    "title_zh": "用 LLM 模拟电商冷启动广告受众：极简人口画像加定性信号效果最好",
    "summary_zh": "这项研究用真实 Google Ads 电商广告数据检验 LLM 人物角色模拟的设计选择。在五个受众群体上，极简人口学描述加定性的横幅盲视信号，MAE 达 24.9、MAPE 26.1%，比最好的非 LLM 基线低 51.3%。消融实验显示，堆砌丰富画像反而推高误差。",
@@ -46511,6 +46973,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-30T11:56:19Z"
+  },
+  "45dc04e6ee6fe9bc": {
+   "title_zh": "英国皇家国际事务研究所兵棋推演：前政要在沙盘中模拟失控 AI 攻击瘫痪英国医院与银行",
+   "summary_zh": "据新闻标题，英国皇家国际事务研究所（Chatham House）组织了一场兵棋推演，由前政要参与，模拟失控 AI 对英国医院和银行发动攻击并使其瘫痪。正文内容缺失，具体推演过程与结论无法核实。",
+   "abstract_zh": "材料只有一条新闻标题，没有正文。标题显示，英国皇家国际事务研究所（Chatham House）举办了一场兵棋推演，参与者包括前政要，推演情景是失控 AI 攻击导致英国医院和银行瘫痪。来源是 Dimsum Daily 经由 Google 新闻聚合，发布于 2026 年 12 月 17 日，无作者与链接信息。推演的具体规则、参与人员名单、过程和结论在材料中都没有出现，无法进一步转述。",
+   "why": "它提示了一场针对失控 AI 的国家级危机推演案例，对做危机模拟和兵棋推演的研究者有参考价值，但材料只有标题，需要找到原始报道才能判断细节。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:12:53Z"
   },
   "45ec7679b69222da": {
    "title_zh": "LifeMem 用纵向人生轨迹记忆缓解 LLM 智能体的身份本质主义",
@@ -47666,6 +48142,20 @@
    "model": "GLM-5.3",
    "at": "2026-11-29T10:44:29Z"
   },
+  "537aa3c2025edc52": {
+   "title_zh": "数字孪生联盟谈判测试床：不同公司的 AI 智能体数秒内达成协议",
+   "summary_zh": "据 The Columbus Dispatch 报道，在数字孪生联盟（Digital Twin Consortium）的谈判测试床中，来自不同公司的 AI 智能体在数秒内达成协议。材料只有这条标题，没有更多细节。",
+   "abstract_zh": "材料是一条新闻标题，来自 The Columbus Dispatch，发布于 2026 年 12 月 2 日。标题称，在数字孪生联盟（Digital Twin Consortium）搭建的谈判测试床中，来自不同公司的 AI 智能体在数秒内达成协议。材料没有给出参与公司的名称、智能体的技术方案、测试床的具体设置，也没有说明协议内容和实验次数。正文未提供，无法核实标题之外的信息。",
+   "why": "标题指向一个跨组织 AI 智能体自动谈判的公开测试案例，对做多智能体谈判与协作仿真的读者可能是一个值得跟踪的信号，但材料只有标题，细节需要找原文确认。",
+   "topics": [
+    "org"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:21:12Z"
+  },
   "53800a352ff7d1c6": {
    "title_zh": "综述：用大语言模型给 VR 数字人注入人格特质的方法与挑战",
    "summary_zh": "这是一篇综述，梳理了如何用大语言模型让 VR 中的数字人表现出细腻的人格特质。作者比较了零样本、少样本和微调三类方法，并指出计算开销、延迟和缺少多模交互评测标准是主要障碍。",
@@ -47940,6 +48430,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-23T13:18:40Z"
+  },
+  "55bd82550e27be73": {
+   "title_zh": "英国在一场 AI 兵棋推演中的表现：Channel 4 新闻报道",
+   "summary_zh": "材料只有一条 Channel 4 新闻的标题，讲英国如何应对一场被称为“终极 AI 兵棋推演”的演练。正文没有给出推演的组织方、场景设定、参与者和结果，无法从材料本身还原细节。",
+   "abstract_zh": "材料是一条来自 Google 新闻的 RSS 条目，标题为“How the UK coped in the ultimate AI war game”，来源标注为 Channel 4 News 的 Substack。从标题看，这是关于英国参与一场 AI 兵棋推演的报道，但材料没有提供正文内容，推演由谁组织、模拟了什么场景、英国方面如何应对、得出了什么结论，这些信息都缺失。无法基于现有材料做进一步解读。",
+   "why": "标题指向一个可能涉及英国官方或军方 AI 危机推演的案例，对关注兵棋推演与 AI 智能体的读者值得留意，但需要找到原文才能判断其价值。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:12:49Z"
   },
   "5620a73c87bd97ec": {
    "title_zh": "智源TALK：清华大学提出覆盖五大领域30个操作任务的具身智能仿真基准",
@@ -48534,6 +49038,26 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-29T19:29:11Z"
+  },
+  "5d8c0d46382670ec": {
+   "title_zh": "用智能体仿真评估大语言模型广告变现：混合策略长期收益更优",
+   "summary_zh": "作者从收入管理角度研究 LLM 服务的广告变现，提出十二种收入模型的分类体系，并构建智能体仿真比较纯广告、订阅与混合策略。仿真显示广告能成为重要收入来源，但过度投放会推高用户流失，广告加订阅的混合策略长期表现最好。",
+   "abstract_zh": "大语言模型快速普及的同时，部署成本高、竞争加剧，服务商需要可持续的变现方式。广告可以补贴用户使用成本，让收入来源不再局限于订阅和按量计价。这项研究从收入管理视角考察 LLM 生态中的广告变现，做了三件事。第一，提出一个分类体系，把十二种收入模型归入五个类别。第二，分析广告在多元化变现组合中作为补充收入来源的战略角色。第三，构建一个基于智能体的仿真模型，评估纯广告策略和混合策略的经济后果。仿真结果表明，广告可以成为 LLM 服务商的重要收入来源，但效果取决于用户留存。激进投放能带来短期收入增长，过量广告会加剧用户流失、损害长期盈利。把广告和订阅结合的混合策略在变现强度和用户留存之间取得平衡，长期表现更好。敏感性分析显示，各策略的相对吸引力取决于用户对广告的反应以及由此产生的流失动态。研究为 AI 服务的收入管理文献补充了广告变现的机会与局限，也为服务商设计可持续、多元化的收入策略提供了管理层面的参考。",
+   "why": "它给出了一个可直接复用的智能体仿真思路，用来评估订阅、广告与混合变现策略下的用户流失和长期盈利，对做商业与市场仿真的研究者和 LLM 产品团队都有参考价值。",
+   "topics": [
+    "economy"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文",
+     "url": "https://arxiv.org/pdf/2612.28760"
+    }
+   ],
+   "validation": "none",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:12:45Z"
   },
   "5ea45868345c2dad": {
    "title_zh": "12 个大模型复现人类信念动态实验，结果全部失败且系统性偏保守",
@@ -50131,6 +50655,20 @@
    "model": "GLM-5.3",
    "at": "2026-11-21T23:36:19Z"
   },
+  "7335986c297ed2ae": {
+   "title_zh": "CNN 报道：观看一次针对美国国家安全的 AI 模拟网络攻击",
+   "summary_zh": "CNN 发布了一条关于 AI 模拟网络攻击美国国家安全的报道，材料只有标题，没有正文内容，无法确认模拟的具体做法和结果。",
+   "abstract_zh": "材料是一条来自 Google 新闻的 RSS 条目，标题为“Watch an AI simulated cyberattack on US National Security”，来源 CNN，发布于 2026 年 12 月 18 日。材料没有给出正文，只有标题本身，因此无法得知这次模拟网络攻击由谁组织、用了什么 AI 系统、攻击目标是什么、模拟过程和结论如何。从标题看，它指向一次以美国国家安全为场景的 AI 网络攻击仿真演示，CNN 以视频报道形式呈现。由于缺少正文，无法进一步核实细节，也无法判断这次仿真是否有真实数据支撑或经过验证。",
+   "why": "标题指向 AI 在国家级网络攻防推演中的公开演示，做兵棋推演和危机模拟的读者可以关注 CNN 原报道确认内容，但本条材料信息量太少，只有标题，没有可复用的方法或结论。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:13:02Z"
+  },
   "73b3e51c3d0af155": {
    "title_zh": "KnowSim：用会学习知识状态的用户模拟器评测 LLM 助手的信息校准能力",
    "summary_zh": "作者提出 KNOWSIM 评测框架，用户模拟器用带先修关系的信息单元图显式建模用户知识状态，并按学习理论的更新规则演化。它从知识状态轨迹计算知识增益、传递校准、认知过载三个指标。在 705 段人机对话上验证，与人类判断的符号一致率达 73–74%，超过三个基线模拟器。",
@@ -50230,6 +50768,28 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-26T00:35:04Z"
+  },
+  "7432b440937e54f8": {
+   "title_zh": "NPCBank：面向游戏 NPC 的角色数据生态与三项能力挑战",
+   "summary_zh": "作者发布了 NPCBank，一个构建可交互游戏角色的生态：包含 37 个 NPC、7 款游戏、20655 条对话案例，覆盖 21 种对话能力，并提供网页端检查标注和一款演示游戏。基于此他们提出三项挑战，发现模型在不同能力上各有短板，消费级 GPU 推理存在质量与内存、延迟的权衡，长对话中角色扮演仍然脆弱。",
+   "abstract_zh": "开放世界游戏靠叙事、美术和音乐营造沉浸感，但 NPC 仍被预先写好的对话和关系分支限制，玩家想要随机性、自由对话和动态关系。大语言模型开始松动这套剧本，但从一个会说话的模型到一个活着的角色，距离还很远。作者提出 NPCBank 来跨越这段距离。NPCBank 由三部分组成：Data 把角色锚定在原始素材证据上，转成结构化对话案例；Web 把角色、证据和评测契约开放给检查与标注；Lab 提供一款演示游戏，用来测试与模型驱动的 NPC 的交互。整个系统建立在一个能力本体、一个基于契约的案例 schema，以及一个把原始素材转成角色表示和对话案例的构建智能体之上。首版发布包含 7 款游戏、37 个 NPC 的 20655 条案例，覆盖 21 种对话能力。基于 NPCBank，作者提出三项挑战：给定状态的角色扮演、消费级 GPU 推理、长程持续性。实验发现，模型在不同能力上失败方式不同；消费级硬件配置暴露出质量与内存、质量与延迟的权衡；长交互下角色扮演仍然脆弱。作者把 NPCBank 作为计算角色建模和游戏 AI 领域构建交互角色的基础发布出来。",
+   "why": "它同时提供了可复用的角色对话数据集、能力本体和评测契约，以及三项具体挑战和失败模式分析，做游戏 NPC 或角色扮演评测的人可以直接拿来当基准和构建起点。",
+   "topics": [
+    "game",
+    "eval",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "NPCBank",
+     "url": "https://arxiv.org/pdf/2612.28679"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:12:39Z"
   },
   "744027e9c36633ac": {
    "title_zh": "LLM 辅助结构化综述：为社交媒体推荐系统的智能体仿真梳理 41 篇文献与四阶段平台抽象",
@@ -54481,6 +55041,32 @@
    "model": "GLM-5.3",
    "at": "2026-11-28T04:01:07Z"
   },
+  "a075f37b00ddf654": {
+   "title_zh": "AlphaPoké不改模型参数，靠自我复盘改进决策框架拿下宝可梦双打天梯第一",
+   "summary_zh": "南洋理工大学和北京交通大学团队的AlphaPoké用GPT-6.2 Sol打宝可梦双打对战，模型权重全程不动，只靠AI自己复盘对局、修改提示词和技能，2026年12月5日登上Pokémon Showdown朱紫双打OU天梯第一（1948分），同日又拿下Champions双打OU第一。它只用一千多场实战就达到这个成绩，而此前工作Metamon用了47.5万场回放才进单打前10%。",
+   "abstract_zh": "2026年12月5日，账号QingChampBot登上Pokémon Showdown朱紫双打OU天梯第一（1948分），同日拿下Champions双打OU第一，次日分数突破1500。这个账号背后是新加坡南洋理工大学和北京交通大学研究团队提出的AlphaPoké，一个基于大模型的宝可梦双打对战智能体。宝可梦对战近两年成了大模型的公共考场：Claude 3.7直播玩初代红、Gemini 2.5 Pro通关宝可梦蓝，普林斯顿的PokéChamp、德州大学奥斯汀分校的Metamon以及PokéAgent挑战赛都把它当试金石。但直播里的模型玩的是剧情通关，AlphaPoké打的是天梯对战，对手是真实玩家。双打对战状态数按VGC规则估算约10的622次方，远超围棋的10的170次方，双方同时出招、信息不完全、还有读秒限制。此前工作各有短板：Metamon用47.5万场人类回放训练才进单打活跃玩家前10%；PokéChamp（ICML 2025）在50场人类天梯测试中打完的对局赢约四分之三，但约三分之一的对局因超时判负。AlphaPoké的做法是不改底层模型GPT-6.2 Sol的任何参数，只训练包在模型外面的决策框架：选招提示词、对位伤害计算技能、战报检索技能和调度程序。训练借鉴RSI（递归自我改进）思路，参考2023年的STOP工作：每一版打出的对局成为改进下一版的材料。框架靠两层循环变强：回合内先整理局面、为两只搭档一起选招、先备好合法动作保底再按时提交；版本间AI把对局还原到出问题的回合、隐藏对手实际选择，让新旧版本在相同信息下重新决策，定位失误后自己修改提示词或技能，再用反例复验确保没改坏别处。从11月12日的1000分起步，中间一度跌到第435名，12月5日登顶。团队公开了11场精选回放，其中可见它预判对手换人、把闪焰冲锋打向换上来的风妖精等操作。所有天梯快照做了可信时间戳签名。局限方面，材料未报告与顶尖人类选手的正式对照，成绩以天梯排名和GXE指标呈现。",
+   "why": "它示范了一条不改模型参数、纯靠外层框架递归自我改进就冲到真实竞技天梯第一的路线，对做智能体仿真和对抗推演的人是可直接借鉴的方法；用不到对手工作0.3%的实战量达到更好成绩，也说明复盘式改进可能比堆对局数据更划算。",
+   "topics": [
+    "game",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "AlphaPoké项目主页",
+     "url": "https://phoohh.github.io/alphapoke/"
+    },
+    {
+     "type": "demo",
+     "name": "全部对局回放",
+     "url": "https://phoohh.github.io/alphapoke/replays/"
+    }
+   ],
+   "validation": "real_data",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:12:28Z"
+  },
   "a0b87ee6810ec6fe": {
    "title_zh": "CrashTwin：用碰撞场景检验世界模型是否遵守物理规律",
    "summary_zh": "作者提出 CrashTwin，一个检验世界模型物理可信度的评测框架，包含 2.5 万条可控合成碰撞序列和 1.2 万条真实碰撞序列，并配免标定重建流程，从模型生成的视频里恢复三维物理量。基准测试显示，视觉质量高的模型在复杂多智能体交互中常出现严重的物理违规。",
@@ -54855,6 +55441,27 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-12-03T19:45:21Z"
+  },
+  "a4b1c87ebdc54e86": {
+   "title_zh": "LLM 人格模拟在电商广告场景外的压力测试：单场景准确不代表行为有效",
+   "summary_zh": "作者用真实 Google Ads 点击数据做基准，测试 LLM 人格模拟器在时间与产品迁移下的表现。同一产品四个月后仍较稳健，MAE 比最好的非 LLM 冷启动基线低 53%；但换到两个新产品上误差分别是基线的约 16 倍和 1.8 倍。结论是单场景准确不能证明行为有效性。",
+   "abstract_zh": "LLM 越来越多地被用来模拟带人格条件的人类行为，但一个场景里观察到的行为保真度能否迁移到新环境，此前研究很少。作者选了冷启动电商广告这个场景，用真实 Google Ads 的分段点击行为结果作为真值。他们先在一个产品上开发人格模拟器，然后冻结配置，在时间迁移和产品迁移两种条件下评估。时间迁移方面，同一产品上做四个月的时间偏移，模拟器仍然相对稳健，MAE 为 31.2，比测试中最好的非 LLM 冷启动基线低 53%。产品迁移方面则失败得很彻底：在两个留出产品上，误差分别约为各自最优非 LLM 基线的 16 倍和 1.8 倍。作者还做了额外压力测试：反转注入的行为线索会大幅改变人群排序；对提示词做同义改写就可能带来很大的性能波动；跨不同 LLM 时校准也可能失效。这些结果说明，场景内准确度高本身不足以确立行为有效性，评估应该覆盖留出场景、行为先验干预、提示词变体和不同模型。局限在于研究只覆盖了电商广告这一个领域，结论向其他场景的推广是推测。",
+   "why": "它用真实广告数据给出了 LLM 人格模拟跨场景失效的定量证据，16 倍误差这种反例对任何想拿 LLM 智能体替代真人样本做仿真推演的人都是直接的警示，也给出了可操作的评估清单。",
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "arXiv 论文 PDF",
+     "url": "https://arxiv.org/pdf/2612.27857"
+    }
+   ],
+   "validation": "real_data",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:12:18Z"
   },
   "a4ecdc49ce458f14": {
    "title_zh": "FSTS 框架：用脚本生成自动化设计 LLM 多智能体社会仿真实验",
@@ -64970,6 +65577,15 @@
    "limits": "作者称这套操作是系统性因果研究的 starting point，属于演示性质；其他局限未说明。",
    "reuse": "inject、fork、compare 三个操作的定义可直接作为多智能体仿真平台的交互设计词汇；代码或数据是否公开未说明。"
   },
+  "5d8c0d46382670ec": {
+   "question": "LLM 服务商如何在竞争加剧、部署成本高企的情况下设计可持续的变现策略，特别是广告变现能否成为订阅和按量计费之外的补充收入来源。",
+   "setup": "材料未说明智能体数量、环境细节和时间尺度，只提到使用了一个基于智能体的仿真模型（agent-based simulation model）来评估广告变现和混合策略的经济后果。",
+   "method": "构建了十二种收入模型并归为五类的分类体系，从收入管理视角分析广告作为组合收入来源的战略角色，再用基于智能体的仿真评估纯广告策略与混合策略，并做了敏感性分析。",
+   "findings": "广告可以成为 LLM 服务商的重要收入来源，但效果取决于客户留存。激进投放能提高短期收入，过量广告会加剧用户流失、降低长期盈利。广告加订阅的混合策略通过平衡变现强度和用户留存，可能取得更优的长期表现。敏感性分析显示各策略的相对吸引力取决于用户对广告的反应和由此产生的流失动态。",
+   "validation": "材料提到做了敏感性分析，考察用户对广告的反应和流失动态对结论的影响，但未说明与真实数据或人类行为的对比，也未给出具体误差数字。",
+   "limits": "材料未说明仿真参数来源和智能体设定，结论依赖用户对广告反应的假设，实际流失动态可能与仿真设定不同。",
+   "reuse": "材料提到十二种收入模型的五类分类体系和基于智能体的仿真模型，但未说明代码或数据是否公开。"
+  },
   "5ea45868345c2dad": {
    "question": "LLM 能否模拟人类在社交网络中信念形成与变化（belief dynamics）的动态过程",
    "setup": "复现一项已有的信念动态研究，评估 12 个 LLM，覆盖多个模型家族和参数规模；具体环境、时间尺度未说明",
@@ -65599,6 +66215,15 @@
    "validation": "未说明。论文是定义与议程性质，未报告实验或与真实数据的对比。",
    "limits": "作者自述本文只定义对象、给出架构和议程，供后续系统、基准和实证研究使用，本身不含实证结果；具体局限未说明。",
    "reuse": "可直接借鉴的是其模块化多智能体架构设计、four-zones 四零评估框架，以及对网络安全 AI 评估应基于 digital twins、cyber ranges 和可审计证据的主张，可作为后续系统与基准设计的参考。"
+  },
+  "7432b440937e54f8": {
+   "question": "如何让游戏 NPC 超越作者预设的对话脚本，具备自由对话和动态关系，即从“会说话的模型”走向“活着的角色”。",
+   "setup": "面向开放世界游戏的 NPC 生态。首个发布版本包含 37 个 NPC、覆盖七款游戏的 20,655 个对话案例，涉及 21 种对话能力。",
+   "method": "基于能力本体、基于契约的案例模式，以及一个构建智能体，把源材料转化为角色表示和对话案例。生态分三部分：NPCBank Data 用源证据锚定角色并生成结构化对话案例，NPCBank Web 开放角色、证据和评估契约供检查与标注，NPCBank Lab 提供一个 demo 游戏用于测试与模型驱动的 NPC 的交互。",
+   "findings": "作者提出三个挑战：supplied-state role-play、consumer-GPU inference、long-horizon persistence。发现不同模型在不同对话能力上失败模式不同；消费级 GPU 配置呈现质量与记忆、质量与延迟的权衡；长交互中角色扮演仍然脆弱。",
+   "validation": "未说明。",
+   "limits": "角色扮演在长交互中仍然脆弱；消费级硬件上存在质量与记忆、质量与延迟的权衡。",
+   "reuse": "发布了 NPCBank 数据集本身，包含 20,655 个案例、37 个 NPC、七款游戏、21 种对话能力，以及 NPCBank Web 标注平台和 NPCBank Lab demo 游戏，可作为构建交互角色的基础。"
   },
   "744027e9c36633ac": {
    "question": "为构建社交媒体用户与平台推荐算法交互的智能体仿真（ABM）做文献准备，梳理推荐系统、社交媒体、仿真与智能体交叉领域的已有模型如何刻画平台内容策展。",
@@ -67175,6 +67800,15 @@
    "limits": "作者自述该类系统存在社会与伦理风险，包括对利益相关者的错误代表、隐私问题、智能体意见趋同带来的偏见、提示不足或有偏导致的幻觉，以及基础模型本身的固有局限。",
    "reuse": "提供了一个可复用的实验设计：用不同水平的真实调查数据与人口统计信息注入智能体，在利他与利益两种价值框架下对比测试，可用于预判利益相关者对规划提案的反应。代码和数据未说明是否公开。"
   },
+  "a075f37b00ddf654": {
+   "question": "在宝可梦双打对战（状态空间约10的622次方、双方同时出招、有读秒时限）这种复杂不完全信息环境下，大模型能否既决策正确又按时提交指令，并打到真实天梯第一。",
+   "setup": "智能体名为AlphaPoké，来自新加坡南洋理工大学和北京交通大学团队，底层模型为GPT-6.2 Sol（中等推理强度、快速服务），模型权重全程固定不微调。环境是Pokémon Showdown平台（每月对战超1000万场）的朱紫双打OU和Champions双打OU天梯，实战对局约一千多场。",
+   "method": "只训练模型外层的决策框架（harness）：选招提示词、对位计算技能、战报检索技能和调度程序。借鉴RSI（递归自我改进）思路和2023年STOP工作，两层循环：回合内先备好合法动作保底、时间充裕再复查对手应对；版本间AI自己复盘，把对局还原到出错回合并隐藏对手实际选择，让新旧版本在相同信息下重新决策，定位失误后自己修改提示词和技能，再用反例复验确保不改坏其他局面。",
+   "findings": "2026年12月5日，QingChampBot账号登上朱紫双打OU天梯第一（1948分），同日拿下Champions双打OU第一，次日分数1504领先第二名1470。冲榜过程有起伏：11月12-13日从1000涨到1262，11月29日冲到1819分排名第五后三天内跌到1546分（第435名），12月5日从1808打到1948登顶。对比：Metamon用47.5万场人类回放训练打进单打前10%，AlphaPoké只用约0.3%的对局量在双打打到第一；PokéChamp（ICML2025）约三分之一对局因超时判负。",
+   "validation": "与真实天梯排名对比（双榜第一），且与Metamon、PokéChamp等已有工作在对局量、超时率上做了对比。每处修改落在具体提示词和技能上，可单独检验；新版上场前用反例复验。未说明与人类顶尖选手直接对战的胜率数据。",
+   "limits": "冲榜过程不稳定，曾从1819分跌到1546分；材料未说明方法对其他模型或环境的泛化性，也未说明计算成本。",
+   "reuse": "项目主页 https://phoohh.github.io/alphapoke/ ，全部对局回放 https://phoohh.github.io/alphapoke/replays/ ，包括选手视角的对局记录（当时信息、合法招式、发出的指令）。"
+  },
   "a0b87ee6810ec6fe": {
    "question": "生成式世界模型能否在多智能体碰撞等安全关键场景中生成符合物理规律的动态，现有评估只看视觉保真度和语义对齐，无法量化物理合理性。CrashTwin 要补上这个评估缺口。",
    "setup": "评估对象是生成式世界模型的 rollout 视频。数据集包含 25K 条可控合成碰撞序列和 12K 条真实世界碰撞序列，覆盖多智能体碰撞场景。",
@@ -67300,6 +67934,15 @@
    "validation": "与真实用户行为在群体和个体层面对比，显示对齐度显著提升；未说明对比数据集、误差数值或消融实验细节。",
    "limits": "未说明。",
    "reuse": "DyTA4Rec 的三个机制（动态画像更新、时间增强提示、自适应聚合）可作为设计时序感知 LLM 用户模拟器的参考；未说明是否开源代码或数据。"
+  },
+  "a4b1c87ebdc54e86": {
+   "question": "LLM 人格模拟在单一场景下观察到的行为保真度能否迁移到新环境，作者在冷启动电商广告场景下检验这个问题。",
+   "setup": "使用一个基于 LLM 的人格模拟器，模拟细分人群的点击行为，以真实 Google Ads 投放结果作为 ground truth。模拟器在一个产品上开发，冻结配置后测试时间迁移和产品迁移。",
+   "method": "冻结模拟器配置，分别在四个月的时间偏移（同一产品）和两个 held-out 产品上评估；附加压力测试包括反转注入的行为线索、改写 prompt 措辞、跨 LLM 校准。",
+   "findings": "时间迁移较稳健，MAE 为 31.2，比最好的非 LLM 冷启动基线低 53%。产品迁移失败，两个 held-out 产品上的误差分别是各自最佳非 LLM 基线的约 16 倍和 1.8 倍。反转行为线索会大幅改变人群排序，prompt 改写可带来大幅性能波动，跨 LLM 校准可能失效。",
+   "validation": "以真实 Google Ads 的细分人群点击数据作为 ground truth，与非 LLM 冷启动基线对比误差，并做了行为线索反转、prompt 改写、跨模型校准等压力测试。",
+   "limits": "单一场景的高准确度不能证明行为有效性，模拟器跨产品迁移不可靠，且对 prompt 措辞和所用 LLM 敏感。",
+   "reuse": "未说明"
   },
   "a4ecdc49ce458f14": {
    "question": "解决社会科学实验设计依赖跨学科专家知识、流程繁琐、技术门槛高的问题，让 LLM 多智能体仿真实验的设计自动化。",
@@ -71011,6 +71654,13 @@
    "343827b25d121b9d",
    "3104f7f8930b63fd"
   ],
+  "190a44380307393e": [
+   "201dfa265061782f",
+   "3ff3a56836e3598b",
+   "8cc85d80917536c0",
+   "e2f22621263b2a98",
+   "d439fd83fa75fc11"
+  ],
   "193041a31e1a203e": [
    "5f14acf985c55152",
    "8283246b25d62b2c",
@@ -71233,7 +71883,7 @@
    "ea45479b566e851a",
    "0a2a1a58a413f97e",
    "972da3992f246e57",
-   "d49cc54bfddb9df9"
+   "a4b1c87ebdc54e86"
   ],
   "1f59c7cf6e1bd898": [
    "b5c0748305213a37",
@@ -71264,11 +71914,11 @@
    "1ac2d5bc00227f6a"
   ],
   "201dfa265061782f": [
+   "190a44380307393e",
    "5d59a3058f09285b",
    "26cf1ab046ac0375",
    "56532dce8567fc86",
-   "c5a70dd0609bfa7e",
-   "cc26a72944a48fb4"
+   "c5a70dd0609bfa7e"
   ],
   "2033c825a48f99e3": [
    "f23f3f241ac47b98",
@@ -71302,8 +71952,8 @@
    "3c963032cb39ba26",
    "42e3321c3032dfca",
    "e329687194d79e0a",
-   "6b628469eeea4c7d",
-   "5a90bf61fac82f10"
+   "43b0bd381c573db7",
+   "6b628469eeea4c7d"
   ],
   "20c9449be10622d2": [
    "31fde3164d228b7c",
@@ -71998,6 +72648,13 @@
    "1112027d5901b6f1",
    "c5a70dd0609bfa7e"
   ],
+  "32ab069b240695ab": [
+   "6b628469eeea4c7d",
+   "45dc04e6ee6fe9bc",
+   "43b0bd381c573db7",
+   "367ac758ecfef5ec",
+   "3c8b801a97b06734"
+  ],
   "32ff9538845c3b8a": [
    "e1cc72e8f9ed637e",
    "5161e9f679ba8559",
@@ -72153,11 +72810,11 @@
    "5f14acf985c55152"
   ],
   "367ac758ecfef5ec": [
-   "6b628469eeea4c7d",
-   "3c8b801a97b06734",
-   "4f3478ffa33165fa",
-   "979b0111a3cd4e96",
-   "e1bea160dec662bd"
+   "55bd82550e27be73",
+   "45dc04e6ee6fe9bc",
+   "43b0bd381c573db7",
+   "32ab069b240695ab",
+   "6b628469eeea4c7d"
   ],
   "3693489937970375": [
    "3cbcf6022a9093ab",
@@ -72420,10 +73077,10 @@
   ],
   "3c8b801a97b06734": [
    "6b628469eeea4c7d",
-   "367ac758ecfef5ec",
-   "979b0111a3cd4e96",
-   "4b21b4815c9b2d5c",
-   "cbb1a4f0811584d7"
+   "45dc04e6ee6fe9bc",
+   "32ab069b240695ab",
+   "43b0bd381c573db7",
+   "367ac758ecfef5ec"
   ],
   "3c8e24170a0e4ee2": [
    "3506bb1bd75fa315",
@@ -72468,11 +73125,11 @@
    "7d4c4c361809b7ce"
   ],
   "3d9de61a3afac4d1": [
+   "45dc04e6ee6fe9bc",
+   "32ab069b240695ab",
    "6b628469eeea4c7d",
-   "13a0c3ba04fb07c9",
-   "6e7e908a03c9b4d0",
-   "00da88d06d38246b",
-   "367ac758ecfef5ec"
+   "55bd82550e27be73",
+   "13a0c3ba04fb07c9"
   ],
   "3db5c502ed5a13a7": [
    "ab8228fc46b2b0a2",
@@ -72775,6 +73432,13 @@
    "e62663c24c5cbe47",
    "d2bd278b44c7b809"
   ],
+  "43b0bd381c573db7": [
+   "32ab069b240695ab",
+   "6b628469eeea4c7d",
+   "367ac758ecfef5ec",
+   "45dc04e6ee6fe9bc",
+   "55bd82550e27be73"
+  ],
   "43cd5c60162d6562": [
    "5d72cc7df6c04f72",
    "be1a32f15ed6abf9",
@@ -72811,11 +73475,11 @@
    "343827b25d121b9d"
   ],
   "442531c9eef4b7e1": [
+   "a4b1c87ebdc54e86",
    "836a4191a63b4fea",
    "cd177b8645612a0e",
    "f712dad26d4def88",
-   "94fa74c7b9f0e060",
-   "8e5d8a17cf8cbd9f"
+   "94fa74c7b9f0e060"
   ],
   "444706051de0471a": [
    "1c3b9b32b25c608e",
@@ -72844,6 +73508,13 @@
    "a790bfc68a4cc381",
    "9c2170123facefcd",
    "40f378fd3bda92a7"
+  ],
+  "45dc04e6ee6fe9bc": [
+   "32ab069b240695ab",
+   "6b628469eeea4c7d",
+   "367ac758ecfef5ec",
+   "43b0bd381c573db7",
+   "55bd82550e27be73"
   ],
   "45ec7679b69222da": [
    "2ad3f59f9bf9c34f",
@@ -72941,7 +73612,7 @@
    "c3808aacf816453d",
    "afa2cc5c72af1d76",
    "ae8822a42f91d324",
-   "b98fd10f807d82f2"
+   "a4b1c87ebdc54e86"
   ],
   "48a877f02d199009": [
    "110c10dbf99360e5",
@@ -73240,9 +73911,9 @@
   "4f3478ffa33165fa": [
    "979b0111a3cd4e96",
    "13a0c3ba04fb07c9",
+   "55bd82550e27be73",
    "367ac758ecfef5ec",
-   "00da88d06d38246b",
-   "6e7e908a03c9b4d0"
+   "00da88d06d38246b"
   ],
   "4f3a43c24fac32d8": [
    "e859d99fa81124dc",
@@ -73566,6 +74237,13 @@
    "afa2cc5c72af1d76",
    "5fd21c70d81c2c76"
   ],
+  "55bd82550e27be73": [
+   "367ac758ecfef5ec",
+   "45dc04e6ee6fe9bc",
+   "43b0bd381c573db7",
+   "32ab069b240695ab",
+   "6b628469eeea4c7d"
+  ],
   "55cb8f96f66d12fc": [
    "5f14acf985c55152",
    "6dd8b56725e849e0",
@@ -73881,6 +74559,13 @@
    "37b7dab28436cd02",
    "85885d61610927ed"
   ],
+  "5d8c0d46382670ec": [
+   "442531c9eef4b7e1",
+   "350cb8174bfa5832",
+   "f712dad26d4def88",
+   "777cd1e779dc04f4",
+   "744027e9c36633ac"
+  ],
   "5d91d657e7a29e3b": [
    "af03b7ee48b990ca",
    "ca4e9294e2f29dda",
@@ -74075,7 +74760,7 @@
    "ef6896c9ba5f0dcd",
    "3c8b801a97b06734",
    "13064bc157903fe6",
-   "52bb7277fa3b2d7d"
+   "32ab069b240695ab"
   ],
   "642b1319623de080": [
    "cd2db2ca93f8c455",
@@ -74159,7 +74844,7 @@
    "cbb1a4f0811584d7",
    "c22882e4d3451f8c",
    "eda5b4c9be66c4fd",
-   "4b21b4815c9b2d5c"
+   "43b0bd381c573db7"
   ],
   "65b2b307699344f2": [
    "8273230d7c7b38fd",
@@ -74233,10 +74918,10 @@
   ],
   "67a8c4f27cf53904": [
    "cd177b8645612a0e",
+   "a4b1c87ebdc54e86",
    "8ad5220a89a9bd3a",
    "f75b26067d3e8b16",
-   "b73647dc4bc61749",
-   "05b34358031c0070"
+   "b73647dc4bc61749"
   ],
   "67ba56434d4a8cfe": [
    "c419a6790d29db36",
@@ -74407,11 +75092,11 @@
    "53b605b3df0308b7"
   ],
   "6b628469eeea4c7d": [
+   "32ab069b240695ab",
+   "45dc04e6ee6fe9bc",
+   "43b0bd381c573db7",
    "3c8b801a97b06734",
-   "367ac758ecfef5ec",
-   "cbb1a4f0811584d7",
-   "979b0111a3cd4e96",
-   "3c963032cb39ba26"
+   "367ac758ecfef5ec"
   ],
   "6b987741a5287104": [
    "d12a4824156e8dec",
@@ -74756,6 +75441,13 @@
    "9b9cdf7e34998dbd",
    "1465a55bff71e654"
   ],
+  "7335986c297ed2ae": [
+   "43b0bd381c573db7",
+   "3c8b801a97b06734",
+   "367ac758ecfef5ec",
+   "32ab069b240695ab",
+   "6b628469eeea4c7d"
+  ],
   "7379d2d200eb7b49": [
    "54781f522d8aadba",
    "271df2f2321e4552",
@@ -74811,6 +75503,13 @@
    "8f310a7c5f55947b",
    "69c6bd5ab39923dd",
    "79a1ae92a4bebdf4"
+  ],
+  "7432b440937e54f8": [
+   "7db283e3aa9596cf",
+   "c5fad41f7b61d2ec",
+   "b1a8d7dbad71f0b4",
+   "7e1e75eafc2eabaf",
+   "00d9f407e28f62f8"
   ],
   "744027e9c36633ac": [
    "425f390be1d1e120",
@@ -75184,11 +75883,11 @@
    "e0ae39bac689cfee"
   ],
   "7db283e3aa9596cf": [
+   "7432b440937e54f8",
    "b027be94af8fb24d",
    "bd48b9b8ec948700",
    "c5fad41f7b61d2ec",
-   "65562c263781d123",
-   "e9e0a40ded7de718"
+   "65562c263781d123"
   ],
   "7e1e75eafc2eabaf": [
    "337e3a4a5a7bc05f",
@@ -75410,9 +76109,9 @@
   "82fe29a83b00ab34": [
    "67a8c4f27cf53904",
    "01c601ab578c8adc",
+   "a4b1c87ebdc54e86",
    "45ec7679b69222da",
-   "b09bbd94bc8c2f68",
-   "a946d990e04e3f53"
+   "b09bbd94bc8c2f68"
   ],
   "8306bcae5cb93670": [
    "1b170cf43f47cc5a",
@@ -75863,11 +76562,11 @@
    "8518e446044bad12"
   ],
   "8e5d8a17cf8cbd9f": [
+   "a4b1c87ebdc54e86",
    "ee0c7cde2128367e",
    "66f1e888edf1c91d",
    "442531c9eef4b7e1",
-   "dd899f014d5ffd18",
-   "4ef246f38df29701"
+   "dd899f014d5ffd18"
   ],
   "8e620500e70e2e0d": [
    "a41b08fb5ee5b141",
@@ -76353,11 +77052,11 @@
    "fe5cb6db33c3c81b"
   ],
   "979b0111a3cd4e96": [
+   "43b0bd381c573db7",
    "4f3478ffa33165fa",
    "3c963032cb39ba26",
    "8045aa5102870e05",
-   "a143f272725d55c7",
-   "6b628469eeea4c7d"
+   "32ab069b240695ab"
   ],
   "97d20f0e1995d57f": [
    "64ba320ff86d757a",
@@ -76480,10 +77179,10 @@
   ],
   "997371afec02c161": [
    "afa2cc5c72af1d76",
+   "a4b1c87ebdc54e86",
    "4f3f0ec482f63826",
    "9906f4c37fed576b",
-   "5bf7b6e7ca77ed24",
-   "3893b1ae0bef8c52"
+   "5bf7b6e7ca77ed24"
   ],
   "997646c103788486": [
    "e134df5d6c9df5fb",
@@ -76807,6 +77506,13 @@
    "f1993a19a3785c58",
    "a19bf5b7231a2d8c"
   ],
+  "a075f37b00ddf654": [
+   "cbb1a4f0811584d7",
+   "ec973f9004e2c79c",
+   "61b12aa14f6ed0b8",
+   "2aff094b6b060ecc",
+   "444706051de0471a"
+  ],
   "a07cd8e85bf896de": [
    "e79ace9f69852390",
    "01fdaa0fb2ad2630",
@@ -77030,6 +77736,13 @@
    "517ae3531f8bcfa7",
    "4051d969919b8423",
    "f3b107b32a642876"
+  ],
+  "a4b1c87ebdc54e86": [
+   "442531c9eef4b7e1",
+   "8e5d8a17cf8cbd9f",
+   "cd177b8645612a0e",
+   "67a8c4f27cf53904",
+   "f75b26067d3e8b16"
   ],
   "a4ecdc49ce458f14": [
    "68629790b6213956",
@@ -77507,10 +78220,10 @@
   ],
   "b1a8d7dbad71f0b4": [
    "c5fad41f7b61d2ec",
+   "7432b440937e54f8",
    "d505bfa61631993d",
    "7db283e3aa9596cf",
-   "6b628469eeea4c7d",
-   "12f6125c2b6f37b3"
+   "6b628469eeea4c7d"
   ],
   "b1f9e7823c80878f": [
    "3b4f92832d18160f",
@@ -77755,7 +78468,7 @@
    "d2002bdcfd13d202",
    "88d4bd38c0b9feb3",
    "67a8c4f27cf53904",
-   "f04285849dcf3cb2"
+   "a4b1c87ebdc54e86"
   ],
   "b7443a1f8f5ae490": [
    "8f12f0dae2ea5127",
@@ -78232,10 +78945,10 @@
   ],
   "c5fad41f7b61d2ec": [
    "b1a8d7dbad71f0b4",
+   "7432b440937e54f8",
    "7db283e3aa9596cf",
    "12f6125c2b6f37b3",
-   "21cdddd171e04f50",
-   "fd7af38072f26e9a"
+   "21cdddd171e04f50"
   ],
   "c6693bb7de7b2dd9": [
    "eb2b70293a48b1d2",
@@ -78428,10 +79141,10 @@
   ],
   "cbb1a4f0811584d7": [
    "6b628469eeea4c7d",
+   "43b0bd381c573db7",
+   "32ab069b240695ab",
    "ea4ec8bb42c1fcbf",
-   "65b1d9fdbd016b08",
-   "7431d8270d6ee38f",
-   "bf7b99438672f6b8"
+   "7335986c297ed2ae"
   ],
   "cbb3b808ee18d805": [
    "a6ecd6ad3dd5646e",
@@ -79334,7 +80047,7 @@
    "5bf7b6e7ca77ed24",
    "4b21b4815c9b2d5c",
    "c22882e4d3451f8c",
-   "147e4be29034a8b1"
+   "43b0bd381c573db7"
   ],
   "e1cc72e8f9ed637e": [
    "9b9cdf7e34998dbd",
@@ -80605,6 +81318,39 @@
  "digests": {
   "daily": [
    {
+    "key": "2026-12-18",
+    "label": "12 月 18 日日报",
+    "markdown": "## LLM 人格模拟跨场景失效拿到定量证据，AlphaPoké 靠自我复盘不改参数冲上天梯第一\n\n这期材料集中在仿真结果可信度和智能体自我改进两条线上。一边有人用真实广告数据证明 LLM 人格模拟换个场景就崩，另一边有团队不改模型权重、纯靠复盘框架在真实竞技环境打到第一，两件事放在一起看很有意思。\n\n### 今日必读\n\n- 作者用真实 Google Ads 点击数据压测 LLM 人格模拟器，同一产品四个月后 MAE 仍比最好的非 LLM 冷启动基线低 53%，但换到两个新产品上误差分别是基线的约 16 倍和 1.8 倍。单场景准确不能证明行为有效，这个 16 倍误差的反例对任何想拿 LLM 智能体替代真人样本做推演的人都是直接警示，论文还附了可操作的评估清单。[来源](https://arxiv.org/abs/2612.27857)\n- 南洋理工大学和北京交通大学团队的 AlphaPoké 用 GPT-6.2 Sol 打宝可梦双打，模型权重全程不动，只靠 AI 自己复盘对局、修改提示词和技能，2026 年 12 月 5 日拿下 Pokémon Showdown 朱紫双打 OU 天梯第一（1948 分），同日又拿下 Champions 双打 OU 第一。它只用一千多场实战，而此前工作 Metamon 用了 47.5 万场回放才进单打前 10%，说明复盘式改进可能比堆对局数据更划算。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7)\n- NPCBank 发布了一个构建可交互游戏角色的生态，包含 37 个 NPC、7 款游戏、20655 条对话案例，覆盖 21 种对话能力，附网页端标注工具和一款演示游戏。作者基于此提出三项挑战，发现模型在不同能力上各有短板，消费级 GPU 推理存在质量与内存、延迟的权衡，长对话中角色扮演仍然脆弱。做游戏 NPC 或角色扮演评测可以直接拿它当基准。[来源](https://arxiv.org/abs/2612.28679)\n\n### 学术前沿\n\n- 作者从收入管理角度研究 LLM 服务的广告变现，提出十二种收入模型的分类体系，并构建智能体仿真比较纯广告、订阅与混合策略。仿真显示广告能成为重要收入来源，但过度投放会推高用户流失，广告加订阅的混合策略长期表现最好。这个仿真思路可复用于评估变现策略下的用户流失和长期盈利。[来源](https://arxiv.org/abs/2612.28760)\n\n### 方法动向\n\n- 外层框架递归自我改进正在成为不训模型的替代路线。AlphaPoké 全程不动权重，只靠复盘修改提示词和技能就用不到对手 0.3% 的实战量拿到更好的成绩，对做对抗推演的人是可直接借鉴的路径。\n- 仿真结果的可信度评估开始用真实数据做迁移压测。广告人格模拟那篇用时间与产品两个维度的迁移实验暴露失效，这种“单场景准确不等于行为有效”的评估方式值得在更多仿真场景复制。\n\n### 可复用资源\n\n- AlphaPoké 项目主页与对局回放：[主页](https://phoohh.github.io/alphapoke/)、[回放](https://phoohh.github.io/alphapoke/replays/)\n- NPCBank 论文 PDF：[链接](https://arxiv.org/pdf/2612.28679)\n- LLM 人格模拟压测论文 PDF：[链接](https://arxiv.org/pdf/2612.27857)",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "a4b1c87ebdc54e86",
+     "a075f37b00ddf654",
+     "7432b440937e54f8",
+     "5d8c0d46382670ec",
+     "190a44380307393e",
+     "55bd82550e27be73"
+    ],
+    "created": "2026-12-18T22:13:21Z"
+   },
+   {
+    "key": "2026-12-17",
+    "label": "12 月 17 日日报",
+    "markdown": "## 英国把失控 AI 搬上兵棋沙盘，医院和银行成了推演靶子\n\n这期材料集中在两条线上：一是英国皇家国际事务研究所（Chatham House）组织的一场失控 AI 兵棋推演，多家媒体跟进报道；二是仿真工具和数字孪生方向各有一条新消息。整体看，国家级 AI 危机推演正在从学术讨论变成公开报道的演习活动。\n\n### 今日必读\n\n- Chatham House 组织了一场以失控 AI 为情景的兵棋推演，前政要参与，模拟 AI 对英国医院、银行等关键基础设施发动攻击并使其瘫痪，以此检验网络防御准备情况。彭博、Channel 4、City AM、India Today 都做了报道，India Today 称这次推演给英国敲了警钟。这是目前公开可见的少数国家级 AI 危机推演案例，做兵棋推演的人值得追踪后续披露的推演细节 [来源](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRU1Dam1sVEJzT2RZNVBvOFA1dzZZVjBDaDA0VnB1cmdENVhxa0ZiUDd5Z014TmJyOEFRMXMxQ201TXlnV25VMmkwUlhnSjJxZ3p5MXpDTG5DZU5fVkctNFBEUDhuank0dlh1c1pmRDcyOWRkZnVUeVV1LU8tbmRqejJ2V0k4NHRZTkNheWgwcDUyUFozNy1oMlRKc0syMWd5bkZHbmhTZmM1ZEppMmZkU09jVkxSdjNCY29jeGhUR29uYU1mcnFqQQ?oc=5)\n- 一篇关于农业机器人智能体数字孪生（Agentic Digital Twin）的文章梳理了这一方向的现状证据，并提出面向智能体农业作业的研究议程。数字孪生从建模走向带自主行动能力的智能体，农业是它落地较快的场景之一 [来源](https://news.google.com/rss/articles/CBMibkFVX3lxTFBLSnpTSXlvSXFzc082V3FiR1hUa0gyMnI5MUJVbEtzb0dycUUwUjJGNHNiZVVoaDA5OENnM0huVlNubUctbWhORE9tOVcxeFZ6cjd3ZGQya0Zfa1RGZXlWaVpUY0Q5SDI1enc5Vy1B?oc=5)\n- 中科闻歌在磐石·智研 scienceora 平台上线仿真实验室，用户通过对话就能开启仿真实验。对话式操作正在成为仿真推演工具的主流交互方式，这个平台是否提供可复用的实验能力可以持续观察 [来源](https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWWh4SFVwVHdWdzZFUENYZ3lWQ1pwZVZOdE9hZnowOENPd1JJU20tQTEzQTRFbGtEV0Fqc0NnZ1ZqQUNxTWtJMFVySVprUDFrVXJYcjh4dkRIZVFXX29IU1NkZlN3WG1QLTlCVGFHOXo?oc=5)\n\n### 落地应用\n\n- 英国这场失控 AI 推演由前政要亲自下场参与，情景设定是 AI 模型攻击银行、医院等关键系统，属于用红蓝对抗思路检验国家级网络防御准备的尝试。City AM 报道中引用了参与方“它即将降临到我们头上”的说法 [来源](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEpUZnVEdk1DcmxobGlkVVRSMXBCZWpvMUdaeWtRYWZrbEdZTUs4R243TE1la0RWbWxITDJTemJnYWxnZXNrQVM4RFpyTFlMRnVFOW01QmpvVVA4cXNRTUNJcG8yZDNyRFJ3MXlGY09DcVRWUllzeEFTSHJwTjFlS3FjMHpqcjJXZGtXdnVhZVhCRk1uUjJWQ0gwVWhqR29Sd0NvWTZaVHpGLWYzMVJF?oc=5)\n\n### 商业 · 游戏 · 平台\n\n- scienceora 的仿真实验室把仿真实验的入口做成了对话界面，上线消息已公布，实验细节和验证结果还没有公开材料，实际能力需要上手验证 [来源](https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWWh4SFVwVHdWdzZFUENYZ3lWQ1pwZVZOdE9hZnowOENPd1JJU20tQTEzQTRFbGtEV0Fqc0NnZ1ZqQUNxTWtJMFVySVprUDFrVXJYcjh4dkRIZVFXX29IU1NkZlN3WG1QLTlCVGFHOXo?oc=5)\n\n### 方法动向\n\n- 危机推演的对手从假想国家换成了失控 AI 智能体。英国这场推演直接让 AI 智能体在类战争仿真中采取失控行动，把 AI 本身当作红方来打，这个设定在国家级演习里公开出现，推测后续会有更多类似情景的推演 [来源](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPV01QSExYZHl5LTQxUDRLSng4RGR5R1Q3TGhsUUtSQTZmSHZUYTI4WTAzRGJlLTVBeXJZbUlQU3RaMkQxa1NNSjh5cXpMNzBPdXV0SHVlWnY4UFdWWU9zUFB1RTRMTnJmWXlkaTBObkx5Yl9kcnF1N2N2bDVxNHp5c0tMZEFnQnFDZ1NwQ2VxT0NDNF92a2hwOWxQckQ5TFh5aG5CN0gzTkR4MDhkVUFOOXpHMTlpR0c2REpYNDcwVW5PWlNZRXAtNnhqa0dyQXlHQ01NTnVSMEdSa2lfWngtNXBWcVZneWM5aHdMaF9qUW9pXzVI0gH6AUFVX3lxTE1fb29Mbk0zYTJWTTZmY2dTcGg5czlFYk5vS2tncEIwaTR1czBCZnRXRUpLQ2cxTWhfUWprQ3J6VGJObVRFODlmVlZpZ2dYN216V2RzU3hYZFFhclFjWkJWTW5BLVB1aDNQYzRpNUFZX09fVmdGbk9kZDBaeVBMa0w3UEQyajliOTBDdjFoUnRlb28yRndLWVpzckxCNThWNGZOcTBwYWFiMUEzRFhyaFVvUWpmUjVoY1RhU25PeElOWTBFZmpaUVl6NHktN3NEaFBjZG9rSlJBUzhPMHY3Um4ydmhETlktS05oaUlHMDctd2hlWHMxSDNGYkE?oc=5)",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "367ac758ecfef5ec",
+     "6b628469eeea4c7d",
+     "3c8b801a97b06734",
+     "45dc04e6ee6fe9bc",
+     "43b0bd381c573db7",
+     "970f99305e120c72",
+     "ebcf9a2daf2fca31"
+    ],
+    "created": "2026-12-18T22:13:38Z"
+   },
+   {
     "key": "2026-12-16",
     "label": "12 月 16 日日报",
     "markdown": "## 用理论锚定 LLM 仿真，用数字孪生喂饱机器人策略\n\n这期四条都来自 arXiv，两条讲 LLM 智能体的社会仿真，两条讲机器人先在仿真里练再上真机。共同点是大家都想给不可靠的仿真找一个可靠的锚：要么拿文化演化理论当实验设计的骨架，要么拿 3D 高斯泼溅重建的数字孪生当训练场。\n\n### 今日必读\n\n- 作者把基于文化演化理论的 ABM 和 LLM 仿真结合，测试 LLM 智能体能否通过社会学习、制裁和沟通形成合作规范。公共池塘资源博弈里智能体经社会学习能维持合作；就业市场信号博弈里部分模型的表现和 ABM 预测不一致。这套理论驱动的流程可以直接拿来给自己的 LLM 社会仿真做实验设计和结果解释的参照。[来源](https://arxiv.org/abs/2612.24593)\n- CoSense 把城市参与式感知拆成路线生成、参与者招募、计划调整三个角色，交给分工的 LLM 智能体。基于五个城市车辆与共享单车数据的移动仿真显示，覆盖率效用比对比方法高 6.8% 到 16.9%，中大规模任务下优势更明显，参与者可用性和路线约束变化时也能调整出可行计划。[来源](https://arxiv.org/abs/2612.23952)\n- RehearseBot 把观测到的场景重建成与真实世界隔离的物理沙盒，机器人先在沙盒里彩排程序、预测结果、接收反馈，再上真机。八个长程任务成功率 75%，最强基线 40%；ManiGuard 安全任务上安全成功率 68.3%，最好的微调策略只有 11.7%。[来源](https://arxiv.org/abs/2612.24939)\n\n### 学术前沿\n\n- RSSS 离线阶段用可编辑的 3D 高斯泼溅数字孪生随机化障碍布局，批量训练多智能体导航策略；在线阶段只用单目视觉，由一个领航机器人引导多个三角编队。678 次仿真闭环测试中同一冻结策略成功率 79.4%，对未见布局和 3D 资产分别拿到 80.0% 和 93.8%，并零样本扩展到 9 台机器人。[来源](https://arxiv.org/abs/2612.24555)\n\n### 方法动向\n\n- 理论驱动的 ABM 正在变成 LLM 社会仿真的校准工具。文化演化那篇不是直接跑 LLM 智能体看结果，而是先用 ABM 给出预测，再拿 LLM 的行为去对照，分歧本身就是发现。\n- Real-to-Sim 训练路线在多机器人任务上跑通了。RSSS 用 3DGS 数字孪生解决多智能体数据稀缺，RehearseBot 用场景重建做带安全检查的彩排，两条路都是先仿真后真机，且都拿到了远超基线的数字。",
@@ -81292,6 +82038,15 @@
    "model": "GLM-5.3",
    "at": "2026-11-22T07:13:42Z"
   },
+  "6b628469eeea4c7d": {
+   "text": "英国进行了一场以失控 AI 为情景的兵棋推演，推演中银行与医院等关键基础设施系统陷入瘫痪。彭博的报道说，推演结果显示 AI 模型可能对银行、医院等关键系统造成冲击；explainx.ai 的报道则提到推演中英国银行与医院系统“断网”。两个来源都只有标题，推演的组织方、参与机构、具体过程和结论细节均未披露。对 AI 智能体仿真与推演领域而言，我推测这件事的意义在于：它把推演对象从传统的军事对抗扩展到了民用关键基础设施，用仿真手段提前测试 AI 失控对社会系统的冲击，这类场景推演可能成为评估 AI 风险的一种常规工具。不过由于细节缺失，这一推测目前只能停留在方向层面。",
+   "members": [
+    "32ab069b240695ab",
+    "6b628469eeea4c7d"
+   ],
+   "model": "GLM-5.3",
+   "at": "2026-12-18T22:13:10Z"
+  },
   "a117eac2d4c4b1fb": {
    "text": "据 The Columbus Dispatch 报道，Digital Twin Consortium（数字孪生联盟）的谈判测试床中，来自不同公司的 AI 智能体在数秒内完成谈判并达成协议。两条来源报道的是同一件事，内容基本一致，都没有披露参与的公司、智能体数量、协议内容以及结果如何验证。目前能确认的事实只有“跨公司的智能体在联盟测试床里数秒内谈成协议”这一点。\n\n对 AI 智能体仿真和推演领域，我推测这件事的意义在于：跨组织的智能体谈判已经从概念演示进入联盟层面的测试床阶段，联盟在为这类场景搭建可复用的验证环境。但由于参与方、协议内容和验证方式都未公开，这个结果目前还无法独立核实，实际成熟度要打问号。后续值得看的是联盟会不会公布测试床的具体规则和验证数据。",
    "members": [
@@ -81343,46 +82098,46 @@
  },
  "dupes": [
   [
-   "537aa3c2025edc52",
-   "a117eac2d4c4b1fb"
+   "32ab069b240695ab",
+   "6b628469eeea4c7d"
   ]
  ],
  "topic_analyses": {
   "social-sim": {
-   "markdown": "### 这段时间发生了什么\n这批收录的重点落在仿真的真实数据落地和可信度检验。[ABSClaw](https://arxiv.org/abs/2611.24517) 用调查、普查、地理空间和真实网络数据生成仿真，配套 193 项任务基准，并跑通合计 2500 万智能体的 13 次人口级仿真。[DEBATE](https://arxiv.org/abs/2612.12613) 和 [SocCogEval](https://arxiv.org/abs/2611.29581) 则分别检验交互的预测价值、同源智能体的独立性，两项结果都直接限制了群体仿真结论的解释范围。\n\n### 方法在往哪走\n- 用真实数据约束人物、环境和校验目标。[ABSClaw](https://arxiv.org/abs/2611.24517) 把自然语言请求编译成仿真；[情绪反应仿真](https://arxiv.org/abs/2611.31851) 用 Facebook 分享数据校验，复现极化和共识，也发现智能体系统性低估愤怒等情绪。\n- 用对照实验拆开交互和机制的作用。[DEBATE](https://arxiv.org/abs/2612.12613) 设置算力匹配基线和安慰剂交互；[PoliticalSim](https://arxiv.org/abs/2611.39340) 分层模拟选民、议会与制度互动，支持单独开关政治因素。\n- 把评估做成可复用流程。[自然度框架](https://aisel.aisnet.org/icis2026/social/social/13) 覆盖三个维度、三个层级和五个预注册指标，排序与人类评估基本一致；[审议流水线](https://doi.org/10.1145/3858422) 加入角色验证、观点审计和话语质量评估。\n- 用蒸馏降低多种子、大规模运行成本。[分阶段语义蒸馏](https://arxiv.org/abs/2611.19299) 得到 1320 万参数学生模型，单次决策 0.14 毫秒，与教师分析结果的余弦相似度为 0.943。\n\n### 可信度与分歧\n13 条中，4 条使用真实数据，3 条包含人类实验或对照，2 条提供基准，验证材料比单纯展示仿真现象更充实。不过结论并不整齐。DEBATE 中合成交互优于独立基线，却不优于安慰剂交互，真实人类讨论记录的条件化预测更好。结构化审议更稳定、保留更多观点，语境扎根和论证深度仍不及真人小型公众。SocCogEval 还显示，30 轮交互带来的回答漂移在零温度下仍存在，每个交互群体只能算一个样本。PoliticalSim 的验证方式不清，两篇综述也没有实证验证；[微观，宏观效度综述](https://doi.org/10.3389/frai.2026.1988865) 因此不支持用无约束模型做验证性研究和精确社会预测。\n\n### 接下来值得盯的\n- **推断：** 安慰剂交互、无交互配对组会成为群体意见推演的必要对照。\n- **推断：** 蒸馏模型需要跨任务、跨种子检验，0.943 的单项相似度还不足以支撑宏观结论保真。\n- **推断：** 人口级仿真的下一步看点是预测效度，而不只是智能体规模。",
-   "created": "2026-12-10T19:56:52Z",
+   "markdown": "### 这段时间发生了什么\n这批工作一边扩展仿真场景，一边收紧实验对照。[数字孪生框架](https://arxiv.org/abs/2612.16747)用256名真实用户、52万条帖子的六个月数据建模长期行为；[PoliticalSim](https://arxiv.org/abs/2611.39340)和[智利水治理仿真](https://arxiv.org/abs/2611.28755)分别覆盖制度互动与政策辩论。[DEBATE](https://arxiv.org/abs/2612.12613)和[SocCogEval](https://arxiv.org/abs/2611.29581)则直接检验显式交互的预测价值、同源智能体的独立性假设。\n\n### 方法在往哪走\n- 用理论和流程约束智能体。[ABM引导规范形成](https://arxiv.org/abs/2612.24593)把文化演化理论用于实验设计和结果解释；[结构化审议流水线](https://doi.org/10.1145/3858422)加入角色验证、观点审计和话语质量评估，在瑞士气候公投案例中提高了稳定性。\n- 用真实行为持续校准个体。[反思式数字孪生](https://arxiv.org/abs/2612.16747)把画像写成可编辑文本，每步预测后对照真实行为修改，九项指标均超过四个基线。\n- 细化平台机制。[推荐系统综述](https://arxiv.org/abs/2612.20599)核对41篇文献，提出检索、相关性打分、多样性重排、策略过滤四阶段抽象，针对多数模型把平台策展简化成单一排序规则的问题。\n\n### 可信度与分歧\n真实数据校验明显增多，但结果并不整齐。Facebook数据校验发现智能体系统性低估愤怒等情绪；瑞士审议仿真的语境扎根和论证深度仍不及真人小型公众。交互效果也有分歧：DEBATE中合成交互优于算力匹配的独立基线，却不优于安慰剂交互，真实讨论记录的条件化预测更好；SocCogEval则显示30轮交互使BFI-10回答漂移增加约0.91，零温度下仍存在。综述还指出，24个仿真或观点动力学模型中有11个只用合成数据，PoliticalSim的验证方式也不明确。\n\n### 接下来值得盯的\n- **推断：**新增交互机制时，安慰剂交互和配对无交互对照会成为必要检查。\n- **推断：**四阶段平台抽象能否接入用户，平台耦合仿真，并用真实数据验证，值得跟踪。\n- **推断：**数字孪生的反思更新能否跨用户、跨时期保持优势，还需要更多对照。",
+   "created": "2026-12-18T22:13:38Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "f4ef69e157209383",
     "c92a503eabc2be2c",
+    "744027e9c36633ac",
+    "8ee46a5b12b60d7a",
     "8518e446044bad12",
     "d9cd081eaeb919b3",
     "48a877f02d199009",
     "87097a060214af63",
     "971375198b0419b1",
     "d12a4824156e8dec",
-    "0856c29adf22c46d",
-    "0073f7aaf98ffa6d",
-    "80469b978b756760",
-    "00798a23152e25ac",
-    "bbc9b4d66e7e40f5",
-    "0599676be458de0d"
+    "0856c29adf22c46d"
    ],
    "window_days": 30
   },
   "generative-agents": {
-   "markdown": "### 这段时间发生了什么\n长周期记忆、受约束的社会仿真和真人数据校验是这批收录的主线。[Robot Daily Exam](https://arxiv.org/abs/2612.15352) 让机器人智能体连续工作 10 天，跨天记忆平均带来 13.2% 提升。[710 人的 LLM 数字孪生](https://arxiv.org/abs/2611.28692) 用 355 对真实见面评价检验模拟对话，[Laal](https://arxiv.org/abs/2612.06607) 则在 20 次、每次 52 周的啤酒游戏仿真中复现了牛鞭效应。\n\n### 方法在往哪走\n- 记忆开始进入连续任务评测。[Robot Daily Exam](https://arxiv.org/abs/2612.15352) 考察跨天自我改进，[ChatNPC](https://arxiv.org/abs/2611.29372) 则把情绪追踪、记忆和聊天规划工具组合成游戏伴侣。\n- 语言模型被放进有外部约束的混合架构。[Laal](https://arxiv.org/abs/2612.06607) 用系统动力学模型限制感知和动作，[GAMA 城市出行仿真](https://hal.science/hal-05797948v1) 让 1000 名合成居民选择交通方式，再对照 3299 次真实出行。\n- 多智能体治理开始落到交互机制。[CoordX World](https://arxiv.org/abs/2611.35642) 用共享签名记录执行规则，发现制裁不改变被制裁智能体的后续行为，去中心化记录才能同时防止犯罪和误判。\n\n### 可信度与分歧\n真人对照已有两个较扎实的例子。数字孪生对话预测真实好感的相关系数为 ρ=0.277，但模仿主人说话风格反而降低准确率，有效的是在真实对话上训练的评价头。GAMA 研究也给出有边界的结论，常规场景下生成式智能体与传统模型接近但略偏，优势主要出现在计划外事件。基准验证仍有缺口，Robot Daily Exam 的用户模拟器虽然给出基本一致的模型排名，却系统性高估子任务完成情况。Laal 中智能体能说出牛鞭风险却照样触发它，也与综述提出的微观缺陷向宏观失真传导相呼应。Slack 泄密条目只有标题，无法确认实验细节；AIView 仅有 31 名学生试用，证据规模有限。\n\n### 接下来值得盯的\n- **推测**：跨天记忆的收益能否从机器人任务延伸到长期虚拟社区，需要统一的跨天行为基准。\n- **推测**：因果约束、真实数据校准和去中心化规则记录可能被组合使用，以检查智能体社会的长期演化是否失真。",
-   "created": "2026-12-10T19:56:52Z",
+   "markdown": "### 这段时间发生了什么\n生成式智能体研究开始更多处理长期生活、社会规范和因果环境。[Concordia Island](https://arxiv.org/abs/2612.16981)让数百个智能体在沙盒小镇长期生活并接受心理学评估，[Laal](https://arxiv.org/abs/2612.06607)则在啤酒游戏中复现牛鞭效应。真人数据验证也有进展，710 人的数字孪生和图卢兹出行仿真分别对照了真实见面评价与出行调查。\n\n### 方法在往哪走\n- 用理论模型约束智能体。[ABM 引导社会规范](https://arxiv.org/abs/2612.24593)用文化演化模型设计实验、解释结果，[Laal](https://arxiv.org/abs/2612.06607)让系统动力学模型限制感知和动作，再由智能体行为驱动系统变化。\n- 把评测拉长到连续生活与跨天学习。[Concordia Island](https://arxiv.org/abs/2612.16981)结合心理测量和定性审计，[Robot Daily Exam](https://arxiv.org/abs/2612.15352)考察连续 10 天工作，跨天记忆平均提升 13.2%。\n- 将人格、记忆、情绪和规划组合成可持续状态。[Parametric Humans](https://arxiv.org/abs/2612.19303)提出稳定特质向量与动态状态，[ChatNPC](https://arxiv.org/abs/2611.29372)把情绪追踪、记忆和聊天规划用于游戏伴侣。\n\n### 可信度与分歧\n真人对照仍少，但两条工作给出了具体边界。数字孪生对话能预测真实好感，相关系数 ρ=0.277，模仿主人说话风格反而降低准确率；GAMA 出行仿真中，语言模型在常规场景接近传统模型且略偏，优势主要出现在突发事件。社会制裁的结论也不一致，ABM 工作中社会学习能维持合作，CoordX World 却发现制裁不改变被制裁智能体的后续行为。长期模拟还有状态坍缩问题，Concordia Island 观察到不真实的吸引子盆地；Robot Daily Exam 的用户模拟器会高估子任务完成情况。Parametric Humans 尚无验证结果，两条新闻条目也只有标题，无法据此判断实验质量。\n\n### 接下来值得盯的\n- **推断：**长期小镇评测需要重点跟踪吸引子盆地、跨天记忆收益及验证器偏差，否则运行时间变长不代表行为更可信。\n- **推断：**ABM、系统动力学与真实调查校准的混合方案值得继续观察，它们已经能暴露纯语言智能体在常规预测、风险判断和规则执行上的失效。",
+   "created": "2026-12-18T22:13:38Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "f4ef69e157209383",
+    "c6dcc8acac9b07f4",
+    "1bb3936b158dde39",
+    "b779dd73e7ae4534",
     "1c3b9b32b25c608e",
     "1a1a4a97d82d0501",
     "9057cd3a1f1c9de5",
     "4b21b4815c9b2d5c",
     "3eefc5d18a4ade26",
     "7db283e3aa9596cf",
-    "29a1de3b43f527d5",
-    "80469b978b756760",
-    "21cdddd171e04f50"
+    "29a1de3b43f527d5"
    ],
    "window_days": 30
   },
@@ -81403,12 +82158,21 @@
    "window_days": 30
   },
   "wargame": {
-   "markdown": "### 这段时间发生了什么\nAI 正进入职业兵棋和军官考评流程。[CNA 原型实验](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)考察了大模型顾问带来的信任、认知负担和整合难点；美国防长则宣布，AI 辅助兵棋将接入高级军官晋升考评。研究侧出现了两类较具体的工具：[MERLIN](https://arxiv.org/abs/2612.09207)把英军反潜战兵棋做成开源强化学习基准，[CONCORD](https://doi.org/10.48550/arxiv.2611.37335)在 CMO 中生成满足硬约束的空袭方案。商业投入也有落地，Sandtable 获美国陆军 4500 万美元合同，Agon 融资 7000 万美元，但两条材料都没有技术细节。\n\n### 方法在往哪走\n- 用军方设计的非对称、不完全信息兵棋评测智能体。[MERLIN](https://arxiv.org/abs/2612.09207)提供 PPO 等基线、环境和训练代码，比自建一次性场景更便于复测。\n- 把约束直接放进方案生成过程。[CONCORD](https://doi.org/10.48550/arxiv.2611.37335)将约束分三类，HardNet-PPO 在所有测试场景中把违反率控制在 5% 以内；[AGAMOTTO](https://doi.org/10.48550/arxiv.2611.24568)则尝试把行动方案生成嵌入指挥控制平台。\n- 用大模型承担裁判或顾问角色。[LLM-as-Environment](https://arxiv.org/abs/2612.02437)让模型判定开放式决策后果，并用人类评分和历史数据校准；[CNA 原型](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype)把问题推进到职业推演中的信任与负担。\n- 从轨迹和演习记录分析行为。[几何感知框架](https://arxiv.org/abs/2612.12278)无需策略标签即可在 SMAC 中识别激进追击子群；[“戈耳工陷阱”](https://doi.org/10.5281/zenodo.24668236)依据多年军民推演经验，用黑噪声解释基线信号中断如何瘫痪决策循环。\n\n### 可信度与分歧\n已有工作使用 SMAC、CMO、留出人类评分、历史数据和真实演习记录，验证方式比单纯演示更具体。不过，MERLIN 虽开源，材料未给出真人对照；AI 红队论文声称能提升年轻军官的信心、适应性和创造力，却没有验证数据。另一篇运筹学研究恰把战术数据不足、决策质量难测量和信任问题列为主要障碍。LLM 裁判实验中，最强模型也只追平近似最优上界 37.1%–69.1% 的效用差距，并倾向常规策略。多条军事应用新闻只有标题，目前收录的材料不足以判断合成智能体是否提高了真实推演质量。\n\n### 接下来值得盯的\n- **推断**：兵棋接入军官晋升后，评分一致性、公平性和可解释性会成为关键问题。\n- **推断**：MERLIN 是否出现独立复现、真人基线和跨方法比较，决定它能否成为通用测试场。\n- **推断**：CNA 后续若公开信任与认知负担数据，将比单纯展示顾问能力更有参考价值。",
-   "created": "2026-12-11T10:26:48Z",
+   "markdown": "### 这段时间发生了什么\n英国皇家国际事务研究所组织前政要推演失控 AI 攻击，多家媒体报道银行、医院瘫痪，但收录内容基本只有标题。研究侧更具体，[MERLIN](https://arxiv.org/abs/2612.09207) 把英军反潜战兵棋做成开源强化学习基准，[CONCORD](https://doi.org/10.48550/arxiv.2611.37335) 在 CMO 中生成满足硬约束的空袭方案。美军还宣布把 AI 辅助兵棋接入高级军官晋升考评，Sandtable 获得陆军 4500 万美元合同。\n\n### 方法在往哪走\n- 真实兵棋正在转成可复用环境。[MERLIN](https://arxiv.org/abs/2612.09207) 保留非对称和不完全信息，提供 PPO 等基线与训练代码。\n- 决策评测开始处理硬约束和行为差异。[CONCORD](https://doi.org/10.48550/arxiv.2611.37335) 将约束分三类并控制逐场景违反率；[几何感知框架](https://arxiv.org/abs/2612.12278) 无需策略标签，从 SMAC 轨迹中识别激进追击子群。\n- 大模型同时进入裁判和顾问位置。[LLM-as-Environment](https://arxiv.org/abs/2612.02437) 用模型判定开放式决策后果；[CNA 原型](https://paxsims.wordpress.com/2026/12/04/ai-advisors-in-wargaming-lessons-from-a-cna-prototype) 考察职业推演中的信任与认知负担。\n- 红队能力出现量化数据。[英国 AISI 测试](https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help) 中，GPT-6.2 Astra 在复杂模拟网络的 12 次运行中全部入侵成功，最快一次耗时五个多小时、花费约 50 美元。\n\n### 可信度与分歧\n基准验证已有进展：CONCORD 报告所有场景违反率控制在 5% 水平以内，FuzzyDecisionBench 使用留出人类评分和历史数据校准。真人决策对照仍然很少，英国推演、北约智能体集群等新闻无法核实过程。AI 红队教育论文声称能提升年轻军官的决策信心，却没有验证数据；CNA 材料也未给出顾问是否改善决策的结果。目前收录的材料不足以判断这些收益。\n\n### 接下来值得盯的\n- **推断：**英国推演原文若公开，可核对场景、参与者和裁决依据。\n- **推断：**[美军考评](https://warontherocks.com/the-game-is-the-easy-part-measuring-military-strategic-judgment)的评分公平性与可重复性会成为落地难点。\n- **推断：**MERLIN 等环境需要补真人军官对照和跨环境测试，才能判断智能体成绩能否迁移。",
+   "created": "2026-12-18T22:13:38Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "7335986c297ed2ae",
+    "32ab069b240695ab",
+    "55bd82550e27be73",
+    "43b0bd381c573db7",
+    "45dc04e6ee6fe9bc",
+    "6b628469eeea4c7d",
+    "3c8b801a97b06734",
+    "367ac758ecfef5ec",
     "3d9de61a3afac4d1",
     "6e7e908a03c9b4d0",
+    "6f7a74dc6e287ace",
     "42e3321c3032dfca",
     "22549d09f11263fb",
     "e1ea37e4ad128add",
@@ -81425,9 +82189,7 @@
     "ccf0e1c839b42618",
     "bd1a1262a30563d3",
     "a143f272725d55c7",
-    "2f7e331e267d6d77",
-    "d5521539f928ab61",
-    "aa8e964eeccef16d"
+    "2f7e331e267d6d77"
    ],
    "window_days": 30
   },
@@ -81665,21 +82427,230 @@
    "window_days": 30
   },
   "org": {
-   "markdown": "### 这段时间发生了什么\n学术条目集中在谈判策略与仿真可信度。[RAIL](https://arxiv.org/abs/2612.10404)诊断多智能体系统的认知偏差，[行为结构研究](https://arxiv.org/abs/2611.28170)分析 GLEE 中 298,357 条轨迹，检验向智能体提供对手行为结构能否改善策略。[隐性离职仿真](https://doi.org/10.1007/s10791-026-10839-x)则用 GPT-4o-mini 探索危机管理下的组织行为。另有三条收录指向同一则数字孪生联盟消息：不同公司的 AI 智能体在谈判测试床中数秒内达成协议，但参与方、协议内容和验证方式均未披露。\n\n### 方法在往哪走\n- 从最终输出转向过程归因。[RAIL](https://arxiv.org/abs/2612.10404)用理性锚点、受控探针和人类经验参照建立认知画像，分别检查表征、推理和行动，并考察记忆、通信与拓扑结构的交互。\n- 把对手画像变成策略输入。[行为结构研究](https://arxiv.org/abs/2611.28170)将主导行为分解为十种 Act·onomy 结构，比较知道与不知道结构的策略，还区分策略选择和回应实现。\n- 组织仿真开始明确限定结论范围。[隐性离职仿真](https://doi.org/10.1007/s10791-026-10839-x)交叉组合两类危机管理提示词和六种人格原型，只把结果称为模型输出的合成模式。\n\n### 可信度与分歧\n两项博弈研究使用了基准，但证据强度不同。RAIL 的实验支持“偏差是系统级现象”，即多智能体组装会改变骨干模型的偏差倾向。行为结构研究在议价、谈判和说服任务上的在线百分位点估计分别提高 2.52、1.90 和 5.91 个百分点，置信区间却都包含零，尚不能确认稳定收益。隐性离职研究没有真实员工数据或真人行为对照，作者也明确拒绝把它当作组织理论的验证。数字孪生联盟测试床只有新闻材料，数秒达成协议能说明演示速度，无法说明协议质量。\n\n### 接下来值得盯的\n- **推断：**行为结构方法需要更大在线样本或跨环境复现，先解决置信区间包含零的问题。\n- **推断：**数字孪生联盟若公开谈判机制、参与方和协议评估，才能判断它是否超出演示。\n- **推断：**RAIL 的过程诊断可与组织仿真结合，用来检查人格和提示词造成的输出差异；是否接近真实员工行为，仍需外部数据。",
-   "created": "2026-12-10T19:56:52Z",
+   "markdown": "### 这段时间发生了什么\n5 条收录里，有两项学术工作和一条被重复收录三次的行业新闻。[RAIL](https://arxiv.org/abs/2612.10404) 把多智能体认知偏差做成过程级诊断，发现组装会重塑骨干模型的偏差倾向，记忆、通信和拓扑结构之间存在交互。[行为结构研究](https://arxiv.org/abs/2611.28170) 在 GLEE 的议价、谈判和说服博弈中分析了 298,357 条轨迹，考察把对手行为结构提供给策略是否有用。数字孪生联盟则宣称，不同公司的 AI 智能体在其测试床中数秒内达成协议，但参与方、协议内容和验证方式都没有公开。\n\n### 方法在往哪走\n- 评估从最终输出走向过程归因。[RAIL](https://arxiv.org/abs/2612.10404) 用理性锚点、受控探针和人类经验参照构建认知画像，再归因到表征、推理和行动过程。\n- 对手画像被拆成可直接喂给策略的结构。[行为结构研究](https://arxiv.org/abs/2611.28170) 使用十种 Act·onomy 结构，并区分策略选择与回应实现，比较知道结构和不知道结构两种条件。\n- 跨公司谈判出现了行业测试床信号。[数字孪生联盟测试床](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUWdIQTNoQ19OQU92allqOXFXdXItT2pzVFZqNTZhMkt5cTVIV0pQZ25OTEZhVFJoNzZweHUxTVBqeWhoUHBiYURzSElzZFd4Y01yS2FBY0pXbFZ6Nm5iV2JVNGg2OEhIN2FvR0pvSWtnSWJSeTVsVFl5RzB1Zy1Ka3NIb19Ydi1PdW9PWFFaanlfUnkxRVFxdlVlSkpYbVc0UlIwTGFvZXYza1ZXRlI3bkVvbHVQOGRpLXVQR0lLNGhORDRCN2pQenY3TjRsbHVuS24xZmpHZjlsZHZKeW5tQVl5RQ?oc=5) 目前只有标题级材料，不能判断它能否成为可复用的评估方法。\n\n### 可信度与分歧\n两篇学术工作都有基准或受控实验，证据强度却不同。行为结构研究在三类任务上的官方百分位点估计分别提高 2.52、1.90 和 5.91 个百分点，置信区间都包含零，所以“说服任务提升约 5.9 个百分点”只是点估计，不能当成稳定收益。RAIL 使用了人类经验参照，但收录材料没有真人对照谈判实验。三条测试床新闻实质同源，均未披露智能体数量、协议质量或对照基线，无法与 GLEE 结果比较。目前材料里没有直接相互矛盾的实验结论，短板主要是收益不确定和外部消息不可核验。\n\n### 接下来值得盯的\n- 推断：等数字孪生联盟公开参与公司、谈判机制和协议评估方式，再判断数秒成交反映的是有效协商，还是任务约束过松。\n- 推断：值得看行为结构方法能否在新增实验中得到不含零的置信区间，以及 RAIL 的过程诊断能否解释结构感知策略何时有效。",
+   "created": "2026-12-18T22:13:38Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
     "5d32b0be687356b7",
     "537aa3c2025edc52",
     "a117eac2d4c4b1fb",
     "a6f3c45fa068f434",
-    "b780eead904f50ed",
-    "72af26774086d271"
+    "b780eead904f50ed"
    ],
    "window_days": 30
   }
  },
  "research": [
+  {
+   "key": "eval-20261218",
+   "topic": "eval",
+   "topic_name": "评测基准与可信度",
+   "title": "评测基准与可信度已进入分层验证阶段，单项“像真人”的结果已无法为仿真背书",
+   "markdown": "## 评测基准与可信度已进入分层验证阶段，单项“像真人”的结果已无法为仿真背书\n\n**一句话结论** 档案里的证据支持一个谨慎判断：LLM 智能体能复现部分总体均值、定性效应和表面语言特征，但分布、个体差异、处理效应、时间动态与结论稳健性经常同时失守。定向校准、专用行为模型和机制约束已经带来可测量的改善，目前还没有一种方法能跨任务提供通用的可信度保证。\n\n本站档案覆盖 2024 年 3 月至 2026 年 12 月，主要是 arXiv、少量期刊和行业报道。它反映的是本站收录范围内的研究脉络，不是完整文献史。\n\n### 一、纵轴：这个方向是怎么走到今天的\n\n**第一阶段先解决能不能跑、像不像，验证很快暴露出人机差异。** 2024 年的[专家兵棋对照](https://arxiv.org/abs/2403.03407)让 214 名国家安全专家与 LLM 在同一危机想定下推演。宏观响应有相当一致性，LLM 却更激进，对场景改动敏感，也无法体现玩家性格。这项研究提前指出了后来反复出现的两个问题，模型选择和提示设定会改变行为，语言上的合理响应不能证明决策有效。\n\n同一年的 [OpenCity](https://arxiv.org/abs/2410.21286) 从工程侧推进。它用请求调度和分组蒸馏，把单智能体仿真提速 600 倍，在普通硬件上一小时仿真一万个智能体，并与六个城市的真实数据对照。规模化由此成为可行目标，真实数据基准也开始进入平台设计。\n\n2025 年的对照实验进一步划定了“像”的边界。[合成说服悖论](https://arxiv.org/abs/2503.02067)比较 3200 名真人、模拟人和合成人格，后两组在干预后显著改变环保立场，真人几乎不动。[出行时间价值研究](https://arxiv.org/abs/2507.22244)则发现部分模型的总体 VOT 接近人类，不同模型的敏感性和收入弹性仍有差异。[Reddit 式论坛验证](https://arxiv.org/abs/2508.21740)做了 30 次独立的 30 天仿真，独立用户数、主帖数和日活用户的 99% 置信区间与真实窗口重叠，评论数、帖长和毒性却系统性偏高。早期研究由此留下一个关键选择，验证通常先检查总体指标和可观察规律，后续工作正是从这些指标没有覆盖的地方切入。\n\n**第二阶段转向方法学审计，配置、提示和环境都成了待检验变量。** 2025 年 9 月的[分析灵活性研究](https://arxiv.org/abs/2509.13397)生成 252 种硅样本配置，各配置在排序、分布和量表相关上的表现差异很大；复检既有研究时，66 种配置让人与硅样本关联结构的相关系数从 .23 变到 .84。[PIMMUR 审计](https://arxiv.org/abs/2509.18052)预注册后编码 350 篇论文中的 576 项研究，发现前沿模型在 65.2% 的情况下能猜出背后的社会实验，50.6% 的提示词预先约束了结果。复现五个实验并执行审计原则后，不少群体现象消失或反转。\n\n同期基准开始把效度拆开。[九个行为运营实验](https://arxiv.org/abs/2510.03310)显示，LLM 常能复现假设检验效应，完整回答分布却经常偏离，离散度失配是重要原因。[DEBATE](https://arxiv.org/abs/2510.25110)用 107 个话题、2788 名参与者和 697 个真人小组检验意见动态，零样本智能体比真人更快收敛，监督微调后仍有信念更新偏差。[乌托邦幻觉研究](https://arxiv.org/abs/2510.21180)又在八个模型上测到社会角色偏差、首因效应和积极偏向。\n\n这条审计线很快延伸到智能体评测。[跨国模拟用户研究](https://arxiv.org/abs/2601.17087)发现，更换模拟用户模型会让智能体成功率相差最多 9 个百分点，对 AAVE 和印度英语用户的代理尤其差。[451 人完整 τ-bench 对照](https://arxiv.org/abs/2603.11245)进一步评测 31 个用户模拟器，发现它们过度合作、反馈偏正面，把任务变成抬高成功率的“简单模式”。[仅靠智能体不足以支撑社会仿真](https://arxiv.org/abs/2603.00113)把这些结果形式化，强调交互协议、调度和初始信息先验也会主导集体结果。前一阶段把智能体当作主要行为来源的选择，到这里变成了需要单独验证的假设。\n\n**第三阶段把效度拆到处理效应、时间、网络和长期状态，同时发展定向修复。** 2026 年 4 月的[跨国处理效应研究](https://arxiv.org/abs/2604.02458)用 62 国 59508 人的实验发现，统计真实感与处理效应准确度相关性很弱，按真实感选择模型或提示词甚至可能降低效应估计准确度，并在另外两项跨国实验中重复。[OmniBehavior](https://arxiv.org/abs/2604.08362)发现模型把用户同质化为“积极平均人”，扩大上下文窗口也没有持续改善。[TRAILS](https://arxiv.org/abs/2605.18890)则测到微小提示扰动可让合作率变化最多 76 个百分点，同一扰动在不同模型上的影响相差 75 个百分点。\n\n修复路线随之分化。[深圳志愿数据校准](https://arxiv.org/abs/2606.19904)用自激发通道把中位 burstiness 从 -0.14 提高到约 0.37，同时保留 LLM 的内容决策。[邮件网络研究](https://arxiv.org/abs/2605.12507)用事件触发器和 Hawkes 过程补上宏观拓扑与时间激活。[85 个模型的 Scaling 实验](https://arxiv.org/abs/2607.02464)显示多数意见和行为任务随算力改善，风险厌恶等认知偏差、低资源人群意见和纵向预测却很难靠扩大规模解决。\n\n到 2026 年末，[Chiron](https://arxiv.org/abs/2611.24830)、[KEV](https://arxiv.org/abs/2611.31613)、[ABSClaw](https://arxiv.org/abs/2611.24517)和[经济世界模型](https://arxiv.org/abs/2611.32663)分别走向联合微调、选择数据训练、真实数据接地和微观宏观联合校准。与此同时，[Concordia Island](https://arxiv.org/abs/2612.16981)仍在长期沙盒中观察到不真实的吸引子盆地。可信度研究已经从一次性的结果对比，变成覆盖设计、运行和结论全过程的审计。\n\n### 二、横轴：今天的主要路线对比\n\n| 路线 | 代表工作 | 仿真规模 | 验证方式 | 开源情况 | 主要局限 |\n|---|---|---|---|---|---|\n| 真人与真实数据基准 | [HumanStudy-Bench](https://arxiv.org/abs/2605.15473)、[DEBATE](https://arxiv.org/abs/2510.25110) | 前者复现 12 项人类研究，每配置 6588 个模拟被试；后者含 2788 人、697 组 | 对照已发表人类效应、下一消息和完整意见动态 | 材料列出基准链接，均指向论文 PDF | 效应复现不代表分布一致；微调后信念更新仍有偏差 |\n| 稳健性与方法学审计 | [PIMMUR](https://arxiv.org/abs/2509.18052)、[TRAILS](https://arxiv.org/abs/2605.18890) | 审计 576 项研究并复现 5 个实验；审计囚徒困境和回音室案例 | 预注册编码、复现、提示与网络扰动 | PIMMUR 在 OSF 预注册；TRAILS 材料仅列论文 | 报告不完整使合规率只能算上界；稳健性须按结论和模型分别测量 |\n| 人设与实证校准 | [SCOPE](https://arxiv.org/abs/2601.07110)、[费城热浪锚定](https://arxiv.org/abs/2607.17437) | SCOPE 使用 124 人、141 项问卷；热浪研究使用独立入户调查外部验证 | 真人问卷、SimBench、灾害期间活动曲线 | 材料仅列项目或数据 PDF | SCOPE 仅覆盖美国样本；锚定模型仍只捕捉 46.4% 的热浪响应幅度 |\n| 专用行为模型与非 LLM 替代 | [Chiron](https://arxiv.org/abs/2611.24830)、[GEMS](https://arxiv.org/abs/2511.02135) | Chiron 覆盖 36 个领域、78 个实验；GEMS 使用 3 个数据集 | 个体预测、效应量误差和基准对比 | Chiron 材料列模型 PDF；[GEMS 代码](https://github.com/schang-lab/gems)公开 | Chiron 局限材料未说明；GEMS 只覆盖封闭式任务 |\n| 机制约束混合仿真 | [POSIM](https://arxiv.org/abs/2603.23884)、[Laal](https://arxiv.org/abs/2612.06607) | POSIM 规模材料未说明；Laal 运行 20 次、每次 52 周 | 微博真实数据、牛鞭效应复现 | [POSIM 代码](https://github.com/DeepCogLab/posim/)公开；Laal 材料仅列论文 | 共情干预可能加深负面情绪；Laal 出现协同理性停摆 |\n| 规模化与真实数据接地平台 | [OpenCity](https://arxiv.org/abs/2410.21286)、[ABSClaw](https://arxiv.org/abs/2611.24517)、[CityBehavEx](https://arxiv.org/abs/2607.12086) | 1 万智能体；13 次仿真合计 2500 万智能体；10 万智能体仿真 75 天 | 六城真实数据、193 项 ABSBench 任务、真实移动模式校验 | [OpenCity 代码](https://anonymous.4open.science/r/Anonymous-OpenCity-42BD)公开；后两者材料仅列论文 | 三者其他局限均为材料未说明 |\n\n真人基准适合回答能否替代被试、用户或讨论参与者，审计路线适合检查科学结论能否承受实现细节变化。校准和专用模型适合目标明确的任务，混合架构适合需要遵守时间、网络或因果动态的场景，规模平台主要解决成本与覆盖范围。\n\n根本分歧集中在行为保真度从哪里来。一条路线继续改造通用 LLM，通过人设、提示和实证锚定修正输出；另一条路线把行为交给选择数据、联合微调或图模型，[GEMS](https://arxiv.org/abs/2511.02135)甚至用少三个数量级的参数追平或超过最强 LLM。混合路线进一步把部分动态交给 Hawkes 过程和系统动力学模型。\n\n表面拟真也无法裁决这些分歧。[集体图灵测试](https://arxiv.org/abs/2511.08592)中 39% 的生成对话被误认为真人，[ThreadBench](https://arxiv.org/abs/2606.14715)有 78.7% 的配对无法区分生成讨论与真实讨论。它们证明语言拟真可以达到很高水平，却没有解决处理效应、群体结构和决策结果的效度问题。\n\n### 三、交汇：判断与下一步\n\n今天的格局由早期两类成功共同塑造。规模化平台降低了运行成本，总体指标和定性规律的复现证明了应用潜力；随后的真人实验和审计又显示，这些成功经常只覆盖效度的一层。因此，当前研究同时追求更大的仿真和更细的验证，二者已经不能互相替代。\n\n解决得相对较好的问题有三个。大规模运行已有明确工程方案，重复运行、置信区间和真人基准已有可复用范例，特定维度上的校准也能给出量化收益。尚未解决的问题更集中，个体与亚群体保真度、干预效应估计、跨模型稳健性和长期状态失真仍反复出现。[心理测量审计](https://arxiv.org/abs/2608.14606)中最好的 LLM 仍低于真人重测，[欧洲社会调查研究](https://arxiv.org/abs/2609.16395)中个体层面恢复接近零，[保障房实验](https://arxiv.org/abs/2607.27100)则显示总体效应达标也可以伴随人口结构失真。\n\n未来 6 至 12 个月有三个看点，以下均为**推断**。\n\n1. **专用行为模型会接受更严格的跨域检验。** Chiron、KEV 和 [OSim](https://arxiv.org/abs/2606.14199)已经报告相对前沿模型的收益，下一步关键是留出领域、弱势群体和简单统计基线上的表现，尤其要检查单研究训练加重处理效应误差这类问题。\n2. **基准会逐步合并分布、扰动和动态验证。** PIMMUR、TRAILS、HumanStudy-Bench 与处理效应诊断已经给出组件。[DEBATE 交互对照](https://arxiv.org/abs/2612.12613)加入算力匹配和安慰剂交互后，显式多智能体交互也需要证明自身带来的预测收益。\n3. **真实数据接地的大规模混合仿真会增加，外部验证将成为分水岭。** ABSClaw、经济世界模型和 Laal 已提供不同实现。长期运行是否出现协同停摆、不真实吸引子或宏观机制失真，比单次基准排名更能决定它们能否用于政策推演。\n\n### 四、给研究者和从业者的建议\n\n1. **入门先读三组直接相互校验的条目。** 用 [PIMMUR](https://arxiv.org/abs/2509.18052)了解提示污染和复现风险，用[统计真实感与处理效应研究](https://arxiv.org/abs/2604.02458)区分两个估计目标，再用 [TRAILS](https://arxiv.org/abs/2605.18890)学习扰动审计。读完即可搭建一份覆盖数据、配置和结论的检查表。\n2. **复现用户模拟时优先使用带真人对照的资源。** 可从 [451 人 τ-bench 研究](https://arxiv.org/abs/2603.11245)的 165 个任务和 USI 指标开始；封闭式选择任务可先跑公开的 [GEMS 代码](https://github.com/schang-lab/gems)，把它作为低成本基线，再判断是否需要 LLM。\n3. **做合成受访者时必须加入简单基线和分群误差。** [立陶宛心理测量审计](https://arxiv.org/abs/2608.14606)使用高斯 copula，[ESS 跨国研究](https://arxiv.org/abs/2609.16395)使用邻国均值，[美加群体调查](https://arxiv.org/abs/2612.04885)使用组内调查均值。LLM 若不能超过这些基线，就不应进入下游政策或健康、就业分析。\n4. **报告结论时公开提示、配置和重复运行结果。** [论坛研究](https://arxiv.org/abs/2508.21740)的 30 次重复与 99% 置信区间可直接借鉴，[分析灵活性研究](https://arxiv.org/abs/2509.13397)则说明只报告一种合理配置会掩盖结论范围。至少应同时报告分布、子群体和扰动后的结果。\n5. **离线 A/B 测试和干预推演要验证最终行为结果。** [SimGym](https://arxiv.org/abs/2602.01443)提供了用真实 UI 改动校准的路径，但[模拟客户不流失缺陷](https://arxiv.org/abs/2606.20708)显示，模拟器会复现买家、扭曲流失者，简单加入“可以退出”也无法消除结果条件化偏差。销售、说服和公共干预场景尤其需要保留真人结果对照。",
+   "created": "2026-12-18T22:16:01Z",
+   "model": "Kimi-K3.1-Pro",
+   "item_ids": [
+    "8045aa5102870e05",
+    "c355c1e5aaec6967",
+    "359ffdb00118fb7c",
+    "6f7646e5a06709ab",
+    "4b946d69f7e1b002",
+    "ef61df5eb8c64c07",
+    "121799532d4ad4cb",
+    "9abe06979694aaa2",
+    "dd899f014d5ffd18",
+    "542b9d15b34b2992",
+    "972da3992f246e57",
+    "ea45479b566e851a",
+    "0aed7317361045aa",
+    "aeca006546bc4198",
+    "178b4f9c6d9aa673",
+    "5c9655c70349b71b",
+    "01c601ab578c8adc",
+    "7d1c1f92e8b110a5",
+    "d9747d391f1732ef",
+    "1646a84bab386c53",
+    "97de1564c7de959b",
+    "bf7b99438672f6b8",
+    "54859e4f2ef84f52",
+    "482c787f6a942b2d",
+    "6837c1398a1c6943",
+    "5bf7b6e7ca77ed24",
+    "f75b26067d3e8b16",
+    "12f64111a08d91c8",
+    "c3808aacf816453d",
+    "2ad3f59f9bf9c34f",
+    "d2e3887a183199a1",
+    "cb7e66c2aaff6939",
+    "7f0552d7100ebdfb",
+    "78b78dd8291be2f5",
+    "1f2084c00375fe51",
+    "49cd6dfdad394a02",
+    "de1c64e7e93f5d82",
+    "8e3f54a6d8f726d2",
+    "d0bc7790b99fd005",
+    "9382821686704493",
+    "ae8822a42f91d324",
+    "a52edc0dfce0b9dd",
+    "2fea6aee67da14e8",
+    "07ac4ce6a7f4a68c",
+    "4799fda288a05a97",
+    "4cce3bf17b7a0262",
+    "da3799bd19d35a3a",
+    "7d4c4c361809b7ce",
+    "4e4bd3ad705c8e2d",
+    "93bd39d6037d71ca",
+    "b1fd6335c69a72e0",
+    "960c320a15656b5d",
+    "8ab8901fd780d2c6",
+    "231d05e020ea0913",
+    "22be3d867a1d8fee",
+    "894259dbee4c712d",
+    "985bd6dd3b2c571d",
+    "f51b1a25cbc11509",
+    "eefea71d749df811",
+    "af73011e2a5a8e4e",
+    "29a8872de384aceb",
+    "45ec7679b69222da",
+    "9d25417a3d92c202",
+    "6ff9809b1b5fb264",
+    "4e37fb881d7ea17d",
+    "d9b979836fecb02c",
+    "147e4be29034a8b1",
+    "f1be77ffa321b464",
+    "ed60a97cf8c262a7",
+    "39b497b33ba98095",
+    "1601caa884a2ecff",
+    "80469b978b756760",
+    "b2017a81e5e5c532",
+    "2ecdb64c16bbd36d",
+    "0073f7aaf98ffa6d",
+    "e9b4f62a38c35c8e",
+    "0856c29adf22c46d",
+    "94fa74c7b9f0e060",
+    "29a1de3b43f527d5",
+    "0c62bc20e5192e24",
+    "bcbc6e9ed72f9565",
+    "005659fa6599b1f6",
+    "974cb13d3112f479",
+    "836a4191a63b4fea",
+    "1a1a4a97d82d0501",
+    "78855bb7e28d50c7",
+    "8518e446044bad12",
+    "444706051de0471a",
+    "8ee46a5b12b60d7a",
+    "1bb3936b158dde39"
+   ],
+   "span": [
+    "2024-03-06",
+    "2026-12-10"
+   ]
+  },
+  {
+   "key": "human-behavior-20261218",
+   "topic": "human-behavior",
+   "topic_name": "人类行为与合成样本",
+   "title": "合成样本能复现局部群体规律，但还接不住真人样本的个体差异、完整分布与干预效应",
+   "markdown": "## 合成样本能复现局部群体规律，但还接不住真人样本的个体差异、完整分布与干预效应\n\n**一句话结论** 这个方向今天适合辅助实验预演、问卷预测试和压力测试，还不能普遍替代真人样本。较可靠的成果集中在边界清楚的群体效应、机制排序和特定题目上，个体预测、组内变异、弱势群体和处理效应仍是主要失分点。这份报告只依据本站档案，时间覆盖 2025 年 2 月 18 日至 2026 年 12 月 17 日，以 arXiv、期刊和少量行业报道为主，并非完整文献史。\n\n### 一、纵轴：这个方向是怎么走到今天的\n\n**第一阶段用经典实验确认可行性，也很快碰到任务边界。** 2025 年初的工作主要把已经发表的人类实验搬进多智能体系统。[公共品博弈](https://arxiv.org/abs/2502.12504)复现了启动、透明度和初始禀赋差异三种处理，还能预测未做过的处理组合；[第三方惩罚研究](https://arxiv.org/abs/2507.22049)进一步采用两阶段验证，先寻找复现经典结果所需的人格、心智能力和策略组件，再做匿名惩罚等新预测。拍卖和出行研究则把结论拆得更细。[LLM 竞拍者](https://arxiv.org/abs/2507.09083)在个体出价上经常偏离真人，GPT-4o 却保留了七种机制的难度排序，Kendall τb 为 0.60；[出行时间价值](https://arxiv.org/abs/2507.22244)也有部分模型接近真人，但模型间的敏感性和收入弹性不同。\n\n同一时期的两项反例限定了这些成果的适用范围。[合成说服悖论](https://arxiv.org/abs/2503.02067)比较 3200 名真人、模拟人和合成人格，后两组在干预后显著改变环保立场，真人几乎不动，模拟样本因此高估说服效果。[真实购物会话研究](https://arxiv.org/abs/2503.20749)使用 31,865 个会话和 230,965 条动作，纯提示模型的多轮动作准确率只有 11.86%，微调 Qwen2.5-7B 后也只有 17.26%。早期工作由此留下一个关键问题：复现平均效应或机制排序，能否支持更细的行为推断。\n\n**第二阶段把验证目标推进到分布、过程和人群结构。** 2025 年下半年，[行为运营实验](https://arxiv.org/abs/2510.03310)发现 LLM 常能复现假设层面的效应，完整回答分布却经常偏离，离散度失配是重要原因。[分析灵活性研究](https://arxiv.org/abs/2509.13397)又证明结论本身会随配置改变，复检 Argyle 等人研究时，66 种配置得到的人硅关联结构相关系数从 0.23 到 0.84。[PIMMUR 审计](https://arxiv.org/abs/2509.18052)预注册检查了 350 篇论文中的 576 项研究，前沿模型有 65.2% 的情况能猜出背后的社会实验，50.6% 的提示词预先约束了结果；复现五个实验后，一些群体现象消失或反转。\n\n这条审计线随后延伸到决策过程和应用评测。[物流真人对照](https://arxiv.org/abs/2508.20234)用 957 人、477 对互动发现，部分模型通过行为等价检验，却采用真人没有的人工决策路径。[跨国处理效应研究](https://arxiv.org/abs/2604.02458)在 62 国 59,508 人的数据上发现，统计真实感与处理效应准确度相关性很弱，按真实感选择模型、提示词或人群还可能降低效应估计准确度，并在另外两项跨国实验中重复。用户模拟也出现相同问题。[451 人完整 τ-bench 对照](https://arxiv.org/abs/2603.11245)显示，31 个模拟器普遍过度合作、缺少挫败感和模糊表达，把智能体成功率抬到真人基线之上。\n\n人格画像原本是提高保真度的主要手段，这一阶段也开始被单独检验。[SCOPE](https://arxiv.org/abs/2601.07110)发现人口统计属性只能解释约 1.5% 的人类回答差异，价值观和身份等社会心理维度更有效；[WVS 人格提示检验](https://arxiv.org/abs/2602.18462)覆盖超过 7 万个受访者条目实例，人格提示总体没有明确改善，有时还显著降低表现，并把误差集中分配给少数题目和代表性不足的群体。前一阶段依赖画像和结果匹配的选择，直接促成了后来对过度约束、人格同质化和子群体误差的集中审计。\n\n**第三阶段转向真实数据接地、专用模型和压力测试。** 改进路线大致分成三类。第一类把真实数据放进模拟过程。[RealUserSim](https://arxiv.org/abs/2605.20204)从 WildChat 的 1.4 万多条对话提取 7,275 个行为档案，将五个行为维度的匹配率从 24.2% 提到 45.3%；[费城热浪仿真](https://arxiv.org/abs/2607.17437)嵌入人口普查、时间使用调查和空间信息，把日常活动曲线相关性从 0.528 提到 0.912，但仍只捕捉到 46.4% 的热浪响应幅度。第二类训练专用模型。[OdysSim](https://arxiv.org/abs/2606.14199)用 2140 万次交互、100 亿 token 训练开源 8B 模型 OSim；[Chiron](https://arxiv.org/abs/2611.24830)联合学习心理测量、个体预测和人群分布，在 78 个社会科学实验上将效应量估计误差降低 82.2% 至 94.3%；[KEV](https://arxiv.org/abs/2611.31613)用历史选择微数据训练小型决策模型，在四个留出领域把处理效应误差降低 22% 至 89%。第三类补上时间和记忆结构，例如 [LifeMem](https://arxiv.org/abs/2608.19621)用纵向人生轨迹缓解组内同质化，[深圳志愿行为仿真](https://arxiv.org/abs/2606.19904)用数据校准的自激发通道恢复爆发式行动时间。\n\n压力测试同步收紧了结论。[欧洲社会调查过度决定研究](https://arxiv.org/abs/2611.27449)构造 1.4 万个合成受访者，发现画像解释了合成回答方差的 46.8% 至 61.7%，真人只有 19.2%，个体相关仅为 0.26 和 0.28。[跨场景广告测试](https://arxiv.org/abs/2612.27857)显示，同一产品四个月后的 MAE 比最佳非 LLM 冷启动基线低 53%，换到两个新产品后误差却达到基线约 16 倍和 1.8 倍。通用模型、专用模型和混合机制由此开始接受同一套更严格的问题检验。\n\n### 二、横轴：今天的主要路线对比\n\n| 路线 | 代表工作 | 仿真规模 | 验证方式 | 开源情况 | 主要局限 |\n|---|---|---|---|---|---|\n| 提示词人格与合成问卷 | [智利民意调查](https://arxiv.org/abs/2509.09871) | 128 组提示、模型、题目组合，189,696 个合成档案 | 对照概率抽样真实调查 | 材料未说明 | 信任题 F1 和准确率超过 0.90，但题目间异质性大，并有刻板印象风险 |\n| 多智能体社会与意见仿真 | [DEBATE](https://arxiv.org/abs/2510.25110) | 107 个话题、697 个小组、2,788 名真人，七个 LLM 构建数字孪生 | 下一消息预测和完整动态仿真，对照真人讨论 | 材料给出数据链接，代码开放情况未说明 | 零样本意见收敛过快，监督微调后信念更新仍有偏差 |\n| 真实数据接地的用户模拟 | [RealUserSim](https://arxiv.org/abs/2605.20204) | 7,275 个行为档案，PT3 含 71 个以上领域、600 段对话 | 真实对话行为匹配及 TauBench 智能体评测 | 材料未说明 | 匹配率提高到 45.3% 后仍有限，任务成功率平均下降 3.2% 至 3.5% |\n| 专用行为基础模型 | [OdysSim](https://arxiv.org/abs/2606.14199)、[Chiron](https://arxiv.org/abs/2611.24830) | OdysSim 为 2140 万交互、100 亿 token；Chiron 覆盖 36 个行为领域、78 个实验 | 23 项基准、留出行为预测和实验效应量估计 | OSim 明确为开源 8B；Chiron 权重开放情况材料未说明 | OdysSim 发现裁判模型强化学习会诱发奖励攻击；Chiron 其他局限材料未说明 |\n| 轻量图模型与选择模型 | [GEMS](https://arxiv.org/abs/2511.02135)、[KEV](https://arxiv.org/abs/2611.31613) | GEMS 使用三个数据集、三种设置；KEV 用两个选择实验训练、四个新领域留出 | 与 LLM 基线及处理效应误差对比 | [GEMS 代码](https://github.com/schang-lab/gems)公开；KEV 材料仅给模型论文链接 | GEMS 只覆盖封闭式任务；KEV 单一研究训练可能加重处理效应误差 |\n\n提示词人格路线成本最低，适合问卷预测试、方向性探索和粗粒度群体比较。它在信任题、国家均值或条件均值上可以得到有用结果，[ESS 跨国研究](https://arxiv.org/abs/2609.16395)加入国名后，国家均值的逐题相关中位数从负 0.03 升到 0.52，但个体恢复始终接近零，邻国平均基线还更准确。多智能体路线适合讨论、传播和网络机制，不过[后续 DEBATE 对照](https://arxiv.org/abs/2612.12613)发现，合成交互优于算力匹配的独立基线，却没有优于安慰剂交互，真实讨论记录条件化更有效。\n\n真实数据接地和专用训练面向更高保真度，轻量模型则直接检查任务是否需要通用 LLM。它们的分歧集中在训练对象和验证目标。通用提示主要复用模型已有社会知识，接地方法约束行为过程，Chiron 和 KEV 直接优化个体决策或实验效应，GEMS 把封闭选择转成图链接预测。选型因此应先由下游估计目标决定，不能只比较回答看起来有多像人。\n\n### 三、交汇：判断与下一步\n\n早期复现经典实验证明了 LLM 含有可利用的行为规律，后续审计又把这些规律限定在特定层级。今天较好的结果包括边界清楚实验中的处理方向、拍卖机制排序、部分聚合时间价值、特定问卷题目，以及受控合成人群的内部可控性。[SIVE](https://arxiv.org/abs/2607.00910)的七项预注册标准在所有温度下通过，但作者明确只验证内部效度。讨论文本也能达到很高的辨认拟真度，[ThreadBench](https://arxiv.org/abs/2606.14715)中 78.7% 的配对无法区分 ThreadPDG 与真实讨论，这仍不能替代行为和效应验证。\n\n尚未解决的问题已经相当具体。个体层面存在过度决定和人格塌缩，[政治人设研究](https://arxiv.org/abs/2612.10342)甚至让十款模型全部反转真人在敏感议题上的分歧分布；群体层面存在[弱势群体失真](https://arxiv.org/abs/2612.04885)，三个模型都不如直接填写调查均值；结构层面有[信念网络审计](https://arxiv.org/abs/2612.03791)，五个模型只恢复了 28.6% 至 53.4% 的人类显著关联且符号相同；动态层面则有过早收敛、长程吸引子和跨产品失效。[85 个模型的 Scaling 研究](https://arxiv.org/abs/2607.02464)还表明，多数意见和行为任务会随算力改善，风险厌恶等认知偏差、低资源人群和较慢的纵向预测不能靠扩大规模直接解决。\n\n未来 6 至 12 个月有三个看点，以下均为**推断**。\n\n1. **推断：专用模型会接受更多独立留出实验检验。** Chiron 和 KEV 已把效应误差作为训练与评估目标，下一步关键是跨研究团队、跨国家和跨议题复现，并与高斯 copula、调查均值、近期行为等简单基线同场比较。\n2. **推断：人群多样性和代表性平等会成为主要校准对象。** [仁慈偏差](https://arxiv.org/abs/2608.24912)在 18 个模型上随规模增大，轻量对比校准能把六个心理类别拉回人类基线；[59 国价值观研究](https://arxiv.org/abs/2608.08058)又发现富裕国家模拟更准。平均准确率提升无法证明这些差距缩小。\n3. **推断：长程、跨场景和交互必要性会合并成一套外部效度测试。** 广告迁移、Concordia Island 的长期吸引子、DEBATE 的安慰剂交互已经分别暴露问题，后续框架需要同时报告时间稳定性、场景迁移和交互带来的增量预测价值。\n\n### 四、给研究者和从业者的建议\n\n1. **入门先读三篇验证论文。** 用 [PIMMUR](https://arxiv.org/abs/2509.18052)检查提示泄漏和预注册，用[统计真实感与处理效应研究](https://arxiv.org/abs/2604.02458)区分两个估计目标，再用[过度决定研究](https://arxiv.org/abs/2611.27449)理解条件均值、个体预测和有效维度为何必须分开报告。\n2. **复现按任务选择现成资源。** 封闭式调查预测可先跑 [GEMS 代码](https://github.com/schang-lab/gems)，确认轻量基线；讨论仿真可使用 DEBATE 的 107 话题真人数据；司法决策可复用 [JuryBench](https://github.com/choyingw/JuryBench)；动态邮件网络可基于 [Graph-COM/NSL](https://github.com/Graph-COM/NSL)加入事件触发器和 Hawkes 过程。\n3. **应用报告至少保留简单基线和四层指标。** 问卷任务对照调查均值与高斯 copula，投资行为对照近期活动持续性，再分别检查组均值、完整分布、组内变异和子群体误差。[立陶宛心理测量审计](https://arxiv.org/abs/2608.14606)中最佳 LLM 得分为 0.81，仍低于真人回答的 0.89，且留出预测效度为负，这类检查比逐题准确率更能发现替代风险。\n4. **智能体评测不要直接采用合作型模拟用户给出的成功率。** 可先用 [RealUserSim](https://arxiv.org/abs/2605.20204)或 [CRAB-Bench](https://arxiv.org/abs/2606.01815)做压力测试，再用小规模真人校准。销售、说服和流失场景还应检查[不流失缺陷](https://arxiv.org/abs/2606.20708)，因为模拟器会把真实流失者推向购买语境，简单加入“可以退出”也没有消除结果条件化偏差。\n5. **政策和高风险干预保留真人试验。** 合成样本可用于筛选处理组合、检查文本效价和探索机制，最终效果仍需真人确认。环保说服、保障房群体结构和跨国处理效应三项档案已经分别给出高估、结构失真和真实感误导的实证反例。",
+   "created": "2026-12-18T22:16:01Z",
+   "model": "Kimi-K3.1-Pro",
+   "item_ids": [
+    "6c72b4665c55a27f",
+    "359ffdb00118fb7c",
+    "997371afec02c161",
+    "de46c983eb469b51",
+    "f3a3a0f38c500129",
+    "6f7646e5a06709ab",
+    "2644e5af4629c531",
+    "5ed1556735d62267",
+    "121799532d4ad4cb",
+    "9abe06979694aaa2",
+    "dd899f014d5ffd18",
+    "542b9d15b34b2992",
+    "972da3992f246e57",
+    "ea45479b566e851a",
+    "0aed7317361045aa",
+    "aeca006546bc4198",
+    "178b4f9c6d9aa673",
+    "9610ee649bf9c047",
+    "5c9655c70349b71b",
+    "c15926900741d563",
+    "01c601ab578c8adc",
+    "7d1c1f92e8b110a5",
+    "d9747d391f1732ef",
+    "21e008bae27ea31a",
+    "97de1564c7de959b",
+    "54859e4f2ef84f52",
+    "482c787f6a942b2d",
+    "e22ac3a7500996b6",
+    "5bf7b6e7ca77ed24",
+    "f75b26067d3e8b16",
+    "9d912912d6b0d364",
+    "c3808aacf816453d",
+    "2ad3f59f9bf9c34f",
+    "d2e3887a183199a1",
+    "78b78dd8291be2f5",
+    "b5d6734182857bca",
+    "1f2084c00375fe51",
+    "182e71ca4f407794",
+    "8a7cf7eef499de33",
+    "49cd6dfdad394a02",
+    "de1c64e7e93f5d82",
+    "8e3f54a6d8f726d2",
+    "9382821686704493",
+    "b09bbd94bc8c2f68",
+    "ae8822a42f91d324",
+    "07ac4ce6a7f4a68c",
+    "4cce3bf17b7a0262",
+    "da3799bd19d35a3a",
+    "cbb3b808ee18d805",
+    "298164c97c8d55dc",
+    "cb6229cd294bf5b8",
+    "93bd39d6037d71ca",
+    "b1fd6335c69a72e0",
+    "960c320a15656b5d",
+    "9d3e19363b8ecb57",
+    "a903703a9ede1b0e",
+    "8ab8901fd780d2c6",
+    "e134df5d6c9df5fb",
+    "231d05e020ea0913",
+    "985bd6dd3b2c571d",
+    "d353ca4744a0ba36",
+    "f51b1a25cbc11509",
+    "f207c43561f2124b",
+    "eefea71d749df811",
+    "af73011e2a5a8e4e",
+    "29a8872de384aceb",
+    "45ec7679b69222da",
+    "6ff9809b1b5fb264",
+    "d9b979836fecb02c",
+    "147e4be29034a8b1",
+    "f1be77ffa321b464",
+    "ed60a97cf8c262a7",
+    "39b497b33ba98095",
+    "61e4770c46f84c14",
+    "b2017a81e5e5c532",
+    "2ecdb64c16bbd36d",
+    "e9b4f62a38c35c8e",
+    "94fa74c7b9f0e060",
+    "29a1de3b43f527d5",
+    "0c62bc20e5192e24",
+    "87097a060214af63",
+    "9661adbdf38f0036",
+    "974cb13d3112f479",
+    "836a4191a63b4fea",
+    "78855bb7e28d50c7",
+    "8518e446044bad12",
+    "8ee46a5b12b60d7a",
+    "1bb3936b158dde39",
+    "0f7dc95c65968084",
+    "a4b1c87ebdc54e86"
+   ],
+   "span": [
+    "2025-02-18",
+    "2026-12-17"
+   ]
+  },
   {
    "key": "game-20261211",
    "topic": "game",

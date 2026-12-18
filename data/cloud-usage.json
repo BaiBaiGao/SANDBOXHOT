@@ -24099,6 +24099,286 @@
    "completion": 0,
    "reasoning": 0,
    "credits": 0.00023
+  },
+  {
+   "at": "2026-12-18T22:12:01Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 4898,
+   "cached": 0,
+   "completion": 873,
+   "reasoning": 0,
+   "credits": 0.1678
+  },
+  {
+   "at": "2026-12-18T22:12:05Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 3525,
+   "cached": 0,
+   "completion": 657,
+   "reasoning": 0,
+   "credits": 0.12306
+  },
+  {
+   "at": "2026-12-18T22:12:08Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 3109,
+   "cached": 0,
+   "completion": 401,
+   "reasoning": 0,
+   "credits": 0.09426
+  },
+  {
+   "at": "2026-12-18T22:12:11Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 1227,
+   "cached": 0,
+   "completion": 109,
+   "reasoning": 0,
+   "credits": 0.09978
+  },
+  {
+   "at": "2026-12-18T22:12:18Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1805,
+   "cached": 0,
+   "completion": 495,
+   "reasoning": 0,
+   "credits": 0.566
+  },
+  {
+   "at": "2026-12-18T22:12:28Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 4012,
+   "cached": 0,
+   "completion": 834,
+   "reasoning": 0,
+   "credits": 1.10896
+  },
+  {
+   "at": "2026-12-18T22:12:32Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1549,
+   "cached": 1024,
+   "completion": 276,
+   "reasoning": 13,
+   "credits": 0.27952
+  },
+  {
+   "at": "2026-12-18T22:12:39Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1827,
+   "cached": 1024,
+   "completion": 478,
+   "reasoning": 0,
+   "credits": 0.43712
+  },
+  {
+   "at": "2026-12-18T22:12:45Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1883,
+   "cached": 1024,
+   "completion": 413,
+   "reasoning": 0,
+   "credits": 0.40968
+  },
+  {
+   "at": "2026-12-18T22:12:49Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1546,
+   "cached": 1024,
+   "completion": 245,
+   "reasoning": 0,
+   "credits": 0.26168
+  },
+  {
+   "at": "2026-12-18T22:12:53Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1552,
+   "cached": 1024,
+   "completion": 276,
+   "reasoning": 11,
+   "credits": 0.28
+  },
+  {
+   "at": "2026-12-18T22:12:58Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1549,
+   "cached": 1024,
+   "completion": 306,
+   "reasoning": 13,
+   "credits": 0.29632
+  },
+  {
+   "at": "2026-12-18T22:13:02Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1532,
+   "cached": 1024,
+   "completion": 281,
+   "reasoning": 15,
+   "credits": 0.2796
+  },
+  {
+   "at": "2026-12-18T22:13:04Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 1073,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 0.00054
+  },
+  {
+   "at": "2026-12-18T22:13:10Z",
+   "model": "GLM-5.3",
+   "purpose": "story",
+   "prompt": 1280,
+   "cached": 0,
+   "completion": 172,
+   "reasoning": 0,
+   "credits": 0.30112
+  },
+  {
+   "at": "2026-12-18T22:13:21Z",
+   "model": "GLM-5.3",
+   "purpose": "digest-daily",
+   "prompt": 2784,
+   "cached": 0,
+   "completion": 976,
+   "reasoning": 117,
+   "credits": 0.992
+  },
+  {
+   "at": "2026-12-18T22:13:38Z",
+   "model": "GLM-5.3",
+   "purpose": "digest-daily",
+   "prompt": 3644,
+   "cached": 0,
+   "completion": 1967,
+   "reasoning": 208,
+   "credits": 1.68456
+  },
+  {
+   "at": "2026-12-18T22:14:06Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "topic",
+   "prompt": 3622,
+   "cached": 0,
+   "completion": 1015,
+   "reasoning": 462,
+   "credits": 2.32212
+  },
+  {
+   "at": "2026-12-18T22:14:32Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "topic",
+   "prompt": 3646,
+   "cached": 0,
+   "completion": 900,
+   "reasoning": 332,
+   "credits": 2.17196
+  },
+  {
+   "at": "2026-12-18T22:15:21Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "topic",
+   "prompt": 2567,
+   "cached": 0,
+   "completion": 1653,
+   "reasoning": 906,
+   "credits": 2.9155
+  },
+  {
+   "at": "2026-12-18T22:16:01Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "topic",
+   "prompt": 9359,
+   "cached": 0,
+   "completion": 1442,
+   "reasoning": 801,
+   "credits": 4.39446
+  },
+  {
+   "at": "2026-12-18T22:18:32Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "research",
+   "prompt": 41791,
+   "cached": 0,
+   "completion": 5351,
+   "reasoning": 1930,
+   "credits": 18.14302
+  },
+  {
+   "at": "2026-12-18T22:20:47Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "research",
+   "prompt": 40877,
+   "cached": 0,
+   "completion": 4741,
+   "reasoning": 1317,
+   "credits": 17.07578
+  },
+  {
+   "at": "2026-12-18T22:20:51Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1138,
+   "cached": 0,
+   "completion": 312,
+   "reasoning": 0,
+   "credits": 0.3568
+  },
+  {
+   "at": "2026-12-18T22:20:58Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 3020,
+   "cached": 512,
+   "completion": 601,
+   "reasoning": 0,
+   "credits": 0.75832
+  },
+  {
+   "at": "2026-12-18T22:21:03Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1170,
+   "cached": 512,
+   "completion": 315,
+   "reasoning": 0,
+   "credits": 0.30216
+  },
+  {
+   "at": "2026-12-18T22:21:07Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1192,
+   "cached": 512,
+   "completion": 306,
+   "reasoning": 0,
+   "credits": 0.30064
+  },
+  {
+   "at": "2026-12-18T22:21:12Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1551,
+   "cached": 1024,
+   "completion": 263,
+   "reasoning": 13,
+   "credits": 0.27256
   }
  ]
 }
