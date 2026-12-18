@@ -6913,7 +6913,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.32,
+   "hot": 18.35,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -11048,6 +11048,44 @@
     "world-env"
    ],
    "applied": false
+  },
+  "190a44380307393e": {
+   "id": "190a44380307393e",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcndfRVhCRndqZU9tY0tPUFNLNE5WbkM3eEw0TVdVWFJwZU9wSHp2Z2szN3BfSnlTb0tteFdoSW9YdUxnc3ZzU0drN0xXcy0wNjJBaVRveU1JVldyc3RuQl9tRmVxRWViUjlyZk9FNDB6R1JOR0sxVjhGLU5FemNzc1JrSklaZ3ZtSUF3VF9KcnJRdUJIbzlDeWZYbms4a0s2R3FKb0Uyd2RUM0VfdEQxNEhQcXNJNmx0N2t6TmRoeVYtNEFKaXI5V3hYUHJDcnJvSnlJa0NJS3ZkRXdnN0V2bmJrMGc?oc=5",
+   "title": "Litmus Releases Miravo, an Open-Source Factory Simulator for Testing Industrial AI Agents - ACCESS Newswire",
+   "text": "Litmus Releases Miravo, an Open-Source Factory Simulator for Testing Industrial AI Agents ACCESS Newswire",
+   "source_id": "gnews-app-policy-sim",
+   "source_name": "Google 新闻 · 政策/城市/应急推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-17T14:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "simulator",
+    "ai agent",
+    "ai agents",
+    "agents",
+    "ai"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-18T08:55:08Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "190a44380307393e",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 45.66
   },
   "193041a31e1a203e": {
    "id": "193041a31e1a203e",
@@ -15488,6 +15526,37 @@
    "score2": 85,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "22855b8e1dc3a35e": {
+   "id": "22855b8e1dc3a35e",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcEpTZllkVEl6R085cTI4LVBLLTNSRnRSME00WFpFbFFKTTYxWmNpR09sNkJqN0tfUGJic21tS0NKelVmcWJiMUpxWm5Lb1BXNW9ySG9Zb3cxM3RPTVBMWVEydHgxeVRfaW43S0d3LTJkQW5qYWNBVGhuVlhfU0g3OEJNNW5KQTRqUEVWOG5aZFZIOVdMaU9sZHhiRQ?oc=5",
+   "title": "Synopsys Turns Failed Chip Simulations Into AI Training - AIM Media House",
+   "text": "Synopsys Turns Failed Chip Simulations Into AI Training AIM Media House",
+   "source_id": "gnews-app-policy-sim",
+   "source_name": "Google 新闻 · 政策/城市/应急推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-04T13:30:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 33,
+   "kw_terms": [
+    "simulation",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T08:55:08Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 33,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "2293c1497b521d19": {
    "id": "2293c1497b521d19",
@@ -22168,7 +22237,7 @@
    "cluster": "3267ae0c43ad144a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.95,
+   "hot": 8.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -22181,6 +22250,37 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "32ab069b240695ab": {
+   "id": "32ab069b240695ab",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbVJBT0pTTnRmM09BRFB1ckozdlgzUEhKblFSQUxKZFUxelo5UlNKZnpyS2c1SXN2QU56MUZxcGgxeEdocGFZNUttblZ2YTBweWpfSGNfMEhOcUcwcF9ZQVhxbDllZ05aZHZFeEQyaVJYR0FWay0yTUFtcEt4X2RGNUpFTlN2a0RHOTVvRDhjTnFVSzhTbG80MnN0dTduV0dDblRHUlZmbmFtaHF6ZkpDcW5tZnV6dw?oc=5",
+   "title": "Rogue AI War Game: UK Banks and Hospitals Go Dark - explainx.ai",
+   "text": "Rogue AI War Game: UK Banks and Hospitals Go Dark explainx.ai",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T00:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 53,
+   "kw_terms": [
+    "war game",
+    "ai"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-18T08:55:08Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 53,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -24002,7 +24102,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 44.25
+   "hot": 39.95
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -26854,7 +26954,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 44.08,
+   "hot": 39.8,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -27350,7 +27450,7 @@
    "cluster": "3d9de61a3afac4d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.26
+   "hot": 0.0
   },
   "3db5c502ed5a13a7": {
    "id": "3db5c502ed5a13a7",
@@ -30011,7 +30111,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.58,
+   "hot": 24.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -30647,7 +30747,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 47.27
+   "hot": 42.68
   },
   "43cd5c60162d6562": {
    "id": "43cd5c60162d6562",
@@ -31520,7 +31620,7 @@
    "cluster": "45dc04e6ee6fe9bc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.22
+   "hot": 41.73
   },
   "45ec7679b69222da": {
    "id": "45ec7679b69222da",
@@ -35981,7 +36081,7 @@
    "cluster": "4f0be4d4dee704a6",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.29
+   "hot": 0.0
   },
   "4f3478ffa33165fa": {
    "id": "4f3478ffa33165fa",
@@ -43332,6 +43432,62 @@
    "topics": [],
    "applied": false
   },
+  "5d8c0d46382670ec": {
+   "id": "5d8c0d46382670ec",
+   "url": "https://arxiv.org/abs/2612.28760",
+   "title": "The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization",
+   "text": "The rapid adoption of large language models (LLMs) has created new opportunities for AI-enabled services while raising important concerns about their economic sustainability. As competition intensifies and deployment costs remain substantial, providers must develop monetization strategies that generate sustainable revenues while maintaining user engagement. Advertising offers an opportunity to subsidize user access and diversify revenues beyond subscriptions and usage-based pricing. This study examines advertising-based monetization in LLM ecosystems from a revenue management perspective. It makes three contributions. First, it develops a taxonomy of twelve revenue models grouped into five categories. Second, it examines the strategic role of advertising as a complementary revenue source within diversified monetization portfolios. Third, it introduces an agent-based simulation model to evaluate the economic consequences of advertising-based and hybrid strategies. The simulation results indicate that advertising can become a significant revenue source for LLM providers, but its effectiveness depends on customer retention. While aggressive advertising may increase short-term revenues, excessive advertising can increase user attrition and reduce long-term profitability. Hybrid strategies combining advertising with subscription-based access may achieve superior long-term performance by balancing monetization intensity with user retention. Sensitivity analyses show that the relative attractiveness of monetization strategies depends on user responses to advertising and resulting churn dynamics. The study contributes to the literature on revenue management in AI-driven services by identifying the opportunities and limitations of advertising-based monetization. The findings provide managerial insights into the design of sustainable and diversified revenue strategies for LLM providers.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-17T14:18:52Z",
+   "authors": [
+    "Grzegorz Chodak",
+    "Kamil Adamczewski",
+    "Wiktoria Mieleszczenko-Kowszewicz",
+    "Tomasz Kajdanowicz",
+    "Jan Kocoń",
+    "Maciej Piasecki",
+    "Przemysław Kazienko"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.28760",
+    "categories": [
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "6 figures, 5 tables. Includes a taxonomy of LLM revenue models and a simulation-based analysis of advertising-supported monetization strategies"
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "agent-based simulation",
+    "simulation",
+    "llm",
+    "llms",
+    "large language model",
+    "language model",
+    "agent",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-18T08:55:08Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "5d8c0d46382670ec",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 61.15
+  },
   "5d91d657e7a29e3b": {
    "id": "5d91d657e7a29e3b",
    "url": "https://arxiv.org/abs/2606.20640",
@@ -45043,7 +45199,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.39
+   "hot": 11.19
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -49347,7 +49503,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.46
+   "hot": 41.04
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -53947,6 +54103,59 @@
    "score2": 75,
    "model2": "Qwen3.8-27B"
   },
+  "7432b440937e54f8": {
+   "id": "7432b440937e54f8",
+   "url": "https://arxiv.org/abs/2612.28679",
+   "title": "The Non-Player Character Bank",
+   "text": "A designed world, however beautiful, is still a script. Open-world games have mastered immersion through narrative, art, and music, yet their inhabitants remain bounded by authored conversations and relationship branches. Game players want more: randomness, free conversation and dynamic relationships. Large language models have begun to loosen the script, but between a model that talks and a character that lives, the distance is still wide. We present the Non-Player Character Bank (NPCBank), an ecosystem for crossing it. NPCBank Data grounds characters in source evidence and turns them into structured dialogue cases; NPCBank Web makes the resulting characters, evidence, and evaluation contracts open to inspection and annotation; and NPCBank Lab presents a demo game for testing interactions with model-based NPCs. NPCBank is based on a capability ontology, a contract-based case schema, and a construction agent that turns source material into character representations and dialogue cases. The first release contains 20,655 cases for 37 NPCs across seven games, covering 21 dialogue capabilities. Building on NPCBank, we formulate three challenges: supplied-state role-play, consumer-GPU inference, and long-horizon persistence. We find that models fail on different capabilities, consumer configurations expose distinct quality--memory and quality--latency trade-offs, and role-play remains fragile over long interactions. We release NPCBank as a foundation for building interactive characters across computational character modeling and game AI.",
+   "source_id": "arxiv-npc-narrative",
+   "source_name": "arXiv · AI NPC/互动叙事",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-17T13:37:32Z",
+   "authors": [
+    "Xiao Zhang",
+    "Qianru Meng",
+    "Huiyuan Lai"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.28679",
+    "categories": [
+     "cs.AI",
+     "cs.CL",
+     "cs.GT",
+     "cs.HC"
+    ],
+    "venue": "arXiv",
+    "comment": "Accepted by ICLR 2027. This is not the final version"
+   },
+   "kw_score": 67,
+   "kw_terms": [
+    "role-play",
+    "npcs",
+    "large language model",
+    "language model",
+    "agent",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-18T08:55:08Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 67,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "7432b440937e54f8",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 50.71
+  },
   "744027e9c36633ac": {
    "id": "744027e9c36633ac",
    "url": "https://arxiv.org/abs/2612.20599",
@@ -54001,7 +54210,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.1,
+   "hot": 11.83,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -61852,7 +62061,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.32,
+   "hot": 26.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -62060,6 +62269,37 @@
     "human-behavior"
    ],
    "applied": false
+  },
+  "87a92e28ccc8364f": {
+   "id": "87a92e28ccc8364f",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lTkE3QU1RbVBERERVMFZXZEYxOXBqNjZVUGxwUVBMSXpIMnkzamN2M0hycEhVdFRRZmdkV2FOUHVEN0loVmdILTVqTU85TnJ2Zl9qSDhFYk9oNUJ4ZW1HRmpnOEVCWVlkU2V2RXBtR19jNFRQcVlFWnR2UE8?oc=5",
+   "title": "Digital twin simulation enhances the musical experience - Siemens Newsroom",
+   "text": "Digital twin simulation enhances the musical experience Siemens Newsroom",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-17T16:56:57Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "digital twin",
+    "simulation"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T08:55:08Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "87b5b51fc30be24b": {
    "id": "87b5b51fc30be24b",
@@ -63168,7 +63408,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.48,
+   "hot": 24.81,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -70592,7 +70832,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 35.81,
+   "hot": 32.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -76164,6 +76404,43 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "a075f37b00ddf654": {
+   "id": "a075f37b00ddf654",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7",
+   "title": "两年了，AI打宝可梦，终拿天梯第一！初代Claude没出新手村",
+   "text": "新智元 2026-12-18 11:57 北京 新智元报道 AI打宝可梦，直接冲到了天梯第一！ 2026年12月5日上午10:12（北京时间），一个名叫QingChampBot的账号，登上了Pokémon Showdown朱紫双打OU（Gen 9 Doubles OU）天梯第一。 同一天18:32，它又拿下了Champions双打OU天梯第一。 第二天，它在Champions双打OU的分数突破1500，以1504分领先第二名的1470分。 朱紫双打OU天梯：QingChampBot排名第一（1948分） Champions双打OU天梯：QingChampBot排名第一（1504分） 这个账号背后，是 来自新加坡南洋理工大学和北京交通大学的研究团队提出的 AlphaPoké——一个基于大模型的宝可梦双打对战智能体。 而且从起始分一路冲到天梯第一，底层大模型一个参数都没改过。 变的只是模型外面那一层：提示词、技能，以及调度它们的代码。而这些改动，都是AI自己复盘、自己改出来的。 项目主页： https://phoohh.github.io/alphapoke/ 全部回放： https://phoohh.github.io/alphapoke/replays/ 它是怎么做到的？这得先从AI圈这两年的一股「宝可梦热」说起。 为什么AI圈都盯上了宝可梦？ 这两年，宝可梦几乎成了大模型的「公共考场」。 2025年2月，Anthropic发布Claude 3.7 Sonnet时，顺手在Twitch上开了一场直播：让Claude自己玩初代《宝可梦红》。上一代模型连新手村都没走出去，这一代拿下了三枚道馆徽章，开播时就有上千人在线围观。 几乎同一时间，一位和谷歌没有关系的独立工程师，开起了「Gemini Plays Pokémon」直播。 5月，Gemini2.5Pro打通了《宝可梦蓝》，谷歌CEO皮查伊亲自在X上发帖庆祝。早在它拿到第五枚徽章时，他就调侃谷歌正在研发API——「人工宝可梦智能」（Artificial Pokémon Intelligence）。 皮查伊在X上庆祝Gemini2.5 Pro通关《宝可梦蓝》（2025年5月） 学术圈也没闲着。普林斯顿大学的PokéChamp、德州大学奥斯汀分校的Metamon，都把宝可梦当成了检验AI的试金石；这些机构还联合Google DeepMind等办了PokéAgent挑战赛，仅NeurIPS 2025这一届就有100多支队伍参赛。 背后的原因，是测AI的方式正在变得越来越「野」。比起在固定题库里刷分冲榜，大家更想知道：AI能不能在复杂多变的环境里自己摸索、反思、调整。 电子游戏正好是现成的考场。纽约大学教授朱利安·托格利乌斯（Julian Togelius）和合作者就在论文中指出，游戏的玩法和目标千变万化，能一口气考到空间推理、长期规划、社交直觉、在试错中学习等一整套能力。 宝可梦则是其中的「硬骨头」：PokéAgent挑战赛的组织者分析发现，宝可梦对战考的能力，和常见的大模型榜单几乎不重合。 不过，直播里的Claude和Gemini玩的是剧情通关，对手是游戏里的NPC。 AlphaPoké打的是对战：对面是天梯上会读你、会骗你的真实对手。 而对战，恰恰是宝可梦里最难啃的部分。 宝可梦双打，到底有多难？ AlphaPoké的战场，是宝可梦玩家最常用的在线对战平台Pokémon Showdown，每月对战超过1000万场。 在这里打对战，既像下棋，又像打牌。 像下棋，是因为要往后看好几步：这一回合换谁上场、先削谁的血，往往要好几回合后才见分晓。 像打牌，是因为大量信息藏在暗处：对手拿着什么道具、还有哪些招式没用过，打出来之前都看不到。招式本身也充满变数：伤害会浮动，还有命中率、会心一击和追加效果。 再算上上千只宝可梦，和它们各自的招式、特性、道具，可能出现的局面多到难以想象。 有多多？普林斯顿大学、德州大学奥斯汀分校等机构的研究者在PokéAgent Challenge论文里算过一笔账：按第九世代OU单打规则，宝可梦对战的状态数大约是10的564次方。 而围棋，大约是10的170次方。 而双打，又把难度往上推了一层：按官方VGC双打规则估算，这个数字会涨到大约10的622次方。 光是「特性」这一项，朱紫世代就能列出长长一串，这还只是众多组合维度中的一个（图源：Smogon宝可梦图鉴） 每位训练家同时派出两只宝可梦，每回合要为两只搭档分别选招式、选目标，还得想好两只怎么配合。 双方又是同时出招的：对手是换人、守住还是强攻，你只能靠「读」，在揭晓之前就得把指令交上去。 这让宝可梦对战更像一场复杂版的石头剪刀布：没有一手稳赢的招。你克制对方的同时，往往也给了对方克制你的机会，AI很难算出一个必胜组合。 最后还有读秒。每一手都必须在时限内提交，想得再好，交不上去也是白搭。 此前，已经有不少团队把AI带进了宝可梦对战。 德州大学奥斯汀分校的Metamon，用超过47.5万场重建的人类对战回放训练模型，在其研究的单打天梯中打进了活跃玩家的前10%。 相比之下，AlphaPoké用来进化的实战只有一千多场，还不到这个数字的0.3%，却在双打天梯上打到了第一。 另一项大模型智能体工作PokéChamp（ICML2025），则卡在了时间上：在50场人类天梯测试中，打完的对局赢下了约四分之三，但大约三分之一的对局，是因为超时被判负的。 大模型会想，但想太久，就会输给读秒。 那么问题来了：在双打、限时的条件下，能不能让大模型既想得对，又交得上？ AlphaPoké给出的答案是：模型不动，只改它外面那一层。 不改参数 只训练「决策框架」 AlphaPoké底层用的是GPT-6.2 Sol（中等推理强度、快速服务）。从第一局到天梯第一，模型权重始终固定，没有做任何微调。 被训练的，是包在模型外面的那一层「决策框架」（harness）： 选招提示词 ：引导模型比较两只搭档的打法 对位计算技能 ：估算招式的伤害区间 战报检索技能 ：从过去的对局记录里找参考 调度程序 ：决定什么时候调用什么，怎样在时限内交出指令 提示词、技能和调度它们的程序合在一起，就是AlphaPoké真正被「训练」的对象。 训练方式，借鉴的是RSI（Recursive Self-Improvement，递归自我改进）的思路，参考了2023年的STOP（Self-Taught Optimizer）工作。 核心只有一句话： 每一版AlphaPoké在天梯上打出的对局，都会成为改进下一版的材料。 换句话说，AlphaPoké的进步不靠重新训练模型，而是靠它自己打出来的每一局。 而且，因为每次改动都落在具体的提示词和技能上，每一处修改都看得见，也可以单独拿出来检验。 两个循环 这一层是怎么自己变强的？靠的是两层循环。 第一层：回合内，和时钟赛跑。 读局面 ：合法招式菜单、对手已亮出的招式、伤害区间、出手顺序，一次性整理好。 为两只搭档选招 ：两只宝可梦放在一起考虑。框架列出每只的可用招式、合法目标和预估伤害，模型从中选出一组组合动作。 按时提交，留下记录 ：先准备好一组合法动作保底，时间充裕时再复查对手可能的应对，赶在读秒结束前交上去。 Pokémon Showdown自带的回放只保存观战者视角。AlphaPoké额外记下了选手视角：当时知道什么、有哪些合法招式、最后发出了什么指令。 这份记录，就是第二层循环的原料。 第二层：版本间， AI 自己 复盘 、自己改。 回到选招之前 ：把对局还原到出问题的那一回合，并隐藏对手实际做出的选择，让新旧版本在完全相同的信息下重新决策。 定位失误，修订框架 ：AI从反复吃亏的选择入手，找出判断错在哪里，自己修改选招提示词、对位计算技能或战报检索技能。 用反例检验，再上场 ：同一个模型在原局面上重新决策；同时还要在一个以前做对了的局面上复验，确保修好了这里，没有改坏那里。复验通过后，新版才上场。 新版上场继续打天梯，又会产生新的对局记录，循环就这样转了起来。 转了多少圈、转出了什么结果，天梯上都有记录。 冲榜之路 从1000分到双榜第一 这一路并不是一直向上： 11月12–13日 ：从1000分涨到1262分； 11月29日 ：一度冲到1819分、排名第五——三天后又跌到1546分，掉到第435名； 12月5日 ：从1808分一路打到1948分，登顶。 朱紫双打OU的三段冲分记录（北京时间） 两个天梯的成绩如下： GXE是Showdown的一项指标，表示对天梯上随机一名对手时的预期胜率。 所有天梯快照都做了可信时间戳签名，可以证明这些记录在对应时间之前就已存在，在项目主页可以查看。 实战名场面 读换人、打自己人，也会输 分数只是结果。想看它到底会不会打，还得看对局里的关键选择。项目主页公开了 11 场精选回放，这里挑三个。 名场面一：一招闪焰冲锋，打向还没上场的对手。 Champions 双打 OU，第 11 回合。对面场上是抗火的三首恶龙，它如果留下，就要吃我方风妖精的月亮之力。 选招时，AlphaPoké 就已经想到：对手会把三首恶龙换走，换上风妖精。于是炽焰咆哮虎的闪焰冲锋，直接打向了这个位置。 对手果然换了人。风妖精先被月亮之力打到 23%，紧接着就被等在那里的闪焰冲锋击倒。 第 11 回合：闪焰冲锋击倒换上来的风妖精 名场面二：急速折返，打在自己队友身上。 Champions VGC（带六选四）。第 3 回合，我方超级耿鬼唱出灭亡之歌，场上四只宝可梦一起开始倒数。 第 4 回合，耿鬼先换成炽焰咆哮虎；轰擂金刚猩紧接着对刚上场的搭档用出",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T03:57:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "npc",
+    "agent",
+    "gpt",
+    "claude",
+    "gemini",
+    "ai",
+    "大模型",
+    "智能体"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-18T08:55:08Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "a07cd8e85bf896de": {
    "id": "a07cd8e85bf896de",
    "url": "https://arxiv.org/abs/2307.06135",
@@ -78703,6 +78980,59 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "a4b1c87ebdc54e86": {
+   "id": "a4b1c87ebdc54e86",
+   "url": "https://arxiv.org/abs/2612.27857",
+   "title": "When Can We Trust LLM Personas? Stress-Testing Behavioral Validity Beyond a Single Scenario",
+   "text": "Large language models (LLMs) are increasingly used to simulate persona-conditioned human behavior. However, whether behavioral fidelity observed in a single scenario transfers to new environments remains underexplored. We study this question in cold-start e-commerce advertising, using real Google Ads outcomes as ground truth for segment-level click behavior. Starting from a persona simulator developed on one product, we freeze its configuration and evaluate it under temporal and product shifts. Under a four-month temporal shift on the same product, the simulator remains relatively robust, achieving an MAE of 31.2, 53% lower than the best tested cold-start non-LLM baseline. In contrast, it fails to transfer reliably across two held-out products, producing errors approximately 16x and 1.8x those of their respective best non-LLM baselines. Additional stress tests show that reversing the injected behavioral cue substantially alters population ordering, prompt paraphrases can yield large performance variation, and calibration can fail across LLMs. These results show that strong in-scenario accuracy does not by itself establish behavioral validity, motivating evaluation across held-out scenarios, behavioral-prior interventions, prompts, and models.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-17T03:56:23Z",
+   "authors": [
+    "Jiwoo Choi",
+    "In Ik Lee",
+    "Woo Sung Seo",
+    "Minho Lee",
+    "Yun Young Choi"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.27857",
+    "categories": [
+     "cs.LG",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "17 pages, 2 figures, 7 tables. Accepted at the NeurIPS 2026 Workshop on Large Language Models for Social Reasoning and Simulation (SocialAgent), non-archival"
+   },
+   "kw_score": 70,
+   "kw_terms": [
+    "simulator",
+    "simulate",
+    "llm",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-18T08:55:08Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 70,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "a4b1c87ebdc54e86",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 46.06
   },
   "a4ecdc49ce458f14": {
    "id": "a4ecdc49ce458f14",
@@ -86178,7 +86508,7 @@
    "cluster": "b506d49fa5d5ca3e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.65,
+   "hot": 6.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:58Z",
    "relevant": true,
@@ -88419,7 +88749,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.54,
+   "hot": 15.83,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -93991,7 +94321,7 @@
    "cluster": "c6dcc8acac9b07f4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.44,
+   "hot": 7.62,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -96544,6 +96874,43 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "cca9a46ac1f399cc": {
+   "id": "cca9a46ac1f399cc",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652749737&idx=1&sn=7aa64ef9c9268d0fb70521427bac222a",
+   "title": "英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！",
+   "text": "ASI启示录 2026-12-18 11:57 北京 新智元报道 2026年11月16日，大洋彼岸甩来一纸新规，把不少AI和汽车圈的CTO震清醒了。 美国商务部工业与安全局（BIS）发布《限制先进半导体的远程访问》临时最终规则。 具体而言，以前芯片不让运进来，现在就连远程算力的水龙头也给焊死了—— 只要给中国企业提供超过特定门槛的算力，服务器哪怕架在第三国也得先申请许可证。 几乎同一时间，英伟达正式停止向中国发运Hopper系列数据中心芯片。 事情还没完。当地时间12月10日，黄仁勋10天内第三次走进美国国会接受质询，并在听证会上宣布调整英伟达的海外业务模式： 今后提供给部分海外云服务商的先进 AI 计算系统，所有权仍攥在英伟达自己手里，还要定期上门检查，并要求客户披露最终用户是谁。 英伟达在财报电话会上确认，已停止向中国发运此前获准销售的Hopper数据中心产品。 换句话说，卡放在谁的机房、给谁用，全程有人盯着。想绕道海外「借算力」，规则和货源两头都在收紧。 偏偏就在这个节骨眼上，国内智能驾驶的战火烧得比以往任何一年都猛。 2026年中国乘用车L2渗透率已飙到70.5%，领航辅助（NOA）突破34%，连10万元级家用车都在卷城市NOA。 技术牌桌上，小鹏第二代VLA、理想MindVLA-o1、华为乾崑智驾ADS 5的WEWA 2.0轮番炸场：车企们早就不比「谁能看清红绿灯」了，而是彻底进入了 云端大模型军备竞赛 。 一边是供给越收越紧，一边是需求越烧越旺。恰在此时，车百智库研究院在《国产化汽车智驾云市场及生态变革》报告里，写下了一个值得细看的判断： 华为云在智驾云国产算力市场规模No.1。 一头是用来训练智驾模型的65 EFLOPS，一头是跑在云上的7000万辆网联车，两个数字背后其实是同一件事： 华为云正在帮中国车企做好数字化。 从智驾研发、车联网，到制造、营销和出海，车企的数字化走得越深，就越离不开一个稳定的算力底座。 当英伟达的供应链每隔几个月就颤抖一次，一整套国产算力体系已经悄悄长成了中国智驾的脊梁。 但问题来了——智驾大模型越来越难训了。 国产算力，真扛得住吗？ 模型演进：从感知到理解世界 要回答这个问题，得先搞清楚今天的智驾到底「难」在哪里？ 两年前的智驾还是「模块化」思路，感知、规划、控制各干各的；后来「端到端」把它们一锅烩进一个大模型；到了2026年，行业正朝VLA（视觉-语言-动作）和世界模型两条深水区狂奔。 VLA要让车「听懂人话、理解语义」；世界模型更狠，要让模型在脑子里提前推演「如果我这脚刹车踩下去，后面那辆大货车会往哪边打方向？」 同一个路口，上排按原路线右转，下排改为直行。留意路边的黄车，左下的重建画面出现了重影，右下是世界模型模拟的新视角。 用一句话概括当下的技术趋势： 智驾正在从「教车认路」走向「教车理解世界」。 代价是云端算力呈指数级起飞。车端参数跨进十亿级，云端教师模型动辄32B、72B起步；小鹏第二代VLA单次训练的数据吞吐量逼近1亿个连续视频片段，半年涨了约10倍。 更扎心的是，大模型有个毛病叫「灾难性遗忘」——好不容易教会它应对无保护左转，转头可能把环岛汇入给忘了。车企只能同时炼一批候选版本，优中选优。 有头部智驾公司算过账：每年几个亿的算力费里，最终装上车的那个模型训练开销不到10%，其余主要烧在了试错和筛选上。 数据生产：从海量路采到有效素材 明白了模型有多难训，你可能下意识觉得：砸钱买卡不就行了？ 要真这么简单，车企算法团队就不会天天掉头发了。 在真实的智驾研发一线，最先被干趴下的往往不是算力卡，而是 数据管道 。 感受一下这个量级：一辆路测车跑一天，多路高清摄像头加激光雷达点云能吐出TB级原始数据。 头部车企几十万辆量产车每天回传的，是实打实的PB级「数字泥石流」。 而且99%都是枯燥的直行巡航，真正值钱的是百万分之一的「长尾难例」：暴雨夜里逆行窜出来的电动自行车，或者施工路段被歪歪扭扭摆成迷宫的锥桶。 用传统数据库去捞这些难例，大概相当于你花重金雇了一千个米其林大厨，结果切菜的洗菜的慢如蜗牛，大厨们只能穿着围裙干瞪眼——算力卡每天烧着巨额电费，一大半时间卡在数据读取和等I/O上。 华为云死磕的第一个硬骨头，正是 多模态智能数据湖 。 思路很工程派：把视频、点云、地理信息这些非结构化数据统一管起来，底层用自研的Aura多模计算引擎，配上深度优化的Lance数据格式，走存算分离的路子—— 数据安静躺在对象存储里，要算时弹性拉起算力，用完释放，彻底省掉常驻内存的天价开销。 从左往右看，路采文件存入OBS后，Aura负责预处理、挖掘和标注，处理好的数据再送去训练和仿真。来源：华为云 AI DataLake「智驾多模态数据处理」。 这套组合拳打下来，数据处理吞吐效率翻倍，面对千亿级向量的海量素材，也能做到秒级检索。 捞出来还得喂得快。 华为云在存储层做出了业界首创的单副本高性能文件存储，SFS Turbo和OBS之间的联动带宽最高可达 200GB/s ，加速训练数据加载。 自动标注减少70%以上人工投入，日虚拟测试里程超500万公里。 奇瑞是把这条流水线跑进实战的车企之一。它的智驾数据生产，从预处理、难例挖掘到标注，都交给统一平台一站式编排调度，不必在几套工具之间来回倒腾数据。 没有这条从原始路采到训练素材的自动化生产线，再强的算力也是巧妇难为无米之炊。 集群协同：千卡训练不跨节点 数据备好，终于轮到最硬核的主角—— 国产算力集群。 过去坊间聊国产算力，总爱陷入「跑分执念」，拿两张卡的纸面参数反复比。 但懂行的工程师都知道，千卡、万卡级训练决定真实战斗力的从来不是单卡极限冲刺，而是 集群协同效率 和 长稳运行能力 。 大模型训练不是一千张卡各算各的：每算一小步，所有卡都得把结果对齐一次，才能迈出下一步。 可传统集群里一台服务器通常只装8张卡，一千张卡就得分散在一百多台机器上，数据要绕过层层网络设备才能送到。 卡越多，花在互相等待上的时间就越长，这就是 「跨节点通信瓶颈」。 更崩溃的是，上千张卡一起跑，只要半夜三点有一张卡或一根光模块抽风，整个训练就可能瞬间雪崩。 华为云的王牌是用 系统架构创新弥补单点代差—— 灵衢智算集群。 灵衢最牛的地方，是 通过UB总线高速互联和全光交换，把1024张昇腾卡编织成一个「统一内存编址」的超大通信域。 以前跨机柜传数据像跨楼跑腿，现在一千张卡共享一张无缝大操作台，微秒级时延、TB级带宽，真正做到了「千卡训练不跨节点」，千卡线性度拉到90%以上——一千张卡合在一起，能发挥出理想状态九成以上的算力。 在国产算力体系上做到这一点，放在两年前不可想象。 更让人意外的是，随着智驾算法向端到端和VLA收敛，底层算子越来越规整，昇腾的大容量高带宽显存和达芬奇Cube矩阵算力反而吃到了红利。 车百智库这份报告披露的客户实测数据颇为亮眼： 在BEVFormer、SparseDrive等主流端到端模型上，昇腾910C的训练性能跑出了H100的1.25倍到1.65倍；在VLA多模态大模型上，更是达到了A100的2.1倍以上。 以H100为对照，昇腾910C在BEVFormer上的性能比为1.25倍，在PointPillar上为1.65倍。多模态测试则以A100为对照。来源：《国产化汽车智驾云市场及生态变革》第20页。 跑得快只是及格线，车企敢不敢把核心业务迁过来，还得看「稳不稳」。 针对大模型训练最怕的半夜掉卡，ModelArts的五级故障快恢机制做到了出问题自动隔离、热备顶上，断点续训不到10分钟满血复活，扛住大集群连续40天不中断。 长安汽车的实战数据就是注脚。它是实打实的算力大户：2023年，自建集群还是1000张英伟达A100，如今已扩到3万卡规模，年算力相关支出近20亿元。 这种体量的玩家，最怕的就是训练中途掉链子。 而在昇腾底座上，长安的智驾模型训练跑出了千卡线性度超90%的成绩。 系统能力：No.1的真正含金量 智驾云国产算力市场规模No.1，总规模超65 EFLOPS，相当于超20万张等效A100的算力供给。一汽、东风、长安、比亚迪、奇瑞、广汽、长城、赛力斯、Momenta等300多家产业链玩家用脚投票，靠的绝不只是手里囤了多少张卡。 这个No.1的含金量，得分两层看。 第一层在技术：它把单点技术锻造成了系统级工程能力。 对一家车企来说，买算力卡容易，难的是把PB级多模态数据湖、百亿向量秒级难例挖掘、200GB/s高速存储、千卡不跨节点的超节点集群——严丝合缝地拧成一条自动化流水线。 华为云这套软硬芯协同的Agentic Infra，本质上是帮车企把最脏最累最容易踩坑的云端基建活儿全包圆了，让算法天才们专心打磨模型本身。 而这种系统级的工程红利，早已超出了智驾训练的边界。 比如面向车企应用研发的华为云码道（CodeArts），靠智能编程和多智能体协同，让车企座舱与车云软件从「想法」到「上架」一站式交付，应用部署上线快到分钟级。 码道只是其中一环。 从研发、制造到营销，华为云正把AI一步步送进车企的核心业务，说到底，是在帮中国车企把数字化这门功课做扎实。 再加上车联网市场份额持续第一，稳稳托着7000万辆网联车，以及车企出海亚太、拉美、中东时的首选云底座，华为云在汽车圈织出的，其实是一张从智驾训练到数字化再到全球化的立体大网。 第二层在产业：它让中国车企手里多了一条路。 回到开头那纸新规。对车企来说，卡贵一点还能忍，最怕的是模型训到一半，算力说断就断。智驾一个季度不迭代，体验就可能被对手甩开一个身位。 车百智库那份报告给车企的建议是：在多云架构中逐步引入国产算力，作为第二供应源。",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T03:57:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 83,
+   "kw_terms": [
+    "推演",
+    "仿真",
+    "ai",
+    "大模型"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T08:55:08Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "cca9a46ac1f399cc",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 74.46
   },
   "cccc886ccd27d113": {
    "id": "cccc886ccd27d113",
@@ -107922,7 +108289,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.41,
+   "hot": 20.23,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -111577,7 +111944,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 34.82
+   "hot": 31.44
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -116452,7 +116819,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 33.24,
+   "hot": 30.01,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -118152,7 +118519,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.69
+   "hot": 11.46
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
@@ -120000,7 +120367,7 @@
    "cluster": "fd6fae5db083032c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.3
+   "hot": 0.0
   },
   "fd7af38072f26e9a": {
    "id": "fd7af38072f26e9a",
