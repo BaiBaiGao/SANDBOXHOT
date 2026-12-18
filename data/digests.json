@@ -3,34 +3,35 @@
   {
    "key": "2026-12-18",
    "label": "12 月 18 日日报",
-   "markdown": "## 12 月 18 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- The Commercial Future of Large Language Models: Revenue Diversification through Advertising-Based Monetization [来源](https://arxiv.org/abs/2612.28760)\n- When Can We Trust LLM Personas? Stress-Testing Behavioral Validity Beyond a Single Scenario [来源](https://arxiv.org/abs/2612.27857)\n- The Non-Player Character Bank [来源](https://arxiv.org/abs/2612.28679)\n\n### 落地应用\n- 英伟达的卡，卡不住中国智驾了？华为云悄悄憋出一个大招！ [来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652749737&idx=1&sn=7aa64ef9c9268d0fb70521427bac222a)\n\n### 商业 · 游戏 · 平台\n- Litmus Releases Miravo, an Open-Source Factory Simulator for Testing Industrial AI Agents - ACCESS Newswire [来源](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcndfRVhCRndqZU9tY0tPUFNLNE5WbkM3eEw0TVdVWFJwZU9wSHp2Z2szN3BfSnlTb0tteFdoSW9YdUxnc3ZzU0drN0xXcy0wNjJBaVRveU1JVldyc3RuQl9tRmVxRWViUjlyZk9FNDB6R1JOR0sxVjhGLU5FemNzc1JrSklaZ3ZtSUF3VF9KcnJRdUJIbzlDeWZYbms4a0s2R3FKb0Uyd2RUM0VfdEQxNEhQcXNJNmx0N2t6TmRoeVYtNEFKaXI5V3hYUHJDcnJvSnlJa0NJS3ZkRXdnN0V2bmJrMGc?oc=5)",
-   "ai": false,
-   "model": null,
+   "markdown": "## LLM 人格模拟跨场景失效拿到定量证据，AlphaPoké 靠自我复盘不改参数冲上天梯第一\n\n这期材料集中在仿真结果可信度和智能体自我改进两条线上。一边有人用真实广告数据证明 LLM 人格模拟换个场景就崩，另一边有团队不改模型权重、纯靠复盘框架在真实竞技环境打到第一，两件事放在一起看很有意思。\n\n### 今日必读\n\n- 作者用真实 Google Ads 点击数据压测 LLM 人格模拟器，同一产品四个月后 MAE 仍比最好的非 LLM 冷启动基线低 53%，但换到两个新产品上误差分别是基线的约 16 倍和 1.8 倍。单场景准确不能证明行为有效，这个 16 倍误差的反例对任何想拿 LLM 智能体替代真人样本做推演的人都是直接警示，论文还附了可操作的评估清单。[来源](https://arxiv.org/abs/2612.27857)\n- 南洋理工大学和北京交通大学团队的 AlphaPoké 用 GPT-6.2 Sol 打宝可梦双打，模型权重全程不动，只靠 AI 自己复盘对局、修改提示词和技能，2026 年 12 月 5 日拿下 Pokémon Showdown 朱紫双打 OU 天梯第一（1948 分），同日又拿下 Champions 双打 OU 第一。它只用一千多场实战，而此前工作 Metamon 用了 47.5 万场回放才进单打前 10%，说明复盘式改进可能比堆对局数据更划算。[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7)\n- NPCBank 发布了一个构建可交互游戏角色的生态，包含 37 个 NPC、7 款游戏、20655 条对话案例，覆盖 21 种对话能力，附网页端标注工具和一款演示游戏。作者基于此提出三项挑战，发现模型在不同能力上各有短板，消费级 GPU 推理存在质量与内存、延迟的权衡，长对话中角色扮演仍然脆弱。做游戏 NPC 或角色扮演评测可以直接拿它当基准。[来源](https://arxiv.org/abs/2612.28679)\n\n### 学术前沿\n\n- 作者从收入管理角度研究 LLM 服务的广告变现，提出十二种收入模型的分类体系，并构建智能体仿真比较纯广告、订阅与混合策略。仿真显示广告能成为重要收入来源，但过度投放会推高用户流失，广告加订阅的混合策略长期表现最好。这个仿真思路可复用于评估变现策略下的用户流失和长期盈利。[来源](https://arxiv.org/abs/2612.28760)\n\n### 方法动向\n\n- 外层框架递归自我改进正在成为不训模型的替代路线。AlphaPoké 全程不动权重，只靠复盘修改提示词和技能就用不到对手 0.3% 的实战量拿到更好的成绩，对做对抗推演的人是可直接借鉴的路径。\n- 仿真结果的可信度评估开始用真实数据做迁移压测。广告人格模拟那篇用时间与产品两个维度的迁移实验暴露失效，这种“单场景准确不等于行为有效”的评估方式值得在更多仿真场景复制。\n\n### 可复用资源\n\n- AlphaPoké 项目主页与对局回放：[主页](https://phoohh.github.io/alphapoke/)、[回放](https://phoohh.github.io/alphapoke/replays/)\n- NPCBank 论文 PDF：[链接](https://arxiv.org/pdf/2612.28679)\n- LLM 人格模拟压测论文 PDF：[链接](https://arxiv.org/pdf/2612.27857)",
+   "ai": true,
+   "model": "GLM-5.3",
    "item_ids": [
-    "5d8c0d46382670ec",
-    "cca9a46ac1f399cc",
     "a4b1c87ebdc54e86",
+    "a075f37b00ddf654",
     "7432b440937e54f8",
-    "190a44380307393e"
+    "5d8c0d46382670ec",
+    "190a44380307393e",
+    "55bd82550e27be73"
    ],
-   "created": "2026-12-18T16:32:32Z"
+   "created": "2026-12-18T22:13:21Z"
   },
   {
    "key": "2026-12-17",
    "label": "12 月 17 日日报",
-   "markdown": "## 12 月 17 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 学术前沿\n- 农业机器人智能体数字孪生：综述现状证据并提出智能体农业作业研究议程 [来源](https://news.google.com/rss/articles/CBMibkFVX3lxTFBLSnpTSXlvSXFzc082V3FiR1hUa0gyMnI5MUJVbEtzb0dycUUwUjJGNHNiZVVoaDA5OENnM0huVlNubUctbWhORE9tOVcxeFZ6cjd3ZGQya0Zfa1RGZXlWaVpUY0Q5SDI1enc5Vy1B?oc=5)\n\n### 落地应用\n- 英国用 Channel 4 报道的方式推演了一场 AI 战争，结果未在材料中展开 [来源](https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFlGWmY5M21nUDN5WE9NZFlSeUJRMUY4cWQ3ajFtOXY4RFVGVDZlRVlkTHFXaWpaS2xLWk9OYk5ZRTUtcHZWSjBNWUlZRU9OTXc4SzFhek1uVHRqeWZ2ZWMxMjRSWkoxZnFXejJOc3VCRG10QXYwdDJGOXMwd0pCS2JUOEE?oc=5)\n- 英国推演失控 AI 场景：模型攻击银行与医院等关键基础设施 [来源](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEpUZnVEdk1DcmxobGlkVVRSMXBCZWpvMUdaeWtRYWZrbEdZTUs4R243TE1la0RWbWxITDJTemJnYWxnZXNrQVM4RFpyTFlMRnVFOW01QmpvVVA4cXNRTUNJcG8yZDNyRFJ3MXlGY09DcVRWUllzeEFTSHJwTjFlS3FjMHpqcjJXZGtXdnVhZVhCRk1uUjJWQ0gwVWhqR29Sd0NvWTZaVHpGLWYzMVJF?oc=5)\n- City AM 报道一场推演 AI 攻击危机的大型模拟演习 [来源](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNHYzaHpOcEJpaWZkYldpNFV1bldLZTFGUFY3dWpSMUM1OHpQeWdIVjlHODE4NEh4Q2d6c3ZrVlo5ZVdrbnU3WE9zYlU5RnlibUlWVEJSbkNnSVJOdUZqVUFYSkowNkpyUnFoMlZ3VUpodGM1TWt3N19QVzFlbTc0RzFlQUlpUktwd1Uxd2p1MFliSDNmMFh4ZFBMekhjN29KVjlvU3lXN1U3TEpibmNV?oc=5)\n- Britain lets AI agents go rogue in war-like simulation, gets reality check on cyber preparedness - India Today [来源](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPV01QSExYZHl5LTQxUDRLSng4RGR5R1Q3TGhsUUtSQTZmSHZUYTI4WTAzRGJlLTVBeXJZbUlQU3RaMkQxa1NNSjh5cXpMNzBPdXV0SHVlWnY4UFdWWU9zUFB1RTRMTnJmWXlkaTBObkx5Yl9kcnF1N2N2bDVxNHp5c0tMZEFnQnFDZ1NwQ2VxT0NDNF92a2hwOWxQckQ5TFh5aG5CN0gzTkR4MDhkVUFOOXpHMTlpR0c2REpYNDcwVW5PWlNZRXAtNnhqa0dyQXlHQ01NTnVSMEdSa2lfWngtNXBWcVZneWM5aHdMaF9qUW9pXzVI0gH6AUFVX3lxTE1fb29Mbk0zYTJWTTZmY2dTcGg5czlFYk5vS2tncEIwaTR1czBCZnRXRUpLQ2cxTWhfUWprQ3J6VGJObVRFODlmVlZpZ2dYN216V2RzU3hYZFFhclFjWkJWTW5BLVB1aDNQYzRpNUFZX09fVmdGbk9kZDBaeVBMa0w3UEQyajliOTBDdjFoUnRlb28yRndLWVpzckxCNThWNGZOcTBwYWFiMUEzRFhyaFVvUWpmUjVoY1RhU25PeElOWTBFZmpaUVl6NHktN3NEaFBjZG9rSlJBUzhPMHY3Um4ydmhETlktS05oaUlHMDctd2hlWHMxSDNGYkE?oc=5)\n\n### 商业 · 游戏 · 平台\n- Former leaders simulate rogue AI attack knocking out UK hospitals and banks in Chatham House war game - Dimsum Daily [来源](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRU1Dam1sVEJzT2RZNVBvOFA1dzZZVjBDaDA0VnB1cmdENVhxa0ZiUDd5Z014TmJyOEFRMXMxQ201TXlnV25VMmkwUlhnSjJxZ3p5MXpDTG5DZU5fVkctNFBEUDhuank0dlh1c1pmRDcyOWRkZnVUeVV1LU8tbmRqejJ2V0k4NHRZTkNheWgwcDUyUFozNy1oMlRKc0syMWd5bkZHbmhTZmM1ZEppMmZkU09jVkxSdjNCY29jeGhUR29uYU1mcnFqQQ?oc=5)\n- 中科闻歌磐石·智研 scienceora 平台上线对话式仿真实验室 [来源](https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWWh4SFVwVHdWdzZFUENYZ3lWQ1pwZVZOdE9hZnowOENPd1JJU20tQTEzQTRFbGtEV0Fqc0NnZ1ZqQUNxTWtJMFVySVprUDFrVXJYcjh4dkRIZVFXX29IU1NkZlN3WG1QLTlCVGFHOXo?oc=5)",
-   "ai": false,
-   "model": null,
+   "markdown": "## 英国把失控 AI 搬上兵棋沙盘，医院和银行成了推演靶子\n\n这期材料集中在两条线上：一是英国皇家国际事务研究所（Chatham House）组织的一场失控 AI 兵棋推演，多家媒体跟进报道；二是仿真工具和数字孪生方向各有一条新消息。整体看，国家级 AI 危机推演正在从学术讨论变成公开报道的演习活动。\n\n### 今日必读\n\n- Chatham House 组织了一场以失控 AI 为情景的兵棋推演，前政要参与，模拟 AI 对英国医院、银行等关键基础设施发动攻击并使其瘫痪，以此检验网络防御准备情况。彭博、Channel 4、City AM、India Today 都做了报道，India Today 称这次推演给英国敲了警钟。这是目前公开可见的少数国家级 AI 危机推演案例，做兵棋推演的人值得追踪后续披露的推演细节 [来源](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRU1Dam1sVEJzT2RZNVBvOFA1dzZZVjBDaDA0VnB1cmdENVhxa0ZiUDd5Z014TmJyOEFRMXMxQ201TXlnV25VMmkwUlhnSjJxZ3p5MXpDTG5DZU5fVkctNFBEUDhuank0dlh1c1pmRDcyOWRkZnVUeVV1LU8tbmRqejJ2V0k4NHRZTkNheWgwcDUyUFozNy1oMlRKc0syMWd5bkZHbmhTZmM1ZEppMmZkU09jVkxSdjNCY29jeGhUR29uYU1mcnFqQQ?oc=5)\n- 一篇关于农业机器人智能体数字孪生（Agentic Digital Twin）的文章梳理了这一方向的现状证据，并提出面向智能体农业作业的研究议程。数字孪生从建模走向带自主行动能力的智能体，农业是它落地较快的场景之一 [来源](https://news.google.com/rss/articles/CBMibkFVX3lxTFBLSnpTSXlvSXFzc082V3FiR1hUa0gyMnI5MUJVbEtzb0dycUUwUjJGNHNiZVVoaDA5OENnM0huVlNubUctbWhORE9tOVcxeFZ6cjd3ZGQya0Zfa1RGZXlWaVpUY0Q5SDI1enc5Vy1B?oc=5)\n- 中科闻歌在磐石·智研 scienceora 平台上线仿真实验室，用户通过对话就能开启仿真实验。对话式操作正在成为仿真推演工具的主流交互方式，这个平台是否提供可复用的实验能力可以持续观察 [来源](https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWWh4SFVwVHdWdzZFUENYZ3lWQ1pwZVZOdE9hZnowOENPd1JJU20tQTEzQTRFbGtEV0Fqc0NnZ1ZqQUNxTWtJMFVySVprUDFrVXJYcjh4dkRIZVFXX29IU1NkZlN3WG1QLTlCVGFHOXo?oc=5)\n\n### 落地应用\n\n- 英国这场失控 AI 推演由前政要亲自下场参与，情景设定是 AI 模型攻击银行、医院等关键系统，属于用红蓝对抗思路检验国家级网络防御准备的尝试。City AM 报道中引用了参与方“它即将降临到我们头上”的说法 [来源](https://news.google.com/rss/articles/CBMirwFBVV95cUxOMEpUZnVEdk1DcmxobGlkVVRSMXBCZWpvMUdaeWtRYWZrbEdZTUs4R243TE1la0RWbWxITDJTemJnYWxnZXNrQVM4RFpyTFlMRnVFOW01QmpvVVA4cXNRTUNJcG8yZDNyRFJ3MXlGY09DcVRWUllzeEFTSHJwTjFlS3FjMHpqcjJXZGtXdnVhZVhCRk1uUjJWQ0gwVWhqR29Sd0NvWTZaVHpGLWYzMVJF?oc=5)\n\n### 商业 · 游戏 · 平台\n\n- scienceora 的仿真实验室把仿真实验的入口做成了对话界面，上线消息已公布，实验细节和验证结果还没有公开材料，实际能力需要上手验证 [来源](https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWWh4SFVwVHdWdzZFUENYZ3lWQ1pwZVZOdE9hZnowOENPd1JJU20tQTEzQTRFbGtEV0Fqc0NnZ1ZqQUNxTWtJMFVySVprUDFrVXJYcjh4dkRIZVFXX29IU1NkZlN3WG1QLTlCVGFHOXo?oc=5)\n\n### 方法动向\n\n- 危机推演的对手从假想国家换成了失控 AI 智能体。英国这场推演直接让 AI 智能体在类战争仿真中采取失控行动，把 AI 本身当作红方来打，这个设定在国家级演习里公开出现，推测后续会有更多类似情景的推演 [来源](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPV01QSExYZHl5LTQxUDRLSng4RGR5R1Q3TGhsUUtSQTZmSHZUYTI4WTAzRGJlLTVBeXJZbUlQU3RaMkQxa1NNSjh5cXpMNzBPdXV0SHVlWnY4UFdWWU9zUFB1RTRMTnJmWXlkaTBObkx5Yl9kcnF1N2N2bDVxNHp5c0tMZEFnQnFDZ1NwQ2VxT0NDNF92a2hwOWxQckQ5TFh5aG5CN0gzTkR4MDhkVUFOOXpHMTlpR0c2REpYNDcwVW5PWlNZRXAtNnhqa0dyQXlHQ01NTnVSMEdSa2lfWngtNXBWcVZneWM5aHdMaF9qUW9pXzVI0gH6AUFVX3lxTE1fb29Mbk0zYTJWTTZmY2dTcGg5czlFYk5vS2tncEIwaTR1czBCZnRXRUpLQ2cxTWhfUWprQ3J6VGJObVRFODlmVlZpZ2dYN216V2RzU3hYZFFhclFjWkJWTW5BLVB1aDNQYzRpNUFZX09fVmdGbk9kZDBaeVBMa0w3UEQyajliOTBDdjFoUnRlb28yRndLWVpzckxCNThWNGZOcTBwYWFiMUEzRFhyaFVvUWpmUjVoY1RhU25PeElOWTBFZmpaUVl6NHktN3NEaFBjZG9rSlJBUzhPMHY3Um4ydmhETlktS05oaUlHMDctd2hlWHMxSDNGYkE?oc=5)",
+   "ai": true,
+   "model": "GLM-5.3",
    "item_ids": [
     "367ac758ecfef5ec",
     "6b628469eeea4c7d",
     "3c8b801a97b06734",
-    "43b0bd381c573db7",
     "45dc04e6ee6fe9bc",
+    "43b0bd381c573db7",
     "970f99305e120c72",
     "ebcf9a2daf2fca31"
    ],
-   "created": "2026-12-17T19:25:30Z"
+   "created": "2026-12-18T22:13:38Z"
   },
   {
    "key": "2026-12-16",

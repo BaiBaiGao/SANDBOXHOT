@@ -4,18 +4,18 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-18T16:32:32Z",
+ "generated": "2026-12-18T22:23:40Z",
  "counts": {
-  "application": 220,
-  "platform": 10,
-  "academic": 945,
-  "game": 2,
-  "business": 18
+  "application": 225,
+  "academic": 946,
+  "platform": 9,
+  "business": 18,
+  "game": 1
  },
- "total": 1006,
- "reads": 996,
- "research": 12,
- "ai_items": 998,
+ "total": 1008,
+ "reads": 1006,
+ "research": 14,
+ "ai_items": 1008,
  "sources": [
   {
    "id": "wechat-jiqizhixin",
@@ -243,7 +243,7 @@
    "items": 0,
    "home": "https://importai.substack.com/feed",
    "query": "",
-   "ok": false
+   "ok": true
   },
   {
    "id": "rss-latent-space",
@@ -516,7 +516,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 14,
+   "items": 17,
    "home": "https://news.google.com/rss/search?q=%28wargaming+OR+wargame+OR+%22war+game%22%29+%28%22AI%22+OR+%22large+language+model%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "query": "",
    "ok": true
@@ -807,7 +807,7 @@
    "items": 0,
    "home": "http://www.gamelook.com.cn/feed",
    "query": "",
-   "ok": true
+   "ok": false
   },
   {
    "id": "rss-inworld",
@@ -876,7 +876,7 @@
    "group": "wechat",
    "tier": "T2",
    "enabled": true,
-   "items": 1,
+   "items": 0,
    "home": "https://wechat2rss.xlab.app/feed/a1cd365aa14ed7d64cabfc8aa086da40ecaba34d.xml",
    "query": "",
    "ok": true
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-18T16:32:32Z",
+  "at": "2026-12-18T22:23:40Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1126,
-  "kept_7d": 129,
-  "selected_7d": 30,
+  "collected_7d": 1177,
+  "kept_7d": 135,
+  "selected_7d": 32,
   "digests_7d": 9
  }
 }

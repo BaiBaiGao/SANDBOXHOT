@@ -1612,12 +1612,17 @@
    "domain_guess": "game",
    "added": "2026-12-17T06:19:22Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 50,
+   "score": 20,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "03a64b8de7fbbbf8": {
    "id": "03a64b8de7fbbbf8",
@@ -3633,6 +3638,38 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "0754276eefba528c": {
+   "id": "0754276eefba528c",
+   "url": "https://paxsims.wordpress.com/2026/12/18/what-experience-are-we-designing-a-practical-way-to-profile-professional-wargames",
+   "title": "What experience are we designing? A practical way to profile professional wargames",
+   "text": "The following item was contributed to PAXsims by Susanne Williams. She is the founder of Imperium Consult GmbH, where she designs and facilitates resilience wargames with a particular focus on NATO Article 4. A former Executive Partner at Gartner, Susanne brings three decades of experience in international industrial operations, logistics, procurement and business transformation, including […]",
+   "source_id": "rss-paxsims",
+   "source_name": "PAXsims（兵棋推演）",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T17:29:43Z",
+   "authors": [
+    "Rex Brynen"
+   ],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T22:23:40Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "075bfc9f428362e0": {
    "id": "075bfc9f428362e0",
@@ -6913,7 +6950,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.43,
+   "hot": 15.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -9577,12 +9614,17 @@
    "domain_guess": "platform",
    "added": "2026-12-17T19:25:30Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "1646a84bab386c53": {
    "id": "1646a84bab386c53",
@@ -10374,6 +10416,37 @@
    "topics": [],
    "applied": false
   },
+  "17baa71ccb5c754e": {
+   "id": "17baa71ccb5c754e",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sYkh1ejBEZWdsNy1vNldnbDA2ODItbmIyVDR4RDRCWUpvZV9jSUZ4RUZwTF9zV2h0NDlublh2ZW51aTVrX2diRmVKSTl6Sm9Xd3FPUzFlbXhoSUdISE9HQ0JtQUU0NUJKQWJHOFZmeG1nMUl3U3M2MG5RYWI?oc=5",
+   "title": "Digital twin simulation enhances the musical experience - Siemens Newsroom",
+   "text": "Digital twin simulation enhances the musical experience Siemens Newsroom",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-17T21:55:53Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "digital twin",
+    "simulation"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T22:23:40Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "17cf950e0680388b": {
    "id": "17cf950e0680388b",
    "url": "https://arxiv.org/abs/2607.27443",
@@ -11076,16 +11149,31 @@
    "domain_guess": "platform",
    "added": "2026-12-18T08:55:08Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "platform",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 68,
+   "tags": [
+    "开源框架",
+    "工业智能体",
+    "模拟器"
+   ],
+   "title_zh": "Litmus 发布开源工厂模拟器 Miravo，用于测试工业 AI 智能体",
+   "summary_zh": "Litmus 发布了开源的工厂模拟器 Miravo，用来测试工业场景中的 AI 智能体。目前材料只有这条发布消息，没有性能数据或案例细节。",
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 40.9
+   "hot": 42.59,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "relevant": true,
+   "topics": [
+    "framework",
+    "world-env"
+   ],
+   "score1": 60,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "193041a31e1a203e": {
    "id": "193041a31e1a203e",
@@ -11248,17 +11336,22 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-18T16:32:32Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "platform",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "academic",
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "193fbeb564035d9a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 49.15
+   "hot": 49.15,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "196a5fd4cf955308": {
    "id": "196a5fd4cf955308",
@@ -11370,6 +11463,38 @@
    "score2": 60,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "19b36321e8031423": {
+   "id": "19b36321e8031423",
+   "url": "https://paxsims.wordpress.com/2026/12/18/cfp-simulating-world-politics-wargaming-futures-and-the-politics-of-knowledge",
+   "title": "CFP: Simulating world politics: Wargaming, futures and the politics of knowledge",
+   "text": "Aggie Hirst (King’s College London) and Sabrina E. Medeiros (Lusófona University, Lisbon) are convening a conference section on “Simulating World Politics: Wargaming, Futures and the Politics of Knowledge” at the European International Studies Association conference in September 2027. I’ve reproduced their call for papers below.",
+   "source_id": "rss-paxsims",
+   "source_name": "PAXsims（兵棋推演）",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T19:04:38Z",
+   "authors": [
+    "Rex Brynen"
+   ],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargaming"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T22:23:40Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "19dbb3367bb1c9d9": {
    "id": "19dbb3367bb1c9d9",
@@ -15589,12 +15714,17 @@
    "domain_guess": "application",
    "added": "2026-12-18T08:55:08Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 33,
+   "llm": true,
+   "domain": "business",
+   "score": 20,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "2293c1497b521d19": {
    "id": "2293c1497b521d19",
@@ -19580,6 +19710,36 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "2b18b79496c29b57": {
+   "id": "2b18b79496c29b57",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5reHZTV1VvM19GOTBXVllFVDV0eWxNY3ItTGwzUnJTSVFHQXV4aFluSTZ5NVlRWXhubmJRcWNHdE02LW1PdThOcGx1YkotVHF5cDNQSHZFRjR6Z29VdjcxdWp4WElyel9sTERKZFdRQ0FlNHM?oc=5",
+   "title": "系统仿真参数估计结果不可信？先查非线性方程的误差来源 - 腾讯云",
+   "text": "系统仿真参数估计结果不可信？先查非线性方程的误差来源 腾讯云",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-05T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T22:23:40Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "2bcb841d9f7f9983": {
    "id": "2bcb841d9f7f9983",
    "url": "https://arxiv.org/abs/2505.01592",
@@ -21420,12 +21580,26 @@
    "domain_guess": "platform",
    "added": "2026-12-17T06:19:22Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "platform",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 54,
+   "tags": [
+    "仿真平台",
+    "对话式建模",
+    "科学计算"
+   ],
+   "title_zh": "中科闻歌磐石·智研 scienceora 上线仿真实验室，用对话发起仿真实验",
+   "summary_zh": "中科闻歌在磐石·智研 scienceora 平台上线仿真实验室，用户通过对话即可开启仿真实验。材料只有标题，未说明仿真对象、所用模型与验证方式。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "relevant": true,
+   "topics": [
+    "framework"
+   ],
+   "score1": 48,
+   "score2": 60,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "308489dd4bf04037": {
    "id": "308489dd4bf04037",
@@ -22275,7 +22449,7 @@
    "cluster": "3267ae0c43ad144a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.24,
+   "hot": 6.65,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -22312,13 +22486,31 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-18T08:55:08Z",
-   "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 53,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "status": "selected",
+   "llm": true,
+   "domain": "application",
+   "score": 61,
+   "tags": [
+    "兵棋推演",
+    "危机模拟",
+    "AI 风险"
+   ],
+   "title_zh": "英国银行与医院在AI兵棋推演中“断网”，explainx.ai 报道",
+   "summary_zh": "explainx.ai 报道了一场以失控 AI 为设定的兵棋推演，推演中英国银行与医院系统陷入瘫痪。材料只有标题，推演的组织方、参与者和结果细节均未给出。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 70,
+   "model2": "Qwen3.8-27B",
+   "applied": true,
+   "cluster": "6b628469eeea4c7d",
+   "cluster_size": 2,
+   "is_lead": false,
+   "hot": 81.55
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -24140,7 +24332,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 35.79
+   "hot": 32.89
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -24636,12 +24828,17 @@
    "domain_guess": "academic",
    "added": "2026-12-18T16:32:32Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 33,
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "374a0283682d2333": {
    "id": "374a0283682d2333",
@@ -27042,7 +27239,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 35.65,
+   "hot": 32.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -30199,7 +30396,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.31,
+   "hot": 20.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -30826,16 +31023,30 @@
    "domain_guess": "application",
    "added": "2026-12-17T13:52:02Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 52,
+   "tags": [
+    "兵棋推演",
+    "网络安全",
+    "应急演练"
+   ],
+   "title_zh": "英国在类战争仿真中让 AI 智能体失控行动，检验网络防御准备情况",
+   "summary_zh": "据 India Today 报道，英国在一场类战争仿真中允许 AI 智能体采取失控行动，以此检验本国的网络防御准备水平。报道标题称这次推演给英国敲了警钟。材料只有标题，具体做法和结果细节未知。",
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.23
+   "hot": 30.45,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 80,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "43cd5c60162d6562": {
    "id": "43cd5c60162d6562",
@@ -31699,16 +31910,30 @@
    "domain_guess": "game",
    "added": "2026-12-17T06:19:22Z",
    "status": "selected",
-   "llm": false,
-   "domain": "game",
-   "score": 63,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "llm": true,
+   "domain": "application",
+   "score": 54,
+   "tags": [
+    "兵棋推演",
+    "危机模拟",
+    "AI 风险"
+   ],
+   "title_zh": "英国皇家国际事务研究所兵棋推演：前政要在沙盘中模拟失控 AI 攻击瘫痪英国医院与银行",
+   "summary_zh": "据新闻标题，英国皇家国际事务研究所（Chatham House）组织了一场兵棋推演，由前政要参与，模拟失控 AI 对英国医院和银行发动攻击并使其瘫痪。正文内容缺失，具体推演过程与结论无法核实。",
    "cluster": "45dc04e6ee6fe9bc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.38
+   "hot": 29.44,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 54,
+   "score2": 85,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "45ec7679b69222da": {
    "id": "45ec7679b69222da",
@@ -38545,11 +38770,11 @@
     "多智能体",
     "谈判"
    ],
-   "title_zh": "数字孪生联盟测试床：不同公司的 AI 智能体数秒内谈成协议",
-   "summary_zh": "据 The Columbus Dispatch 报道，数字孪生联盟的谈判测试床中，来自不同公司的 AI 智能体在数秒内达成协议。报道未给出智能体数量、协议内容与验证方式。",
-   "cluster": "a117eac2d4c4b1fb",
-   "cluster_size": 2,
-   "is_lead": false,
+   "title_zh": "数字孪生联盟谈判测试床：不同公司的 AI 智能体数秒内达成协议",
+   "summary_zh": "据 The Columbus Dispatch 报道，在数字孪生联盟（Digital Twin Consortium）的谈判测试床中，来自不同公司的 AI 智能体在数秒内达成协议。材料只有这条标题，没有更多细节。",
+   "cluster": "537aa3c2025edc52",
+   "cluster_size": 1,
+   "is_lead": true,
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-04T10:22:43Z",
@@ -39919,13 +40144,31 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-17T19:25:30Z",
-   "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 53,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "status": "selected",
+   "llm": true,
+   "domain": "application",
+   "score": 55,
+   "tags": [
+    "兵棋推演",
+    "危机模拟",
+    "英国"
+   ],
+   "title_zh": "英国在一场 AI 兵棋推演中的表现：Channel 4 新闻报道",
+   "summary_zh": "材料只有一条 Channel 4 新闻的标题，讲英国如何应对一场被称为“终极 AI 兵棋推演”的演练。正文没有给出推演的组织方、场景设定、参与者和结果，无法从材料本身还原细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 55,
+   "score2": 80,
+   "model2": "Qwen3.8-27B",
+   "applied": false,
+   "cluster": "55bd82550e27be73",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 36.6
   },
   "55cb8f96f66d12fc": {
    "id": "55cb8f96f66d12fc",
@@ -43565,16 +43808,30 @@
    "domain_guess": "academic",
    "added": "2026-12-18T08:55:08Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 62,
+   "tags": [
+    "经济模拟",
+    "智能体仿真",
+    "商业模式"
+   ],
+   "title_zh": "用智能体仿真评估大语言模型广告变现：混合策略长期收益更优",
+   "summary_zh": "作者从收入管理角度研究 LLM 服务的广告变现，提出十二种收入模型的分类体系，并构建智能体仿真比较纯广告、订阅与混合策略。仿真显示广告能成为重要收入来源，但过度投放会推高用户流失，广告加订阅的混合策略长期表现最好。",
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 54.78
+   "hot": 39.01,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "relevant": true,
+   "topics": [
+    "economy"
+   ],
+   "score1": 58,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "5d91d657e7a29e3b": {
    "id": "5d91d657e7a29e3b",
@@ -43718,12 +43975,17 @@
    "domain_guess": "application",
    "added": "2026-12-18T01:50:21Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 43,
+   "llm": true,
+   "domain": "business",
+   "score": 25,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "5ea45868345c2dad": {
    "id": "5ea45868345c2dad",
@@ -45142,6 +45404,45 @@
    "topics": [],
    "applied": false
   },
+  "617d18df408faedf": {
+   "id": "617d18df408faedf",
+   "url": "https://frostline.sh/",
+   "title": "Show HN: Frostline – Run iOS Simulator Apps on ARM64 Linux",
+   "text": "Hi HN, I’m Samrid from CrowdVolt. We fully embrace agentic development, which primarily gets done through headless agents running on linux boxes essentially non-stop. The issue we found is they could write changes to our RN/expo app, but without a Mac in the loop there was no way for the agent to validate changes. We gave our agents access to cloud Mac runners but this quickly became infeasible due to exorbitant cost. We targeted arm64 Linux specifically so we could run simulator binaries built for Apple Silicon without CPU emulation. The hard part was everything around the CPU. We use Darling for Darwin syscall compatibility and Mach IPC. For graphics, Indium translates Metal to Vulkan, and Mesa’s lavapipe renders everything on the CPU. In addition to our sped-up development flow, our 40 UI flows now take about 7.5 minutes on a pre-warmed 8-vCPU arm64 VM, compared to about 12 minutes on a 12-vCPU M4 Mac runner (Blacksmith). At GitHub's per-minute pricing, that works out to roughly 10x cheaper. Today, we’re open sourcing frostline under GPL-3.0. We’re still pretty early and working to improve parity and density. Would love to hear what breaks when you throw your apps at it. Happy to answer any questions. https://frostline.sh",
+   "source_id": "hn-agent-simulation",
+   "source_name": "Hacker News · agent simulation",
+   "source_group": "community",
+   "kind": "news",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T16:30:28Z",
+   "authors": [
+    "CaffeineDuck"
+   ],
+   "extra": {
+    "points": 4,
+    "comments": 1,
+    "discussion": "https://news.ycombinator.com/item?id=50953543"
+   },
+   "kw_score": 54,
+   "kw_terms": [
+    "simulator",
+    "agentic",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "business",
+   "added": "2026-12-18T22:23:40Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "business",
+   "score": 54,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "6184e292008539d7": {
    "id": "6184e292008539d7",
    "url": "https://arxiv.org/abs/2602.09892",
@@ -45287,7 +45588,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.02
+   "hot": 9.21
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -49589,9 +49890,9 @@
    ],
    "applied": true,
    "cluster": "6b628469eeea4c7d",
-   "cluster_size": 1,
+   "cluster_size": 2,
    "is_lead": true,
-   "hot": 36.76
+   "hot": 81.55
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -53609,13 +53910,31 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-18T16:32:32Z",
-   "status": "filtered",
-   "llm": false,
+   "status": "selected",
+   "llm": true,
    "domain": "application",
-   "score": 38,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 50,
+   "tags": [
+    "网络攻击模拟",
+    "危机推演",
+    "国家安全"
+   ],
+   "title_zh": "CNN 报道：观看一次针对美国国家安全的 AI 模拟网络攻击",
+   "summary_zh": "CNN 发布了一条关于 AI 模拟网络攻击美国国家安全的报道，材料只有标题，没有正文内容，无法确认模拟的具体做法和结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 50,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": true,
+   "cluster": "7335986c297ed2ae",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 45.74
   },
   "7379d2d200eb7b49": {
    "id": "7379d2d200eb7b49",
@@ -54265,16 +54584,29 @@
    "domain_guess": "academic",
    "added": "2026-12-18T08:55:08Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 67,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 66,
+   "tags": [
+    "AI NPC",
+    "评测基准",
+    "数据集"
+   ],
+   "title_zh": "NPCBank：面向游戏 NPC 的角色数据生态与三项能力挑战",
+   "summary_zh": "作者发布了 NPCBank，一个构建可交互游戏角色的生态：包含 37 个 NPC、7 款游戏、20655 条对话案例，覆盖 21 种对话能力，并提供网页端检查标注和一款演示游戏。基于此他们提出三项挑战，发现模型在不同能力上各有短板，消费级 GPU 推理存在质量与内存、延迟的权衡，长对话中角色扮演仍然脆弱。",
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.42
+   "hot": 41.12,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "relevant": true,
+   "topics": [
+    "game",
+    "eval",
+    "framework"
+   ],
+   "applied": false
   },
   "744027e9c36633ac": {
    "id": "744027e9c36633ac",
@@ -54330,7 +54662,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.59,
+   "hot": 9.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -62181,7 +62513,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.71,
+   "hot": 21.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -62414,12 +62746,17 @@
    "domain_guess": "application",
    "added": "2026-12-18T08:55:08Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 50,
+   "llm": true,
+   "domain": "business",
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "87b5b51fc30be24b": {
    "id": "87b5b51fc30be24b",
@@ -63528,7 +63865,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.22,
+   "hot": 20.42,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -70783,6 +71120,36 @@
    "topics": [],
    "applied": false
   },
+  "96b55961c3fa70d8": {
+   "id": "96b55961c3fa70d8",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZy03Z09jYjNkR2xBRnoyUGQ5UHhlZ2RVVkFzRVg4X0FqZVNOZ0FzUjNOZGhQYWNBZWYyb3VJeC1EV1BPS2x1RXVCbXN2WGhBeUp3Smx1T0Q0cEt2YXlOck5KWDBhUzF0MU5NUzlsT2g4cG1JdDFxSlh5X0lBS0lsOHdSR1FLRzJzM3Q0LWlTU1RfUldIWDJfLWdHalJsRHFLOG9JTVFwTWtMMzNaTjFUNjliOWtHU2NWQldLaDFhVXlLd2ctRFlVY2M1R3ZhWkRRYXhKVmNnb25mejFGR1VWcDRLYW0?oc=5",
+   "title": "USSPACECOM hosts third wargame series focused on maneuver warfare in the space domain - Space Command (.mil)",
+   "text": "USSPACECOM hosts third wargame series focused on maneuver warfare in the space domain Space Command (.mil)",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T17:48:58Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-18T22:23:40Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "96ba4d7793826827": {
    "id": "96ba4d7793826827",
    "url": "https://arxiv.org/abs/2507.17761",
@@ -70952,7 +71319,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.96,
+   "hot": 26.61,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -76553,13 +76920,30 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-18T08:55:08Z",
-   "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "status": "selected",
+   "llm": true,
+   "domain": "academic",
+   "score": 72,
+   "tags": [
+    "游戏智能体",
+    "大模型智能体",
+    "评测基准",
+    "自我改进"
+   ],
+   "title_zh": "AlphaPoké不改模型参数，靠自我复盘改进决策框架拿下宝可梦双打天梯第一",
+   "summary_zh": "南洋理工大学和北京交通大学团队的AlphaPoké用GPT-6.2 Sol打宝可梦双打对战，模型权重全程不动，只靠AI自己复盘对局、修改提示词和技能，2026年12月5日登上Pokémon Showdown朱紫双打OU天梯第一（1948分），同日又拿下Champions双打OU第一。它只用一千多场实战就达到这个成绩，而此前工作Metamon用了47.5万场回放才进单打前10%。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:05Z",
+   "relevant": true,
+   "topics": [
+    "game",
+    "framework"
+   ],
+   "applied": true,
+   "cluster": "a075f37b00ddf654",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 55.16
   },
   "a07cd8e85bf896de": {
    "id": "a07cd8e85bf896de",
@@ -76780,7 +77164,7 @@
    "title_zh": "数字孪生联盟谈判测试床：不同公司的 AI 智能体数秒内达成协议",
    "summary_zh": "数字孪生联盟（Digital Twin Consortium）发布消息，其谈判测试床中，来自不同公司的 AI 智能体在数秒内达成协议。新闻只有标题，未披露参与公司、智能体架构和测试细节。",
    "cluster": "a117eac2d4c4b1fb",
-   "cluster_size": 2,
+   "cluster_size": 1,
    "is_lead": true,
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
@@ -79143,16 +79527,29 @@
    "domain_guess": "academic",
    "added": "2026-12-18T08:55:08Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 70,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 76,
+   "tags": [
+    "用户模拟",
+    "评测基准",
+    "合成样本",
+    "广告"
+   ],
+   "title_zh": "LLM 人格模拟在电商广告场景外的压力测试：单场景准确不代表行为有效",
+   "summary_zh": "作者用真实 Google Ads 点击数据做基准，测试 LLM 人格模拟器在时间与产品迁移下的表现。同一产品四个月后仍较稳健，MAE 比最好的非 LLM 冷启动基线低 53%；但换到两个新产品上误差分别是基线的约 16 倍和 1.8 倍。结论是单场景准确不能证明行为有效性。",
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.26
+   "hot": 41.17,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "applied": true
   },
   "a4ecdc49ce458f14": {
    "id": "a4ecdc49ce458f14",
@@ -86628,7 +87025,7 @@
    "cluster": "b506d49fa5d5ca3e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.19,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:58Z",
    "relevant": true,
@@ -87586,12 +87983,17 @@
    "domain_guess": "academic",
    "added": "2026-12-18T16:32:32Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 25,
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "b6cb6a51c1b54da6": {
    "id": "b6cb6a51c1b54da6",
@@ -88908,7 +89310,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.18,
+   "hot": 13.03,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -94480,7 +94882,7 @@
    "cluster": "c6dcc8acac9b07f4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.82,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -95042,12 +95444,17 @@
    "domain_guess": "application",
    "added": "2026-12-17T19:25:30Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 33,
+   "score": 28,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "c82e0e361a143dc1": {
    "id": "c82e0e361a143dc1",
@@ -97059,17 +97466,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-18T08:55:08Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 80,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "cca9a46ac1f399cc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 66.7
+   "hot": 66.7,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:01Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "cccc886ccd27d113": {
    "id": "cccc886ccd27d113",
@@ -98654,12 +99066,17 @@
    "domain_guess": "game",
    "added": "2026-12-17T13:52:02Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 5,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "d0515552c15a2699": {
    "id": "d0515552c15a2699",
@@ -106975,12 +107392,17 @@
    "domain_guess": "business",
    "added": "2026-12-18T16:32:32Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "business",
-   "score": 43,
+   "score": 25,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "e0ae39bac689cfee": {
    "id": "e0ae39bac689cfee",
@@ -107319,12 +107741,17 @@
    "domain_guess": "application",
    "added": "2026-12-18T16:32:32Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "platform",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-18T22:12:08Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "e16c6b1fdad58c74": {
    "id": "e16c6b1fdad58c74",
@@ -108509,7 +108936,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.12,
+   "hot": 16.65,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -112164,7 +112591,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.16
+   "hot": 25.88
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -117039,7 +117466,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.88,
+   "hot": 24.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -118739,7 +119166,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.26
+   "hot": 9.43
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
