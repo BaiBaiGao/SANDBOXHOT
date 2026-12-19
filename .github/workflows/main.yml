@@ -1,0 +1,734 @@
+name: Metro v09 low effort
+on:
+  push:
+    branches: [metro/v09-low-1219]
+permissions:
+  contents: read
+jobs:
+  batch003:
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['003']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_FF0BC357BF_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_FF0BC357BF_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-003
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch004:
+    needs: batch003
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['004']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_2F4F1375E1_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_2F4F1375E1_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-004
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch005:
+    needs: batch004
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['005']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_C9086E262B_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_C9086E262B_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-005
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch006:
+    needs: batch005
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['006']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_04C6ED93D3_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_04C6ED93D3_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-006
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch007:
+    needs: batch006
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['007']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_3BFCBFB302_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_3BFCBFB302_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-007
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch008:
+    needs: batch007
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['008']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_4DBB242480_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_4DBB242480_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-008
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch009:
+    needs: batch008
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['009']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_292931C725_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_292931C725_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-009
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch010:
+    needs: batch009
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['010']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_0E765909DD_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_0E765909DD_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-010
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch011:
+    needs: batch010
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['011']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_87F04D6D49_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_87F04D6D49_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-011
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch012:
+    needs: batch011
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['012']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_32B0FC4945_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_32B0FC4945_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-012
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch013:
+    needs: batch012
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['013']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_603CB119B0_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_603CB119B0_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-013
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch014:
+    needs: batch013
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['014']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_CCBCB71A53_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_CCBCB71A53_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-014
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch015:
+    needs: batch014
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['015']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_22628343E5_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_22628343E5_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-015
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
+  batch016:
+    needs: batch015
+    concurrency:
+      group: sandboxhot-production
+      queue: max
+    if: always() && !cancelled() && github.run_attempt == 1 && github.actor == 'BaiBaiGao' && github.event.created
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select this sealed partition
+        run: python3 -c "import json,pathlib; p=pathlib.Path('block.json'); p.write_text(json.dumps(json.loads(p.read_bytes())['016']))"
+      - name: Check package, state and key binding before any network step
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_6569A6BAF2_0 }}
+        run: /usr/bin/python3 -B -I worker.py verify > /dev/null 2>&1
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Connect
+        timeout-minutes: 4
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || { bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true; sleep 20; bash scripts/cloud_vpn.sh up > /dev/null 2>&1; }
+      - name: One pass
+        timeout-minutes: 42
+        env:
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+          KEY1: ${{ secrets.WBX_APIKEY }}
+          KEY2: ${{ secrets.ZDM_APIKEY }}
+          KEY3: ${{ secrets.XWD_APIKEY }}
+          PART0: ${{ secrets.METRO_V08E_6569A6BAF2_0 }}
+        run: /usr/bin/python3 -B -I worker.py run > /dev/null 2>&1
+      - if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-trial-016
+          path: trial.enc
+          retention-days: 7
+          if-no-files-found: error
