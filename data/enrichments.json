@@ -8764,6 +8764,20 @@
    "topics": [],
    "applied": false
   },
+  "38b021a9f2eb00cd": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T14:21:01Z",
+   "domain": "application",
+   "score": 28,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": true
+  },
   "38e3ba796562f74f": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -13400,6 +13414,20 @@
    "score1": 50,
    "score2": 10,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "5426473b1f43c214": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T14:21:01Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "542b9d15b34b2992": {
@@ -34782,6 +34810,20 @@
    "topics": [],
    "applied": false
   },
+  "d4fa3f60c05211e8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T14:21:01Z",
+   "domain": "business",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "d505bfa61631993d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -38673,6 +38715,20 @@
    "score2": 35,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "ecf68f3e33641291": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T14:21:01Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "ed0bbbb9f0d78bc8": {
    "llm": true,
@@ -82438,13 +82494,22 @@
    "window_days": 30
   },
   "world-env": {
-   "markdown": "### 这段时间发生了什么\n这批收录里，具身智能评测最密集，多个基准把任务完成率压到很低。[RoboClock](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747888&idx=3&sn=aecf2cfda9d6b5976aa25cddb1c79d49)计入推理延迟后，顶尖模型全部跌破9%；[WorldLeague](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e)中，279个主动宣布完成的回合只有41个通过物理验收。环境构建也在向真实数据推进，RoMA、ARGO和Seoul Drive Model分别覆盖操作训练、果园重建和城市交通推演。\n\n### 方法在往哪走\n- 从真实数据生成可训练环境。[RoMA](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652748306&idx=3&sn=a8507be6a0466ea5e7d0ceb3a981a767)用编程智能体生成5,000个可验证仿真环境，不采真机数据，LIBERO-Pro零样本成功率56.07%；[ARGO](https://arxiv.org/abs/2612.01946)从视频重建带物理和季节生长的果园。\n- 把LLM放到逐帧控制之外。[CrowdDirector](https://doi.org/10.1145/3828647.3857300)让LLM只解析指令，GNN逐帧决策；[Seoul Drive Model](https://arxiv.org/abs/2612.11222)用LLM把what-if请求转成程序，再耦合交通仿真与视频生成。\n- 评测开始覆盖时间、记忆和环境变化。[Robot Daily Exam](https://arxiv.org/abs/2612.15352)连续考察10个工作日，跨天记忆平均提升13.2%；[StaleWorld](https://arxiv.org/abs/2611.40585)专门测试无提示的环境漂移，检索式记忆准确率从0.834跌到0.184。\n\n### 可信度与分歧\n多数工作有仿真基准，真机或真实业务验证仍少。RoboClock的真机与仿真排序相关系数超过0.85，MAS4BE做了在线A/B测试，经济世界模型用真实数据校准，消费分布重合度达94.9%。Robot Daily Exam同时发现，用户模拟器虽能保住模型排名，却会高估子任务完成情况。RoMA的56.07%与RoboWild的13.28%、EFE标准模式的47%差距很大，但任务、接口和训练条件不同，不能直接判定路线优劣。RESPOND没有验证结果，首尔世界模型2、Mundo等条目只有标题，目前收录的材料不足以判断其实际能力。\n\n### 接下来值得盯的\n- **推断**：物理验收、真实时钟和跨天记忆可能进入更多具身基准，单次成功率会继续失去代表性。\n- **推断**：环境接口安全值得单独跟踪。BadCoEvo已能只改观测与动作接口植入后门，MA-STITM则显示工具级授权能拦住提示词加固没挡住的外泄。",
-   "created": "2026-12-12T04:22:12Z",
+   "markdown": "### 这段时间发生了什么\n真实数据转仿真和仿真训练上真机同时推进。[MARCS](https://arxiv.org/abs/2612.22690) 把 Waymo 场景自动转成 CARLA 程序，[RoMA](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652748306&idx=3&sn=a8507be6a0466ea5e7d0ceb3a981a767) 不采真机数据，在 LIBERO-Pro 零样本取得 56.07% 成功率。评测端更集中地暴露能力短板，[RoboClock](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747888&idx=3&sn=aecf2cfda9d6b5976aa25cddb1c79d49) 计入推理延迟后，顶尖模型成绩全部低于 9%。\n\n### 方法在往哪走\n- 从真实观测自动搭建可执行环境。[RSSS](https://arxiv.org/abs/2612.24555) 用 3D 高斯泼溅数字孪生训练编队策略，[ARGO](https://arxiv.org/abs/2612.01946) 从果园视频重建带物理和季节生长的场景。\n- 把仿真用作执行前的验证环节。[RehearseBot](https://arxiv.org/abs/2612.24939) 先彩排并检查安全约束，八个长程任务成功率 75%，最强基线为 40%。\n- 限制 LLM 在仿真循环里的职责。[CrowdDirector](https://doi.org/10.1145/3828647.3857300) 让 LLM 解析指令、GNN 逐帧决策；[Seoul Drive Model](https://arxiv.org/abs/2612.11222) 用智能体把 what-if 请求转成程序，再耦合交通仿真与视频生成。\n- 延长评测时间并改变环境。[Robot Daily Exam](https://arxiv.org/abs/2612.15352) 连测十天，[StaleWorld](https://arxiv.org/abs/2611.40585) 则考察无提示的环境漂移和过期记忆。\n\n### 可信度与分歧\n多数论文有仿真基准，但真机、真实业务和真人对照仍少。[RoboClock](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747888&idx=3&sn=aecf2cfda9d6b5976aa25cddb1c79d49) 的真机与仿真排序相关系数超过 0.85，[MAS4BE](https://arxiv.org/abs/2611.36894) 做了在线 A/B 测试，[经济世界模型](https://arxiv.org/abs/2611.32663) 用微观和宏观数据校准。验证器也会误导判断：Robot Daily Exam 的用户模拟器虽保住模型排名，却高估子任务完成；[WorldLeague](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e) 中，279 个自称完成的回合只有 41 个通过物理验收。另有多条产业消息只有标题，无法核实。\n\n### 接下来值得盯的\n1. **推断** 仿真榜单与真机排序能否在更多任务上复现，比继续增加仿真任务数更关键。\n2. **推断** 环境自身会成为安全评测对象。[BadCoEvo](https://arxiv.org/abs/2612.08466) 已显示，只操纵观测与动作接口就能植入后门。",
+   "created": "2026-12-19T14:21:05Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "190a44380307393e",
+    "970f99305e120c72",
+    "89921ab9d6407e0a",
+    "42051bd3dc0dbcf7",
+    "e2f22621263b2a98",
+    "f93c621cb4c49edf",
+    "b9c72c3f634fd94b",
+    "3267ae0c43ad144a",
     "fd6fae5db083032c",
     "4f0be4d4dee704a6",
     "d439fd83fa75fc11",
+    "b779dd73e7ae4534",
     "97d20f0e1995d57f",
     "1c3b9b32b25c608e",
     "444706051de0471a",
@@ -82471,28 +82536,33 @@
     "b4d1668269dc5edb",
     "ea4ec8bb42c1fcbf",
     "12f6125c2b6f37b3",
-    "1112027d5901b6f1",
-    "c0a18809d198e887",
-    "ec973f9004e2c79c",
-    "eda5b4c9be66c4fd"
+    "1112027d5901b6f1"
    ],
    "window_days": 30
   },
   "eval": {
-   "markdown": "### 这段时间发生了什么\n这批收录里，真实数据对照和负面反例最密集。[Chiron](https://arxiv.org/abs/2611.24830) 用 78 个社会科学实验联合训练测量与预测，个体行为准确率最多提升 28.4%；但[政治人设研究](https://arxiv.org/abs/2612.10342)发现，十款模型全部反转了真人在敏感议题上的分歧分布。具身评测也在收紧验收，[WorldLeague](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e) 中 279 个自报完成回合只有 41 个通过物理验收。\n\n### 方法在往哪走\n- 从提示人设转向数据训练和认知结构。[KEV](https://arxiv.org/abs/2611.31613) 用历史选择微数据训练小模型，在四个留出领域把处理效应误差降低 22% 到 89%；[反思式数字孪生](https://arxiv.org/abs/2612.16747)则根据真实行为持续修改用户画像。\n- 从最终答案转向长期过程审计。[Concordia Island](https://arxiv.org/abs/2612.16981)发现长期模拟会坍缩到不真实吸引子，[SocCogEval](https://arxiv.org/abs/2611.29581)进一步表明交互会破坏同源智能体的独立性。\n- 从自报完成转向物理验收和真实时钟。[RoboClock](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747888&idx=3&sn=aecf2cfda9d6b5976aa25cddb1c79d49)计入推理延迟后，顶尖模型成绩全部跌破 9%。\n- 用真实数据和因果模型约束仿真。[ABSClaw](https://arxiv.org/abs/2611.24517)把调查、普查和地理数据编译成仿真，[Laal](https://arxiv.org/abs/2612.06607)让系统动力学模型约束智能体行动。\n\n### 可信度与分歧\n真人对照已经给出相当一致的警告：合成受访者可能[不如调查均值](https://arxiv.org/abs/2612.04885)，只恢复[28.6% 到 53.4%](https://arxiv.org/abs/2612.03791)的人类显著信念关联，还会抹平群体差异。改进方法有效，但尚不能据此推断通用 LLM 人设已经可靠。[DEBATE](https://arxiv.org/abs/2612.12613)也显示，合成交互不优于安慰剂交互，真实讨论记录才有更好预测。仿真与现实的对应仍有限：RoboClock 的真机与仿真排序相关超过 0.85，[Robot Daily Exam](https://arxiv.org/abs/2612.15352)的用户模拟器却系统性高估子任务完成。大量兵棋和市场条目仍只有仿真基准，缺少外部验证。\n\n### 接下来值得盯的\n- **推断：**跨领域留出、弱势群体误差和个体层面相关，可能成为合成受访者研究的最低校准要求。\n- **推断：**长期交互后的样本独立性、状态坍缩和仿真到真机的排名稳定性，会比单次平均分更值得复查。",
-   "created": "2026-12-12T04:22:12Z",
+   "markdown": "### 这段时间发生了什么\n评测开始集中检查仿真能否跨场景、跨时间和跨人群成立。[广告人格压力测试](https://arxiv.org/abs/2612.27857)发现，同一产品四个月后的 MAE 比最佳冷启动基线低 53%，换到两个新产品后误差却达到基线的约 16 倍和 1.8 倍。[政治人设研究](https://arxiv.org/abs/2612.10342)用 108 万次模型运行对照 1785 名真人，十款模型都反转了真人的分歧分布。具身评测也在收紧验收标准，RoboClock 计入推理延迟后，顶尖模型成绩全部跌破 9%。\n\n### 方法在往哪走\n- 用纵向真实行为持续校准。[反思式数字孪生](https://arxiv.org/abs/2612.16747)在 256 名用户、52 万条帖子的六个月数据上，每步预测后修改自然语言画像，九项指标全部超过四个基线。\n- 检查交互过程和统计假设。[RAIL](https://arxiv.org/abs/2612.10404)把认知偏差归因到表征、推理和行动，[SocCogEval](https://arxiv.org/abs/2611.29581)则发现 30 轮交互会破坏同源智能体的独立性，建议每个交互群体只算一个样本。\n- 给生成式智能体加可验证的环境约束。[Laal](https://arxiv.org/abs/2612.06607)让系统动力学模型约束感知和动作，[LLM-as-Environment](https://arxiv.org/abs/2612.02437)用留出人类评分、LLM 评分和历史数据校准开放式环境。\n- 用物理结果替代自我报告。[WorldLeague](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=3&sn=6da2aec4e58e2ba8cb7317c9b0e19a6e)中，279 个主动宣布完成的回合只有 41 个通过物理验收。\n\n### 可信度与分歧\n真人数据对照已经给出相反结论。硅基被试能复现[外交政策实验](https://arxiv.org/abs/2611.36776)的处理方向，适合筛选后续实验；[群体调查模拟](https://arxiv.org/abs/2612.04885)却全部不如直接填调查均值，弱势群体失真最重。仿真验证器也不能直接等同真实验证，Robot Daily Exam 的用户模拟器虽与物理验证排名基本一致，却系统性高估子任务完成情况。真实部署证据仍少，交通综述的 66 篇研究中只有 2 篇报告部署或运营案例。\n\n### 接下来值得盯的\n- 推测，跨产品、跨群体和长期漂移会成为合成受访者研究的常规验收项。\n- 推测，用真实选择数据训练的小型决策模型值得继续对照通用大模型，KEV 已在四个留出领域降低 22% 到 89% 的处理效应误差。\n- 推测，仿真器与物理验证的排序一致性、完成率偏差需要分别报告。",
+   "created": "2026-12-19T14:21:05Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "a4b1c87ebdc54e86",
+    "c6dcc8acac9b07f4",
     "1bb3936b158dde39",
     "8ee46a5b12b60d7a",
     "1c3b9b32b25c608e",
     "444706051de0471a",
     "8518e446044bad12",
+    "22549d09f11263fb",
     "e1ea37e4ad128add",
+    "6f92e125de72515f",
     "5d32b0be687356b7",
     "78855bb7e28d50c7",
     "20c65377ad84dad8",
+    "cbb1a4f0811584d7",
     "ead3150194ce2b63",
+    "6af879439337f5d5",
+    "377e5c4fae95eae9",
+    "b0518dd9386e624b",
     "4a142e7b22bc3c77",
     "1a1a4a97d82d0501",
     "836a4191a63b4fea",
@@ -82501,7 +82571,10 @@
     "14456bbcd189934a",
     "ddc765104147e571",
     "005659fa6599b1f6",
+    "909cf98459a6c189",
     "e329687194d79e0a",
+    "65a6177cefba9d11",
+    "3c8e24170a0e4ee2",
     "bcbc6e9ed72f9565",
     "13a0c3ba04fb07c9",
     "87097a060214af63",
@@ -82511,26 +82584,17 @@
     "971375198b0419b1",
     "29a1de3b43f527d5",
     "94fa74c7b9f0e060",
-    "ec973f9004e2c79c",
-    "0856c29adf22c46d",
-    "e9b4f62a38c35c8e",
-    "0073f7aaf98ffa6d",
-    "2ecdb64c16bbd36d",
-    "80469b978b756760",
-    "b2017a81e5e5c532",
-    "a5e42b2b6ba30ccc",
-    "408457c46f4c7f25",
-    "777cd1e779dc04f4",
-    "3f6c8be79bdf323c",
-    "6f304b36be9257fd"
+    "2f7e331e267d6d77"
    ],
    "window_days": 30
   },
   "game": {
-   "markdown": "### 这段时间发生了什么\n最近 30 天收录的 3 条里，只有 [ChatNPC](https://arxiv.org/abs/2611.29372) 给出了系统设计和实验：它实时感知玩家情绪，结合记忆与聊天规划工具调整回复，并在新构建的游戏对话数据集上得到更自然、更贴近情境的结果。另外两条是产业线索，[动视专利](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05jbjREUVBwYUp1Tk5UWnUyZzJfZVI5UVo1cHRHWThRMUNlWG1teTE3YlBxZ0V6d2swVERPd0RZMTBhcXZueXlsN0VGUHNJM3RqQlpKTUNrTWhMX1gwNURRdjdiZEY3Z2tJcnlBR1FkWENsYmh0RUpNeV8tRHNHNVlleWhjMHk3Y2hzU2lzQWhWZ0hDR0Fod29VOXJDNkVuMGRNckRBNjZpZw?oc=5)涉及学习玩家聊天内容、为 NPC 生成语音，[育碧子公司](https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yaFcyOFVNTUVUNm8zZ2E2b3ctRUpVcHNISThqTU9JX1JadllHV3U4NUliTHpDdVE4WWxHZjhYRTZ4STZjVGRQUDRnRXdzUGJvd0p5bDVkQmRnWGRX?oc=5)则指向 NPC 行为与记忆。两者都只有标题层面的信息，不能据此判断技术进展或落地情况。\n\n### 方法在往哪走\n- 对话系统开始把玩家情绪、长期记忆和回复规划拆开处理。[ChatNPC](https://arxiv.org/abs/2611.29372) 由哨兵引导智能体、记忆能力和聊天规划工具组成，再用大模型的工具调用提取记忆、识别约束。这是目前材料里唯一具体、可复用的系统拆法。\n- 玩家聊天和游戏内上下文同时成为数据来源，但用途不同。[动视专利](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05jbjREUVBwYUp1Tk5UWnUyZzJfZVI5UVo1cHRHWThRMUNlWG1teTE3YlBxZ0V6d2swVERPd0RZMTBhcXZueXlsN0VGUHNJM3RqQlpKTUNrTWhMX1gwNURRdjdiZEY3Z2tJcnlBR1FkWENsYmh0RUpNeV8tRHNHNVlleWhjMHk3Y2hzU2lzQWhWZ0hDR0Fod29VOXJDNkVuMGRNckRBNjZpZw?oc=5)把玩家聊天用于 NPC 语音生成，[ChatNPC](https://arxiv.org/abs/2611.29372)则构建了带游戏上下文的对话数据集。前者没有技术细节，暂时无法比较两条路线。\n\n### 可信度与分歧\n验证基础偏弱。ChatNPC 有基准实验，但收录材料没有给出指标数值、对照系统或真人评价，“更自然”的结论缺少可核对的幅度。动视和育碧两条均无验证，也没有相互矛盾的结论。目前收录的材料不足以判断情绪感知能否持续改善真实玩家体验，也不足以判断两家厂商是否已有可运行系统。\n\n### 接下来值得盯的\n- **推断：**盯 ChatNPC 的数据集、代码和完整评测是否公开，尤其是否补充真人对照与明确基线。\n- **推断：**盯动视专利全文和育碧子公司的正式披露，看是否出现技术方案、实验结果或实际游戏应用。",
-   "created": "2026-12-12T04:22:12Z",
+   "markdown": "### 这段时间发生了什么\n竞技智能体和游戏 NPC 各有一条较扎实的进展。[AlphaPoké](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7) 不改模型权重，靠复盘对局、修改提示词和技能，以一千多场实战登上宝可梦朱紫双打 OU 天梯第一，积分 1948。[NPCBank](https://arxiv.org/abs/2612.28679) 和 [ChatNPC](https://arxiv.org/abs/2611.29372) 则分别补角色对话评测与情绪感知对话系统。育碧、动视两条消息指向 NPC 行为、记忆和语音，但都只有标题级信息。\n\n### 方法在往哪走\n- 把改进放在模型外部。[AlphaPoké](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7) 让系统自己复盘并修改决策框架，训练成本主要转为一千多场实战，此前 Metamon 用 47.5 万场回放进入单打前 10%。\n- 用数据集和能力拆分把 NPC 评测做细。[NPCBank](https://arxiv.org/abs/2612.28679) 收录 37 个 NPC、7 款游戏、20655 条对话案例，覆盖 21 种对话能力，同时给出标注检查工具、演示游戏和三项挑战。\n- 把个性化回复拆成可调用模块。[ChatNPC](https://arxiv.org/abs/2611.29372) 组合哨兵引导智能体、记忆和聊天规划工具，实时识别玩家情绪，再从记忆中提取信息并识别约束。\n\n### 可信度与分歧\nAlphaPoké 有真实天梯成绩，验证最硬，但它与 Metamon 的对战类型、数据形式和目标成绩不同，不能直接推出自我复盘普遍比堆对局数据划算。NPCBank 和 ChatNPC 都做了数据集或基准实验，收录材料没有真人对照；NPCBank 已发现各模型能力短板、长对话角色扮演脆弱，以及消费级 GPU 上质量、内存和延迟的权衡。ChatNPC 的“更自然、更贴近情境”也缺少材料中的具体指标。育碧子公司和动视专利均无技术细节或验证数据，目前只能当线索。\n\n### 接下来值得盯的\n- 推断，AlphaPoké 的复盘式改进能否迁移到长对话 NPC，并改善 NPCBank 暴露的角色扮演脆弱问题。\n- 推断，ChatNPC 和 NPCBank 后续是否补真人评价，以及本地部署下的延迟、内存与回复质量数据。\n- 推断，育碧和动视是否披露实际系统、玩家数据使用方式及游戏内测试结果。",
+   "created": "2026-12-19T14:21:05Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "a075f37b00ddf654",
+    "7432b440937e54f8",
     "c5fad41f7b61d2ec",
     "7db283e3aa9596cf",
     "b1a8d7dbad71f0b4"
