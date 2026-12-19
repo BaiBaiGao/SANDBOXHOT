@@ -3664,12 +3664,26 @@
    "domain_guess": "application",
    "added": "2026-12-18T22:23:40Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 20,
+   "tags": [
+    "兵棋推演",
+    "韧性演练",
+    "方法论"
+   ],
+   "title_zh": "PAXsims 刊文提出职业兵棋推演体验画像的实用方法",
+   "summary_zh": "Imperium Consult 创始人 Susanne Williams 在 PAXsims 撰文，介绍一种为职业兵棋推演做体验画像的实用方法。她长期设计并主持以 NATO 第四条为焦点的韧性兵棋，此前在 Gartner 任执行合伙人。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T08:07:38Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 42,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "075bfc9f428362e0": {
    "id": "075bfc9f428362e0",
@@ -6950,7 +6964,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.38,
+   "hot": 13.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -10440,12 +10454,17 @@
    "domain_guess": "application",
    "added": "2026-12-18T22:23:40Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 50,
+   "llm": true,
+   "domain": "business",
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T08:07:38Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "17cf950e0680388b": {
    "id": "17cf950e0680388b",
@@ -11162,7 +11181,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 40.56,
+   "hot": 36.94,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -11489,12 +11508,24 @@
    "domain_guess": "application",
    "added": "2026-12-18T22:23:40Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 38,
+   "tags": [
+    "兵棋推演",
+    "征稿",
+    "国际关系"
+   ],
+   "title_zh": "EISA 2027 征稿：兵棋推演、未来与知识政治",
+   "summary_zh": "伦敦国王学院 Aggie Hirst 与里斯本 Lusófona 大学 Sabrina E. Medeiros 在欧洲国际研究协会 2027 年 9 月会议上组织“模拟世界政治：兵棋推演、未来与知识政治”分会，PAXsims 转载了征稿启事。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T08:07:38Z",
+   "relevant": true,
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "applied": false
   },
   "19dbb3367bb1c9d9": {
    "id": "19dbb3367bb1c9d9",
@@ -15606,9 +15637,9 @@
    ],
    "title_zh": "几何感知框架在兵棋仿真中区分多智能体策略性行为差异",
    "summary_zh": "作者提出了一个可解释的几何感知框架，用来比较多智能体轨迹集合，判断观测到的轨迹差异是策略不同还是自然波动。在星际争霸多智能体挑战（SMAC）的混合策略场景中，该框架成功识别出其中的激进追击子群，全程不需要个体智能体的策略标签。",
-   "cluster": "e1ea37e4ad128add",
-   "cluster_size": 2,
-   "is_lead": false,
+   "cluster": "22549d09f11263fb",
+   "cluster_size": 1,
+   "is_lead": true,
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-09T12:58:30Z",
@@ -19733,12 +19764,17 @@
    "domain_guess": "application",
    "added": "2026-12-18T22:23:40Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "academic",
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T08:07:38Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "2bcb841d9f7f9983": {
    "id": "2bcb841d9f7f9983",
@@ -22449,7 +22485,7 @@
    "cluster": "3267ae0c43ad144a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.34,
+   "hot": 5.77,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
@@ -22508,9 +22544,9 @@
    "model2": "Qwen3.8-27B",
    "applied": true,
    "cluster": "6b628469eeea4c7d",
-   "cluster_size": 2,
+   "cluster_size": 4,
    "is_lead": false,
-   "hot": 77.66
+   "hot": 161.73
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -24332,7 +24368,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.32
+   "hot": 28.52
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -25719,6 +25755,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "38b021a9f2eb00cd": {
+   "id": "38b021a9f2eb00cd",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUMm5UeEJNR3I2dzF2Q3ZhbGw0REpMZk9QQlY2dU9BZlpCVzk4UnU1Ul9odVFqaEpESFRpRUwzRWUtNU5NTmNpQ1FrU2R1LVBXQzhkQWRDeGF0REtLREIyQ3dFay1xZ05pRTlMeFJMbV9uU2xWbkE?oc=5",
+   "title": "大鹏率先发布全国首个城市级三维高斯模型数据标准以“一标统万物”引领数字孪生高质量建设 - 深圳政府在线",
+   "text": "大鹏率先发布全国首个城市级三维高斯模型数据标准以“一标统万物”引领数字孪生高质量建设 深圳政府在线",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-10T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "数字孪生"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-19T08:15:05Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "38e3ba796562f74f": {
    "id": "38e3ba796562f74f",
@@ -27239,7 +27305,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.2,
+   "hot": 28.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -30396,7 +30462,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.52,
+   "hot": 17.78,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -31036,7 +31102,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.99,
+   "hot": 26.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -31920,10 +31986,10 @@
    ],
    "title_zh": "英国皇家国际事务研究所兵棋推演：前政要在沙盘中模拟失控 AI 攻击瘫痪英国医院与银行",
    "summary_zh": "据新闻标题，英国皇家国际事务研究所（Chatham House）组织了一场兵棋推演，由前政要参与，模拟失控 AI 对英国医院和银行发动攻击并使其瘫痪。正文内容缺失，具体推演过程与结论无法核实。",
-   "cluster": "45dc04e6ee6fe9bc",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 28.04,
+   "cluster": "6b628469eeea4c7d",
+   "cluster_size": 4,
+   "is_lead": false,
+   "hot": 161.73,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -39198,6 +39264,41 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "5426473b1f43c214": {
+   "id": "5426473b1f43c214",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeVFGYWRLZ0pKd1NMMVNibldUWUN6UmxQSzItSmdSbGtPWExyWE02TXpCWEwyZTZtd2s1TVhfRldBZl9JYXkxN095VzhtekZTYVRzbGJBZ0xEd0tXTE41dGxYN1VlNVZuTTJTaGFJVEJicGVjVVI0T1l4cExGeWpLQWhvVVlfUDN1NmJhTzVYT3kwRmZLSURFejRkNHp4WGFIQmlQQl9IeF9iZVk5cFVRNTlwNlJJYm8?oc=5",
+   "title": "The 10 Best Wargame Design Studio Games To Buy On The WDS Winter Sale - Strategy and Wargaming",
+   "text": "The 10 Best Wargame Design Studio Games To Buy On The WDS Winter Sale Strategy and Wargaming",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-11T23:34:18Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 80,
+   "kw_terms": [
+    "wargame",
+    "wargaming"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-19T08:15:05Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "5426473b1f43c214",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 0.0
+  },
   "542b9d15b34b2992": {
    "id": "542b9d15b34b2992",
    "url": "https://arxiv.org/abs/2509.18052",
@@ -40168,7 +40269,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 34.86
+   "hot": 31.75
   },
   "55cb8f96f66d12fc": {
    "id": "55cb8f96f66d12fc",
@@ -43821,7 +43922,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.15,
+   "hot": 33.84,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -45436,12 +45537,17 @@
    "domain_guess": "business",
    "added": "2026-12-18T22:23:40Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "business",
-   "score": 54,
+   "llm": true,
+   "domain": "platform",
+   "score": 15,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T08:07:38Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "6184e292008539d7": {
    "id": "6184e292008539d7",
@@ -45588,7 +45694,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.77
+   "hot": 7.99
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -49890,9 +49996,9 @@
    ],
    "applied": true,
    "cluster": "6b628469eeea4c7d",
-   "cluster_size": 2,
+   "cluster_size": 4,
    "is_lead": true,
-   "hot": 77.66
+   "hot": 161.73
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -53934,7 +54040,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 43.56
+   "hot": 39.67
   },
   "7379d2d200eb7b49": {
    "id": "7379d2d200eb7b49",
@@ -54597,7 +54703,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.16,
+   "hot": 35.66,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -54662,7 +54768,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.27,
+   "hot": 8.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -62513,7 +62619,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.75,
+   "hot": 18.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -63865,7 +63971,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.45,
+   "hot": 17.71,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -71142,13 +71248,31 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-18T22:23:40Z",
-   "status": "filtered",
-   "llm": false,
+   "status": "selected",
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 56,
+   "tags": [
+    "兵棋推演",
+    "太空作战",
+    "军事演练"
+   ],
+   "title_zh": "美国太空司令部举办第三届聚焦太空域机动作战的兵棋推演系列",
+   "summary_zh": "美国太空司令部（USSPACECOM）举办了第三届以太空域机动作战为主题的兵棋推演系列。材料只有标题，没有关于推演内容、参与方和结果的细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T08:07:38Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 52,
+   "score2": 60,
+   "model2": "Qwen3.8-27B",
+   "applied": true,
+   "cluster": "96b55961c3fa70d8",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 45.46
   },
   "96ba4d7793826827": {
    "id": "96ba4d7793826827",
@@ -71319,7 +71443,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.34,
+   "hot": 23.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -76943,7 +77067,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 52.53
+   "hot": 47.85
   },
   "a07cd8e85bf896de": {
    "id": "a07cd8e85bf896de",
@@ -79541,7 +79665,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.2,
+   "hot": 35.71,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -89310,7 +89434,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.41,
+   "hot": 11.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -95378,13 +95502,32 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-19T01:46:43Z",
-   "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 53,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "status": "selected",
+   "llm": true,
+   "domain": "application",
+   "score": 66,
+   "tags": [
+    "兵棋推演",
+    "AI 风险",
+    "危机模拟"
+   ],
+   "title_zh": "Chatham House 兵棋推演：失控 AI 瘫痪英国银行与医院",
+   "summary_zh": "据 Beinsure 报道，Chatham House 的一场兵棋推演设定失控 AI 瘫痪英国银行与医院系统。材料仅有标题，未给出推演组织方、参与机构与结论。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-19T08:07:38Z",
+   "relevant": true,
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "score1": 58,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": true,
+   "cluster": "6b628469eeea4c7d",
+   "cluster_size": 4,
+   "is_lead": false,
+   "hot": 161.73
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -108320,7 +108463,7 @@
    "title_zh": "几何感知框架在星际争霸多智能体兵棋仿真中区分攻击性子群行为",
    "summary_zh": "作者提出一个可解释的几何感知框架，用于比较多智能体轨迹集合，判断观测到的轨迹差异是策略不同还是自然波动。框架在星际争霸多智能体挑战（SMAC）上测试，成功在混合策略场景中识别出攻击性追击子群，全程不需要单个智能体的策略标签。",
    "cluster": "e1ea37e4ad128add",
-   "cluster_size": 2,
+   "cluster_size": 1,
    "is_lead": true,
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
@@ -108967,7 +109110,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.86,
+   "hot": 14.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -112622,7 +112765,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.65
+   "hot": 22.45
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -113178,6 +113321,42 @@
    "score1": 52,
    "score2": 35,
    "model2": "Qwen3.8-27B"
+  },
+  "ecf68f3e33641291": {
+   "id": "ecf68f3e33641291",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5NXM3MHFicFZpMXpnMEVpZjRrX2E3enROU294cXNuMUdlNFFXTGNWQk5NY19jOFQxV2NoN1VyMV9qVzR4RmNnUXpTalk?oc=5",
+   "title": "【网通社快报】OpenAI宣布其AI智能体在计算机仿真中重塑2017款马自达CX-5，风阻预计降低9.3% - 凤凰网汽车",
+   "text": "【网通社快报】OpenAI宣布其AI智能体在计算机仿真中重塑2017款马自达CX-5，风阻预计降低9.3% 凤凰网汽车",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-10T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 63,
+   "kw_terms": [
+    "仿真",
+    "ai",
+    "智能体"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-19T08:15:05Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 63,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "ecf68f3e33641291",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 0.0
   },
   "ed0bbbb9f0d78bc8": {
    "id": "ed0bbbb9f0d78bc8",
@@ -117497,7 +117676,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.53,
+   "hot": 21.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -119197,7 +119376,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.98
+   "hot": 8.18
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",

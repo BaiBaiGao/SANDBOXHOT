@@ -4,18 +4,18 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-19T01:46:43Z",
+ "generated": "2026-12-19T08:15:05Z",
  "counts": {
-  "application": 225,
+  "application": 228,
   "academic": 946,
   "platform": 9,
-  "business": 18,
-  "game": 1
+  "game": 2,
+  "business": 18
  },
- "total": 1008,
- "reads": 1006,
- "research": 14,
- "ai_items": 1008,
+ "total": 1012,
+ "reads": 1007,
+ "research": 15,
+ "ai_items": 1010,
  "sources": [
   {
    "id": "wechat-jiqizhixin",
@@ -219,7 +219,7 @@
    "items": 2,
    "home": "https://the-decoder.com/feed/",
    "query": "",
-   "ok": false
+   "ok": true
   },
   {
    "id": "rss-simon-willison",
@@ -243,7 +243,7 @@
    "items": 0,
    "home": "https://importai.substack.com/feed",
    "query": "",
-   "ok": true
+   "ok": false
   },
   {
    "id": "rss-latent-space",
@@ -516,7 +516,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 17,
+   "items": 20,
    "home": "https://news.google.com/rss/search?q=%28wargaming+OR+wargame+OR+%22war+game%22%29+%28%22AI%22+OR+%22large+language+model%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "query": "",
    "ok": true
@@ -552,7 +552,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 9,
+   "items": 10,
    "home": "https://news.google.com/rss/search?q=%28%E6%99%BA%E8%83%BD%E4%BD%93+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B%29+%28%E4%BB%BF%E7%9C%9F+OR+%E6%B2%99%E7%9B%98%E6%8E%A8%E6%BC%94+OR+%E6%83%85%E6%99%AF%E6%8E%A8%E6%BC%94+OR+%E6%A8%A1%E6%8B%9F%E6%BC%94%E7%BB%83%29+when%3A14d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
    "query": "",
    "ok": true
@@ -795,7 +795,7 @@
    "items": 0,
    "home": "https://80.lv/feed/",
    "query": "",
-   "ok": true
+   "ok": false
   },
   {
    "id": "rss-gamelook",
@@ -807,7 +807,7 @@
    "items": 0,
    "home": "http://www.gamelook.com.cn/feed",
    "query": "",
-   "ok": false
+   "ok": true
   },
   {
    "id": "rss-inworld",
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-19T01:46:43Z",
+  "at": "2026-12-19T08:15:05Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1193,
-  "kept_7d": 136,
-  "selected_7d": 32,
-  "digests_7d": 9
+  "collected_7d": 1109,
+  "kept_7d": 123,
+  "selected_7d": 35,
+  "digests_7d": 8
  }
 }
