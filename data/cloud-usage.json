@@ -24379,6 +24379,106 @@
    "completion": 263,
    "reasoning": 13,
    "credits": 0.27256
+  },
+  {
+   "at": "2026-12-19T08:07:38Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 3142,
+   "cached": 0,
+   "completion": 632,
+   "reasoning": 0,
+   "credits": 0.1134
+  },
+  {
+   "at": "2026-12-19T08:07:40Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 638,
+   "cached": 0,
+   "completion": 44,
+   "reasoning": 0,
+   "credits": 0.04884
+  },
+  {
+   "at": "2026-12-19T08:07:46Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1554,
+   "cached": 0,
+   "completion": 266,
+   "reasoning": 15,
+   "credits": 0.3976
+  },
+  {
+   "at": "2026-12-19T08:07:47Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 173,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 9e-05
+  },
+  {
+   "at": "2026-12-19T08:07:55Z",
+   "model": "GLM-5.3",
+   "purpose": "story",
+   "prompt": 1878,
+   "cached": 0,
+   "completion": 186,
+   "reasoning": 0,
+   "credits": 0.40464
+  },
+  {
+   "at": "2026-12-19T08:08:20Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "topic",
+   "prompt": 1894,
+   "cached": 0,
+   "completion": 801,
+   "reasoning": 323,
+   "credits": 1.5818
+  },
+  {
+   "at": "2026-12-19T08:09:02Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "topic",
+   "prompt": 3082,
+   "cached": 0,
+   "completion": 1269,
+   "reasoning": 718,
+   "credits": 2.52716
+  },
+  {
+   "at": "2026-12-19T08:09:36Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "topic",
+   "prompt": 8040,
+   "cached": 0,
+   "completion": 984,
+   "reasoning": 414,
+   "credits": 3.42864
+  },
+  {
+   "at": "2026-12-19T08:10:12Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "topic",
+   "prompt": 5500,
+   "cached": 0,
+   "completion": 1137,
+   "reasoning": 474,
+   "credits": 2.97632
+  },
+  {
+   "at": "2026-12-19T08:13:04Z",
+   "model": "Kimi-K3.1-Pro",
+   "purpose": "research",
+   "prompt": 39898,
+   "cached": 0,
+   "completion": 5782,
+   "reasoning": 1975,
+   "credits": 18.237
   }
  ]
 }
