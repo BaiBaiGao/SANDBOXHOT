@@ -4,18 +4,18 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-19T15:47:35Z",
+ "generated": "2026-12-19T18:39:44Z",
  "counts": {
-  "application": 228,
   "academic": 947,
+  "application": 227,
   "platform": 9,
   "business": 18,
   "game": 1
  },
- "total": 1012,
- "reads": 1007,
+ "total": 1011,
+ "reads": 1008,
  "research": 15,
- "ai_items": 1010,
+ "ai_items": 1011,
  "sources": [
   {
    "id": "wechat-jiqizhixin",
@@ -396,7 +396,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 14,
+   "items": 13,
    "home": "",
    "query": "wargaming artificial intelligence large language model",
    "ok": true
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-19T15:47:35Z",
+  "at": "2026-12-19T18:39:44Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1187,
-  "kept_7d": 129,
-  "selected_7d": 35,
-  "digests_7d": 8
+  "collected_7d": 1196,
+  "kept_7d": 130,
+  "selected_7d": 34,
+  "digests_7d": 9
  }
 }
