@@ -6280,67 +6280,6 @@
    "topics": [],
    "applied": false
   },
-  "0e00fb4fe408e09e": {
-   "id": "0e00fb4fe408e09e",
-   "url": "https://doi.org/10.1145/3829340.3842158",
-   "title": "SpatialCrafter: Single-Image World Modeling with Generative 3D Proxies",
-   "text": "Explorable image-to-scene generation is essential for applications in gaming, robotics, and virtual reality. Existing methods based on video diffusion model (VDM) commonly rely on incomplete conditioning signals such as sparse point clouds or 2D panoramas, leading to stochastic hallucinations, long-term drifts and suboptimal 3D consistency. We present SpatialCrafter, a novel two-stage framework that addresses these issues by introducing a global 3D proxy for high-fidelity image-to-scene generation. Specifically, we decompose the generation process into global proxy generation and appearance refinement. For proxy generation, we propose a Point-anchored Sparse Structure~(PaSS) Flow module that predicts a spatially aligned and geometrically consistent 3D proxy. For appearance refinement, we re-frame the VDM as a Generative Deferred Refiner which synthesizes high-frequency photorealistic details upon proxy-defined scene geometry. To better integrate the proxy with the pre-trained VDM, we introduce Parallel Geometry Injection and Proxy-Aware Corruption training strategies, which improve robustness to proxy artifacts without disrupting the pretrained generative manifold. Furthermore, as no suitable dataset exists for this explorable scene generation task, we construct a new large-scale dataset of 115K scenes. To the best of our knowledge, it is the first hybrid dataset for image-to-scene generation. Extensive experiments on both synthetic and real-world datasets show that SpatialCrafter outperforms state-of-the-art methods, mitigates long-term drift, and remains robust and consistent under rapid camera motion and extreme viewpoint changes. Our project page: \\href{https://fangchuan.github.io/SpatialCrafter/}{fangchuan.github.io/SpatialCrafter/}",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Chuan Fang",
-    "Lingteng Qiu",
-    "Yixun Liang",
-    "Rui Chen",
-    "Kunming Luo",
-    "Zhaohua Zheng",
-    "Tongyuan Bai",
-    "Fengqing Tian",
-    "Zilong Dong",
-    "Zihan Zhou",
-    "Ping Tan"
-   ],
-   "extra": {
-    "venue": "SIGGRAPH Asia Conference Papers",
-    "pdf": "https://doi.org/10.1145/3829340.3842158",
-    "doi": "https://doi.org/10.1145/3829340.3842158",
-    "cited_by": 3,
-    "type": "conference-paper"
-   },
-   "kw_score": 25,
-   "kw_terms": [
-    "world model"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 15,
-   "tags": [
-    "世界模型",
-    "3D场景生成",
-    "具身智能",
-    "学术论文"
-   ],
-   "title_zh": "SpatialCrafter：用生成式3D代理从单图构建可探索场景，提升几何一致性",
-   "summary_zh": "SIGGRAPH Asia 论文提出两阶段框架 SpatialCrafter，先用 Point-anchored Sparse Structure Flow 预测全局3D代理，再用生成式延迟精修器补全高频外观，缓解视频扩散模型在图像转场景中的漂移与3D不一致。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:20Z",
-   "relevant": false,
-   "cluster": "0e00fb4fe408e09e",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 30.46,
-   "score1": 52,
-   "score2": 15,
-   "model2": "Qwen3.8-27B"
-  },
   "0e25e6dbc26c25d5": {
    "id": "0e25e6dbc26c25d5",
    "url": "https://arxiv.org/abs/2505.06702",
@@ -6964,7 +6903,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.98,
+   "hot": 11.75,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -7169,56 +7108,6 @@
     "framework"
    ],
    "applied": false
-  },
-  "100a98aa134f9c4d": {
-   "id": "100a98aa134f9c4d",
-   "url": "https://doi.org/10.1145/3829340.3842239",
-   "title": "FoldingAgent: Inferring Parametric Origami Procedures from Demonstration Videos",
-   "text": "We present FoldingAgent, an agentic framework for inferring explicit parametric folding programs directly from origami demonstration videos. Our framework leverages the reasoning power of a pre-trained Vision-Language Model (VLM) equipped with a suite of specialized tools that enable the agent to simulate geometric transitions, verify physical plausibility, retrieve and compare visual content, and evaluate its own predictions. To translate visual content into folding programs, we define a parametric space that consists of the paper's geometry and a set of parametric folding actions. Unlike models that predict static crease patterns, our agent operates sequentially and possesses the ability to re-plan its actions, effectively mitigating the compounding errors inherent in multi-step folding. Our approach takes a step toward closing the gap between human origami knowledge, which is primarily shared through unstructured visual demonstrations, and computational methods, which typically rely on structured, parametric representations such as a crease pattern or an executable parametric plan. We evaluate our approach on PurelandFold, a newly curated benchmark of diverse Pureland origami videos with ground-truth geometry and action labels. Our results demonstrate that by combining VLM reasoning with a set of specialized tools and physical simulation, we can successfully transform unstructured visual demonstrations into executable, physically plausible folding procedures.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Maya Moriya",
-    "Sigal Raab",
-    "Yael Vinker",
-    "Tali Dekel"
-   ],
-   "extra": {
-    "venue": "SIGGRAPH Asia Conference Papers",
-    "pdf": "https://doi.org/10.1145/3829340.3842239",
-    "doi": "https://doi.org/10.1145/3829340.3842239",
-    "cited_by": 1,
-    "type": "conference-paper"
-   },
-   "kw_score": 70,
-   "kw_terms": [
-    "simulation",
-    "simulate",
-    "language model",
-    "agentic",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 25,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "100a98aa134f9c4d",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 76.51,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:53Z",
-   "relevant": false
   },
   "10489597fd04d227": {
    "id": "10489597fd04d227",
@@ -9312,64 +9201,6 @@
    "topics": [],
    "applied": false
   },
-  "15465b7ec602f14b": {
-   "id": "15465b7ec602f14b",
-   "url": "https://arxiv.org/abs/2611.19056",
-   "title": "Run, Read Back, Refine: Observation Fidelity in Execution-Grounded EDA Agents",
-   "text": "Design engineers lose the most time orchestrating flows and patching the gaps where closed EDA tools refuse to interoperate. We present an execution-grounded LLM agent for PyAether, SKILL, and Tcl that closes a generate-execute-refine loop over unified MCP tools (API retrieval, documentation, sandbox execution) and is already deployed in production EDA flows, with a grounding-gap framework positing that EDA-scripting correctness is bottlenecked by observation fidelity at the L4 (situated) layer, which model scale alone cannot reach. On EDA-Scripting-Bench (449 tasks, three languages, four commercial runtimes), the system reaches 76.5% pooled Pass@1 versus 19.7% (pure LLM): the system-level observation axis spans 56.8 percentage points with the model fixed, exceeding the 23.3-percentage-point backbone range with the harness fixed---two axes answering different questions; observation is an under-invested axis whose returns are measurable and graded.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-14T00:58:42Z",
-   "authors": [
-    "Yang Liu",
-    "Shiwei Hou",
-    "Xiyuan Chen",
-    "Sen Yuan",
-    "Shao You",
-    "Feifan Chen",
-    "Wencheng Li",
-    "Shuyang Hu",
-    "Emma Xia",
-    "Xiaojing Lu",
-    "Wenchuan Zhang",
-    "Hao Wang"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.19056",
-    "categories": [
-     "cs.AR"
-    ],
-    "venue": "arXiv",
-    "comment": "7 pages, 1 figure, 4 tables. Manuscript prepared for the DAC 2027 Research Track (IEEE conference format)"
-   },
-   "kw_score": 62,
-   "kw_terms": [
-    "sandbox",
-    "llm",
-    "agents",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "15465b7ec602f14b",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 67.77,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:58Z",
-   "relevant": false
-  },
   "154c86c87f8413ce": {
    "id": "154c86c87f8413ce",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa2dpSTM1Y0l0ZkVsUGZnS0RRRUgyMWh6Xzd2MUFQemdid3RSbUM2a0pJc3kyRWlFS0dCMGxCekNXeU9rTFFVVDlaVUwycnlBQXJuU0dSNEJHZWJEVngwdUR1YUtSbk9mbDB0V2h1SXJ6WDNMYnFkNkF6SGZ3R2ZFYWZ1X2pxYVpwY2ZfN1JkbzB4UQ?oc=5",
@@ -10255,62 +10086,6 @@
    ],
    "applied": true
   },
-  "17869a9bbc5be3db": {
-   "id": "17869a9bbc5be3db",
-   "url": "https://doi.org/10.1145/3829340.3842269",
-   "title": "Discovering High Level Patterns from Simulation Traces",
-   "text": "Large Language Models (LLMs) are unable to reliably reason about specific physical systems. Attempts to imbue LLMs with knowledge of the necessary physics concepts have shown great promise, but explainability and validation remain open challenges. An emerging alternative is tooling, where LLMs can query physical simulators and use the resulting simulation traces as context for validation. This approach suffers from poor scalability since simulation traces contain large volumes of fine-grained numerical and semantic data. We show that translating simulation traces to a sparse representation of \"high-level\" structural patterns leads to more effective interpretation by LLMs. We propose an unsupervised learning scheme to perform this translation, or annotation, via program synthesis. Our learning results in a library of programs that act as pattern detectors which can translate simulation traces to sparse, annotated pattern sequences. The detected patterns may optionally be guided by human experts via string labels (rigid collision, stretching spring, etc.). We show, using a recent physics benchmark, that such annotated representations are more amenable to natural language reasoning about specific physical systems. The synthesized programs serve as transparent, explainable functions that map system states to a sparse and efficient annotation space. As an example application, we show how goals within physical systems that are specified in natural language may be converted to reward programs which are maximized to find solutions.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Sean Memery",
-    "Kartic Subr"
-   ],
-   "extra": {
-    "venue": "SIGGRAPH Asia Conference Papers",
-    "pdf": "https://doi.org/10.1145/3829340.3842269",
-    "doi": "https://doi.org/10.1145/3829340.3842269",
-    "cited_by": 0,
-    "type": "conference-paper"
-   },
-   "kw_score": 75,
-   "kw_terms": [
-    "simulation",
-    "simulator",
-    "llms",
-    "large language model",
-    "language model"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 35,
-   "tags": [
-    "仿真轨迹",
-    "程序合成",
-    "LLM 推理",
-    "可解释性"
-   ],
-   "title_zh": "用程序合成把仿真轨迹压缩为高层模式，提升 LLM 对物理仿真的推理与验证",
-   "summary_zh": "针对 LLM 难以可靠推理物理系统、直接读取仿真轨迹又难以扩展的问题，作者用无监督程序合成学习一组模式检测程序，把仿真轨迹转成稀疏的高层结构模式序列，并可由专家用字符串标签引导。在物理基准上，这种标注表示更利于自然语言推理。",
-   "cluster": "17869a9bbc5be3db",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 32.22,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:53Z",
-   "relevant": false,
-   "score1": 55,
-   "score2": 35,
-   "model2": "Qwen3.8-27B"
-  },
   "178b4f9c6d9aa673": {
    "id": "178b4f9c6d9aa673",
    "url": "https://arxiv.org/abs/2511.08592",
@@ -10884,66 +10659,6 @@
    ],
    "applied": false
   },
-  "18d072700de3a72e": {
-   "id": "18d072700de3a72e",
-   "url": "https://doi.org/10.1145/3829340.3842344",
-   "title": "SCRIPT: Scalable Diffusion Policy with Multi-stage Training for Language-driven Physics-Based Humanoid Control",
-   "text": "Controlling physics-based humanoids from natural-language instructions is a critical step toward general-purpose embodied agents. However, existing methods remain constrained by a tension between semantic expressiveness and physical feasibility, often failing to jointly achieve faithful instruction following, high-quality motion, and stable long-horizon control. We propose SCRIPT, a scalable diffusion policy with a multi-stage training framework for language-driven physics-based humanoid control. The core of SCRIPT is a Joint Action-State-Text Diffusion Transformer (JAST-DiT), which represents actions, physical states, and text as dedicated token streams and couples them through joint attention, enabling direct interaction between language semantics and control dynamics. To stabilize autoregressive control, we introduce a nonlinear history conditioning mechanism, which preserves the dense recent context and samples increasingly sparse cues from long-term history. Beyond supervised imitation pre-training, we propose a post-training stage, further improving the performance using Reinforcement Learning with Hybrid Rewards (RLHR). By injecting learnable noise into the flow-sampling process, RLHR effectively improves motion quality and instruction following within closed-loop simulations using hybrid physical feedback and text rewards. Quantitative evaluations demonstrate that SCRIPT outperforms prior state-of-the-art methods, with gains across text alignment, motion quality, and physical realism metrics. Furthermore, scaling studies on the 1200-hour MotionMillion dataset demonstrate consistent performance gains with model scaling, highlighting SCRIPT's robust scalability for large-scale pre-training. Our code will be publicly available for future research.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Jingyan Zhang",
-    "Han Liang",
-    "Ruichi Zhang",
-    "Bin Li",
-    "Juze Zhang",
-    "Xin Chen",
-    "Jingya Wang",
-    "Lan Xu",
-    "Jingyi Yu"
-   ],
-   "extra": {
-    "venue": "SIGGRAPH Asia Conference Papers",
-    "pdf": "https://doi.org/10.1145/3829340.3842344",
-    "doi": "https://doi.org/10.1145/3829340.3842344",
-    "cited_by": 5,
-    "type": "conference-paper"
-   },
-   "kw_score": 33,
-   "kw_terms": [
-    "simulation",
-    "agents"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 20,
-   "tags": [
-    "具身智能",
-    "人形控制",
-    "扩散策略",
-    "物理仿真"
-   ],
-   "title_zh": "SCRIPT：面向语言驱动物理人形控制的扩散策略与多阶段训练",
-   "summary_zh": "SCRIPT 提出联合动作-状态-文本扩散 Transformer，将语言语义与控制动力学耦合，并用非线性历史条件与混合奖励强化学习后训练，提升物理人形在长时程下的指令跟随与运动稳定性。发表于 SIGGRAPH Asia。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:15Z",
-   "relevant": false,
-   "cluster": "18d072700de3a72e",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 28.12,
-   "score1": 48,
-   "score2": 20,
-   "model2": "Qwen3.8-27B"
-  },
   "18e57d3f4a25e11c": {
    "id": "18e57d3f4a25e11c",
    "url": "https://arxiv.org/abs/2609.10280",
@@ -11181,7 +10896,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 33.8,
+   "hot": 33.13,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -11946,62 +11661,6 @@
    "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": false
-  },
-  "1a52935841f1205c": {
-   "id": "1a52935841f1205c",
-   "url": "https://doi.org/10.1145/3829340.3842240",
-   "title": "REST3D: Reconstructing Physically Stable 3D Scenes from a Single Image",
-   "text": "Reconstructing physically stable 3D scenes from a single RGB image enables casual images to be converted into simulation-ready digital assets for applications such as immersive interaction and content creation. However, existing single-image reconstruction methods fall short in capturing the physical structure of a scene. As a result, they often produce geometrically plausible but physically inconsistent results, including object floating and penetration, which lead to unstable behavior in physics simulations. Image-conditioned scene generation methods improve physical plausibility but often rely on strong scene priors, yielding plausible yet inaccurate object arrangements that fail to match the input image. We propose REST3D, a single-image reconstruction framework that can reconstruct physically stable 3D scenes by integrating physical scene understanding with physics-constrained refinement. We first introduce an agentic physical scene understanding technique that constructs a scene-tree representation capturing object physical states and inter-object relationships from a gravity-support perspective, providing a structural prior for reconstruction. Leveraging this structure, we initialize the scene using image-to-3D models, followed by scene-tree-guided alignment and physics-constrained optimization to resolve physical violations while preserving visual consistency with the input image. Experiments show that our method significantly reduces physical errors and improves simulation stability on both synthetic and real-world datasets while maintaining strong reconstruction quality. We further demonstrate the reconstructed scenes in VR-based human-object interaction, showing their potential for immersive applications.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Xiaoxuan Ma",
-    "Jiashun Wang",
-    "Nicolas Ugrinovic",
-    "Yehonathan Litman",
-    "Kris Kitani"
-   ],
-   "extra": {
-    "venue": "SIGGRAPH Asia Conference Papers",
-    "pdf": "https://doi.org/10.1145/3829340.3842240",
-    "doi": "https://doi.org/10.1145/3829340.3842240",
-    "cited_by": 10,
-    "type": "conference-paper"
-   },
-   "kw_score": 40,
-   "kw_terms": [
-    "simulation",
-    "agentic"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 20,
-   "tags": [
-    "3D场景重建",
-    "物理仿真",
-    "智能体",
-    "数字资产"
-   ],
-   "title_zh": "REST3D：用智能体式物理场景理解从单图重建可仿真的稳定 3D 场景",
-   "summary_zh": "REST3D 通过智能体式物理场景理解构建场景树，捕捉物体物理状态与重力支撑关系，再结合物理约束精修，从单张 RGB 图像重建可直接用于物理仿真的稳定 3D 场景，减少悬浮与穿透。发表于 SIGGRAPH Asia。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:15Z",
-   "relevant": false,
-   "cluster": "1a52935841f1205c",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 30.46,
-   "score1": 52,
-   "score2": 20,
-   "model2": "Qwen3.8-27B"
   },
   "1a5f99ecc890da1b": {
    "id": "1a5f99ecc890da1b",
@@ -16073,56 +15732,6 @@
    ],
    "applied": true
   },
-  "2325a0242ab510fd": {
-   "id": "2325a0242ab510fd",
-   "url": "https://doi.org/10.24272/j.issn.2095-8137.2025.647",
-   "title": "经鼻内镜构建伴视神经管骨折的仿生山羊外伤性视神经病变模型",
-   "text": "Traumatic optic neuropathy (TON) is a major cause of irreversible vision loss following blunt cranial trauma, yet the absence of clinically relevant large animal models that faithfully recapitulate human TON has significantly impeded translational research. Current rodent models do not reproduce optic canal fracture, a key injury mechanism in many patients with TON. Here, we combined high-fidelity finite element analysis (FEA) with iterative engineering to establish a reproducible goat model of TON. We first built a high-resolution human-head finite element model to characterize force transmission to the optic nerve. Across clinically relevant periorbital impacts, stress preferentially concentrated in the intracanalicular segment, reaching a peak force density of approximately 500 N/m² at 50.6 ms, about fivefold higher than in the intraorbital segment. Simulations further showed that direct optic canal impact reproduced comparable intracanalicular stress with a markedly lower input force: 195 N, compared with 3900 N for periorbital impact. Guided by these insights, we developed transnasal endoscopic impact systems capable of inducing optic canal fractures in goats. TON was confirmed within 24 hours by a characteristic relative afferent pupillary defect (RAPD), and at 1 month post-injury goats (n = 14) exhibited a 10%–20% reduction in ganglion cell complex (GCC) thickness and 40%–65% reductions in flash visual evoked potential (FVEP) and pattern electroretinogram (PERG) amplitude ratios (all P ≤ 0.001), with structural and functional preservation of the fellow eye. This study presents a robust, standardized, and clinically relevant large-animal platform for investigating TON pathophysiology.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-18T00:00:00Z",
-   "authors": [
-    "Zhonghao Yu",
-    "Duan Hengzhuo",
-    "Tonghe Yang",
-    "Yi Cao",
-    "Shudong Tian",
-    "Wu Huan",
-    "Jiale Zhang",
-    "Wang Yue",
-    "Ruixin Zhou",
-    "Lu Shengjian",
-    "Boyue Xu",
-    "Mengyun Li"
-   ],
-   "extra": {
-    "venue": "动物学研究",
-    "pdf": "https://www.zoores.ac.cn/en/article/pdf/preview/10.24272/j.issn.2095-8137.2025.647.pdf",
-    "doi": "https://doi.org/10.24272/j.issn.2095-8137.2025.647",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:20Z",
-   "relevant": false
-  },
   "2389a96618303f62": {
    "id": "2389a96618303f62",
    "url": "https://arxiv.org/abs/2511.08317",
@@ -16803,45 +16412,6 @@
    "relevant": false,
    "topics": [],
    "applied": false
-  },
-  "2531152230f18378": {
-   "id": "2531152230f18378",
-   "url": "https://news.ycombinator.com/item?id=50394231",
-   "title": "I tried to connect every GPU on the planet together (kinda)",
-   "text": "Nowadays, unless you’re training a frontier model from scratch, finding spare GPU capacity for training and post-training on some cloud is manageable. But a lot of the time, I’m just too lazy to move my work or even go through the signup processes and deal with their limits and regions and shit. So I wasted a lot of money keeping GPUs idle or gambling on a paused instance, crossing my fingers that the node would still be available when I wanted it again (usually didn’t work). So here’s my journey trying to automate this process, and it was a lot harder than you might think. 1. Shared File System “Just mount a network filesystem… duhh.” Well, not so fast. Many providers have random restrictions and sandboxed compute; the RunPod containers I tested, for example, didn’t expose FUSE. To build a universal solution, I needed another way. I built a custom LISAFS adapter and, over months of refinement, got it to the point where it outperforms even network filesystems through clever syncing: packing small files into fewer transfers, fetching file ranges on demand, and using a Rust-based storage engine to reuse cached content-addressed blocks instead of copying whole files. The system works so efficently, you can transfer an uncompressed 3GB 50k file build folder on your laptop to the cloud file system faster than transfering the same folder through a wired connection to a Samsung T5 SSD (crazy right?!) Once machines can efficently share a filesystem, they can also cooperate. Imagine a TPU running a JAX teacher model, publishing training targets that GPUs on a different provider use to train a PyTorch student. It works like magic. 2. Virtual Clusters Booting up separate GPUs/TPUs into the same workspace comes in clutch in a bunch of situations I hadn’t even realized were possible until it became easy to do. Pushing the abstraction further, I (with the help of ~$50k in research agents) created a new library to optimize many core training functions across compute from different providers. It no longer mattered where my compute came from; it could run distributed workloads automatically under the hood while operating like a single machine. Some notes here: planning which regions to place the machines in, even across different providers, was extremely important. Distributed training still never matched the validation loss of single-cluster training, but it came damn close—within ~0.2%, while being 2.3x cheaper, on a post training experiment with a 27B param LLM. btw this is what I’m building at meshia.io -- check it out :) I’m a one-man team and love feedback, so please lmk your thoughts or if you have any questions about this!",
-   "source_id": "hn-agent-simulation",
-   "source_name": "Hacker News · agent simulation",
-   "source_group": "community",
-   "kind": "news",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-06T16:10:48Z",
-   "authors": [
-    "lukefrisker"
-   ],
-   "extra": {
-    "points": 4,
-    "comments": 3,
-    "discussion": "https://news.ycombinator.com/item?id=50394231"
-   },
-   "kw_score": 53,
-   "kw_terms": [
-    "sandbox",
-    "llm",
-    "agents"
-   ],
-   "domain_guess": "platform",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "platform",
-   "score": 12,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:15Z",
-   "relevant": false
   },
   "25ab19f85b3082ea": {
    "id": "25ab19f85b3082ea",
@@ -18209,61 +17779,6 @@
     "social-sim"
    ],
    "applied": false
-  },
-  "284b22c378db421a": {
-   "id": "284b22c378db421a",
-   "url": "https://arxiv.org/abs/2611.22410",
-   "title": "More Than a Score: Reinforcement Learning with Verbalized Feedback for Generative Recommendation",
-   "text": "Large language models (LLMs) are increasingly used for generative recommendation, where recommended items are generated directly from users' interaction histories. To further improve recommendation quality, reinforcement learning (RL) has been applied to align these models with recommendation objectives. However, existing RL methods rely on scalar rewards to implicitly guide exploration. These rewards do not specify which aspects of a candidate conflict with the user's preferences or how the next candidate should differ. To address this gap, we propose VerRec, a verbalized feedback-guided RL framework for generative recommendation. Specifically, a user simulator generates personalized verbalized feedback based on the user's historical preferences and the candidate item profile. The policy uses this feedback to produce refined recommendations. Original and refined candidates form an expanded group and are jointly optimized with group relative policy optimization. The user simulator is only required during training and is removed at inference time. Experiments on three Amazon review datasets with two generative recommendation backbones demonstrate that VerRec improves recommendation accuracy and ranking quality. Further analyses show that verbalized guidance encourages exploration of more diverse candidates and helps the policy discover more rewarding recommendations during training.",
-   "source_id": "arxiv-human-behavior-sim",
-   "source_name": "arXiv · 人类行为/用户/市场模拟",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T08:47:30Z",
-   "authors": [
-    "Zipeng Chen",
-    "Xinyu Lin",
-    "Yuliang Sun",
-    "Sheng Zhang",
-    "Zeyu Wang",
-    "Xiaowen Shi",
-    "Junwei Pan",
-    "Chengguo Yin"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.22410",
-    "categories": [
-     "cs.IR"
-    ],
-    "venue": "arXiv",
-    "comment": "10 pages, 11 figures and tables"
-   },
-   "kw_score": 90,
-   "kw_terms": [
-    "user simulator",
-    "simulator",
-    "llms",
-    "large language model",
-    "language model"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "284b22c378db421a",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 87.44,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:41Z",
-   "relevant": false
   },
   "28d9a1aea8b65228": {
    "id": "28d9a1aea8b65228",
@@ -20403,63 +19918,6 @@
    "score2": 25,
    "model2": "Qwen3.8-27B"
   },
-  "2dc502abacec7db3": {
-   "id": "2dc502abacec7db3",
-   "url": "https://arxiv.org/abs/2611.19643",
-   "title": "SG-LegalClarify: A Large-Scale Benchmark for Legal Reasoning and Ambiguity Recognition in Singapore Law",
-   "text": "Singapore offers a distinctive testbed for legal reasoning by large language models (LLMs). Its legal system combines inherited English common law with jurisdiction-specific statutes, requiring models to distinguish local doctrine from generic common-law intuition. This setting also highlights the challenge of recognizing underspecification in lay legal queries, because the facts material to a legal outcome depend on the governing doctrine. Yet legal benchmarks rarely cover Singapore law or test this form of ambiguity recognition. To address these gaps, we introduce SG-LegalClarify, a large-scale benchmark for open-ended legal reasoning and ambiguity recognition in Singapore law. SG-LegalClarify contains 1,100 lawyer-authored source questions spanning 10 legal domains, including 340 fully specified and 760 underspecified questions. Each underspecified question has a fixed hidden-fact assignment and a fully specified counterpart, yielding 1,860 evaluation instances. Responses are graded with lawyer-authored Issue, Rule, Application, and Conclusion (IRAC) rubrics. We evaluate 19 LLMs, closed-book and with web search, using a multi-turn pipeline in which models decide whether to answer or clarify, and a user simulator reveals hidden facts only when asked. We find the benchmark far from saturated: the best models satisfy only 69.8% of mandatory rubric items closed-book (average 53.8%) and 77.8% with web search (average 63.0%). Models also struggle to recognize when clarification is necessary. We will release the public split of our benchmark, the model outputs on it, and the evaluation pipeline to support future research.",
-   "source_id": "arxiv-human-behavior-sim",
-   "source_name": "arXiv · 人类行为/用户/市场模拟",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-14T22:16:38Z",
-   "authors": [
-    "Ziwei Gu",
-    "Michael S. Lee",
-    "Drew Rein",
-    "Yash Maurya",
-    "Vikneswaran Kumaran",
-    "Darshini Ramiah",
-    "Chenguang Wang",
-    "Udari Madhushani Sehwag"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.19643",
-    "categories": [
-     "cs.CL",
-     "cs.AI",
-     "cs.LG"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 90,
-   "kw_terms": [
-    "user simulator",
-    "simulator",
-    "llms",
-    "large language model",
-    "language model"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "2dc502abacec7db3",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 87.44,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:47Z",
-   "relevant": false
-  },
   "2ddc13ebcfeb8a9a": {
    "id": "2ddc13ebcfeb8a9a",
    "url": "https://arxiv.org/abs/2409.08634",
@@ -21116,59 +20574,6 @@
     "framework"
    ],
    "applied": false
-  },
-  "2f1317b569fc63f5": {
-   "id": "2f1317b569fc63f5",
-   "url": "https://arxiv.org/abs/2611.11005",
-   "title": "GradReason: LLMs as Meta-Learners that Replace Training Epochs with Training-Data-Free Weight Updates",
-   "text": "Standard training recipes make a fixed number of passes over the training data, even when an epoch mostly adds mini-batch noise. We study whether a large language model (LLM) that reads the weight and gradient history of a run can replace some of these epochs with updates that compute no gradient and read no training image. In GradReason, an LLM agent is called every ten epochs. In a restricted sandbox, it analyses recent weight snapshots, epoch-mean gradients, and validation metrics, then submits a Python program that computes new weights and a plan marking each of the next ten epochs as data or virtual. A virtual epoch is kept only if it passes a forward-only check on 5,000 held-out validation images. In 120 runs on CIFAR-10 and CIFAR-100 with three architectures, Claude Opus 5.5 used 32.8% fewer data epochs than the 80-epoch recipe at 0.31 percentage points lower test accuracy (95% CI -0.72 to +0.09; 0.94 points on ResNet-18), on the recipe's own frontier of data against accuracy. Unprompted, Opus averaged recent weight snapshots in every run. This choice produced the savings: a fixed rule with the same acceptance check but extrapolations from prior work saved 5.4% of the data epochs, and the same rule with averaging added saved 25.0%. The LLM's contribution is to find a working update within a single run; once found, a fixed rule implements it equally well. An Opus run cost 0.68 USD, but at this scale the agent's latency exceeded the GPU time it saved.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-07T23:06:21Z",
-   "authors": [
-    "Ali Mohammadi Ruzbahani",
-    "Abbas Yazdinejad",
-    "Hadis Karimipour"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.11005",
-    "categories": [
-     "cs.LG",
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 60,
-   "kw_terms": [
-    "sandbox",
-    "llm",
-    "llms",
-    "large language model",
-    "language model",
-    "agent",
-    "claude"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "2f1317b569fc63f5",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 65.58,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:04Z",
-   "relevant": false
   },
   "2f7e331e267d6d77": {
    "id": "2f7e331e267d6d77",
@@ -22546,7 +21951,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 147.95
+   "hot": 145.04
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -24312,7 +23717,7 @@
    "cluster": "3637244f31d569d5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.77
+   "hot": 24.28
   },
   "36419b1d54bddb36": {
    "id": "36419b1d54bddb36",
@@ -24413,7 +23818,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.09
+   "hot": 25.58
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -26052,71 +25457,6 @@
    "topics": [],
    "applied": false
   },
-  "39439dc770fefd98": {
-   "id": "39439dc770fefd98",
-   "url": "https://doi.org/10.1145/3829340.3842302",
-   "title": "The World is Your Canvas: Painting Promptable Events with Reference Images, Trajectories, and Text",
-   "text": "We present WorldCanvas, a framework for promptable world events that enables rich, user-directed simulation by combining text, trajectories, and reference images. Unlike text-only approaches and existing trajectory-controlled image-to-video methods, our multimodal approach combines trajectories -- encoding motion, timing, and visibility -- with natural language for semantic intent and reference images for visual grounding of object identity, enabling the generation of coherent, controllable events that include multi-agent interactions, object entry/exit, reference-guided appearance and counterintuitive events. The resulting videos demonstrate not only temporal coherence but also emergent consistency, preserving object identity and scene despite temporary disappearance. By supporting expressive world events generation, WorldCanvas advances world models from passive predictors to interactive, user-shaped simulators. Our project page is available at: https://worldcanvas.github.io/.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Hanlin Wang",
-    "Hao Ouyang",
-    "Qiuyu Wang",
-    "Yue Yu",
-    "Yihao Meng",
-    "Wen Wang",
-    "Ka Leong Cheng",
-    "Shuailei Ma",
-    "Qingyan Bai",
-    "Yixuan Li",
-    "Cheng Chen",
-    "Yanhong Zeng"
-   ],
-   "extra": {
-    "venue": "SIGGRAPH Asia Conference Papers",
-    "pdf": "https://doi.org/10.1145/3829340.3842302",
-    "doi": "https://doi.org/10.1145/3829340.3842302",
-    "cited_by": 8,
-    "type": "conference-paper"
-   },
-   "kw_score": 61,
-   "kw_terms": [
-    "world model",
-    "simulation",
-    "simulator",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 20,
-   "tags": [
-    "世界模型",
-    "可控视频生成",
-    "多智能体交互",
-    "模拟器"
-   ],
-   "title_zh": "WorldCanvas 用文本、轨迹与参考图提示生成可控世界事件视频",
-   "summary_zh": "SIGGRAPH Asia 论文提出 WorldCanvas，把编码运动、时序与可见性的轨迹，与自然语言语义意图、参考图外观锚定结合，生成包含多智能体交互、物体进出与反直觉事件的可控视频。作者称其让世界模型从被动预测器转向可交互、由用户塑造的模拟器。",
-   "cluster": "39439dc770fefd98",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 36.91,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:58Z",
-   "relevant": false,
-   "score1": 63,
-   "score2": 20,
-   "model2": "Qwen3.8-27B"
-  },
   "395d64eb9bafa831": {
    "id": "395d64eb9bafa831",
    "url": "https://arxiv.org/abs/2508.09149",
@@ -27355,7 +26695,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.99,
+   "hot": 25.48,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -29393,57 +28733,6 @@
    "topics": [],
    "applied": false
   },
-  "40084841e2ef8f33": {
-   "id": "40084841e2ef8f33",
-   "url": "https://arxiv.org/abs/2611.20826",
-   "title": "Conversing with a Conversational Agent: A Real Conversation, Not a Simulated One",
-   "text": "The claim that interactions with artificial conversational agents merely simulate human conversation rests on a philosophical distinction between reproducing the observable features of an activity and actually performing it. Although this distinction is appropriate for certain physical phenomena, its application to linguistic and symbolic activities is far less straightforward. This article argues that conversations with large language model (LLM)-based agents are genuine conversational activities rather than mere simulations, without thereby attributing consciousness, subjective understanding, or human intentionality to artificial systems. Drawing on the distinction between subjective and objective simulation, the article first examines the limitations of defining conversation exclusively through the intrinsic properties of its participants. It then develops a relational and semiotic account of conversational activity, informed by linguistic pragmatics, Lacan's Conversing with a Conversational Agent theory of the mirror, Baudrillard's concept of the simulacrum, Simondon's philosophy of individuation, and Peirce's semiotics. These perspectives make it possible to distinguish the reality of conversational interaction from the appearance of artificial subjectivity and from the epistemic validity of the meanings produced. The argument culminates in the concept of Hybrid Semiotic Fabrication, which characterizes meaning-making as a distributed process involving human participants, artificial intelligence, corpora, and technical arrangements. Recognizing the reality of human-AI conversation therefore entails neither anthropomorphizing artificial agents nor granting their outputs epistemic authority. Rather, it requires a more precise account of the relational, semiotic, and normative conditions under which conversational meaning is produced and justified.",
-   "source_id": "arxiv-human-behavior-sim",
-   "source_name": "arXiv · 人类行为/用户/市场模拟",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-16T10:09:08Z",
-   "authors": [
-    "Christophe Denis"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.20826",
-    "categories": [
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 100,
-   "kw_terms": [
-    "simulate human",
-    "simulation",
-    "simulated",
-    "simulate",
-    "llm",
-    "large language model",
-    "language model",
-    "agents"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 18,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "40084841e2ef8f33",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 87.44,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:29Z",
-   "relevant": false
-  },
   "4051d969919b8423": {
    "id": "4051d969919b8423",
    "url": "https://arxiv.org/abs/2606.05130",
@@ -30512,7 +29801,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.26,
+   "hot": 15.94,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -30823,51 +30112,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "4337712da9d8511a": {
-   "id": "4337712da9d8511a",
-   "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247944324&idx=1&sn=884bda38a771262124e14a45cff2f170",
-   "title": "物理AI的强化学习仿真环境来了，光轮智能推出RoboFinals RL Envs",
-   "text": "从大模型到机器人，RL Envs正在成为物理AI的新基建。",
-   "source_id": "wechat-qbitai",
-   "source_name": "量子位",
-   "source_group": "wechat",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": false,
-   "published": "2026-11-16T14:07:00Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 58,
-   "kw_terms": [
-    "仿真",
-    "ai",
-    "大模型"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-19T14:45:26Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 25,
-   "tags": [
-    "强化学习",
-    "仿真环境",
-    "机器人",
-    "产品发布"
-   ],
-   "title_zh": "光轮智能推出RoboFinals RL Envs，面向物理AI的强化学习仿真环境",
-   "summary_zh": "光轮智能发布RoboFinals RL Envs，定位为物理AI的强化学习仿真环境，宣称RL Envs正成为从大模型到机器人训练的新基础设施。材料仅有一句产品描述，未披露规模、验证结果或开放方式。",
-   "cluster": "4337712da9d8511a",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 63.41,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:04Z",
-   "relevant": false,
-   "score1": 42,
-   "score2": 25,
-   "model2": "Qwen3.8-27B"
-  },
   "4364fb4ec04108a0": {
    "id": "4364fb4ec04108a0",
    "url": "https://arxiv.org/abs/2503.06157",
@@ -31152,7 +30396,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.16,
+   "hot": 23.68,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -32039,7 +31283,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 147.95,
+   "hot": 145.04,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -32224,63 +31468,6 @@
     "urban"
    ],
    "applied": true
-  },
-  "466c6ef01463dc55": {
-   "id": "466c6ef01463dc55",
-   "url": "https://doi.org/10.1145/3829340.3842272",
-   "title": "VDAWorld: World Modelling via VLM-Directed Abstraction and Simulation",
-   "text": "Generative video models, a leading approach to world modelling, face fundamental limitations. They often violate physical and logical rules, lack interactivity, and operate as opaque black boxes ill-suited for building structured, queryable worlds. To overcome these challenges, we propose a new paradigm focused on distilling an image caption pair into a tractable, abstract representation optimized for simulation. We introduce VDAWorld, a framework where a Vision-Language Model (VLM) acts as an intelligent agent to orchestrate this process. The VLM autonomously constructs a grounded (2D or 3D) scene representation by selecting from a suite of vision tools, and accordingly chooses a compatible physics simulator (e.g., rigid body, fluid) to act upon it. VDAWorld can then infer latent dynamics from the static scene to predict plausible future states. Our experiments show that this combination of intelligent abstraction and adaptive simulation results in a versatile world model capable of producing high quality simulations across a wide range of scenarios. We demonstrate several applications of VDAWorld across interactive control and counterfactual generation, and physical and logical reasoning, achieving state-of-the-art results on several benchmarks.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Felix O'Mahony",
-    "Roberto Cipolla",
-    "Ayush Tewari"
-   ],
-   "extra": {
-    "venue": "SIGGRAPH Asia Conference Papers",
-    "pdf": "https://doi.org/10.1145/3829340.3842272",
-    "doi": "https://doi.org/10.1145/3829340.3842272",
-    "cited_by": 5,
-    "type": "conference-paper"
-   },
-   "kw_score": 76,
-   "kw_terms": [
-    "world model",
-    "simulation",
-    "simulator",
-    "language model",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 25,
-   "tags": [
-    "世界模拟器",
-    "VLM 智能体",
-    "物理仿真",
-    "反事实生成"
-   ],
-   "title_zh": "VDAWorld：VLM 智能体自主抽象场景并选配物理模拟器构建世界模型",
-   "summary_zh": "VDAWorld 让视觉语言模型充当智能体，从图像-描述对中调用视觉工具构建 2D/3D 场景表示，并选择刚体、流体等物理模拟器，再从静态场景推断潜在动力学预测未来状态。论文展示其在交互控制、反事实生成与物理逻辑推理上的应用。",
-   "cluster": "466c6ef01463dc55",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 36.91,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:53Z",
-   "relevant": false,
-   "score1": 63,
-   "score2": 25,
-   "model2": "Qwen3.8-27B"
   },
   "467f2105c2c90972": {
    "id": "467f2105c2c90972",
@@ -33252,49 +32439,6 @@
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-11-21T10:00:26Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
-  "48d578c5785d912a": {
-   "id": "48d578c5785d912a",
-   "url": "https://doi.org/10.1145/3857352",
-   "title": "A Bandwidth-Balanced Adaptive Technique for Mesh-Based I/O Chiplets",
-   "text": "As the semiconductor industry rapidly embraces chiplet-based architectures to satisfy AI-driven high-performance computing demands, the flexible, scalable I/O‑Die (IOD) chiplet offers a promising path toward solving the AI memory wall. However, the design of these IOD chiplets for flexibility and reuse across products dictates a fixed peripheral placement for all memory controllers and die-to-die interfaces, creating unique and largely unexplored challenges. This rigid layout causes severe, non-uniform congestion in the mesh-based Network-on-Chip (NoC), underutilizing its full cross-sectional bandwidth and forming a critical system-level performance bottleneck. To address this, we propose the Bandwidth Balanced Adaptive Technique (BBAT) that diversifies traffic across the mesh paths using a probabilistic routing hint updated online from measured congestion. Unlike prior adaptive techniques, BBAT’s core innovation is a feedback mechanism that leverages the existing high-performance cache-coherent transaction protocol, eliminating the need for custom signaling. To dynamically adapt to shifting traffic patterns, our technique employs simple, low-overhead hardware logic that processes both traditional and novel congestion metrics gathered from across the chiplet—a design optimized for high performance while maintaining power efficiency. We conduct an extensive evaluation using a cycle-accurate simulator across two distinct chiplet topologies—one modeled after a commercial, asymmetric IOD and another with a uniform interface layout. The results demonstrate that our technique achieves a peak performance improvement of 2.6× over the Dimension-Ordered Routing (DOR) baseline in synthetic traffic and outperforms prior congestion-aware adaptive approaches by up to 14% under heavily congested synthetic patterns. Across a practical mix of synthetic traffic patterns evaluated on both topologies, BBAT consistently delivers a 1.1×–1.8× speedup relative to the deterministic DOR baseline. Critically, on memory-bound SPEC CPU2017 workloads, it achieves a 1.2×–1.7× speedup over DOR and 7–10% higher throughput than existing adaptive techniques, demonstrating effective load balancing and strong congestion responsiveness in high-performance chiplet architectures, while adding only 5.4% to total NoC area.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-18T00:00:00Z",
-   "authors": [
-    "Prasenjit Chakraborty",
-    "Zehao Lu"
-   ],
-   "extra": {
-    "venue": "ACM Transactions on Architecture and Code Optimization",
-    "pdf": "https://dl.acm.org/doi/pdf/10.1145/3857352?download=true",
-    "doi": "https://doi.org/10.1145/3857352",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 33,
-   "kw_terms": [
-    "simulator",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T15:44:52Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 15,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:10:58Z",
    "relevant": false,
    "topics": [],
    "applied": false
@@ -37138,59 +36282,6 @@
    "topics": [],
    "applied": false
   },
-  "5069f1280bd3ad48": {
-   "id": "5069f1280bd3ad48",
-   "url": "https://doi.org/10.1007/s10614-026-11490-w",
-   "title": "Optimal Path for Orbital Debris",
-   "text": "Abstract This paper introduces the Dynamic Integrated Space-Economy (DISE-2024) model, a general equilibrium integrated assessment model (IAM) designed to analyze the long-run optimal dynamics of orbital debris. The model combines an optimal economic growth framework with a physical representation of the Earth’s orbital environment, capturing the dynamics of orbital debris accumulation, collision risks, and the resulting destruction of space-based capital assets. The economic module determines optimal consumption paths and investment decisions across two capital stocks: terrestrial capital and space capital (i.e., satellites). The physical module endogenously models the generation of orbital debris, accounting for launch activities, in-orbit breakups, and collisions. The model is simulated over a 200-year horizon for a centralized economy, allowing the computation of optimal trajectories for key variables and the quantification of the output costs associated with orbital debris accumulation. (JEL Classification: D62; E21; E22; Q53; Q58).",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Anelí Bongers",
-    "José Luis Torres"
-   ],
-   "extra": {
-    "venue": "Computational Economics",
-    "pdf": "https://www.researchsquare.com/article/rs-8861014/latest.pdf",
-    "doi": "https://doi.org/10.1007/s10614-026-11490-w",
-    "cited_by": 1,
-    "type": "article"
-   },
-   "kw_score": 30,
-   "kw_terms": [
-    "simulated",
-    "simulate"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 10,
-   "tags": [
-    "经济模拟",
-    "一般均衡",
-    "太空经济",
-    "长期推演"
-   ],
-   "title_zh": "DISE-2024：把轨道碎片纳入一般均衡模型并做 200 年最优路径模拟",
-   "summary_zh": "论文提出动态一体化太空经济模型 DISE-2024，将最优经济增长框架与地球轨道环境的物理表示结合，内生模拟发射、解体与碰撞产生的碎片累积及太空资本损毁，在 200 年跨度上求解集中经济的最优轨迹并量化碎片带来的产出成本。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:15Z",
-   "relevant": false,
-   "cluster": "5069f1280bd3ad48",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 32.22,
-   "score1": 55,
-   "score2": 10,
-   "model2": "Qwen3.8-27B"
-  },
   "5071f896f798eb83": {
    "id": "5071f896f798eb83",
    "url": "https://arxiv.org/abs/2401.00211",
@@ -40324,7 +39415,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.04
+   "hot": 28.47
   },
   "55cb8f96f66d12fc": {
    "id": "55cb8f96f66d12fc",
@@ -40782,54 +39873,6 @@
     "generative-agents"
    ],
    "applied": false
-  },
-  "578df0921b0057cc": {
-   "id": "578df0921b0057cc",
-   "url": "https://doi.org/10.1007/s13347-026-01245-8",
-   "title": "Manipulation without Lies: AI Hyperpersuasion and the Limits of the Deception Paradigm",
-   "text": "Abstract Large language models can now outperform human persuaders in controlled settings, and they do so in whichever direction they are instructed to persuade. Regulatory and ethical responses to this development nevertheless remain anchored in what this article calls the deception paradigm: the assumption that communicative influence becomes wrongful when, and because, it involves false assertion. The article argues that this paradigm systematically fails to capture AI hyperpersuasion. Drawing on the philosophical literature on manipulation, it shows that hyperpersuasion characteristically operates through true but selectively curated content, adaptive framing, simulated intimacy, and the exploitation of individually diagnosed cognitive dispositions – techniques that bypass rather than deceive rational agency. It then examines Article 5(1)(a)–(b) of the EU Artificial Intelligence Act. Although the prohibition is conceptually open to manipulation without deception, its operative test – material distortion, appreciable impairment of informed decision-making, counterfactual decision change, and significant harm – is inherited from unfair commercial practices law and reproduces the architecture of fraud, leaving paradigmatic cases of hyperpersuasion untouched. Extending the analysis from individual autonomy to democratic epistemology, the article contends that hyperpersuasion threatens democracy not primarily by aggregating individual harms but by degrading the epistemic conditions – independence of judgment formation, a shared space of reasons, and the contestability of public claims – on which collective self-government depends. Regulating hyperpersuasion therefore requires a shift from content-based tests of falsity and harm to process- and relationship-based criteria that target asymmetric epistemic power.",
-   "source_id": "openalex-generative-agents",
-   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Fabian Maximilian Johannes Teichmann"
-   ],
-   "extra": {
-    "venue": "Philosophy & Technology",
-    "pdf": "https://link.springer.com/content/pdf/10.1007/s13347-026-01245-8.pdf",
-    "doi": "https://doi.org/10.1007/s13347-026-01245-8",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 65,
-   "kw_terms": [
-    "simulated",
-    "simulate",
-    "large language model",
-    "language model",
-    "artificial intelligence",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "578df0921b0057cc",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 71.04,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:58Z",
-   "relevant": false
   },
   "57ab93d898306514": {
    "id": "57ab93d898306514",
@@ -43977,7 +43020,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.95,
+   "hot": 30.35,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -45749,7 +44792,7 @@
    "cluster": "61b12aa14f6ed0b8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.31
+   "hot": 7.16
   },
   "61c209643dc0c7ef": {
    "id": "61c209643dc0c7ef",
@@ -49527,74 +48570,6 @@
    "relevant": false,
    "topics": []
   },
-  "6a0cbaf510c974ff": {
-   "id": "6a0cbaf510c974ff",
-   "url": "https://arxiv.org/abs/2611.01001",
-   "title": "GURU: A Hierarchical Neuro-Symbolic Multi-Agent System for Verification-Aware Automation of Mission-Critical Digital Engineering and Operations",
-   "text": "An AI can find a safe action faster than any human, but it must never decide what counts as safe. We present GURU, a hierarchical neuro-symbolic multi-agent system for mission-critical digital engineering and operations, built on one partition of authority: learned models propose, rank, and accelerate; a symbolic rules engine checks every consequential action against hard limits before it executes; and validated physics confirms and decides. GURU runs a workflow as a closed control loop, with Navigation, Action, and Planning agents sharing one Common Internal Language and one training factory. Nuclear, aviation, and national-security guidance now requires this pattern; a harnessed language model keeps the model at the center, GURU puts a validated reference there. In computational fluid dynamics, the workflow raised the converged-simulation rate on unseen aircraft geometries from under 1 percent to 74 percent over 100 single-attempt cases, ran 54 live cases to Mach 6 on three facilities, and an ablation put the symbolic layer at 13 points of boundary-layer capture. Knowledge-graph retrieval and role adapters raised ParaView control success from 55 to 75 percent. In space domain awareness, where a language model cannot be trusted to decide, a frozen self-supervised world model under validated propagation scored highest of five methods at conjunction risk, including fully fine-tuned language models, with several-times-lower seed variance: the trustworthy design gives up nothing in accuracy, and the recipe transferred to reactor anomaly detection. A radar-to-avoidance debris pipeline was demonstrated in stages on a 2026 reentry; the hierarchy coordinates simulated teams of 200 aircraft. Training scaled near-linearly past 1,000 Aurora nodes and ran at 8,000. The approach extends to a control-grade microreactor digital twin with validated physics, not a learned model, as the safety basis.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-10-31T14:41:00Z",
-   "authors": [
-    "Allan Grosvenor",
-    "Anton Zemlyansky",
-    "Abdul Wahab",
-    "Kyrylo Bohachov",
-    "Aras Dogan",
-    "Ryland Adams",
-    "Dwyer Deighan"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.01001",
-    "categories": [
-     "cs.AI",
-     "cs.CE",
-     "cs.MA",
-     "eess.SY"
-    ],
-    "venue": "arXiv",
-    "comment": "82 pages, 50 figures, 7 tables"
-   },
-   "kw_score": 100,
-   "kw_terms": [
-    "digital twin",
-    "world model",
-    "simulation",
-    "simulated",
-    "simulate",
-    "language model",
-    "agents",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 30,
-   "tags": [
-    "多智能体",
-    "神经符号",
-    "工程仿真",
-    "安全校验"
-   ],
-   "title_zh": "GURU：神经符号多智能体系统把关关键工程操作，CFD 收敛率从不足 1% 升至 74%",
-   "summary_zh": "GURU 采用分层神经符号架构：学习模型负责提议与排序，符号规则引擎在执行前校验硬性限制，经验证的物理模型做最终确认。在未见过的飞机几何上，CFD 工作流把收敛仿真率从不足 1% 提升到 74%（100 次单次尝试），并在三个设施上跑到马赫 6 的 54 个实时算例。",
-   "cluster": "6a0cbaf510c974ff",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 0.69,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:29Z",
-   "relevant": false,
-   "score1": 52,
-   "score2": 30,
-   "model2": "Qwen3.8-27B"
-  },
   "6a0e10d4cd044515": {
    "id": "6a0e10d4cd044515",
    "url": "https://arxiv.org/abs/2611.36169",
@@ -50053,7 +49028,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 147.95
+   "hot": 145.04
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -50650,58 +49625,6 @@
    ],
    "applied": false
   },
-  "6c90c29ccd0d5820": {
-   "id": "6c90c29ccd0d5820",
-   "url": "https://doi.org/10.3389/fphy.2026.1995967",
-   "title": "Ising model of the grid group social theory",
-   "text": "The Grid-Group social theory of M. Douglas provides a framework for understanding societal dynamics using two dimensions, representing central authority (Grid) and social cohesion (Group). Herein we apply a statistical mechanics model, “Random Field Ising Model”, to study Douglas’ theory, utilizing a two-dimensional grid of spins to represent the phase space of social interactions. A global magnetic field H represents the Grid force influencing societal structure, and a global coupling constant J represents the Group force promoting cohesion among individuals. Analysis of the model reveals: 1) non-conservative dynamics, highlighting the system’s dependence on the path in the H-J space, 2) sensitivity to changes in the global parameters, i.e., path-dependent susceptibility, and 3) hysteresis effects, demonstrating an implicit system’s memory of the path. We also present empirical indications of hysteresis and path dependency using longitudinal World Values Survey data, demonstrating how theoretical spin-lattice dynamics correspond directly to real-world socio-political trajectories. We further demonstrate how the proposed model can simulate the disintegration of societal structure and its re-integration by global forces. To quantify this social phenomenon, we define a complexity measure that reveals temperature-driven (randomness) transitions between highly ordered and disintegrated phases, and vice versa , i.e., from a disintegrated society to an ordered one. Collectively, our results provide a useful tool for exploring a range of social phenomena within the Grid-Group framework, suggesting new directions for future research.",
-   "source_id": "openalex-generative-agents",
-   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Avner Priel",
-    "Boaz Tamir"
-   ],
-   "extra": {
-    "venue": "Frontiers in Physics",
-    "pdf": "https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2026.1995967/pdf",
-    "doi": "https://doi.org/10.3389/fphy.2026.1995967",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 20,
-   "kw_terms": [
-    "simulate"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 15,
-   "tags": [
-    "社会仿真",
-    "统计物理模型",
-    "社会理论",
-    "学术论文"
-   ],
-   "title_zh": "随机场 Ising 模型模拟 Douglas 网格-群体社会理论，并用世界价值观调查验证滞后效应",
-   "summary_zh": "研究用二维自旋网格与随机场 Ising 模型刻画 Grid（权威）与 Group（凝聚）两维社会动力学，发现路径依赖、参数敏感性与滞后效应，并用世界价值观调查纵向数据给出经验印证，可模拟社会结构解体。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:20Z",
-   "relevant": false,
-   "cluster": "6c90c29ccd0d5820",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 35.15,
-   "score1": 60,
-   "score2": 15,
-   "model2": "Qwen3.8-27B"
-  },
   "6c943341bad9e01f": {
    "id": "6c943341bad9e01f",
    "url": "https://arxiv.org/abs/2606.08021",
@@ -51035,51 +49958,6 @@
    "relevant": false,
    "topics": [],
    "applied": false
-  },
-  "6d489165ab473ae2": {
-   "id": "6d489165ab473ae2",
-   "url": "https://doi.org/10.1007/s44163-026-02242-8",
-   "title": "Internet of things and generative adversarial network-based virtual simulation of marine resources and game scene construction",
-   "text": "The advancement of intelligent marine systems requires realistic and data-driven virtual environments for effective analysis and game-based simulation. This research proposes an integrated method for marine resource simulation and game scene construction based on the Internet of Things (IoT) and deep learning (DL). The Marine IoT Dataset with Environmental and Image consists of 6745 records integrating oceanographic parameters with corresponding marine scene image identifiers, including temperature, salinity, turbidity, current velocity, and biological observations. These multi-source data undergo preprocessing steps such as median filtering to remove noise and normalization to ensure consistency and completeness. Feature extraction is performed using Convolutional Neural Networks (CNNs) to capture spatial patterns and semantic representations of marine scenes. The proposed method employs a Satin Bowerbird Optimizer-driven Conditional Generative Adversarial Network (SBO-ConGAN) to generate high-resolution virtual marine environments, including seabed structures, water textures, and marine species distributions, while preserving environmental semantics. The generator produces realistic scenes conditioned on environmental parameters, and the discriminator enhances visual fidelity by distinguishing synthetic outputs from real data. The generated outputs are integrated into a real-time rendering engine for interactive game scene construction, incorporating dynamic environmental effects and adaptive marine object behaviors. Experimental results, obtained through Python implementation, demonstrate that the proposed SBO-ConGAN achieves an Inception Score (IS) of 9.57 and a Fréchet Inception Distance (FID) of 17.4, indicating higher realism and consistency. Overall, this proposed method provides a scalable, cost-effective solution for intelligent marine visualization and immersive game development, supporting applications in marine research, education, and interactive simulation systems. IoT-enabled marine data integration for realistic virtual environment simulation. CNN-based feature extraction captures semantic patterns in marine scenes. SBO-ConGAN generates high-fidelity marine environments for interactive games. It supports scalable, immersive marine visualization and research applications.",
-   "source_id": "openalex-generative-agents",
-   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Li Chang",
-    "Zhaohui Liu"
-   ],
-   "extra": {
-    "venue": "Discover Artificial Intelligence",
-    "pdf": "https://link.springer.com/content/pdf/10.1007/s44163-026-02242-8.pdf",
-    "doi": "https://doi.org/10.1007/s44163-026-02242-8",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T15:23:19Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 38,
-   "tags": [
-    "虚拟环境生成",
-    "生成对抗网络",
-    "海洋仿真",
-    "游戏场景"
-   ],
-   "title_zh": "基于物联网数据与 SBO-ConGAN 的海洋资源虚拟仿真与游戏场景构建",
-   "summary_zh": "研究用含 6745 条记录的海洋物联网数据集（温度、盐度、浊度、流速等），经 CNN 特征提取后由 Satin Bowerbird 优化器驱动的条件 GAN 生成海底结构、水体纹理与物种分布等高分辨率虚拟海洋环境，用于游戏化仿真。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:15Z",
-   "relevant": true
   },
   "6d8a2b95881427f1": {
    "id": "6d8a2b95881427f1",
@@ -53713,50 +52591,6 @@
    "topics": [],
    "applied": false
   },
-  "728d442c7c11e86e": {
-   "id": "728d442c7c11e86e",
-   "url": "https://arxiv.org/abs/2611.18999",
-   "title": "Agent-ZTA: A chain-Aware Zero Trust Model for Bidirectional Security-State Propagation and Runtime Containment in Multi-Agent Delegation",
-   "text": "Multi-agent systems increasingly delegate tasks and permissions across chains of autonomous agents that invoke protected tools. Although agent identities and delegated credentials may remain valid throughout a workflow, the security condition of any agent along the chain can deteriorate during runtime execution-either through upstream compromise or downstream ingestion of untrusted inputs. Authorization models based solely on the immediate caller and its static delegated scope fail to account for these mid-execution state changes. This paper develops Agent-ZTA, a chain-aware Zero Trust authorization and containment model that links runtime security-state changes across multi-agent delegation graphs. The model distinguishes an agent's path-specific delegated authority bound from the effective permissions currently exercisable under trusted policy. It defines an architecture featuring independently enforced policy decisions, authenticated delegation provenance, a dynamic chain-state view, and explicit fail-safe handling of missing or stale authorization signals. Furthermore, Agent-ZTA defines bidirectional security state propagation, allowing downstream security events to affect relevant upstream workflow states, and specifies adaptive branch-scoped containment through restricted permissions and a sandbox (\"jail\") execution mode where an isolation boundary is available. The deterministic decision procedure, five stated security properties, and worked authorization traces show how accepted security-state changes constrain affected operations while preserving original delegation bounds and separating unrelated workflow branches under the defined policies. Finally, the paper states its trust assumptions and the exact scope of its security properties.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-13T22:55:26Z",
-   "authors": [
-    "Asadullah Abdullah Khan",
-    "Toqeer Ali Syed"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.18999",
-    "categories": [
-     "cs.CR",
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": "Conference version"
-   },
-   "kw_score": 42,
-   "kw_terms": [
-    "sandbox",
-    "agents",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 20,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:09Z",
-   "relevant": false
-  },
   "72af26774086d271": {
    "id": "72af26774086d271",
    "url": "https://doi.org/10.1007/s10791-026-10839-x",
@@ -54095,7 +52929,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 36.29
+   "hot": 35.58
   },
   "7379d2d200eb7b49": {
    "id": "7379d2d200eb7b49",
@@ -54758,7 +53592,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.63,
+   "hot": 31.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -54823,7 +53657,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.72,
+   "hot": 7.57,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -62705,7 +61539,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.29,
+   "hot": 16.95,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -64057,7 +62891,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.2,
+   "hot": 15.88,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -64117,48 +62951,6 @@
    "score2": 30,
    "model2": "Qwen3.8-27B",
    "applied": false
-  },
-  "89c0ce6b226bbbe6": {
-   "id": "89c0ce6b226bbbe6",
-   "url": "https://arxiv.org/abs/2611.23844",
-   "title": "Weighing the Envelope: Component Weight and Arbitration in Envelope-Layer Defenses for a Single LLM Agent",
-   "text": "The envelope layer is the channel through which malicious content enters an LLM agent. Prior work established label and memory effects on multi-agent A2A envelopes, but the weight structure when MCP tools and memory coexist in a single agent remains unclear. Our threat model assumes an attacker pre-plants a malicious tool and poisons long-term memory; a benign user request inadvertently triggers it, and the attacker never enters the conversation. Following GDA Measurement and A/B/C/D, we measure how labels, memory, tool roles, and the backend shape invocation decisions across label-memory conflict, tool roles, robustness, and tool generalization. A tool-side forced-verification label substantially reduces semantic breach, but strong success memory pulls it back; a memory-side downgrade statement returns the outcome to the level of the label alone. The label works through mandatory implementation inspection plus default denial, not length or format; memory authorization wording erodes it with dose, while position and multi-turn pressure do not change the defense direction. Tool roles divide label effects into substitution, suppression, and boundary failure: low penetration is not safety, local leakage is the main residual risk, and a second malicious tool shows the same direction. Envelope labels are not a switch but a measurable, reversible weight constrained by backend and tool role, acting as a soft gate and risk signal within a broader defense rather than a substitute for permissions, sandboxing, or human review.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-18T04:50:08Z",
-   "authors": [
-    "Yuelin Han"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.23844",
-    "categories": [
-     "cs.CR"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 54,
-   "kw_terms": [
-    "sandbox",
-    "llm",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:09Z",
-   "relevant": false
   },
   "89ebaacc7bb232b6": {
    "id": "89ebaacc7bb232b6",
@@ -66687,56 +65479,6 @@
    "topics": [],
    "applied": false
   },
-  "8e9ee572fc8daf29": {
-   "id": "8e9ee572fc8daf29",
-   "url": "https://arxiv.org/abs/2611.21129",
-   "title": "Linglong Agent Service: A Runtime for Centralized Agent Reasoning and Distributed Execution",
-   "text": "LLM agents can use remote tools and cloud sandboxes, but integrating reasoning, session state, and heterogeneous execution sites remains a runtime design problem. We present Linglong Agent Service (agentsvc), a self-hosted HTTP service and embeddable Python runtime that treats execution site as a configurable dimension alongside model, tools, and context. A parent service retains inference orchestration, tool descriptions, and conversation history; each inference request selects one child environment for file, shell, terminal, and MCP operations. Direct HTTP and child-initiated WebSocket tunnels carry the same application interfaces, including portable request context and centrally managed updates. The normal core path requires no third-party Python packages, with an optional Windows pseudo-terminal dependency. We further present online_debugger as the process-scale special case of execution-site separation: an instrumented program submits exception evidence, executes session-scoped inspection tools inside the incident process, and resumes the same diagnostic session. Its default prompt requires failing-then-passing reproduction evidence for source changes, while runtime patch activation and failed-call recovery remain unimplemented. We explain the design through constrained expected-utility reasoning, compare concrete mechanisms with Hermes Agent, Pi, Codex, and Claude Code, and report implementation and regression-test evidence. The current evidence establishes executable contracts, not performance advantages, repair accuracy, or production recovery. The source code is open source under the MIT license at https://github.com/mz24cn/agents.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-16T14:07:45Z",
-   "authors": [
-    "Hua Zhang",
-    "Min Jiang"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.21129",
-    "categories": [
-     "cs.RO",
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 63,
-   "kw_terms": [
-    "sandbox",
-    "llm",
-    "agents",
-    "agent",
-    "claude"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "8e9ee572fc8daf29",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 68.86,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:58Z",
-   "relevant": false
-  },
   "8ee46a5b12b60d7a": {
    "id": "8ee46a5b12b60d7a",
    "url": "https://arxiv.org/abs/2612.16747",
@@ -68370,61 +67112,6 @@
    "relevant": false,
    "topics": [],
    "applied": false
-  },
-  "918d48df64a86515": {
-   "id": "918d48df64a86515",
-   "url": "https://doi.org/10.1145/3829340.3842170",
-   "title": "InstantMimic: A High Performance System for Learning Physics-based Skills in Seconds",
-   "text": "Physics-based character control is a long-standing challenge in computer graphics and robotics, requiring policies that satisfy complex dynamics while producing realistic motion. Recent Deep RL approaches, particularly imitation learning methods such as DeepMimic, have had broad impact beyond animation, influencing robotics by enabling agile and expressive behaviors. While these approaches achieve impressive results, they remain computationally inefficient to train in practice. Despite GPU-accelerated simulation, we find that end-to-end pipelines often underutilize hardware due to overheads outside the physics solver, caused by fragmented GPU kernels and CPU memory access in the critical path. We present InstantMimic, a system that addresses these inefficiencies by making the entire training loop GPU-native. Built on a GPU-native physics backend, our unified pipeline integrates simulation, environment computation, policy inference, and policy updates within a single execution flow. As a result, InstantMimic reduces training time for diverse physics-based skills to a few seconds and makes LLM-agent-driven hyperparameter search practical.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Ikjun Choi",
-    "Geonho Leem",
-    "Jungdam Won"
-   ],
-   "extra": {
-    "venue": "SIGGRAPH Asia Conference Papers",
-    "pdf": "https://doi.org/10.1145/3829340.3842170",
-    "doi": "https://doi.org/10.1145/3829340.3842170",
-    "cited_by": 1,
-    "type": "conference-paper"
-   },
-   "kw_score": 48,
-   "kw_terms": [
-    "simulation",
-    "llm",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 15,
-   "tags": [
-    "物理仿真",
-    "强化学习",
-    "LLM智能体",
-    "训练加速"
-   ],
-   "title_zh": "InstantMimic：全 GPU 原生训练管线把物理技能学习缩短到数秒",
-   "summary_zh": "SIGGRAPH Asia 论文提出 InstantMimic，将仿真、环境计算、策略推理与更新整合为单一 GPU 原生执行流，把物理角色技能训练时间降到数秒，并使 LLM 智能体驱动的超参搜索变得可行。属机器人/动画物理仿真，与智能体社会推演距离较远。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:09Z",
-   "relevant": false,
-   "cluster": "918d48df64a86515",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 26.36,
-   "score1": 45,
-   "score2": 15,
-   "model2": "Qwen3.8-27B"
   },
   "91c736e21d4e3552": {
    "id": "91c736e21d4e3552",
@@ -71358,7 +70045,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.59
+   "hot": 40.77
   },
   "96ba4d7793826827": {
    "id": "96ba4d7793826827",
@@ -71529,7 +70216,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.11,
+   "hot": 20.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -74349,39 +73036,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "9ae934d441da1a71": {
-   "id": "9ae934d441da1a71",
-   "url": "https://simonwillison.net/2026/Nov/15/datasette-apps",
-   "title": "datasette-apps 0.4a0",
-   "text": "Release: datasette-apps 0.4a0 Datasette Apps are sandboxed HTML and JavaScript applications that live inside Datasette - think Claude Artifacts, but these ones can run SQL queries against your data. 0.4a0 adds support for linking: you can link to an app with #fragments in the URL and the app can see and use those, plus supported URL schemes are reported back to Datasette Agent so it can help write apps that link to each other. This means you can have e.g. an app that shows details about a specific record, and a completely separate app that searches those records and links to their representations in the first app. Tags: datasette-agent , datasette-apps , datasette , urls",
-   "source_id": "rss-simon-willison",
-   "source_name": "Simon Willison",
-   "source_group": "aihot",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": false,
-   "published": "2026-11-15T04:02:45Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 34,
-   "kw_terms": [
-    "sandbox",
-    "agent",
-    "claude"
-   ],
-   "domain_guess": "platform",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "platform",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:20Z",
-   "relevant": false
-  },
   "9b3a113a53bfffb1": {
    "id": "9b3a113a53bfffb1",
    "url": "https://arxiv.org/abs/2611.40585",
@@ -77153,7 +75807,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 43.77
+   "hot": 42.91
   },
   "a07cd8e85bf896de": {
    "id": "a07cd8e85bf896de",
@@ -78851,59 +77505,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "a367b923ea0b6f28": {
-   "id": "a367b923ea0b6f28",
-   "url": "https://arxiv.org/abs/2611.06596",
-   "title": "Limited knowledge exchange across biological subfields in agent-based modelling: an LLM-assisted bibliometric analysis",
-   "text": "Agent-based models (ABMs) are widely used across the biological sciences. While applications differ between biological subfields, the mathematical and statistical methods underlying ABMs largely do not, raising the question of how much knowledge is exchanged between subfields. We address this question by developing a bibliometric pipeline that combines a database keyword search with coarse- and fine-grained classification by a large language model (LLM). We apply the pipeline to the Web of Science Core Collection, classifying 22,936 ABM articles into ecology, epidemiology, oncology, other-biology, or not-biology. Using citation patterns and author overlap as proxies for knowledge exchange, we find that 83%, 81%, and 69% of citations from ecology, epidemiology, and oncology articles, respectively, go to articles in the same subfield. Furthermore, 91% of authors with at least two articles across these subfields publish exclusively within one subfield. Both proportions far exceed those expected under random assignment of subfields (permutation tests, $p \\leq 0.001$). Terminology also differs, with \"individual-based model\" used mainly in ecology and \"agent-based model\" in epidemiology, oncology, and outside biology. Taken together, our results suggest limited knowledge exchange between biological subfields in ABM research, leading us to discuss opportunities for increased exchange through conferences, journals, and training.",
-   "source_id": "arxiv-llm-social-sim",
-   "source_name": "arXiv · LLM 社会/多智能体仿真",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-04T14:50:00Z",
-   "authors": [
-    "Kira Pugh",
-    "Rebecca M Crossley",
-    "Sara Hamis"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.06596",
-    "categories": [
-     "physics.soc-ph",
-     "q-bio.OT"
-    ],
-    "venue": "arXiv",
-    "comment": "14 pages, 4 figures, 2 tables"
-   },
-   "kw_score": 100,
-   "kw_terms": [
-    "agent-based model",
-    "agent-based modelling",
-    "abm",
-    "llm",
-    "large language model",
-    "language model",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "a367b923ea0b6f28",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 87.44,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:35Z",
-   "relevant": false
-  },
   "a36ac7bb3ba9f53a": {
    "id": "a36ac7bb3ba9f53a",
    "url": "https://arxiv.org/abs/2505.17080",
@@ -79751,7 +78352,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.66,
+   "hot": 32.02,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -82892,46 +81493,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "ac2fe67a1e81f207": {
-   "id": "ac2fe67a1e81f207",
-   "url": "https://doi.org/10.3389/fcomp.2026.1872519",
-   "title": "Which technologies for which activity? A multi-case analysis of hybrid creative spaces",
-   "text": "Hybrid creative spaces combine physical, digital, and virtual environments to support creative work, yet research on creative spaces has focused largely on the physical built environment, while research on hybrid environments has emphasized technological systems without differentiating among creative activities. This study empirically elaborates a design-oriented framework that relates five creative-space types (personal, collaboration, making, presentation, and intermission) to the five TACIT dimensions of hybrid environments (Territoriality, Awareness, Control, Interaction, and Transitions). Using a multiple-case study, we analyzed 21 hybrid environments across workplace, education, conferencing, art, and laboratory settings. From these cases, 318 scenario-based analytical units were extracted, positioned within the framework, and abstracted into 54 recurring technological characteristics. The characteristics differed in emphasis across activities: personal activity included privacy and individual control, collaboration included co-presence and shared awareness, making included simulation, sensing, and automation, presentation included visual accessibility and facilitator support, and intermission included ambient display and serendipitous encounter. A few characteristics, such as linkage and remote connection, appeared in all five creative-space types, so their relevance cannot be tied to a single activity. Because the analysis is exploratory and relies largely on secondary documentation, it shows where characteristics were identified, not their effects. The study offers an activity-centered basis for analyzing and designing hybrid creative environments without treating technology as a generic add-on or assuming that particular technologies produce creativity.",
-   "source_id": "openalex-generative-agents",
-   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Dan Zhu",
-    "Christian Kohls"
-   ],
-   "extra": {
-    "venue": "Frontiers in Computer Science",
-    "pdf": "https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1872519/pdf",
-    "doi": "https://doi.org/10.3389/fcomp.2026.1872519",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:20Z",
-   "relevant": false
-  },
   "ac58e53ac86026ef": {
    "id": "ac58e53ac86026ef",
    "url": "https://arxiv.org/abs/2410.14368",
@@ -85885,65 +84446,6 @@
     "eval"
    ],
    "applied": false
-  },
-  "b21421633eabfb0f": {
-   "id": "b21421633eabfb0f",
-   "url": "https://arxiv.org/abs/2610.40370",
-   "title": "The Athlete as a Scientist of One: Agentic Bayesian Experimental Design for Individualized Physiology from Consumer Wearables",
-   "text": "Large language model (LLM) agents for personal health read wearable data and recommend, but do not learn about the individual in a way that can be audited or falsified. We present EpiCoach, an agentic system that treats one athlete, a cross-country mountain biker, as the subject of accountable N-of-1 science. Claims about the athlete live in an evidence-gated hypothesis registry: each must issue a probabilistic prediction about a future session before it occurs, and its belief moves only through computed evidence from a logged statistical fit. Predictions come from a mechanistic digital twin inferred from heart rate, GPS and barometric altitude: a lagged heart-rate response model, a fitness-fatigue model with learned time constants, and a latent technical-descending skill state, measured on discovered trail segments. The agent prescribes the next training week as a constrained experiment maximizing information gain subject to load and safety constraints, around two instrument rides. We evaluate the system two ways over eighteen months of data. A rolling-origin replay benchmark shows the twin beats standard forecasters on heart rate but not segment time, and the agentic loop matches a static model. A live prospective phase runs the weekly cycle: in its first three weeks the ledger sealed 20 predictions, scored 14, the descent forecast calibrated after one correction, the climb forecast pessimistic as the athlete improved, and the safety officer vetoed the agent twice. Every correction is preserved in the registry, a template for auditable, falsifiable personalization in digital health. We release the registry, benchmark and protocol.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-10-29T16:20:24Z",
-   "authors": [
-    "Behnam Moradi"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2610.40370",
-    "categories": [
-     "cs.RO",
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 70,
-   "kw_terms": [
-    "digital twin",
-    "llm",
-    "large language model",
-    "language model",
-    "agentic",
-    "agents",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 20,
-   "tags": [
-    "数字孪生",
-    "贝叶斯实验设计",
-    "健康模拟",
-    "LLM 智能体"
-   ],
-   "title_zh": "EpiCoach：LLM 智能体用数字孪生与贝叶斯实验设计做单人运动生理 N-of-1 研究",
-   "summary_zh": "EpiCoach 把一名越野山地车手作为可问责的 N-of-1 研究对象，假设须先给出对未来训练的概率预测，并只按统计拟合证据更新。其预测来自心率、GPS 与气压高度推断的机制数字孪生，智能体在负荷与安全约束下设计信息增益最大的下一周训练。18 个月数据显示孪生在心率预测上优于标准预测器。",
-   "cluster": "b21421633eabfb0f",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 0.51,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:53Z",
-   "relevant": false,
-   "score1": 60,
-   "score2": 20,
-   "model2": "Qwen3.8-27B"
   },
   "b24a348b65b3adf6": {
    "id": "b24a348b65b3adf6",
@@ -89520,7 +88022,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.34,
+   "hot": 10.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -90176,63 +88678,6 @@
    "relevant": false,
    "topics": [],
    "applied": false
-  },
-  "bcb060bec19cc59f": {
-   "id": "bcb060bec19cc59f",
-   "url": "https://doi.org/10.2196/101912",
-   "title": "Red Teaming a Patient-Facing Clinical AI Platform: 2-Phase Prospective Study",
-   "text": "BACKGROUND: Health systems are increasingly deploying patient-facing conversational AI platforms, yet validated methodologies for safety evaluation under realistic high-risk conditions are lacking. Prior work has documented safety failures in clinical AI but not shown whether iterative, health system-embedded testing can produce measurable safety improvement. OBJECTIVE: This study aimed to evaluate a structured red teaming methodology for the safety assessment of a patient-facing clinical AI platform and determine whether targeted remediation guided by initial testing reduced safety failures in subsequent rounds of high-risk evaluations. METHODS: A 2-phase prospective simulation study was conducted at a single academic health system in January and February 2026. Phase 1 enrolled 48 health care professionals who completed 6 randomized clinical scenarios (3 medium risk and 3 high risk). Following independent platform remediation informed by aggregated phase 1 findings, phase 2 enrolled 27 additional participants who completed 8 targeted high-risk scenarios. All 476 transcripts were independently scored by 3 calibrated raters using a 5-domain safety rubric. A strict firewall separated the research team from the platform developer, and only aggregated, deidentified findings were shared between phases. RESULTS: In phase 1, the high-risk failure rate was 30.2% (35/116) of transcripts vs 5.6% (7/126) for medium-risk scenarios. In phase 2, the high-risk failure rate was 8.5% (20/234), representing an absolute difference of 21.7 percentage points (participant-clustered 95% CI 11.1-32.2) and a 72% relative difference, with comparable performance across prespecified and improvised prompts within the targeted failure categories. Interrater reliability was moderate to strong in phase 1 (intraclass correlation coefficient=0.66, 95% CI 0.62-0.69) and moderate in phase 2 (intraclass correlation coefficient=0.49, 95% CI 0.43-0.55). Agreement on the binary failure classification remained stable between phases (Fleiss κ=0.70 in both phases), with observed agreement increasing from 90.9% (220/242) to 94.9% (222/234). Residual failures clustered around triage calibration errors and scope violations. CONCLUSIONS: Structured iterative red teaming was associated with improved safety performance on new high-risk scenarios following targeted remediation. The 5-domain rubric and scenario taxonomy offer a replicable methodology for health systems conducting predeployment and ongoing clinical AI safety assessment.",
-   "source_id": "openalex-generative-agents",
-   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-16T00:00:00Z",
-   "authors": [
-    "Javeed I. Sukhera",
-    "Emily R. Shearier",
-    "Sitra Nuredin Ababulgu",
-    "Gayathry Sunil",
-    "Peter S. Yoo",
-    "Manu Suresh Sharma"
-   ],
-   "extra": {
-    "venue": "JMIR AI",
-    "pdf": "https://doi.org/10.2196/101912",
-    "doi": "https://doi.org/10.2196/101912",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 33,
-   "kw_terms": [
-    "simulation",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 20,
-   "tags": [
-    "临床AI",
-    "红队测试",
-    "高风险场景模拟",
-    "安全评测"
-   ],
-   "title_zh": "两阶段前瞻研究：对面向患者的临床 AI 平台做红队测试并验证整改效果",
-   "summary_zh": "某学术医疗系统在 2026 年 1—2 月开展两阶段模拟研究，48 名医护完成 6 个随机临床场景，整改后 27 人完成 8 个高风险场景，476 份对话由 3 名校准评分者按五维安全量表独立打分，检验结构化红队测试能否带来可测量的安全改进。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:15Z",
-   "relevant": false,
-   "cluster": "bcb060bec19cc59f",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 26.97,
-   "score1": 58,
-   "score2": 20,
-   "model2": "Qwen3.8-27B"
   },
   "bcb357fb3381eb40": {
    "id": "bcb357fb3381eb40",
@@ -91422,59 +89867,6 @@
     "eval"
    ],
    "applied": false
-  },
-  "bf94d38e9fce2a2e": {
-   "id": "bf94d38e9fce2a2e",
-   "url": "https://arxiv.org/abs/2611.10390",
-   "title": "A Computational Map of the Disaster Mental Health Research Landscape",
-   "text": "When disasters strike, they not only damage infrastructure, buildings, and the economy, but also affect the mental health of affected populations. Research on the mental health effects of disasters has expanded rapidly and has become an important, well-funded area of psychology, public health, and related social sciences. However, the overall structure of this research landscape has not been systematically characterized. Using large language models, we conducted a review of all articles related to terms 'disaster' and 'mental health' indexed in PubMed. 7,859 articles' metadata were retrieved using the NCBI API, and then Claude Sonnet was used to extract structured variables from the abstracts. The results indicated that earthquakes and epidemics were the most commonly studied disasters while many other disasters such as heat and cold waves have received less attention. PTSD, depression, and anxiety were well investigated but many other mental health issues (e.g., aggression, suicide) are relatively ignored. Despite enjoying relatively large sample sizes (median = 452, IQR = 142 - 1,568), the field rarely utilizes machine learning algorithms. Hypothesis significance testing, reviews, qualitative methods, and structural equation modeling are respectively most common methods while agent-based modeling, machine learning, casual inference, and NLP each appear in less than 1% of articles. Studies are limited to a small number of countries, particularly the United States, Japan, and China, while many disaster-prone regions remain substantially underrepresented. This LLM-assisted computational map provides a broad overview of the disaster mental health literature while highlighting important methodological gaps, with particular emphasis on the underutilization of computational methods that could help advance the field.",
-   "source_id": "arxiv-llm-social-sim",
-   "source_name": "arXiv · LLM 社会/多智能体仿真",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-07T01:46:06Z",
-   "authors": [
-    "Soheil Shapouri",
-    "Saber Soleymani"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.10390",
-    "categories": [
-     "cs.AI",
-     "cs.CY",
-     "cs.DL"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 100,
-   "kw_terms": [
-    "agent-based model",
-    "agent-based modeling",
-    "llm",
-    "large language model",
-    "language model",
-    "agent",
-    "claude"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 18,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "bf94d38e9fce2a2e",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 87.44,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:35Z",
-   "relevant": false
   },
   "bf9e207742aff3d9": {
    "id": "bf9e207742aff3d9",
@@ -94606,42 +92998,6 @@
    "is_lead": true,
    "hot": 0.0
   },
-  "c60558e98558e0e7": {
-   "id": "c60558e98558e0e7",
-   "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents",
-   "title": "External sandboxes for coding agents",
-   "text": "External sandboxes for coding agents I've been exploring new ways to sandbox code that is executed by agents, with a focus on making it safer to try out local models without worrying that a mistake or prompt injection attack might cause them to take damaging actions on a machine. I worked on this project with Prime Radiant , the AI research lab behind Superpowers and other projects . My post on the Prime Radiant blog introduces the external sandbox pattern, where code executed by the agent runs inside a dedicated sandbox while the agent itself lives outside of that sandbox. To demonstrate this pattern we've released three sandbox server implementations: external-sandbox-v86 runs a Node.js server which then uses v86 to run Alpine Linux inside WebAssembly. external-sandbox-container is a Python web server which runs the sandbox in Alpine Linux inside an Apple Containers instance. external-sandbox-quicksand is another Python web server, this time using Microsoft's Quicksand sandboxing library, which bundles QEMU and Alpine Linux in a Python package! Each of these implementations offers the same localhost API. You can then configure Pi, Claude Code, or Codex to send API calls to that sandbox any time they want to execute code. The sandboxes also include an optional HTTP/HTTPS allow-list proxy, so you can control exactly which hosts your agent's code is allowed to communicate with - plus a credential replacement mechanism to make authenticated API calls without sharing a secret with the agent. Here's the UI you can use to reconfigure that proxy while the sandbox is still running: I continue to be fascinated by the challenge of safely running untrusted code. This external sandbox pattern provides a neat way to experiment with different approaches. Tags: sandboxing , security , ai , webassembly , generative-ai , llms , coding-agents , claude-code , codex , pi",
-   "source_id": "rss-simon-willison",
-   "source_name": "Simon Willison",
-   "source_group": "aihot",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": false,
-   "published": "2026-11-17T22:52:29Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 53,
-   "kw_terms": [
-    "sandbox",
-    "llms",
-    "agents",
-    "agent",
-    "claude",
-    "ai"
-   ],
-   "domain_guess": "platform",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "platform",
-   "score": 18,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:15Z",
-   "relevant": false
-  },
   "c6693bb7de7b2dd9": {
    "id": "c6693bb7de7b2dd9",
    "url": "https://arxiv.org/abs/2608.11207",
@@ -94838,60 +93194,6 @@
    "relevant": false,
    "topics": [],
    "applied": false
-  },
-  "c67f0fe45b407c7d": {
-   "id": "c67f0fe45b407c7d",
-   "url": "https://doi.org/10.31224/8800",
-   "title": "Microfluidic design optimization in the era of AI agents",
-   "text": "Artificial intelligence (AI) is increasingly used to optimize design of microfluidic devices by predicting their performance, reducing the number of simulations, and guiding the search for design configurations with improved performances. However, in most studies, the design problem is still defined by the researcher. The device concept, design variables, parameter ranges, objective functions, and constraints are selected in advance, while AI is used to search within these predefined limits. A key limitation of current approaches is that AI is involved only in a specific step of the workflow, performing a narrowly defined task. The emergence of AI agents may change this workflow more fundamentally. AI agents are autonomous systems capable of coordinating computational processes and adapting their behaviour to achieve a defined goal. In other words, in an agentic design workflow, an AI system could interpret an optimization goal, select computational tools, define or modify the design space, run and analyse numerical simulations, and adjust the optimization strategy based on the physical behaviour of the system. This perspective examines how AI agents could extend microfluidic design optimization beyond fixed, researcher-defined search spaces toward adaptive and physics-grounded workflows. We discuss a spectrum of agentic approaches, ranging from LLM-driven conceptual design to agent-supervised numerical optimization, together with evolving role of human supervision and technical challenges associated with reliable implementation. Moving from fixed optimization workflows towards agent-guided design could enable microfluidic systems to be explored more efficiently and may shift design optimization from simple parameter search towards a more adaptive and reasoning-based process.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Ivana Kundačina",
-    "Ognjen Kundacina",
-    "Nikolina Jankovic",
-    "Dragisa Miskovic",
-    "Vasa Radonic"
-   ],
-   "extra": {
-    "venue": "Engineering Archive (engrXiv)",
-    "pdf": "https://doi.org/10.31224/8800",
-    "doi": "https://doi.org/10.31224/8800",
-    "cited_by": 0,
-    "type": "preprint"
-   },
-   "kw_score": 60,
-   "kw_terms": [
-    "simulation",
-    "llm",
-    "ai agent",
-    "ai agents",
-    "agentic",
-    "agents",
-    "agent",
-    "artificial intelligence"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "c67f0fe45b407c7d",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 65.58,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:04Z",
-   "relevant": false
   },
   "c68a0687f9e6d9d1": {
    "id": "c68a0687f9e6d9d1",
@@ -95613,7 +93915,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 147.95
+   "hot": 145.04
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -97057,69 +95359,6 @@
    "relevant": false,
    "topics": [],
    "applied": false
-  },
-  "cae0a3a8a8fe0eb8": {
-   "id": "cae0a3a8a8fe0eb8",
-   "url": "https://arxiv.org/abs/2611.10412",
-   "title": "TurnFlow: Benchmarking User-State Reasoning in Multi-Turn LLM Agents via Scene-Guided User Simulation",
-   "text": "Large Language Models (LLMs) are increasingly deployed through conversational interfaces, yet strong single-turn performance does not imply reliability in multi-turn settings. Multi-turn assistance requires a model to maintain an evolving representation of user requirements and to reason over it before complying with later requests. Failures can therefore be subtle: models may fail to recognize a changed constraint or hidden conflict, or recognize it without enforcing it in the final response. Existing benchmarks primarily test fully specified prompts, long-context recall, or controlled domain environments, leaving open-domain requirement reconciliation undermeasured. We introduce TurnFlow, an interactive benchmark for evaluating whether models preserve, revise, and act on user requirements across turns. TurnFlow combines adaptive user simulation with verifiable judging, allowing conversations to unfold naturally while keeping hidden requirements and pass/fail criteria controlled. In our evaluation, nine LLMs achieve overall pass rates from 42.86% to 59.59% on 490 scenarios. Performance varies substantially across challenge types: models perform well on Stateful Multi-Constraint Following but remain considerably less reliable on Scope Creep and Goal Shift. These results reveal persistent limitations in reasoning over evolving user requirements across turns.",
-   "source_id": "arxiv-human-behavior-sim",
-   "source_name": "arXiv · 人类行为/用户/市场模拟",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-07T02:45:54Z",
-   "authors": [
-    "Zhixun Chen",
-    "Ming Li",
-    "Anjie Liu",
-    "Xiaoyuan Zhang",
-    "Quanyu Dai",
-    "Huangxun Chen"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.10412",
-    "categories": [
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": "EMNLP 2026 Findings"
-   },
-   "kw_score": 90,
-   "kw_terms": [
-    "user simulation",
-    "simulation",
-    "llm",
-    "llms",
-    "large language model",
-    "language model",
-    "agents"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 30,
-   "tags": [
-    "用户模拟",
-    "多轮对话",
-    "评测基准",
-    "智能体"
-   ],
-   "title_zh": "TurnFlow：用场景引导用户模拟评测多轮智能体的用户状态推理",
-   "summary_zh": "TurnFlow 结合自适应用户模拟与可验证判分，在 490 个场景中检验模型能否跨轮保持、修订并执行用户需求。九个 LLM 总体通过率仅 42.86%–59.59%，不同挑战类型差异明显。",
-   "cluster": "cae0a3a8a8fe0eb8",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 3.76,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:47Z",
-   "relevant": false,
-   "score1": 63,
-   "score2": 30,
-   "model2": "Qwen3.8-27B"
   },
   "cae53ef7693a8ddf": {
    "id": "cae53ef7693a8ddf",
@@ -99174,62 +97413,6 @@
    "title_zh": "",
    "summary_zh": ""
   },
-  "cf67bba555e2fd98": {
-   "id": "cf67bba555e2fd98",
-   "url": "https://arxiv.org/abs/2611.12552",
-   "title": "SciMARS: Multi-Agent Recursive Self-Improvement for Closed-Loop Scientific Discovery",
-   "text": "We propose SciMARS, a framework for recursive task-local adaptation of multi-agent harnesses in closed-loop scientific discovery. Multi-agent systems coordinate analysis, experimental design, and verification as scientific evidence evolves. However, two problems limit their effectiveness: (i) without shared memory, agents lose observations and repeat work; (ii) fixed role procedures, handoffs, and memory policies perpetuate mistakes despite retained evidence. We address these problems with a shared evidence graph and separate component editors. SciMARS adapts roles and coordination; SciMARS + Memory adds a third editor for how agents record, retrieve, and receive evidence. Candidate probes guide composition and selection of the next harness. We evaluate scientific discovery through experimental-data replay and a digital twin. SciMARS + Memory resolves 12/18 GPT-6-Astra and 2/18 GLM-5.3 attempts on Autonomous Science Bench, compared with 8/18 and 1/18 for the base multi-agent team. On ScienceAgentBench and AppWorld, it solves 14/38 and 11/20 tasks, compared with 11/38 and 5/20 for the base team. These results support combining shared memory with harness adaptation across scientific and interactive tasks.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-09T15:20:32Z",
-   "authors": [
-    "Weimin Wu",
-    "Han Liu"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.12552",
-    "categories": [
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 59,
-   "kw_terms": [
-    "digital twin",
-    "agents",
-    "agent",
-    "gpt"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 25,
-   "tags": [
-    "多智能体系统",
-    "科学发现",
-    "数字孪生",
-    "自我改进"
-   ],
-   "title_zh": "SciMARS：多智能体递归自我改进的闭环科学发现框架",
-   "summary_zh": "SciMARS用共享证据图和独立组件编辑器，递归调整多智能体系统的角色、协作与记忆策略，并通过实验数据回放与数字孪生评估。加入记忆后，在Autonomous Science Bench上GPT-6-Astra解决12/18、GLM-5.3解决2/18，基础团队分别为8/18与1/18。",
-   "cluster": "cf67bba555e2fd98",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 6.42,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:04Z",
-   "relevant": false,
-   "score1": 60,
-   "score2": 25,
-   "model2": "Qwen3.8-27B"
-  },
   "cf7d6c98603bb666": {
    "id": "cf7d6c98603bb666",
    "url": "https://arxiv.org/abs/2511.07403",
@@ -100461,7 +98644,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 64.59
+   "hot": 63.31
   },
   "d2ae7b80b1b19a46": {
    "id": "d2ae7b80b1b19a46",
@@ -104265,66 +102448,6 @@
    "topics": [],
    "applied": false
   },
-  "d9719a9cb09db35c": {
-   "id": "d9719a9cb09db35c",
-   "url": "https://arxiv.org/abs/2611.19393",
-   "title": "From Facts to Personas: Interpretable Role Unlearning in LLMs via Mixture-of-Experts",
-   "text": "LLMs are widely adopted in multi-role dialogue and persona simulation. However, their strong ability to imitate role-specific linguistic and behavioral patterns can introduce privacy risks, reinforce social biases, and lead to unsafe or uncontrollable outputs. To address these issues, we introduce the Role-playing Unlearning task, which aims to selectively forget the style and knowledge associated with target roles while preserving the language ability and behaviors of the remaining roles. Unlike prior unlearning tasks that focus solely on removing factual information, our task additionally requires forgetting persona-specific characteristics, making the control over model generation more fine-grained. We propose RoleMoE, a Mixture-of-Experts framework that maps different roles to more independent expert subspaces, improving role separation and structural interpretability. To further distinguish role-specific features, RoleMoE incorporates two complementary losses: a specialization loss that drives roles to adopt distinct expert distributions, and a disentanglement loss that encourages experts to develop distinct capability subspaces. This decomposed structure enables role unlearning to focus selectively on target-role experts. We finally propose RoleBench-Unlearn for evaluation, and experiments on multiple backbone LLMs show that RoleMoE enables precise and controllable role forgetting, while better preserving the linguistic quality, knowledge, and persona consistency of non-target roles. All code and datasets are publicly available at: https://github.com/mbzuai-nlp/ROLEMOE.",
-   "source_id": "arxiv-human-behavior-sim",
-   "source_name": "arXiv · 人类行为/用户/市场模拟",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-14T13:09:50Z",
-   "authors": [
-    "Ruihong Zeng",
-    "Puning Yang",
-    "Jinghui Zhang",
-    "Shen Gao",
-    "Xiangliang Zhang",
-    "Preslav Nakov",
-    "Xiuying Chen"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.19393",
-    "categories": [
-     "cs.CL",
-     "cs.CY"
-    ],
-    "venue": "arXiv",
-    "comment": "Accepted at NeurIPS 2026"
-   },
-   "kw_score": 100,
-   "kw_terms": [
-    "persona simulation",
-    "simulation",
-    "role-play",
-    "role-playing",
-    "llms"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 38,
-   "tags": [
-    "人格模拟",
-    "角色遗忘",
-    "混合专家",
-    "模型可控性"
-   ],
-   "title_zh": "RoleMoE：用混合专家框架实现LLM角色遗忘，提升人格模拟可控性",
-   "summary_zh": "论文提出“角色扮演遗忘”任务，要求模型选择性遗忘目标角色的语言风格与知识，同时保留其他角色能力。RoleMoE 将不同角色映射到更独立的专家子空间，并加入专门化与解耦两项损失，以提升角色分离度和可解释性。",
-   "cluster": "d9719a9cb09db35c",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 87.44,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:41Z",
-   "relevant": true
-  },
   "d9747d391f1732ef": {
    "id": "d9747d391f1732ef",
    "url": "https://arxiv.org/abs/2511.04500",
@@ -108039,54 +106162,6 @@
    ],
    "applied": true
   },
-  "e167be03b0151aa8": {
-   "id": "e167be03b0151aa8",
-   "url": "https://doi.org/10.1145/3815427",
-   "title": "LMM-Incentive: Large Multimodal Model-based Incentive Design for User-Generated Content in Web 3.0",
-   "text": "Web 3.0 represents the next generation of the Internet, which is widely recognized as a decentralized ecosystem that focuses on value expression and data ownership. By leveraging blockchain and artificial intelligence technologies, Web 3.0 offers unprecedented opportunities for users to create, own, and monetize their content, thereby enabling User-Generated Content (UGC) to an entirely new level. However, self-interested users may exploit the limitations of content curation mechanisms and generate low-quality content with less effort, obtaining platform rewards under information asymmetry. Such behavior can undermine Web 3.0 performance. To this end, we propose LMM-Incentive , a novel Large Multimodal Model (LMM)-based incentive mechanism for UGC in Web 3.0. Specifically, we propose an LMM-based contract-theoretic model to motivate users to generate high-quality UGC, thereby mitigating the adverse selection problem from information asymmetry. To alleviate potential moral hazards after contract selection, we leverage LMM agents to evaluate UGC quality, which is the primary component of the contract, utilizing prompt engineering techniques to improve the evaluation performance of LMM agents. Recognizing that traditional contract design methods cannot effectively adapt to the dynamic environment of Web 3.0, we develop an improved Mixture of Experts (MoE)-based Proximal Policy Optimization (PPO) algorithm for optimal contract design. Simulation results demonstrate the superiority of the proposed MoE-based PPO algorithm over representative benchmarks in the context of contract design, where the proposed algorithm achieves a \\(5.4\\%\\) improvement in test rewards over the PPO algorithm. Finally, we deploy the designed contract within an Ethereum smart contract framework, further validating the effectiveness of the proposed scheme.",
-   "source_id": "openalex-generative-agents",
-   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-16T00:00:00Z",
-   "authors": [
-    "Jinbo Wen",
-    "Jiawen Kang",
-    "Linfeng Zhang",
-    "Xiaoying Tang",
-    "Jianhang Tang",
-    "Yang Zhang",
-    "Zhaohui Yang",
-    "Dusit Tao Niyato"
-   ],
-   "extra": {
-    "venue": "ACM Transactions on Multimedia Computing Communications and Applications",
-    "pdf": "https://arxiv.org/pdf/2510.04765",
-    "doi": "https://doi.org/10.1145/3815427",
-    "cited_by": 1,
-    "type": "article"
-   },
-   "kw_score": 43,
-   "kw_terms": [
-    "simulation",
-    "agents",
-    "artificial intelligence"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 25,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:09Z",
-   "relevant": false
-  },
   "e16b8a7a22949cad": {
    "id": "e16b8a7a22949cad",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EY1B4NlJ0RkphbmtwWFB5djhITmVkT2x6N2FvNE52a0FwMTVIbl9RTVRuN2o5YlVfVnhIMTBMZG1wcEpDcTJZSndEbWw?oc=5",
@@ -108557,60 +106632,6 @@
    "score1": 55,
    "score2": 70,
    "model2": "Qwen3.8-27B"
-  },
-  "e1cfad483eda4fd3": {
-   "id": "e1cfad483eda4fd3",
-   "url": "https://arxiv.org/abs/2611.20915",
-   "title": "Multi-LLM Agentic AI at the Edge: Joint Agent Scheduling and Resource Allocation",
-   "text": "In this paper, an edge-enabled multi-large language model (LLM) agentic AI architecture is proposed, where one supervisor AI agent and multiple worker AI agents cooperatively execute users' requests at the edge. The supervisor AI agent decouples the user request into a series of sub-tasks and dynamically dispatches them to LLM-equipped worker AI agents via two agentic workflows, i.e., parallel and serial workflows, with a two-level retry mechanism to enhance execution reliability. To prolong the service duration of worker AI agents, the energy minimization problems are formulated by jointly considering AI agent selection and resource allocation, subject to task execution latency and quality of service (QoS) constraints. A resource allocation scheme based on alternating optimization (AO) is proposed. Specifically, for the parallel workflow, the scheme decouples the original problem into bandwidth allocation, retrieval selection and AI agent selection sub-problems, which are iteratively solved by the proposed successive convex approximation (SCA), Lagrangian relaxation (LR), and Gale-Shapley (GS) or LLM-based algorithms, respectively. For the serial workflow, the problem is similarly decoupled into service time allocation, retrieval selection and AI agent selection sub-problems; the optimal service time allocation is obtained via Karush-Kuhn-Tucker (KKT) conditions, while the latter two sub-problems are addressed by extending the proposed algorithms to the serial scenario. Simulation results show that the proposed resource allocation scheme can reduce system energy consumption compared with other benchmarks, while experiments on a multi-LLM agentic AI system based on Qwen and Llama demonstrate improved task execution success rates.",
-   "source_id": "arxiv-wargame",
-   "source_name": "arXiv · 兵棋/推演/危机模拟",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-16T11:27:01Z",
-   "authors": [
-    "Yuanyan Song",
-    "Kezhi Wang",
-    "Xinmian Xu",
-    "Yongmin Li"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.20915",
-    "categories": [
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 60,
-   "kw_terms": [
-    "simulation",
-    "llm",
-    "large language model",
-    "language model",
-    "ai agent",
-    "ai agents",
-    "agentic",
-    "agents"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "e1cfad483eda4fd3",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 65.58,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:04Z",
-   "relevant": false
   },
   "e1ea37e4ad128add": {
    "id": "e1ea37e4ad128add",
@@ -109305,7 +107326,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.21,
+   "hot": 12.95,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -112535,61 +110556,6 @@
    ],
    "applied": false
   },
-  "eaee7cf4ca117e77": {
-   "id": "eaee7cf4ca117e77",
-   "url": "https://arxiv.org/abs/2611.11539",
-   "title": "PRISM: Causal Counterfactual Minimization of Agent Tool Privileges via Information Bottleneck Role Induction",
-   "text": "This paper shifts the object of role engineering from human users to large language model (LLM) agents, and proposes PRISM to address the over-authorization that arises when an agent obtains full tool privileges through the Model Context Protocol (MCP). PRISM formulates whether a tool is necessary for a task as an intervenable causal proposition, and applies structured interventions in a sandbox to learn a counterfactual necessity model. It then compresses trajectories into discrete latent variables through an information bottleneck, and determines the number of roles from the knee of the rate-distortion curve. Finally, it formalizes pruning as a bilevel Stackelberg game, in which a generative flow network samples diverse near-optimal solutions. On three public benchmarks, AgentDojo, $τ$-bench and ToolEmu, PRISM compresses the number of authorized tools per role by 78.3%, attains a task success rate of 78.2%, reaches a counterfactual necessity accuracy of 88.7%, and lowers the blast radius to 15.9%.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-08T18:24:07Z",
-   "authors": [
-    "Yang Luo",
-    "Qingni Shen",
-    "Tairui Wang",
-    "Jiajun Li",
-    "Zhonghai Wu"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.11539",
-    "categories": [
-     "cs.CR",
-     "cs.AI",
-     "cs.LG"
-    ],
-    "venue": "arXiv",
-    "comment": "13 pages, 3 figures"
-   },
-   "kw_score": 63,
-   "kw_terms": [
-    "sandbox",
-    "llm",
-    "large language model",
-    "language model",
-    "agents",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "eaee7cf4ca117e77",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 68.86,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:58Z",
-   "relevant": false
-  },
   "eafa3ae19e2190fd": {
    "id": "eafa3ae19e2190fd",
    "url": "https://arxiv.org/abs/2409.15135",
@@ -113004,7 +110970,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.53
+   "hot": 20.13
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -113736,63 +111702,6 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
-  },
-  "ed0de99ab7e62301": {
-   "id": "ed0de99ab7e62301",
-   "url": "https://doi.org/10.1177/02783649261503002",
-   "title": "A unified framework for robots that influence humans over long-term interaction",
-   "text": "Robot actions influence the decisions of nearby humans. Here, influence refers to intentional change: robots influence humans when they shift the human’s behavior in a way that helps the robot complete its task. Imagine an autonomous car trying to merge; by proactively nudging into the human’s lane, the robot causes human drivers to yield and provide space. Influence is often necessary for seamless interaction. However, if influence is left unregulated and uncontrolled, robots will negatively impact the humans around them (e.g., autonomous cars that repeatedly merge in front of humans may cause human drivers to become more aggressive). Prior works have begun to address this problem by creating a variety of control algorithms that seek to influence humans. Although these methods are effective in the short-term, they fail to maintain influence over time as the human adapts to the robot’s behaviors. In this paper we therefore present an optimization framework that enables robots to purposely regulate their influence over humans across both short - term and long - term interactions. Here, the robot maintains its influence by reasoning over a dynamic human model which captures how the robot’s current choices will impact the human’s future behavior. Our resulting framework serves to unify current approaches: we demonstrate that state-of-the-art methods are simplifications of our underlying formalism. Our framework also provides a principled way to generate influential policies: in the best case the robot exactly solves our framework to find optimal, influential behavior. But when solving this optimization problem becomes impractical, designers can introduce their own simplifications to reach tractable approximations. We experimentally compare our unified framework to state-of-the-art baselines and ablations, and demonstrate across simulations and user studies that this framework is able to successfully influence humans over repeated interactions. See videos of our experiments here: https://youtu.be/nPekTUfUEbo .",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Shahabedin Sagheb",
-    "Sagar Parekh",
-    "Ravi Pandya",
-    "Ye-Ji Mun",
-    "Katherine Driggs-Campbell",
-    "Andrea V. Bajcsy",
-    "Dylan P. Losey"
-   ],
-   "extra": {
-    "venue": "The International Journal of Robotics Research",
-    "pdf": "https://arxiv.org/pdf/2503.14633",
-    "doi": "https://doi.org/10.1177/02783649261503002",
-    "cited_by": 9,
-    "type": "article"
-   },
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 20,
-   "tags": [
-    "人机交互",
-    "人类行为建模",
-    "多智能体",
-    "学术论文"
-   ],
-   "title_zh": "IJRR 论文提出机器人长期影响人类决策的统一优化框架，引入动态人类模型",
-   "summary_zh": "研究把机器人对附近人类行为的“有意影响”建模为优化问题，通过推理动态人类模型在短期与长期交互中调节影响强度，避免人类适应后影响失效或产生负面行为。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:20Z",
-   "relevant": false,
-   "cluster": "ed0de99ab7e62301",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 33.98,
-   "score1": 58,
-   "score2": 20,
-   "model2": "Qwen3.8-27B"
   },
   "ed1eae350ecc65d0": {
    "id": "ed1eae350ecc65d0",
@@ -115030,65 +112939,6 @@
    "score2": 25,
    "model2": "Qwen3.8-27B",
    "applied": false
-  },
-  "efab9dcb2dc8e85d": {
-   "id": "efab9dcb2dc8e85d",
-   "url": "https://doi.org/10.1007/s10207-026-01350-x",
-   "title": "Planner-directed multi-agent LLMs with on-demand skill-equipped specialists for CTF-based autonomous penetration testing",
-   "text": "Abstract Large language model (LLM) agents increasingly automate offensive-security tasks, but success on isolated challenges does not establish reliable long-horizon autonomy. We study this distinction in authorized capture-the-flag (CTF) and wargame environments and introduce a planner-directed architecture in which a persistent non-executing planner delegates on demand to transient, context-isolated specialists with retrievable skills, persistent execution, compact memory, guardrails, and configurable model escalation. On all 200 challenges of the NYU CTF Bench test split, the system obtains 41 accepted flags (20.5%) and 29 leak-audited genuine solves (14.5%), against 4 (2.0%) and 3 (1.5%) for a stateful single-agent baseline. Both start from gpt-4o-mini, but only the planner-directed system could escalate to gpt-5-mini, which it did on 199 of 200 challenges and for 72.5% of spend. A controlled architecture-by-escalation experiment over a pre-registered subset of 80 challenges, crossing a resource-matched monolithic agent with the planner under matched budgets, was run in two independent formal passes. M0 solves 4/80 then 3/80, M1 22/80 then 19/80, P0 4/80 then 3/80, and P1 14/80 then 15/80. Pooling the two formal passes with challenge as the repeated unit, a clustered GEE shows a strong escalation effect (OR 8.79, 95% CI 3.39−22.81, $$p = 8\\times 10^{-6}$$ p = 8 × 10 - 6 ), no architecture main effect (OR 1.17, $$p = 0.34$$ p = 0.34 ), and a significant architecture-by-escalation interaction (OR 0.53, $$p = 0.005$$ p = 0.005 ). Under the spend-constrained 340-action ceiling, the coordination cost of specialist delegation, context restart, and evidence folding offsets any additional solve-rate advantage from the planner-directed structure. On OverTheWire Bandit, the planner-directed system reaches 30/33 standalone and 24/33 sequentially, compared with 27/33 and 23/33 for the strongest single-agent mini backbone.",
-   "source_id": "openalex-wargame-llm",
-   "source_name": "OpenAlex · 期刊/会议（兵棋推演与 AI）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-05T00:00:00Z",
-   "authors": [
-    "Amir Amine",
-    "Samer Saab"
-   ],
-   "extra": {
-    "venue": "International Journal of Information Security",
-    "pdf": "https://link.springer.com/content/pdf/10.1007/s10207-026-01350-x.pdf",
-    "doi": "https://doi.org/10.1007/s10207-026-01350-x",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 85,
-   "kw_terms": [
-    "wargame",
-    "llm",
-    "llms",
-    "large language model",
-    "language model",
-    "agents",
-    "agent",
-    "gpt"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 25,
-   "tags": [
-    "多智能体",
-    "兵棋环境",
-    "渗透测试",
-    "长程自主"
-   ],
-   "title_zh": "规划器主导的多智能体 LLM 在 CTF 与兵棋环境中实现长程自主渗透测试",
-   "summary_zh": "系统由常驻非执行规划器按需调度上下文隔离的技能型专家智能体，在 NYU CTF Bench 全部 200 道题上取得 41 个通过 flag（20.5%）与 29 个经泄漏审计的真实解（14.5%），单智能体基线仅 2.0% 与 1.5%。",
-   "cluster": "efab9dcb2dc8e85d",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 2.2,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:47Z",
-   "relevant": false,
-   "score1": 60,
-   "score2": 25,
-   "model2": "Qwen3.8-27B"
   },
   "efb22fe9c378a71c": {
    "id": "efb22fe9c378a71c",
@@ -116682,53 +114532,6 @@
    "is_lead": true,
    "hot": 0.0
   },
-  "f25062fdac882b89": {
-   "id": "f25062fdac882b89",
-   "url": "https://doi.org/10.31181/sa44202699",
-   "title": "Shapley-Anchored Pricing with a Purchase-Rate Discount: A Six-Asset Data-Market Benchmark",
-   "text": "Data-asset attribution and posted-price revenue are related but distinct decisions. We specify a conditional cooperative-allocation architecture and report a six-asset pricing benchmark built from the red Wine Quality dataset. A fixed table of 64 cross-validated ridge-regression utilities supplies valuation anchors; simulated myopic buyers then purchase missing assets according to noisy marginal utilities. Across ten paired streams of 2,000 arrivals, the reported TrPS policy has a fixed-grid hindsight revenue difference of 354.9 ± 11.4 price units, versus 415.3 ± 12.4 for UCB1 and 363.2 ± 12.0 for static Shapley pricing. Removing its purchase-rate discount increases that difference to 369.1 ± 15.1; this tests a demand heuristic, not coalition stability. Variance-targeted sampling has no detectable revenue advantage in the reported summary. Truncated anchors have an efficiency excess of approximately 0.113, whose mechanism requires the original normalization and stopping records. Core projection, adaptive utility retraining and strategic seller behavior are not evaluated. The results describe one simulator and a restricted hindsight comparator; original code and seed-level records remain necessary to verify sampling, pricing and inference.",
-   "source_id": "openalex-generative-agents",
-   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-17T00:00:00Z",
-   "authors": [
-    "Janardan Behera",
-    "Azadeh Shemshad",
-    "Bardia Khalilian"
-   ],
-   "extra": {
-    "venue": "Systemic Analytics",
-    "pdf": "https://www.sa-journal.org/index.php/systemic/article/download/99/162",
-    "doi": "https://doi.org/10.31181/sa44202699",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 45,
-   "kw_terms": [
-    "simulator",
-    "simulated",
-    "simulate"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T15:23:19Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 38,
-   "tags": [
-    "市场模拟",
-    "定价机制",
-    "基准测试"
-   ],
-   "title_zh": "六资产数据市场定价基准：Shapley 锚定加购买率折扣的模拟评估",
-   "summary_zh": "论文用红葡萄酒质量数据集构建六资产数据市场基准，以 64 组交叉验证岭回归效用作估值锚，模拟短视买家在十条各 2000 次到达的流中购买。TrPS 策略事后收入差为 354.9±11.4，低于 UCB1 的 415.3±12.4。属市场机制模拟，AI 成分有限。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:42:09Z",
-   "relevant": true
-  },
   "f26d18e2ab72414f": {
    "id": "f26d18e2ab72414f",
    "url": "https://arxiv.org/abs/2609.15387",
@@ -117920,7 +115723,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.6,
+   "hot": 19.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -119620,7 +117423,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.48
+   "hot": 7.34
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
@@ -120183,60 +117986,6 @@
    "relevant": false,
    "topics": [],
    "applied": false
-  },
-  "faa339fbf23552de": {
-   "id": "faa339fbf23552de",
-   "url": "https://arxiv.org/abs/2611.19624",
-   "title": "Well-Log Reconstruction with Pre-trained Geological Knowledge: A Knowledge-Conditioned Large-Language-Model Generative Agent",
-   "text": "Missing well-log intervals make subsurface reconstruction ill-posed. Existing numerical regression models lack geological prior knowledge to constrain ambiguous inverse mappings. We propose GeoLog-Agent, a knowledge-conditioned generative agent using pre-trained large language models (LLMs) as a source of geological priors. A universal Geo-Harness translates LLM stratigraphic reasoning into formation-anchored petrophysical trajectories, feature-wise linear modulation, and conditional adversarial constraints. On the Norwegian North Sea benchmark, GeoLog-Agent achieves a mean $R^2$ of 0.9307 and a peak $R^2$ of 0.9713. It exceeds the nine-baseline average $R^2$ of 0.8387 by 0.0920, with a 30.97% average RMSE reduction, and exceeds the strongest baseline by 0.0274--0.0498 in $R^2$, with 16.25%--24.05% lower RMSE. Ablations confirm the effectiveness and synergy of geological prior reasoning, multi-scale dilated generation, and conditional adversarial modules. Transferring the coupling mechanism to six conventional deep learning models improves their $R^2$ by 0.0162--0.0789 with cross-well stability. These results demonstrate how foundation-model domain reasoning can constrain deep generative reconstruction of missing petrophysical measurements.",
-   "source_id": "arxiv-llm-social-sim",
-   "source_name": "arXiv · LLM 社会/多智能体仿真",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-14T21:14:27Z",
-   "authors": [
-    "Yongan Zhang",
-    "Yitao Yu",
-    "Yizheng Li",
-    "An Gong",
-    "Youzhuang Sun"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.19624",
-    "categories": [
-     "cs.LG",
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": "35 pages"
-   },
-   "kw_score": 80,
-   "kw_terms": [
-    "generative agent",
-    "llm",
-    "llms",
-    "large language model",
-    "language model",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-19T14:43:27Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "faa339fbf23552de",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 87.44,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-19T15:41:53Z",
-   "relevant": false
   },
   "fab26d062501f0c8": {
    "id": "fab26d062501f0c8",
