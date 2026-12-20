@@ -771,12 +771,17 @@
    "domain_guess": "game",
    "added": "2026-12-20T06:40:35Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 15,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T13:32:46Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "01c601ab578c8adc": {
    "id": "01c601ab578c8adc",
@@ -5197,7 +5202,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.19,
+   "hot": 8.58,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -8019,7 +8024,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.92,
+   "hot": 24.19,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -15649,7 +15654,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 113.46
+   "hot": 105.91
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16749,7 +16754,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.01
+   "hot": 18.68
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18485,7 +18490,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.93,
+   "hot": 18.61,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -20987,7 +20992,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.47,
+   "hot": 11.64,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -20998,6 +21003,36 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "421c9ff32b3b71a6": {
+   "id": "421c9ff32b3b71a6",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RdjQ4TXBkZGtucDM2dUpIWTlBTHdIZ1F5ZjlTUnZOdU5ZcVdKcWZndDVuTndxZy1BTk5qUlhBUnF4a2VpVW4zczdaUjVEbUN5YnYxS3JIVG9QOXVWVlZ6RC0zZDM5WUs0U2hWdTVn?oc=5",
+   "title": "GPU加速的领导者–跟随者集群仿真与自动临界点检测：以椋鸟群校准的知情个体阈值与通信拓扑 - 生物通",
+   "text": "GPU加速的领导者–跟随者集群仿真与自动临界点检测：以椋鸟群校准的知情个体阈值与通信拓扑 生物通",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-20T09:26:34Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 32,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-20T13:34:10Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 32,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "425f390be1d1e120": {
    "id": "425f390be1d1e120",
@@ -21279,7 +21314,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.53,
+   "hot": 17.29,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -21768,7 +21803,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 113.46,
+   "hot": 105.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -27778,7 +27813,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.27
+   "hot": 20.79
   },
   "55dcf6f1d9a03701": {
    "id": "55dcf6f1d9a03701",
@@ -30395,7 +30430,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.74,
+   "hot": 22.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -31649,6 +31684,36 @@
    "score2": 68,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "61e054c6ee8310b6": {
+   "id": "61e054c6ee8310b6",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUTlJUS1Ld2FQNlVGRTBiRG10ZUVDM3ExOEt4WEVKU2JaWkcwcGRHMkNaRU41VEptbElFOWx6QjgtTkszOFZoQlRJLUduTGVqdWNqbXRIRUp4Z0ZUYkRZTmpaRlVKX3JOWGZ1R3NmMC1NU2d0UVJGcm5XWjZ6OFNGMkVFX25DaWdOZEpJOEdpS0lQaG10b3kxNnVFU2lDVk0tbGQxclRHUG80TUtaaV9QLXRYNnkwaTNCQk02Y1BQcmRqT3hQTzdENlN2Nzg4ZnRKcW1zZF84UmV5U1dLbGk5LW82WDUzUXNyZlhGNmZCRDdOekJ6dTZ2UDh5OXhzNE9mVlRldl9B?oc=5",
+   "title": "20 December 2026 - Steam Winter Sale 2026, Second Front: Regio Esercito, Total War: Warhammer Reworks Sieges - Strategy and Wargaming",
+   "text": "20 December 2026 - Steam Winter Sale 2026, Second Front: Regio Esercito, Total War: Warhammer Reworks Sieges Strategy and Wargaming",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-20T13:03:39Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargaming"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-20T13:34:10Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "61e4770c46f84c14": {
    "id": "61e4770c46f84c14",
@@ -34553,7 +34618,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 113.46
+   "hot": 105.91
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37256,7 +37321,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.83
+   "hot": 25.98
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37624,7 +37689,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.02,
+   "hot": 23.35,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -37689,7 +37754,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.92,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -43301,7 +43366,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.26,
+   "hot": 12.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -44299,7 +44364,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.43,
+   "hot": 11.6,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -47473,12 +47538,17 @@
    "domain_guess": "game",
    "added": "2026-12-20T08:47:56Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T13:32:46Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "929923f842e767f2": {
    "id": "929923f842e767f2",
@@ -49565,7 +49635,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.89
+   "hot": 29.77
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49606,7 +49676,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.19,
+   "hot": 15.11,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -53939,7 +54009,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 33.57
+   "hot": 31.33
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55661,7 +55731,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.05,
+   "hot": 23.38,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -63055,7 +63125,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.93,
+   "hot": 7.4,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -67136,7 +67206,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 113.46
+   "hot": 105.91
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -70806,7 +70876,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 50.94,
+   "hot": 47.55,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -77419,7 +77489,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.13,
+   "hot": 9.46,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -79220,12 +79290,26 @@
    "domain_guess": "game",
    "added": "2026-12-20T08:47:56Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 45,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "application",
+   "score": 10,
+   "tags": [
+    "兵棋推演",
+    "无人机",
+    "军事仿真"
+   ],
+   "title_zh": "乌克兰无人机小队在兵棋推演中“全歼”美军旅级部队",
+   "summary_zh": "SOFX Report 报道，一场兵棋推演中乌克兰无人机操作小队击溃了美国陆军一个旅。材料只有标题，未给出推演平台、参演规模或是否使用 AI 智能体。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T13:32:46Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 42,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "e9b4f62a38c35c8e": {
    "id": "e9b4f62a38c35c8e",
@@ -79996,7 +80080,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.75
+   "hot": 14.7
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -80775,12 +80859,17 @@
    "domain_guess": "application",
    "added": "2026-12-20T06:40:35Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 35,
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T13:32:46Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "ee0c7cde2128367e": {
    "id": "ee0c7cde2128367e",
@@ -83713,7 +83802,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.03,
+   "hot": 14.03,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -84155,6 +84244,36 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "f744617042d05b7d": {
+   "id": "f744617042d05b7d",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05RnBnUU9QQnJKcGZLT0tmTldKU0VyXzBBVTl3SUxZSGJ0U2Z6aDZWMEVYR01SVHRPaU5LQ3NETVR0eDcweEIzb1B2ZktzRjFicVp6VWJR?oc=5",
+   "title": "《GTA6》惊现爱泼斯坦？NPC长得一模一样 - 腾讯新闻",
+   "text": "《GTA6》惊现爱泼斯坦？NPC长得一模一样 腾讯新闻",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-08T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-20T13:34:10Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "f74e0826be73c7ed": {
    "id": "f74e0826be73c7ed",
@@ -85039,7 +85158,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.74
+   "hot": 5.36
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
