@@ -5202,7 +5202,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.29,
+   "hot": 7.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -7979,7 +7979,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.39,
+   "hot": 22.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -15560,7 +15560,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 102.38
+   "hot": 98.38
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16660,7 +16660,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.06
+   "hot": 17.35
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18396,7 +18396,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.99,
+   "hot": 17.28,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -20865,7 +20865,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.25,
+   "hot": 10.81,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -20900,12 +20900,26 @@
    "domain_guess": "application",
    "added": "2026-12-20T13:34:10Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 32,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 10,
+   "tags": [
+    "集群仿真",
+    "临界点检测",
+    "GPU 加速"
+   ],
+   "title_zh": "GPU 加速的领导者–跟随者集群仿真，用椋鸟群数据校准知情个体阈值与通信拓扑",
+   "summary_zh": "一项研究用 GPU 加速领导者–跟随者集群仿真，并以椋鸟群数据校准知情个体的阈值和通信拓扑，同时自动检测临界点。材料只有标题，未见 AI 智能体或大模型参与。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T18:36:58Z",
+   "relevant": false,
+   "topics": [
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "425f390be1d1e120": {
    "id": "425f390be1d1e120",
@@ -21187,7 +21201,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.72,
+   "hot": 16.06,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -21676,7 +21690,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 102.38,
+   "hot": 98.38,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -27592,7 +27606,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.1
+   "hot": 19.31
   },
   "55dcf6f1d9a03701": {
    "id": "55dcf6f1d9a03701",
@@ -30170,7 +30184,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.42,
+   "hot": 20.58,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -31448,12 +31462,17 @@
    "domain_guess": "game",
    "added": "2026-12-20T13:34:10Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 50,
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T18:36:58Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "61e4770c46f84c14": {
    "id": "61e4770c46f84c14",
@@ -34309,7 +34328,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 102.38
+   "hot": 98.38
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37012,7 +37031,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.12
+   "hot": 24.13
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37380,7 +37399,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.58,
+   "hot": 21.69,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -42969,7 +42988,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.96,
+   "hot": 11.49,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -43967,7 +43986,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.21,
+   "hot": 10.77,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -49150,7 +49169,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.78
+   "hot": 27.65
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49191,7 +49210,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.61,
+   "hot": 14.04,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -53491,7 +53510,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.29
+   "hot": 29.1
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55213,7 +55232,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.6,
+   "hot": 21.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -62522,7 +62541,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.16,
+   "hot": 6.88,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -66570,7 +66589,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 102.38
+   "hot": 98.38
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -70240,7 +70259,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.97,
+   "hot": 44.17,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -76813,7 +76832,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.14,
+   "hot": 8.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -79362,7 +79381,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.21
+   "hot": 13.65
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -83084,7 +83103,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.56,
+   "hot": 13.03,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -83550,12 +83569,17 @@
    "domain_guess": "game",
    "added": "2026-12-20T13:34:10Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 8,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T18:36:58Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "f74e0826be73c7ed": {
    "id": "f74e0826be73c7ed",
@@ -84440,7 +84464,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.18
+   "hot": 4.98
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
