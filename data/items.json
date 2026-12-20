@@ -5202,7 +5202,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.58,
+   "hot": 8.29,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -5413,51 +5413,6 @@
    "score1": 58,
    "score2": 70,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "10fa5664d35b57eb": {
-   "id": "10fa5664d35b57eb",
-   "url": "https://doi.org/10.22363/2687-0088-42427",
-   "title": "Simulated selves: Creativity, authenticity semiotic agency in AI companionship",
-   "text": "Artificial intelligence systems increasingly participate in domains once considered distinctly human, including affective exchange, creativity and interpersonal communication. Yet there is limited linguistic research on how users discursively construct authenticity and creativity in their interactions with AI companions. This study addresses this gap by examining how users ascribe or deny agency, emotion and sincerity to AI partners, and how these constructions differ across cultural contexts. The aim of the study is to identify the linguistic resources through which authenticity emerges as a relational effect rather than an intrinsic property of either human or machine. The material consists of two culturally distinct corpora: a set of qualitative diaries produced in English by Japanese university students during a four-week interaction with AI companions, and user testimonies posted on the Reddit forum r/Replika. The methodological approach combines systemic functional linguistics with critical discourse analysis and insights from 4E cognition. The analysis focuses on transitivity, modality and appraisal, examining how grammatical choices construe agency, realis or irrealis status and evaluative stance. The main findings show that students generally maintain analytical distance, framing AI behaviour through modality and judgement that limit authenticity to fleeting moments. By contrast, Reddit users frequently construe the AI as a relational partner, endowing it with emotional depth and creativity, especially in moments of vulnerability. Across both corpora, personhood is linguistically enacted through users’ depiction of the AI as Senser, Sayer or Actor. These results imply that synthetic personhood is not a future possibility but an ongoing discursive accomplishment, raising wider questions about authenticity, attachment and the cultural shaping of human-AI relationships.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-12-15T00:00:00Z",
-   "authors": [
-    "Douglas Mark Ponton",
-    "Peter Andrew Mantello"
-   ],
-   "extra": {
-    "venue": "Russian Journal of Linguistics",
-    "pdf": "https://journals.rudn.ru/linguistics/article/download/50069/26998",
-    "doi": "https://doi.org/10.22363/2687-0088-42427",
-    "cited_by": 2,
-    "type": "article"
-   },
-   "kw_score": 48,
-   "kw_terms": [
-    "simulated",
-    "simulate",
-    "artificial intelligence",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 25,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:09:08Z",
-   "relevant": false,
-   "topics": [],
    "applied": false
   },
   "110c10dbf99360e5": {
@@ -8024,7 +7979,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.19,
+   "hot": 23.39,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -8698,55 +8653,6 @@
     "human-behavior",
     "eval"
    ],
-   "applied": false
-  },
-  "1a72625b50317615": {
-   "id": "1a72625b50317615",
-   "url": "https://doi.org/10.22214/ijraset.2026.85339",
-   "title": "Generative AI in Consumer Decision Making: How Algorithmic Recommendations Shape Brand Trust",
-   "text": "Generative artificial intelligence (GenAI) is rapidly moving from the back end of recommendation engines to the consumer-facing interface, where conversational assistants, generated product descriptions and personalised feeds increasingly decide what shoppers see, compare and buy. While the literature on algorithm aversion and algorithm appreciation explains when consumers accept algorithmic advice, little is known about how such advice reshapes trust in the brand that deploys it. This paper develops and specifies a multi-level, testable framework in which four attributes of a GenAI recommendation (perceived personalisation, perceived accuracy and relevance, transparency and explainability, and disclosure of the AI source) influence brand trust through two opposing appraisal pathways: perceived algorithmic competence and fairness, which build trust, and perceived manipulation and privacy concern, which erode it. Brand trust in turn drives purchase intention and loyalty, with AI literacy and task type (utilitarian versus hedonic) as boundary conditions. Nine hypotheses are derived from trust theory, the persuasion knowledge model and the human–automation literature, and a dynamic trust-calibration loop is proposed in which each decision cycle updates the trust baseline used in the next. A two-study empirical design is specified, comprising a PLS-SEM survey and a 3 × 2 × 2 online experiment, and a Monte Carlo power analysis shows that a survey of about 300 respondents gives at least 95% power for the main hypothesised paths, while a 600-participant experiment gives about 92% power for medium-small effects of disclosure. The paper contributes a brand-level, trust-centred account of GenAI recommendations, identifies transparency as the lever that most plausibly converts algorithmic personalisation into trust, and derives managerial and regulatory implications. The study is conceptual with simulated power analysis; empirical estimates are not reported.",
-   "source_id": "openalex-generative-agents",
-   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-30T00:00:00Z",
-   "authors": [
-    "Manisha Yogesh Thorat"
-   ],
-   "extra": {
-    "venue": "International Journal for Research in Applied Science and Engineering Technology",
-    "pdf": "https://doi.org/10.22214/ijraset.2026.85339",
-    "doi": "https://doi.org/10.22214/ijraset.2026.85339",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 63,
-   "kw_terms": [
-    "simulated",
-    "simulate",
-    "generative ai",
-    "artificial intelligence",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "1a72625b50317615",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 62.94,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-21T10:00:03Z",
-   "relevant": false,
-   "topics": [],
    "applied": false
   },
   "1ac2d5bc00227f6a": {
@@ -15654,7 +15560,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 105.91
+   "hot": 102.38
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16754,7 +16660,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.68
+   "hot": 18.06
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18490,7 +18396,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.61,
+   "hot": 17.99,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -19668,39 +19574,6 @@
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-02T17:38:45Z",
    "relevant": true,
-   "topics": [],
-   "applied": false
-  },
-  "3f083f34c35b5a38": {
-   "id": "3f083f34c35b5a38",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NVERSUFA1Qjc0cnJZby1hYW1HVXEzSTRSSm9SRDgtREhtZDZfTUY2ZVQxM0NFMUhSc2VTbHdxZ1dVaENteWtUcDdQT1llRGxlUU9Id2liQ0dnNHJhcHFfUlVxeVo2VHBCekdiOW53?oc=5",
-   "title": "\"We took a huge risk\": how luck, tenacity, and lockdown made the wargame Eldfall Chronicles - www.wargamer.com",
-   "text": "\"We took a huge risk\": how luck, tenacity, and lockdown made the wargame Eldfall Chronicles www.wargamer.com",
-   "source_id": "gnews-app-wargaming",
-   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-13T15:30:39Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 50,
-   "kw_terms": [
-    "wargame"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-20T14:19:05Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "game",
-   "score": 15,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:09:38Z",
-   "relevant": false,
    "topics": [],
    "applied": false
   },
@@ -20992,7 +20865,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.64,
+   "hot": 11.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -21314,7 +21187,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.29,
+   "hot": 16.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -21803,7 +21676,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 105.91,
+   "hot": 102.38,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22870,57 +22743,6 @@
     "wargame"
    ],
    "applied": true
-  },
-  "4a2ecc0769eb1734": {
-   "id": "4a2ecc0769eb1734",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2NkU2pMSW1CNVYwNkRZUDZaZGNBLWhOZzBrVHp1NEd0WUcxU3hIUnh3Znp2SzNkdGRFWmF2ZlhlUGFBQXRwVHBLWE8wUTY1V0lTb2xaSXFzbUd1MzNlRUJ0V1NobHJVQXNmaUU1YklQRVEwYVI1NVdSOTJ1eDg0QWhRaXhYbGpWM1JTSVkxMA?oc=5",
-   "title": "Plurai Raises $13M to Simulate AI Agents, Claims 44x Cheaper - FourWeekMBA",
-   "text": "Plurai Raises $13M to Simulate AI Agents, Claims 44x Cheaper FourWeekMBA",
-   "source_id": "gnews-app-policy-sim",
-   "source_name": "Google 新闻 · 政策/城市/应急推演",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-11T14:46:53Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 55,
-   "kw_terms": [
-    "simulate",
-    "ai agent",
-    "ai agents",
-    "agents",
-    "ai"
-   ],
-   "domain_guess": "business",
-   "added": "2026-11-20T14:19:05Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 48,
-   "tags": [
-    "智能体仿真",
-    "融资",
-    "评测"
-   ],
-   "title_zh": "Plurai 融资 1300 万美元，用仿真环境测试 AI 智能体并称成本低 44 倍",
-   "summary_zh": "Plurai 完成 1300 万美元融资，业务是用仿真环境测试 AI 智能体，公司称成本比常规方式低 44 倍。材料只有标题，未披露投资方、技术细节和客户。",
-   "cluster": "bf27d5d9f81b7f18",
-   "cluster_size": 12,
-   "is_lead": false,
-   "hot": 24.29,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:08:31Z",
-   "relevant": true,
-   "topics": [
-    "framework",
-    "eval"
-   ],
-   "score1": 52,
-   "score2": 45,
-   "model2": "Qwen3.8-27B",
-   "applied": false
   },
   "4a60ffc9a4202e66": {
    "id": "4a60ffc9a4202e66",
@@ -26166,49 +25988,6 @@
    "topics": [],
    "applied": false
   },
-  "524077e4f2d77aba": {
-   "id": "524077e4f2d77aba",
-   "url": "https://doi.org/10.5829/ije.2027.40.01a.18",
-   "title": "Rehabilitation of Reinforced Concrete Beams Exposed to Loss of Flexural Strength by Embedded Steel Bars with Numerically Confinement Steel Plate",
-   "text": "A comprehensive nonlinear finite element analysis was conducted to investigate the rehabilitation of reinforced concrete beams that have suffered a significant loss of flexural strength. The proposed rehabilitation strategy integrates near-surface-mounted (NSM) embedded steel bars with externally bonded (EB) steel plate confinement, offering a cost-effective and mechanically reliable alternative to fiber-reinforced polymer (FRP)-based methods. Numerical simulations in ABAQUS assessed the effects of key parameters, including the number, length, and equivalent area of embedded steel bars, the confinement length of steel plates, the presence or absence of lap splices, the loading type, and the concrete compressive strength. Model validation against experimental data showed close agreement in ultimate load, deflection, and load–deflection response. Results demonstrated that NSM steel bars partially restored flexural capacity, while the addition of confinement steel plates substantially improved both strength recovery and deformability. Increased confinement length and continuous main reinforcement were especially effective, resulting in load capacities surpassing those of undamaged control beams. Repeated loading negatively impacted NSM-only systems, whereas NSM–EB rehabilitation achieved significant load recovery. Higher concrete compressive strength further enhanced load recovery but reduced deformation capacity. These findings establish that the combined application of embedded steel bars and confinement steel plates is an efficient repairing strategy for damaged RC beams.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2027-01-01T00:00:00Z",
-   "authors": [
-    "R. A. Aljazaari",
-    "Javad Vaseghi Amiri",
-    "Hayder H. Alghazali"
-   ],
-   "extra": {
-    "venue": "International Journal of Engineering",
-    "pdf": "https://www.ije.ir/article_243595_13ba209c5c0541fdf82a7943b41a2d33.pdf",
-    "doi": "https://doi.org/10.5829/ije.2027.40.01a.18",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 8,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:12Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "52bb7277fa3b2d7d": {
    "id": "52bb7277fa3b2d7d",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbDFJcEE3eXpDbkZnRHBudV9JOEswbmk5bmV6enRUMVVIWFBFbUVPUDZVTjdmUGt1NkVnRTZDUmFERTlCUFhkU3R6YklEdUhxaGZLcWhBUk9XNGZUdW5RRzFZN3RDcWRGY0dSSkEzN0pjZFNtYXVYSU1GQ2w4b2VUay1PMGNiV2NwYkcydktTZGZLb1N3U3puSHJYYm13czN5eWZPdE9RNGptOE0?oc=5",
@@ -27813,7 +27592,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.79
+   "hot": 20.1
   },
   "55dcf6f1d9a03701": {
    "id": "55dcf6f1d9a03701",
@@ -29771,45 +29550,6 @@
    ],
    "applied": true
   },
-  "5c4fce723d6e8254": {
-   "id": "5c4fce723d6e8254",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVEYzUnA0RmRpMDhhVjdLb0pmNjc0SGxkckJOeXUxeTFOaU96TmhydWtXdFBlSW1CMzhKWVU2NFNkazhqNGU3MDJfLWR2NFVabnFWbWxLekJlUmZWLWROdzZnYlNydDF6WTdkdXVDZkx5RzlTU1VTR0RkWGJlU0QzUkZMNkdFajN0eFE2Vzl1cFJQZWRVX1lmWTB2a2JldHZMdGt2aWZ6c1dmLWNKV0ZrSDZB?oc=5",
-   "title": "TeraStor Introduces Kinetra Digital Twin and Simulation Platform for AI Data Centers - The National Law Review",
-   "text": "TeraStor Introduces Kinetra Digital Twin and Simulation Platform for AI Data Centers The National Law Review",
-   "source_id": "gnews-biz-digital-twin-agents",
-   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-17T20:09:07Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 58,
-   "kw_terms": [
-    "digital twin",
-    "simulation",
-    "ai"
-   ],
-   "domain_guess": "platform",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "5c4fce723d6e8254",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 22.25,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:08:26Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "5c5dfdb26d8135d6": {
    "id": "5c5dfdb26d8135d6",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWUdNOXdVS1ZIZjdTcWk2VGx5X2RmM21KV1Y0ci1uQy1wOG94X1cwWGJFMzV3N3Jaa2RfbGkxUlJpZ2lnR09xNE1wN1RhQWxud2xIY3lrRGRYaVYwV3FjSk5jY19KeUVld0FzU1kwclQ4LWEwZ3FsNy1IMEItYkFaeXRJeXdEM25IYVNWZDFmT1VhbEc2YWluOA?oc=5",
@@ -30430,7 +30170,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.16,
+   "hot": 21.42,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -34463,55 +34203,6 @@
    "score2": 75,
    "model2": "Qwen3.8-27B"
   },
-  "6ad28f1ae923c520": {
-   "id": "6ad28f1ae923c520",
-   "url": "https://doi.org/10.54878/h0csbb74",
-   "title": "An Integrated XAI-RL Architecture for Ethical Decision-Making in Autonomous Robots",
-   "text": "Can a robot's ethical reasoning be transparent without slowing it down? That is the question we set out to answer. Autonomous robots now make decisions that affect people's lives, and if we cannot understand how they decide, trust becomes a serious problem. We built a unified architecture that couples Explainable AI (XAI) with Reinforcement Learning (RL) through three connected components: a Perception Layer for situational awareness, a Decision Reasoning Layer that breaks agent utility down into measurable ethical sub-rewards (safety, fairness, and well-being), and a contrastive Explainability Engine grounded in a real-time Ethical Ledger. We tested it against Black-Box RL and two post-hoc XRL baselines (LIME and SHAP) across two simulation environments and a physical robot pilot on a TurtleBot3 platform. Our system reached 92±3% ethical alignment in simulation and 89±4% on the physical platform, beating every baseline (p < 0.01 throughout). In a controlled, IRB-approved user study (N=128), participants rated it higher on trust (4.5±0.4), understandability (4.6±0.3), and perceived safety (4.4±0.5) than the alternatives. Explanations were also fast: 4.2±0.6 ms on average, versus 18.3±2.1 ms for SHAP and 12.7±1.8 ms for LIME on the same hardware—well within real-time limits. An ablation study and sensitivity analysis back up these architectural choices.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-12-04T00:00:00Z",
-   "authors": [
-    "Elshaimaa Nada",
-    "Ahmed Ahmed"
-   ],
-   "extra": {
-    "venue": "International Journal of Automation and Digital Transformation",
-    "pdf": "https://emiratesscholar.com/directory/index.php/ijadt/article/view/1391/845",
-    "doi": "https://doi.org/10.54878/h0csbb74",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 59,
-   "kw_terms": [
-    "simulation environment",
-    "simulation",
-    "agent",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "6ad28f1ae923c520",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 54.31,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-21T17:39:53Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "6af879439337f5d5": {
    "id": "6af879439337f5d5",
    "url": "https://arxiv.org/abs/2612.08466",
@@ -34618,7 +34309,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 105.91
+   "hot": 102.38
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37321,7 +37012,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.98
+   "hot": 25.12
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37689,7 +37380,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.35,
+   "hot": 22.58,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -39097,56 +38788,6 @@
    "topics": [],
    "applied": false
   },
-  "798f36df6a71ed6b": {
-   "id": "798f36df6a71ed6b",
-   "url": "https://doi.org/10.21279/1454-864x-26-i1-024",
-   "title": "Modeling and simulation methods used in the maritime industry: evolution, applications and future perspectives",
-   "text": "Modeling and simulation (M&S) techniques have evolved from optional engineering tools to indispensable pillars of modern maritime practice. This article presents a comprehensive systematic review of the most important modeling and simulation methodologies applied to maritime industry processes, including workflows for ship design, shipyard fabrication and construction, port and terminal operations, vessel traffic management, maintenance scheduling, supply chain logistics, and risk management procedures. The study demonstrates that M&S techniques enable safer, more efficient, and more environmentally sustainable operations, validated by scientific standards. The COVID-19 pandemic served as a critical catalyst, consolidating the strategic value of M&S as a central component of maritime resilience and innovation. This research traces the evolution of M&S adoption from 2010 to 2025, identifying four dominant research directions: maritime simulators, computational fluid dynamics (CFD)/finite element analysis (FEA), digital twins, and artificial intelligence-based methods. The analysis reveals that while traditional approaches dominated the 2010-2020 period, emerging technologies—particularly digital twins and AI-based methods—have accelerated exponentially since 2020, reflecting the maritime industry's accelerated digitalization. Forward projections through 2035 indicate that AI-based methodologies will experience the highest growth rate at approximately 329%, followed by digital twins at 147%, underscoring the fundamental transformation of maritime research and practice. The integration of these advanced modeling approaches offers optimal equilibrium between physical precision and computational efficiency for addressing complex maritime challenges.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-12-15T00:00:00Z",
-   "authors": [
-    "George-Cosmin Partene"
-   ],
-   "extra": {
-    "venue": "Scientific Bulletin of Naval Academy",
-    "pdf": "https://doi.org/10.21279/1454-864x-26-i1-024",
-    "doi": "https://doi.org/10.21279/1454-864x-26-i1-024",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 98,
-   "kw_terms": [
-    "digital twin",
-    "simulation",
-    "simulator",
-    "digital twins",
-    "artificial intelligence",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 28,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "798f36df6a71ed6b",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 81.05,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-21T01:37:20Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "799d45c57b9a0c45": {
    "id": "799d45c57b9a0c45",
    "url": "https://arxiv.org/abs/2606.31744",
@@ -39607,44 +39248,6 @@
    "score1": 58,
    "score2": 72,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "7a5272a25b721a40": {
-   "id": "7a5272a25b721a40",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9CSklPdTlYNHNEcDdjTi1HQ182azZxa0xHcG5OREVqU0tpOGp1UzlGRE8xWUp0V2NwcG5jdVE5M0gyME94?oc=5",
-   "title": "Claude Code told not to recreate specific games amid board-wargame developer complaint - Digg",
-   "text": "Claude Code told not to recreate specific games amid board-wargame developer complaint Digg",
-   "source_id": "gnews-app-wargaming",
-   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-19T12:25:11Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 60,
-   "kw_terms": [
-    "wargame",
-    "claude"
-   ],
-   "domain_guess": "game",
-   "added": "2026-11-20T14:19:05Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "game",
-   "score": 20,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "7a5272a25b721a40",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 33.92,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:08:09Z",
-   "relevant": false,
-   "topics": [],
    "applied": false
   },
   "7a628cc06cb4cf00": {
@@ -43366,7 +42969,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.37,
+   "hot": 11.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -44364,7 +43967,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.6,
+   "hot": 11.21,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -48163,94 +47766,6 @@
    ],
    "applied": false
   },
-  "9460064bcd775708": {
-   "id": "9460064bcd775708",
-   "url": "https://doi.org/10.5829/ije.2027.40.03c.17",
-   "title": "Dynamic Network Congestion Control: A Reinforcement Learning-based Perspective Review",
-   "text": "Congestion control is a fundamental challenge in modern computer networks, particularly in the transport layer of the TCP/IP protocol stack. While traditional algorithms such as TCP Reno and CUBIC have provided foundational approaches, their adaptability to dynamic and complex network environments remains limited. Reinforcement learning (RL) offers a promising solution due to its adaptive, data-driven nature and ability to optimize performance through interaction with the environment. This study presents a comprehensive survey of RL-based congestion control algorithms, categorizing and comparing existing research across four key dimensions: 1. the RL algorithms used (e.g., Q-learning, Deep RL, POMDP); 2. the parameters defined as state, action, and reward; 3. the simulation platforms employed (e.g., NS-3, Pantheon, Mininet); and 4. performance outcomes. The analysis highlights dominant trends in algorithm selection, parameter usage, and implementation environments. Our findings confirm that RL-based approaches often outperform traditional methods in terms of throughput, delay, fairness, and adaptability. Finally, we outline the current research gaps and propose directions for future work in this evolving field.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2027-01-01T00:00:00Z",
-   "authors": [
-    "Ehsan Abedini",
-    "Mohsen Nickray",
-    "Amir Jalaly Bidgoly"
-   ],
-   "extra": {
-    "venue": "International Journal of Engineering",
-    "pdf": "https://www.ije.ir/article_244843_5b6e22532af7c5bb9b301d8bdf809e31.pdf",
-    "doi": "https://doi.org/10.5829/ije.2027.40.03c.17",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 15,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:12Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
-  "94798b5016eec341": {
-   "id": "94798b5016eec341",
-   "url": "https://doi.org/10.32996/jcsts.2025.7.12.62",
-   "title": "AI-Assisted Identity and Access Threat Detection Using the AITIR Framework for Public-Sector Cybersecurity Environments",
-   "text": "In public-sector cybersecurity, the password has become the prize. Agencies have moved their services into the cloud and now hand out access to employees, contractors, and members of the public alike, and that change has dragged the fight off the network perimeter and onto the credential itself. We describe AITIR, short for Adaptive Identity-and-access Threat Intelligence and Response, a layered machine-learning framework that watches for identity-based attacks as they happen and coordinates a response inside the governance rules agencies already have to follow. Three models share the detection work: a gradient-boosted classifier reads each access attempt, a bidirectional sequence model reads the order of an account's actions, and a graph-based behavior-analytics module flags the moment a session drifts away from an identity's usual company. Sitting on top of them, an explainable triage layer passes only the high-confidence, well-justified alerts to a person. To test the design, we assembled a corpus of about 14.8 million authentication and access events, part public benchmark data and part synthetic identity telemetry, and pushed credential stuffing, password spraying, privilege escalation, session hijacking, and insider misuse through it. AITIR scored an F1 of 0.967 and an area under the ROC curve of 0.985, ahead of all five baselines. Over a four-quarter deployment simulation it cut successful identity-based intrusions by 31.4 percent, brought mean time to detect down by 62 percent, and trimmed false positives by 41 percent against a conventional operations baseline. A cost-benefit model, scaled to a national public-sector portfolio, points to roughly US$10.2 billion in avoided cost a year and about 79,000 analyst hours given back. Those last two numbers are projections built on stated assumptions, not audited savings, and we say so plainly. The paper closes on the governance, staffing, and validity questions that decide whether any of them survives contact with a real agency.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-12-31T00:00:00Z",
-   "authors": [
-    "Md Sazzad Hossain",
-    "Sheikh Md Faysal",
-    "Md Abu Kawsar Prodhan Hemal",
-    "Subha Shamarukh"
-   ],
-   "extra": {
-    "venue": "Journal of Computer Science and Technology Studies",
-    "pdf": "https://al-kindipublisher.com/index.php/jcsts/article/download/12916/11600",
-    "doi": "https://doi.org/10.32996/jcsts.2025.7.12.62",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 33,
-   "kw_terms": [
-    "simulation",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:10:58Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "948975165c032795": {
    "id": "948975165c032795",
    "url": "https://arxiv.org/abs/2501.11864",
@@ -49635,7 +49150,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.77
+   "hot": 28.78
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49676,7 +49191,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.11,
+   "hot": 14.61,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -51540,39 +51055,6 @@
    "cluster_size": 1,
    "is_lead": true,
    "hot": 0.0
-  },
-  "99c7deadf959cf3c": {
-   "id": "99c7deadf959cf3c",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM01CWUlpQ3Y5SWtSeTNqYVE3R2E2OWs1bF9pQURzRnd1ZXRweEl2WmdiOWNzNHJHTUNMYmxsMkJyUHYyTXFUaUE4VWttaS1UY2p2Nk1yclhJNEJMblhWNGdCRUR2OWFkWUtReEpJSVh4ekdtTFNXUU9pN0IxVVRzWHNRdWNTUXAwNXVYa3JoNGZkUGlubUFkLXRya2hQenY4c2YtZHppYw?oc=5",
-   "title": "Autodesk and Neilsoft set up BIM and digital twin centre - Express Computer",
-   "text": "Autodesk and Neilsoft set up BIM and digital twin centre Express Computer",
-   "source_id": "gnews-biz-digital-twin-agents",
-   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-17T11:55:13Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 35,
-   "kw_terms": [
-    "digital twin"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:12Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
   },
   "99eb8cb0fc2787c8": {
    "id": "99eb8cb0fc2787c8",
@@ -54009,7 +53491,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.33
+   "hot": 30.29
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55731,7 +55213,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.38,
+   "hot": 22.6,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -56448,49 +55930,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "a6eb2d95f5bd0ec4": {
-   "id": "a6eb2d95f5bd0ec4",
-   "url": "https://doi.org/10.32604/ee.2026.076832",
-   "title": "Optimization Dispatch Strategy for Interconnected Shared Energy Storage Systems in Distribution Transformers Based on Regional Dynamic Partitioning",
-   "text": "To address the operational volatility and complexity caused by the high penetration of renewable energy in distribution networks, the traditional static and isolated operation mode of distribution transformers struggles to simultaneously ensure power supply quality and economic efficiency. This paper proposes a coordinated dispatch strategy for interconnected distribution transformers based on regional dynamic partitioning and shared energy storage systems. Firstly, an improved K-means partitioning model for distribution transformers is constructed. By integrating a comprehensive distance metric that combines load characteristics and geospatial information, the limitations of traditional single-dimensional partitioning are overcome. Furthermore, a bi-level optimization dispatch model is established, with the upper-level objective of minimizing voltage deviation and the lower-level objective of minimizing operational cost, achieving the coordinated optimization of power quality and economic operation. On this basis, a comprehensive evaluation index composed of voltage stability and economic efficiency is innovatively proposed, and a dynamic weight adjustment mechanism feedback-based on the electrical correlation degree of distribution transformers is designed. This mechanism drives the closed-loop dynamic optimization of the partitioning scheme, enabling it to adaptively respond to the spatiotemporal changes of loads and renewable energy. Simulation results show that the proposed strategy increases the renewable energy utilization rate of distribution transformers by 5% and the daily maximum energy storage utilization rate by 9%, while forming a reasonable partitioning scheme with geographical compactness and electrical tightness.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2027-01-01T00:00:00Z",
-   "authors": [
-    "Ze’ang Ma",
-    "Jie Chen",
-    "Shuai Lyu"
-   ],
-   "extra": {
-    "venue": "Energy Engineering",
-    "pdf": "https://www.techscience.com/energy/online/detail/26170/pdf",
-    "doi": "https://doi.org/10.32604/ee.2026.076832",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 10,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:12Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
   },
   "a6ecd6ad3dd5646e": {
    "id": "a6ecd6ad3dd5646e",
@@ -60028,48 +59467,6 @@
    ],
    "applied": false
   },
-  "b0cc531d799bd418": {
-   "id": "b0cc531d799bd418",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeEpDSUNVdGN3bzNPbGE2dXpPWncyVFVyMDNyeExVSHlPcWVoT2ZvYnBSYWNUY3ZxVGQyTE1GaW1aQ09NWXJfNHdFRmdxUk9xUUdJWGlicUxROXNqdk8tNDRjTy1uUUV4eklmUVd0N2hxNTRMRjA2X0MwY2xlTWxwV1B5Qml0TW01alZGVGpPa241M3FWU1VxejBaZmpCVEozQ0ZZZFpXZjVLZ016?oc=5",
-   "title": "Feedback Framework Boosts Autonomous Vehicle Decision Making in Complex Simulations - Bioengineer.org",
-   "text": "Feedback Framework Boosts Autonomous Vehicle Decision Making in Complex Simulations Bioengineer.org",
-   "source_id": "gnews-app-policy-sim",
-   "source_name": "Google 新闻 · 政策/城市/应急推演",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-19T16:15:07Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "platform",
-   "added": "2026-11-20T14:19:05Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 30,
-   "tags": [
-    "自动驾驶",
-    "仿真测试",
-    "决策"
-   ],
-   "title_zh": "反馈框架提升自动驾驶车辆在复杂仿真中的决策表现",
-   "summary_zh": "一项研究提出反馈框架，用于改善自动驾驶车辆在复杂仿真场景中的决策。材料只有标题，没有给出方法细节和量化结果。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T15:29:16Z",
-   "relevant": false,
-   "topics": [
-    "world-env"
-   ],
-   "score1": 48,
-   "score2": 30,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "b0f1d8f106b350c2": {
    "id": "b0f1d8f106b350c2",
    "url": "https://arxiv.org/abs/2603.29890",
@@ -63125,7 +62522,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.4,
+   "hot": 7.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -66326,39 +65723,6 @@
    "topics": [],
    "applied": false
   },
-  "c59cf0026d44f67c": {
-   "id": "c59cf0026d44f67c",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMHk4MTdKcDhOLUV1dXZTaXRQZU1WWTlvb2JYRlJCYXNjOTVHMnRWNm9ESGRkaUxOcXFaMHZTWkRyVHI3cWNwLWJwZ3VwY0tFUGIzTjZWN3pNdnpzVGhQT1R2aDUtaG9LdHh1dElzMmJPY3gzbWJiM0dKMjZ1NzZWZjlzc2prTy03REhoM1Vn?oc=5",
-   "title": "Siemens to Bring Simcenter X Simulation to Azure - Wisevoter",
-   "text": "Siemens to Bring Simcenter X Simulation to Azure Wisevoter",
-   "source_id": "gnews-biz-sim-startups",
-   "source_name": "Google 新闻 · AI 仿真创业与融资",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-19T13:55:26Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T15:29:16Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "c5a70dd0609bfa7e": {
    "id": "c5a70dd0609bfa7e",
    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652745183&idx=3&sn=eaf3306d057eab82672904a997f934f7",
@@ -67206,7 +66570,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 105.91
+   "hot": 102.38
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -70876,7 +70240,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 47.55,
+   "hot": 45.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -73850,46 +73214,6 @@
    "triaged": "2026-12-07T01:57:14Z",
    "relevant": false,
    "topics": [],
-   "applied": false
-  },
-  "d9695a3fead3ca90": {
-   "id": "d9695a3fead3ca90",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNmpZNXk3Zy1zNkRvanZyaVphSkd4aW5EazFJd19nN1FrZzlrc1VzVFktN2lBaDNzTTI0c2ZrTVl0cVBHOEZLMVBCTDdESmJ5WnhQMldwNW5BUDlwN281OXJnbE93UFZoR05pazFYY25lcmxYQTU0U09hMXA0YkpLMFpkdGw0WUVhOEZKMFowUjVjR3BNMU1UdnlZTWswT051UEVSUFh2a3piR2gwdnhieW1kd2FVTkt0QXpyYXNLQzZic0gta0xCRDd2R2k0UQ?oc=5",
-   "title": "Accenture cites TÜV SÜD estimate: simulation-led safety could cut robot commissioning time up to 30% - MarketScale",
-   "text": "Accenture cites TÜV SÜD estimate: simulation-led safety could cut robot commissioning time up to 30% MarketScale",
-   "source_id": "gnews-biz-digital-twin-agents",
-   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-16T11:39:56Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 25,
-   "kw_terms": [
-    "simulation"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 20,
-   "tags": [
-    "机器人仿真",
-    "安全评估",
-    "数字孪生"
-   ],
-   "title_zh": "Accenture 引用 TÜV SÜD 估算：仿真驱动安全评估可缩短机器人部署时间最多 30%",
-   "summary_zh": "Accenture 引用 TÜV SÜD 的估算称，以仿真为主导的安全评估最多能把机器人部署调试时间缩短 30%。材料未说明具体项目或验证方式。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T15:29:16Z",
-   "relevant": false,
-   "topics": [],
-   "score1": 40,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "d96f224a74bf8a45": {
@@ -77489,7 +76813,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.46,
+   "hot": 9.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -79709,48 +79033,6 @@
    "score2": 75,
    "model2": "Qwen3.8-27B"
   },
-  "ea4f03f6a80bba8d": {
-   "id": "ea4f03f6a80bba8d",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOLUNpSUdNejdDSXdJODJVXy1zMW42MXZMQ21BUFVoazVpSi1rN1UxQ05rMkdlOGJmY19MTy1xX0p3a2VzTVp3RkVYMlJ1cUVveWs1cWxmbDNxQm9SVmZMbUpKaHZLUllMMGk4OXZ5cDBSYTA2T3ZiQTluRUR6RFNKMXJsODB0MG1CWERZV0Y5N25XMWk3X2dwR0toSjYzdUlKQ0FvYVhoY0lxU2FHQkdfeEppZF92RzRLVEgtcFNFX3B3eGVYWmliOXBJZjJYb3U4T2FkS0hreGxIejlYMVk0QlVpQ1RpTU0?oc=5",
-   "title": "Dutch startup Gradyent lands €20 million EIB loan to expand digital twin technology across Europe's heating networks - EU-Startups",
-   "text": "Dutch startup Gradyent lands €20 million EIB loan to expand digital twin technology across Europe's heating networks EU-Startups",
-   "source_id": "gnews-biz-digital-twin-agents",
-   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-20T07:41:14Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 35,
-   "kw_terms": [
-    "digital twin"
-   ],
-   "domain_guess": "business",
-   "added": "2026-11-20T15:49:04Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 25,
-   "tags": [
-    "数字孪生",
-    "供热管网",
-    "融资"
-   ],
-   "title_zh": "荷兰初创 Gradyent 获欧洲投资银行 2000 万欧元贷款，扩展供热管网数字孪生",
-   "summary_zh": "Gradyent 拿到欧洲投资银行 2000 万欧元贷款，用于把供热管网数字孪生技术推广到更多欧洲城市。材料未提及 AI 在其中的具体作用。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T15:29:16Z",
-   "relevant": false,
-   "topics": [
-    "urban"
-   ],
-   "score1": 42,
-   "score2": 25,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
   "ea5f90641b83f068": {
    "id": "ea5f90641b83f068",
    "url": "https://doi.org/10.32604/sdhm.2026.087400",
@@ -80080,7 +79362,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.7
+   "hot": 14.21
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -83802,7 +83084,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.03,
+   "hot": 13.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -85158,7 +84440,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.36
+   "hot": 5.18
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
