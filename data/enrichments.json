@@ -266,6 +266,20 @@
    ],
    "applied": true
   },
+  "01b52659dea57c9d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T13:32:46Z",
+   "domain": "game",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "01c601ab578c8adc": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -17192,6 +17206,20 @@
    "topics": [],
    "applied": false
   },
+  "927d3d94f0e94643": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T13:32:46Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "929923f842e767f2": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -23464,28 +23492,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "c171307311ed53a0": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-21T09:59:12Z",
-   "domain": "application",
-   "score": 36,
-   "relevant": true,
-   "title_zh": "美国海军陆战队从单一兵棋软件转向开放式推演生态",
-   "summary_zh": "搜狐转载的报道称美国海军陆战队正在建设下一代兵棋体系，从单一兵棋软件转向开放式推演生态。材料只有标题，没有具体项目名称、时间表或 AI 在其中的角色。",
-   "tags": [
-    "兵棋推演",
-    "军事"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame"
-   ],
-   "score1": 42,
-   "score2": 30,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
   "c17bea1790859202": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -28749,6 +28755,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "e993f16cc8831390": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T13:32:46Z",
+   "domain": "application",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "乌克兰无人机小队在兵棋推演中“全歼”美军旅级部队",
+   "summary_zh": "SOFX Report 报道，一场兵棋推演中乌克兰无人机操作小队击溃了美国陆军一个旅。材料只有标题，未给出推演平台、参演规模或是否使用 AI 智能体。",
+   "tags": [
+    "兵棋推演",
+    "无人机",
+    "军事仿真"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 42,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "e9b4f62a38c35c8e": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -29318,6 +29347,20 @@
     "eval",
     "world-env"
    ],
+   "applied": false
+  },
+  "edace5e790c751c8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T13:32:46Z",
+   "domain": "application",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "ee0c7cde2128367e": {
@@ -66009,13 +66052,6 @@
    "b6469672b92c7679",
    "2c54dc17f620acec",
    "9882d1af5aaeedfa"
-  ],
-  "c171307311ed53a0": [
-   "3c963032cb39ba26",
-   "ef6896c9ba5f0dcd",
-   "13064bc157903fe6",
-   "bd1a1262a30563d3",
-   "9773c1ebbc83374d"
   ],
   "c17bea1790859202": [
    "6fb7d86f5cf1d0ec",
