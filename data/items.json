@@ -5202,7 +5202,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.6,
+   "hot": 7.53,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -7979,7 +7979,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.42,
+   "hot": 21.24,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -15560,7 +15560,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 93.77
+   "hot": 92.97
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -15662,12 +15662,17 @@
    "domain_guess": "application",
    "added": "2026-12-20T21:59:43Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 43,
+   "llm": true,
+   "domain": "academic",
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T22:33:56Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "3314461fbb1f6834": {
    "id": "3314461fbb1f6834",
@@ -16692,7 +16697,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.54
+   "hot": 16.4
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18428,7 +18433,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.47,
+   "hot": 16.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -20864,7 +20869,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.31,
+   "hot": 10.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -21200,7 +21205,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.31,
+   "hot": 15.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -21689,7 +21694,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 93.77,
+   "hot": 92.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -25101,12 +25106,23 @@
    "domain_guess": "application",
    "added": "2026-12-20T21:59:43Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 40,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "智能体",
+    "仿真平台",
+    "商业动态"
+   ],
+   "title_zh": "Desert Island Simulation 发布智能体自主性新进展",
+   "summary_zh": "Forbes 报道 Desert Island Simulation 公布了智能体自主性方面的一项新进展。材料只有标题，没有说明具体产品、技术路线或应用场景。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T22:33:56Z",
+   "relevant": true,
+   "topics": [
+    "framework"
+   ],
+   "applied": false
   },
   "4ffb0b30102d6038": {
    "id": "4ffb0b30102d6038",
@@ -27636,7 +27652,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.41
+   "hot": 18.25
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -30170,7 +30186,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.62,
+   "hot": 19.45,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -34271,7 +34287,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 93.77
+   "hot": 92.97
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -36974,7 +36990,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.0
+   "hot": 22.81
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37342,7 +37358,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.68,
+   "hot": 20.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -42889,7 +42905,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.96,
+   "hot": 10.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -43887,7 +43903,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.27,
+   "hot": 10.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -49022,7 +49038,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.36
+   "hot": 26.13
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49063,7 +49079,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.38,
+   "hot": 13.27,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -53363,7 +53379,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.74
+   "hot": 27.5
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55032,7 +55048,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.7,
+   "hot": 20.53,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -62299,7 +62315,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.55,
+   "hot": 6.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -66347,7 +66363,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 93.77
+   "hot": 92.97
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -70017,7 +70033,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 42.1,
+   "hot": 41.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -76590,7 +76606,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.37,
+   "hot": 8.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -79139,7 +79155,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.01
+   "hot": 12.9
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -82828,7 +82844,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.42,
+   "hot": 12.32,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -84189,7 +84205,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.74
+   "hot": 4.7
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
