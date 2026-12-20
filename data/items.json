@@ -748,6 +748,36 @@
    ],
    "applied": true
   },
+  "01b52659dea57c9d": {
+   "id": "01b52659dea57c9d",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80cWgyeWx4THpDQ0c4aE0yTlRlanRSYlE0T3R5TEVQMU1zSmtZaUUtSEl2T3BDTHYxRHBQM3RyZEtmUTNrYnE2WQ?oc=5",
+   "title": "《GTA6》在设计之初便充分考虑NPC角色体型多样性，开发团队为此制作数量惊人的动画内容 - 凤凰网",
+   "text": "《GTA6》在设计之初便充分考虑NPC角色体型多样性，开发团队为此制作数量惊人的动画内容 凤凰网",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-07T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-20T06:40:35Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "01c601ab578c8adc": {
    "id": "01c601ab578c8adc",
    "url": "https://arxiv.org/abs/2511.04697",
@@ -5167,7 +5197,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.21,
+   "hot": 9.48,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -7989,7 +8019,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.8,
+   "hot": 26.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -12703,12 +12733,17 @@
    "domain_guess": "platform",
    "added": "2026-12-20T01:11:40Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 33,
+   "llm": true,
+   "domain": "business",
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T06:36:53Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "28d9a1aea8b65228": {
    "id": "28d9a1aea8b65228",
@@ -15614,7 +15649,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 126.07
+   "hot": 116.99
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16714,7 +16749,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.24
+   "hot": 20.63
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18450,7 +18485,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.15,
+   "hot": 20.55,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -20952,7 +20987,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.86,
+   "hot": 12.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -21244,7 +21279,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.58,
+   "hot": 19.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -21733,7 +21768,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 126.07,
+   "hot": 116.99,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -27743,7 +27778,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.75
+   "hot": 22.96
   },
   "55dcf6f1d9a03701": {
    "id": "55dcf6f1d9a03701",
@@ -30360,7 +30395,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.38,
+   "hot": 24.48,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -34518,7 +34553,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 126.07
+   "hot": 116.99
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37221,7 +37256,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.93
+   "hot": 28.7
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37589,7 +37624,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.8,
+   "hot": 25.8,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -37654,7 +37689,7 @@
    "cluster": "744027e9c36633ac",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.58,
+   "hot": 6.11,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -43266,7 +43301,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.73,
+   "hot": 13.67,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -44264,7 +44299,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.81,
+   "hot": 12.81,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -49500,7 +49535,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 35.44
+   "hot": 32.89
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49541,7 +49576,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.99,
+   "hot": 16.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -53874,7 +53909,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.3
+   "hot": 34.61
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55596,7 +55631,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.83,
+   "hot": 25.83,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -62990,7 +63025,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.81,
+   "hot": 8.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -64823,52 +64858,6 @@
    "score1": 52,
    "score2": 72,
    "model2": "Qwen3.8-27B"
-  },
-  "c171307311ed53a0": {
-   "id": "c171307311ed53a0",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUTNLNGhOQm1KTzI4WjVPeGJDeVhaWUdiTTVTb1ZvZGpyUDF6b3FNVVNIS04ydFJOOGYybWZoT0FpMWdRQWtGc1ZOLUc2THVuSTBCM19YVGx5TnNMd0VtR1NOQWpHR0xEUnhGZU5teTRMamdwNmYzVUVXT1M5bGotRzRnSFFFRmNEampLNQ?oc=5",
-   "title": "从单一兵棋软件到开放式推演生态：美国海军陆战队下一代兵棋体系建设 - Sohu",
-   "text": "从单一兵棋软件到开放式推演生态：美国海军陆战队下一代兵棋体系建设 Sohu",
-   "source_id": "gnews-zh-wargame",
-   "source_name": "Google 新闻 · 中文：兵棋推演与人工智能",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-19T10:47:28Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 75,
-   "kw_terms": [
-    "推演",
-    "兵棋"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-20T02:43:49Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "application",
-   "score": 36,
-   "tags": [
-    "兵棋推演",
-    "军事"
-   ],
-   "title_zh": "美国海军陆战队从单一兵棋软件转向开放式推演生态",
-   "summary_zh": "搜狐转载的报道称美国海军陆战队正在建设下一代兵棋体系，从单一兵棋软件转向开放式推演生态。材料只有标题，没有具体项目名称、时间表或 AI 在其中的角色。",
-   "cluster": "c171307311ed53a0",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 56.66,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-21T09:59:12Z",
-   "relevant": true,
-   "topics": [
-    "wargame"
-   ],
-   "score1": 42,
-   "score2": 30,
-   "model2": "Qwen3.8-27B",
-   "applied": true
   },
   "c17bea1790859202": {
    "id": "c17bea1790859202",
@@ -67117,7 +67106,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 126.07
+   "hot": 116.99
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -70787,7 +70776,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 56.61,
+   "hot": 52.53,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -77400,7 +77389,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.26,
+   "hot": 10.45,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -79947,7 +79936,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.5
+   "hot": 16.24
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -80702,6 +80691,36 @@
     "world-env"
    ],
    "applied": false
+  },
+  "edace5e790c751c8": {
+   "id": "edace5e790c751c8",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DQnRaNE1VSWY4MXFQMGVycXZGSFpwLU1WR1pOY2ZPYTZHTmVmS3hZaGhyWF94aFdvTGE4NVBIRkdvSWxwOF9XMXY3M1ZNQ09lcGs0emNnbFk3dkRQTHc?oc=5",
+   "title": "马自达联手OpenAI，CX-5仿真风阻降约9.3% - 汽车之家",
+   "text": "马自达联手OpenAI，CX-5仿真风阻降约9.3% 汽车之家",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-11T03:05:28Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-20T06:40:35Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "ee0c7cde2128367e": {
    "id": "ee0c7cde2128367e",
@@ -83634,7 +83653,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.7,
+   "hot": 15.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -84960,7 +84979,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.38
+   "hot": 5.92
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
