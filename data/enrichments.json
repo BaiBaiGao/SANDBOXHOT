@@ -5675,6 +5675,20 @@
    "topics": [],
    "applied": false
   },
+  "32bb8cc7362be29c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T22:33:56Z",
+   "domain": "academic",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "3314461fbb1f6834": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -7395,20 +7409,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "41577156214631a7": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:08Z",
-   "domain": "business",
-   "score": 15,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
   },
   "416cced5efc91196": {
    "llm": true,
@@ -9133,6 +9133,26 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "4f8eb96c605d5be3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-20T22:33:56Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "Desert Island Simulation 发布智能体自主性新进展",
+   "summary_zh": "Forbes 报道 Desert Island Simulation 公布了智能体自主性方面的一项新进展。材料只有标题，没有说明具体产品、技术路线或应用场景。",
+   "tags": [
+    "智能体",
+    "仿真平台",
+    "商业动态"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework"
+   ],
+   "applied": false
+  },
   "4ffb0b30102d6038": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10085,30 +10105,6 @@
    ],
    "score1": 55,
    "score2": 80,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "55dcf6f1d9a03701": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:10:58Z",
-   "domain": "platform",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "光轮智能推出 RoboFinals RL Envs，为物理 AI 提供强化学习仿真环境",
-   "summary_zh": "光轮智能发布 RoboFinals RL Envs，定位为物理 AI 的强化学习仿真环境。材料只有标题，未给出环境规模、任务类型与开放方式。",
-   "tags": [
-    "强化学习",
-    "仿真环境",
-    "具身智能"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env",
-    "framework"
-   ],
-   "score1": 58,
-   "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -11684,20 +11680,6 @@
     "human-behavior",
     "eval"
    ],
-   "applied": false
-  },
-  "64c4dcad0c617731": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:08Z",
-   "domain": "academic",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "64f3ec7d400194e3": {
@@ -13845,29 +13827,6 @@
    ],
    "score1": 55,
    "score2": 55,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
-  "7661da151fbd92d0": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:08Z",
-   "domain": "application",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "实景实训让具身智能走出仿真环境",
-   "summary_zh": "凤凰网报道具身智能通过实景实训走出仿真环境，材料仅有标题，未给出具体机构、场景与数据。",
-   "tags": [
-    "具身智能",
-    "仿真环境",
-    "实景训练"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 42,
-   "score2": 25,
    "model2": "Qwen3.8-27B",
    "applied": true
   },
@@ -17297,26 +17256,6 @@
    ],
    "applied": false
   },
-  "93e5823a22c05d98": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-21T01:37:20Z",
-   "domain": "business",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "AI 智能体借数字孪生设计并测试自动化实验室工作流",
-   "summary_zh": "Lab Manager 报道称，AI 智能体利用数字孪生来设计和测试自动化实验室的工作流程。材料只有标题，没有给出具体机构、方法或结果。",
-   "tags": [
-    "数字孪生",
-    "智能体",
-    "实验室自动化"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "applied": false
-  },
   "948975165c032795": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -19526,20 +19465,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "a1a70295440ebe58": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-21T09:59:12Z",
-   "domain": "academic",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "a1e7eda82c695a3e": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -20145,28 +20070,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "a663760387dc7b76": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:10:58Z",
-   "domain": "application",
-   "score": 30,
-   "relevant": false,
-   "title_zh": "2026 世界仿真大会在杭州余杭举行，主题为 AI 驱动仿真与协同治理",
-   "summary_zh": "2026 世界仿真大会在杭州余杭举行，议题围绕 AI 驱动仿真创新与协同治理。材料为会议消息，没有具体推演案例或技术细节。",
-   "tags": [
-    "仿真大会",
-    "协同治理"
-   ],
-   "status": "filtered",
-   "topics": [
-    "policy"
-   ],
-   "score1": 42,
-   "score2": 30,
-   "model2": "Qwen3.8-27B",
-   "applied": false
   },
   "a690c1c7cb0107d6": {
    "llm": true,
@@ -29991,20 +29894,6 @@
    "score1": 48,
    "score2": 55,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "f3557e082b76d8a6": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:08Z",
-   "domain": "business",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "f3a3a0f38c500129": {
@@ -64985,13 +64874,6 @@
    "40f378fd3bda92a7",
    "b98fd10f807d82f2",
    "b1fd6335c69a72e0"
-  ],
-  "a1a70295440ebe58": [
-   "4d713a090364fbf7",
-   "ed1eae350ecc65d0",
-   "7b6b8b1be55fac62",
-   "372fc5aa33adca1e",
-   "f3b107b32a642876"
   ],
   "a1e7eda82c695a3e": [
    "3dcbc9122540a129",
