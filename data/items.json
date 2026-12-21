@@ -4402,7 +4402,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.5
+   "hot": 28.4
   },
   "0bffaf5531946d16": {
    "id": "0bffaf5531946d16",
@@ -8037,7 +8037,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.12,
+   "hot": 18.06,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -11045,7 +11045,7 @@
    "cluster": "22ae0cf4cea3161b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 57.3
+   "hot": 57.1
   },
   "22be3d867a1d8fee": {
    "id": "22be3d867a1d8fee",
@@ -14406,6 +14406,51 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "2ea5ff70a8492cd5": {
+   "id": "2ea5ff70a8492cd5",
+   "url": "https://doi.org/10.11591/csit.v8i1.p93-109",
+   "title": "Artificial intelligence of things: a systematic review of intelligent sensing, analytics, and decision-making systems",
+   "text": "The rapid integration of artificial intelligence (AI) with connected sensing technologies has transformed the internet of things (IoT) from conventional monitoring systems into intelligent systems capable of analysing data and supporting automated decisions. However, the rapid growth of research has produced a fragmented body of knowledge concerning sensing technologies, analytical methods, application domains, implementation challenges, and the progression toward autonomous decision-making. This study conducts a systematic literature review (SLR) to synthesise these developments and provide an integrated perspective on artificial intelligence of things (AIoT). Following the preferred reporting items for systematic reviews and meta-analyses (PRISMA) 2020 framework, studies published from January 2020 to March 2026 were systematically identified, screened, and analysed. The review included 46 relevant publications selected from 369 retrieved records. The findings show a transition from data collection and monitoring toward predictive, diagnostic, and prescriptive intelligence across healthcare, agriculture, smart cities, industry, environmental monitoring, and security. The synthesis identifies intelligent and multimodal sensing, machine learning (ML) and deep learning (DL), Edge-based processing, privacy-preserving learning, explainable intelligence, and digital twins as important technological directions. The review proposes a five-layer conceptual framework linking intelligent sensing, data communication, AI analytics, decision intelligence, and autonomous actions. The findings highlight the need for secure, scalable, energy-efficient, explainable, and increasingly autonomous systems.",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-03-01T00:00:00Z",
+   "authors": [
+    "Hasanur Mohammad Firdausi"
+   ],
+   "extra": {
+    "venue": "Computer Science and Information Technologies",
+    "pdf": "https://iaesprime.com/index.php/csit/article/download/852/758",
+    "doi": "https://doi.org/10.11591/csit.v8i1.p93-109",
+    "cited_by": 0,
+    "type": "review"
+   },
+   "kw_score": 78,
+   "kw_terms": [
+    "digital twin",
+    "digital twins",
+    "artificial intelligence",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-21T09:49:12Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 78,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "2ea5ff70a8492cd5",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 78.0
+  },
   "2ec1e5780451ae02": {
    "id": "2ec1e5780451ae02",
    "url": "https://arxiv.org/abs/2612.00952",
@@ -15689,7 +15734,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 79.33
+   "hot": 79.05
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16826,7 +16871,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.99
+   "hot": 13.94
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -17910,7 +17955,7 @@
    "cluster": "390d592afcac06c3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.32
+   "hot": 27.23
   },
   "396dec4253891e0b": {
    "id": "396dec4253891e0b",
@@ -18620,7 +18665,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.94,
+   "hot": 13.89,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -21056,7 +21101,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.72,
+   "hot": 8.69,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -21392,7 +21437,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.95,
+   "hot": 12.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -21881,7 +21926,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 79.33,
+   "hot": 79.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -27839,7 +27884,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.57
+   "hot": 15.52
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -30373,7 +30418,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.6,
+   "hot": 16.54,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -34519,7 +34564,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 79.33
+   "hot": 79.05
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37257,7 +37302,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.46
+   "hot": 19.39
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37625,7 +37670,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.49,
+   "hot": 17.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -43172,7 +43217,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.27,
+   "hot": 9.24,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -44170,7 +44215,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.69,
+   "hot": 8.66,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -49346,7 +49391,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.3
+   "hot": 22.22
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49387,7 +49432,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.32,
+   "hot": 11.28,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -53687,7 +53732,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.47
+   "hot": 23.39
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55356,7 +55401,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.52,
+   "hot": 17.45,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -66667,7 +66712,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 79.33
+   "hot": 79.05
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67521,7 +67566,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.17
+   "hot": 29.07
   },
   "c9fc626f0c6e2d37": {
    "id": "c9fc626f0c6e2d37",
@@ -70338,7 +70383,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 35.62,
+   "hot": 35.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -74886,7 +74931,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.37
+   "hot": 31.26
   },
   "dd75bc7164e9a2fb": {
    "id": "dd75bc7164e9a2fb",
@@ -75797,7 +75842,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.01
+   "hot": 20.94
   },
   "dfa74f8d558ac036": {
    "id": "dfa74f8d558ac036",
@@ -77084,7 +77129,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.08,
+   "hot": 7.06,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -79633,7 +79678,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.01
+   "hot": 10.97
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -83322,7 +83367,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.51,
+   "hot": 10.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -84683,7 +84728,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.01
+   "hot": 4.0
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
