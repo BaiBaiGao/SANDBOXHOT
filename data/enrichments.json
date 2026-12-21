@@ -16603,6 +16603,26 @@
    ],
    "applied": true
   },
+  "8e605e7bf19c214f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-21T09:31:30Z",
+   "domain": "application",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "台海封锁兵棋推演报道称中国击沉美军军舰",
+   "summary_zh": "ClashReport 报道一场台海封锁兵棋推演，称推演中中国击沉了一艘美国军舰。材料只有标题，未说明推演由谁组织、使用何种 AI 或仿真方法。",
+   "tags": [
+    "兵棋推演",
+    "台海",
+    "军事仿真"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
+  },
   "8e620500e70e2e0d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -22391,8 +22411,8 @@
    "domain": "academic",
    "score": 62,
    "relevant": true,
-   "title_zh": "Concordia Island：用生成式智能体做心理学评估的沙盒世界",
-   "summary_zh": "alphaXiv 收录的工作提出 Concordia Island，一个供生成式智能体活动的沙盒世界，用于心理学评估。材料只有标题，没有给出智能体规模、实验设计和验证结果。",
+   "title_zh": "Concordia Island：用生成式智能体做心理学评测的沙盒世界",
+   "summary_zh": "这是一条仅有标题的条目，材料中没有正文内容。从标题看，该项目构建了一个叫 Concordia Island 的沙盒世界，用生成式智能体来评测心理学相关能力。具体做法、结果和验证方式在材料里都没有给出。",
    "tags": [
     "生成式智能体",
     "沙盒环境",
@@ -22401,8 +22421,8 @@
    "status": "selected",
    "topics": [
     "generative-agents",
-    "world-env",
-    "eval"
+    "eval",
+    "world-env"
    ],
    "score1": 62,
    "score2": 85,
@@ -25593,6 +25613,20 @@
    "score1": 58,
    "score2": 65,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "d33839aa5efce9e9": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-21T09:31:30Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "d338a18be53bc8f7": {
@@ -46675,6 +46709,22 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-23T13:18:09Z"
+  },
+  "b779dd73e7ae4534": {
+   "title_zh": "Concordia Island：用生成式智能体做心理学评测的沙盒世界",
+   "summary_zh": "这是一条仅有标题的条目，材料中没有正文内容。从标题看，该项目构建了一个叫 Concordia Island 的沙盒世界，用生成式智能体来评测心理学相关能力。具体做法、结果和验证方式在材料里都没有给出。",
+   "abstract_zh": "材料只有标题“Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents”，来自 alphaXiv 的 Google 新闻聚合，没有摘要和正文。从标题可以推测，作者构建了一个名为 Concordia Island 的沙盒环境，让生成式智能体在其中活动，用于心理学方向的评测。但材料没有给出智能体的构建方式、实验设计、评测指标或任何结果，也没有作者、发表场所和链接信息。无法进一步确认这项工作与 DeepMind 的 Concordia 智能体库是否相关。",
+   "why": "标题指向“沙盒世界加心理学评测”这个方向，对做智能体仿真评测的人可能是一个值得跟踪的线索，但当前材料信息量太少，需要找到原论文才能判断价值。",
+   "topics": [
+    "generative-agents",
+    "eval",
+    "world-env"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-21T09:31:38Z"
   },
   "b780eead904f50ed": {
    "title_zh": "在语言经济博弈中给智能体提供对手行为结构，说服任务在线胜率提升约 5.9 个百分点",

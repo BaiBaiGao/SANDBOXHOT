@@ -24699,6 +24699,26 @@
    "completion": 18,
    "reasoning": 0,
    "credits": 0.02808
+  },
+  {
+   "at": "2026-12-21T09:31:30Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 2530,
+   "cached": 0,
+   "completion": 162,
+   "reasoning": 0,
+   "credits": 0.06356
+  },
+  {
+   "at": "2026-12-21T09:31:38Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-backfill",
+   "prompt": 1547,
+   "cached": 0,
+   "completion": 285,
+   "reasoning": 15,
+   "credits": 0.40712
   }
  ]
 }
