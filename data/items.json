@@ -4346,6 +4346,64 @@
    "topics": [],
    "applied": false
   },
+  "0bcb5b8801753026": {
+   "id": "0bcb5b8801753026",
+   "url": "https://arxiv.org/abs/2612.30427",
+   "title": "S2Bench: Evaluating Large Language Models for Survey-Grounded Social Simulation",
+   "text": "Social simulation driven by large language models (LLMs) enables controlled, repeatable experiments where real-world interventions would be too costly, slow, or unethical. Existing survey-based benchmarks have three limitations: they evaluate static settings with fixed respondents and questions, release static datasets without a unified evaluation protocol, and have limited coverage and scale. We introduce S2Bench, a survey-grounded benchmark that crosses seen and unseen respondents with seen and unseen questions to define four generalization settings. It provides an open dual-track, multi-metric blind evaluation platform with a live leaderboard and a reusable construction pipeline. It integrates 15 survey families across 234 waves spanning four decades into nearly 0.4 billion respondent-question-answer triples. Evaluating 13 LLMs across prompting and training regimes shows that the best accuracy across settings ranges from 40% to 52%. Demographic personas and personal answer histories improve accuracy and substantially reduce KL divergence, while population statistics improve accuracy at the cost of higher KL divergence through majority-mode bias. Gains from parameter scaling level off beyond mid-sized models. Test-time reasoning incurs steep latency with little gain in predicting individual attitudes, and general benchmark performance barely translates into simulation fidelity. Task-specific supervised models lead on seen questions, including for new respondents, but degrade sharply on unseen questions, where prompted LLMs perform better.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T10:06:11Z",
+   "authors": [
+    "Yuanzi Li",
+    "Junhao Wang",
+    "Boyi Li",
+    "Minghui Liu",
+    "Bingchen Chen",
+    "Zihang Tian",
+    "Jingyu Zhao",
+    "Yuhan Wang",
+    "Jiarun Fu",
+    "Sida Chen",
+    "Jinchao Wu",
+    "Pei Wang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.30427",
+    "categories": [
+     "cs.CY"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "social simulation",
+    "simulation",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-21T09:34:30Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "0bcb5b8801753026",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 28.5
+  },
   "0bffaf5531946d16": {
    "id": "0bffaf5531946d16",
    "url": "https://arxiv.org/abs/2602.14770",
@@ -5202,7 +5260,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.13,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -7979,7 +8037,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.11,
+   "hot": 18.12,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -8933,7 +8991,7 @@
    "title_zh": "Concordia Island：用数百个生成式智能体在沙盒小镇里做心理学评估",
    "summary_zh": "作者构建了开放沙盒世界 Concordia Island，让数百个智能体自主生活、工作和社交，并用一套合成心理学评估套件检验其内在体验。结果显示部分模型组合的自我报告与人类情绪结构部分相似，对失业等生活事件有情境化的情绪反应，但也暴露出长期模拟中出现不真实吸引子盆地等系统性失败模式。",
    "cluster": "1bb3936b158dde39",
-   "cluster_size": 2,
+   "cluster_size": 1,
    "is_lead": true,
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
@@ -10952,6 +11010,42 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "22ae0cf4cea3161b": {
+   "id": "22ae0cf4cea3161b",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hb1J5WElSYURuampSakhfLVdrdi1KeXNiMk9fQVI3UktIUnlibFpGdE82UW1pSU9nWi00a0x4UU9PR29KWUVUa0JlWFZWRXFaLUNV?oc=5",
+   "title": "COMSOL Multiphysics v2027 新功能：系统级仿真和 AI 智能体工作流 - 电子工程专辑EE Times China",
+   "text": "COMSOL Multiphysics v2027 新功能：系统级仿真和 AI 智能体工作流 电子工程专辑EE Times China",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T03:00:35Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 63,
+   "kw_terms": [
+    "仿真",
+    "ai",
+    "智能体"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-21T09:34:30Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 63,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "22ae0cf4cea3161b",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 57.3
   },
   "22be3d867a1d8fee": {
    "id": "22be3d867a1d8fee",
@@ -15595,7 +15689,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 88.03
+   "hot": 79.33
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16732,7 +16826,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.53
+   "hot": 13.99
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -17760,6 +17854,64 @@
    "score2": 55,
    "model2": "Qwen3.8-27B"
   },
+  "390d592afcac06c3": {
+   "id": "390d592afcac06c3",
+   "url": "https://arxiv.org/abs/2612.30186",
+   "title": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts",
+   "text": "Large language models (LLMs) are increasingly used as interactive assistants, yet their ability to understand users remains limited by partial observability: user utterances often reveal only incomplete information about the underlying intents, preferences, and concerns. In this paper, we study whether such latent user information can serve as privileged supervision during training and be internalized into the assistant for real-world interactions. We propose OASIS, a three-stage framework that learns from latent user thoughts without relying on a stronger teacher model. OASIS first uses user simulators to expose latent user states for supervised cold-start training, and then performs on-policy asymmetric self-distillation, where the same assistant learns from the information gap between a privileged view with latent thoughts and an observable view with dialogue only. Experiments on open-ended general assistance and goal-oriented commercial customer service show that OASIS consistently improves assistant performance across model scales and evaluation settings, with on-policy self-distillation providing up to 52.4% and 22% further improvements over the SFT initialization on WildBench and DianJin-CSC, respectively. These results demonstrate that latent user information can be effectively internalized into the assistant through asymmetric self-distillation.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T07:10:42Z",
+   "authors": [
+    "Jiawei Chen",
+    "Ruotong Pan",
+    "Boxi Cao",
+    "Yunfei Zhang",
+    "Lingdi Kong",
+    "Wenwu Ou",
+    "Xianpei Han",
+    "Le Sun",
+    "Xiangyu Wu",
+    "Hongyu Lin"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.30186",
+    "categories": [
+     "cs.CL",
+     "cs.AI",
+     "cs.LG"
+    ],
+    "venue": "arXiv",
+    "comment": "Accepted by ICLR 2027"
+   },
+   "kw_score": 90,
+   "kw_terms": [
+    "user simulator",
+    "simulator",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-21T09:34:30Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "390d592afcac06c3",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 27.32
+  },
   "396dec4253891e0b": {
    "id": "396dec4253891e0b",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYWZoS3piTUZza00ydXZHSkcxQWRfYnRWemNoY3NVTHdldjk2VU13WVBtUUpGY1MzSEFMc3VKQ3plWGlSaWdSc3R1VkZ1dlp6b0dHc2h1cEJlQWdtNzVZRFBUSWNVS2hnWHRVMGE4TEdFNFpPdXZJVVFVTWpoaVRhUGlkbVc4Q25fZk5PS2M2OA?oc=5",
@@ -18468,7 +18620,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.46,
+   "hot": 13.94,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -20904,7 +21056,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.68,
+   "hot": 8.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -21240,7 +21392,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.37,
+   "hot": 12.95,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -21729,7 +21881,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 88.03,
+   "hot": 79.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -27687,7 +27839,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.28
+   "hot": 15.57
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -30221,7 +30373,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.42,
+   "hot": 16.6,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -34367,7 +34519,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 88.03
+   "hot": 79.33
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37105,7 +37257,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.59
+   "hot": 19.46
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37473,7 +37625,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.41,
+   "hot": 17.49,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -43020,7 +43172,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.28,
+   "hot": 9.27,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -44018,7 +44170,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.64,
+   "hot": 8.69,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -45720,12 +45872,23 @@
    "domain_guess": "game",
    "added": "2026-12-21T02:22:28Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 45,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "application",
+   "score": 38,
+   "tags": [
+    "兵棋推演",
+    "台海",
+    "军事仿真"
+   ],
+   "title_zh": "台海封锁兵棋推演报道称中国击沉美军军舰",
+   "summary_zh": "ClashReport 报道一场台海封锁兵棋推演，称推演中中国击沉了一艘美国军舰。材料只有标题，未说明推演由谁组织、使用何种 AI 或仿真方法。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-21T09:31:30Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
   },
   "8e620500e70e2e0d": {
    "id": "8e620500e70e2e0d",
@@ -49183,7 +49346,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.74
+   "hot": 22.3
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49224,7 +49387,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.56,
+   "hot": 11.32,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -53524,7 +53687,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.04
+   "hot": 23.47
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55193,7 +55356,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.43,
+   "hot": 17.52,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -57820,6 +57983,36 @@
    "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "ad1a6f6f915b9c87": {
+   "id": "ad1a6f6f915b9c87",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0Y3hwZUpfTzRwY1BOZGg4Z3VtdzhUT1lyaEJYM0pGcW9iS2JkaHNrQXBoMzdtSzYxWnlheGtvNUNUbnkwa2l3NG84THVqcmdUUmgzZWVZdDBocDFqVTZoTElTekU?oc=5",
+   "title": "行业首个！海尔智家主导制定电磁场仿真试验国家标准 - beareyes.com.cn",
+   "text": "行业首个！海尔智家主导制定电磁场仿真试验国家标准 beareyes.com.cn",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T07:21:16Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-21T09:34:30Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "ad3517dce916ff9a": {
    "id": "ad3517dce916ff9a",
@@ -61912,19 +62105,19 @@
     "沙盒环境",
     "心理学评测"
    ],
-   "title_zh": "Concordia Island：用生成式智能体做心理学评估的沙盒世界",
-   "summary_zh": "alphaXiv 收录的工作提出 Concordia Island，一个供生成式智能体活动的沙盒世界，用于心理学评估。材料只有标题，没有给出智能体规模、实验设计和验证结果。",
-   "cluster": "1bb3936b158dde39",
-   "cluster_size": 2,
-   "is_lead": false,
+   "title_zh": "Concordia Island：用生成式智能体做心理学评测的沙盒世界",
+   "summary_zh": "这是一条仅有标题的条目，材料中没有正文内容。从标题看，该项目构建了一个叫 Concordia Island 的沙盒世界，用生成式智能体来评测心理学相关能力。具体做法、结果和验证方式在材料里都没有给出。",
+   "cluster": "b779dd73e7ae4534",
+   "cluster_size": 1,
+   "is_lead": true,
    "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-15T12:50:41Z",
    "relevant": true,
    "topics": [
     "generative-agents",
-    "world-env",
-    "eval"
+    "eval",
+    "world-env"
    ],
    "score1": 62,
    "score2": 85,
@@ -62460,7 +62653,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.15,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -66474,7 +66667,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 88.03
+   "hot": 79.33
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67278,6 +67471,57 @@
    "score1": 50,
    "score2": 60,
    "model2": "Qwen3.8-27B"
+  },
+  "c9ef534be6bddbb1": {
+   "id": "c9ef534be6bddbb1",
+   "url": "https://arxiv.org/abs/2612.30558",
+   "title": "When What to Model Is Unclear: Developing Social Simulations for Wicked Policy Problems",
+   "text": "Social simulations can help policy practitioners reason about wicked problems involving rare, high-stakes situations difficult to observe directly. Yet informing a concrete setting requires representing consequential context, which may not be fully known in advance. We study how contextualized social simulations can be developed through a 28-month collaboration with emergency preparedness professionals. Our analysis shows provisional simulations made assumptions and behaviors inspectable, helping practitioners identify consequential context and grounding needs; successive revisions exposed further dependencies. We characterize this pattern of iterative development as recursive modeling. Context expanded beyond agent characteristics to social relationships, physical conditions, institutional procedures, and historical knowledge. LLM agents supported this process by making emerging context easier to enact, while behavior under incomplete specifications increased grounding needs. Our findings highlight how recursive modeling can support the development of contextualized social simulations when what should be modeled is not fully known in advance.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T11:43:04Z",
+   "authors": [
+    "Yuxuan Li",
+    "Kyzyl Monteiro",
+    "Sauvik Das",
+    "Hirokazu Shirado"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.30558",
+    "categories": [
+     "cs.HC",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "Accepted to the 2027 CHI Conference on Human Factors in Computing Systems (CHI '27)"
+   },
+   "kw_score": 99,
+   "kw_terms": [
+    "social simulation",
+    "simulation",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-21T09:34:30Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "c9ef534be6bddbb1",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 29.17
   },
   "c9fc626f0c6e2d37": {
    "id": "c9fc626f0c6e2d37",
@@ -70094,7 +70338,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.52,
+   "hot": 35.62,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -70618,17 +70862,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-21T02:22:28Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 76,
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "d33839aa5efce9e9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.68
+   "hot": 24.68,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-21T09:31:30Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "d338a18be53bc8f7": {
    "id": "d338a18be53bc8f7",
@@ -74586,6 +74835,59 @@
    "topics": [],
    "applied": false
   },
+  "dcb8d2e30a1a568d": {
+   "id": "dcb8d2e30a1a568d",
+   "url": "https://arxiv.org/abs/2612.31127",
+   "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+   "text": "As large language models become global infrastructure, predicting balanced cross-cultural human opinion distributions is critical for equitable social simulation. However, current LLMs underperform on distributional prediction in non-WEIRD (Western, Educated, Industrialized, Rich, Democratic) countries because they lack verifiable cultural grounding and coherent rationales that connect context to predictions. We introduce Cultural Synthesis (CulturalSynth), a coupled knowledge--reasoning system that combines structured cultural knowledge distillation with preference-guided rationale synthesis to bridge this gap. CulturalSynth distills external knowledge into eight sociologically grounded cultural perspectives, generates preference-filtered chain-of-thought rationales, and releases CulturalSynth-WVS, a simulatable dataset of 15,040 culturally grounded country-question pairs covering 65 countries, augmented with post-hoc rationales for reproducible cross-cultural social simulation. Models fine-tuned on CulturalSynth-WVS achieve over 30% relative gains in 1-Jensen--Shannon divergence (1-JSD) and earth mover's distance (EMD), together with a 32% reduction in worst-case cross-cluster dispersion (the performance gap between the best- and worst-performing country clusters) on the World Values Survey, with transferable gains on Hofstede's Values Survey Module. Robustness check reveals a residual cultural/equity contribution of +0.09 to +0.13 in 1-JSD, confirming that the proposed pipeline contributes measurable equity value.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T16:44:57Z",
+   "authors": [
+    "Haijiang Liu",
+    "Chao Gao",
+    "Muzhi Zhou",
+    "Daniel Hershcovich",
+    "Jinguang Gu"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.31127",
+    "categories": [
+     "cs.AI",
+     "cs.CL",
+     "cs.CY"
+    ],
+    "venue": "arXiv",
+    "comment": "Paper submitted to the Knowledge Engineering Review for revision"
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "social simulation",
+    "simulation",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-21T09:34:30Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "dcb8d2e30a1a568d",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 31.37
+  },
   "dd75bc7164e9a2fb": {
    "id": "dd75bc7164e9a2fb",
    "url": "https://doi.org/10.32604/ee.2026.088685",
@@ -75437,6 +75739,65 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "df963671d80fa43c": {
+   "id": "df963671d80fa43c",
+   "url": "https://arxiv.org/abs/2612.30146",
+   "title": "Fast, Cheap, and Faithful: A Regional Sandbox for Autonomous RecSys Research",
+   "text": "LLM agents can now implement new modeling ideas in hours, shifting the bottleneck in large-scale recommender systems from ideation to evaluation, where verifying a change in production still takes weeks to months. A common way to evaluate faster is to train on a random subsample of traffic, but random subsampling thins out the user-item interaction graph and degrades model quality. We instead propose the Regional Sandbox: train the unchanged production architecture on all data from one small, self-contained region, preserving dense local interactions at a fraction of the cost. Evaluated on the ranking model of a major short-form video platform, the Regional Sandbox matches production quality in a live regional experiment, whereas an equal-size random-subsample model significantly degrades satisfied user engagement. It trains an order of magnitude faster in streaming mode -- and nearly two orders of magnitude faster on a materialized snapshot -- while producing an offline signal with lower run-to-run noise and higher directional agreement with production than random subsampling. We further propose a multi-evaluator agent framework that coordinates sandbox and production evaluations through a shared journal, enabling engineers and LLM agents to find changes later adopted in production.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T06:38:07Z",
+   "authors": [
+    "Yi Wu",
+    "Klemen Kloboves",
+    "Ruixiao Sun",
+    "Daokun Jiang",
+    "Mengyu Fu",
+    "Yujie Zhou",
+    "Libo Wang",
+    "Yincheng Mao",
+    "Zhenrui Yue",
+    "Bhaswati Das Gupta",
+    "Sagar Savla",
+    "Xiaojie Dai"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.30146",
+    "categories": [
+     "cs.IR",
+     "cs.AI",
+     "cs.LG"
+    ],
+    "venue": "arXiv",
+    "comment": "8 pages, 2 figures, 4 tables"
+   },
+   "kw_score": 62,
+   "kw_terms": [
+    "sandbox",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-21T09:34:30Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 62,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "df963671d80fa43c",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 21.01
   },
   "dfa74f8d558ac036": {
    "id": "dfa74f8d558ac036",
@@ -76723,7 +77084,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.86,
+   "hot": 7.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -79272,7 +79633,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.22
+   "hot": 11.01
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -82961,7 +83322,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.66,
+   "hot": 10.51,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -84322,7 +84683,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.45
+   "hot": 4.01
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
