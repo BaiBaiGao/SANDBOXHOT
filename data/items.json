@@ -5202,7 +5202,7 @@
    "cluster": "0f7dc95c65968084",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.2,
+   "hot": 7.13,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -7979,7 +7979,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.32,
+   "hot": 20.11,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -12280,12 +12280,17 @@
    "domain_guess": "application",
    "added": "2026-12-21T01:38:56Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 28,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-21T02:20:25Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "2718f3658bab11de": {
    "id": "2718f3658bab11de",
@@ -15590,7 +15595,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 88.96
+   "hot": 88.03
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16727,7 +16732,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.69
+   "hot": 15.53
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18463,7 +18468,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.63,
+   "hot": 15.46,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -20899,7 +20904,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.78,
+   "hot": 9.68,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -21235,7 +21240,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.52,
+   "hot": 14.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -21724,7 +21729,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 88.96,
+   "hot": 88.03,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -27682,7 +27687,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.46
+   "hot": 17.28
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -30216,7 +30221,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.61,
+   "hot": 18.42,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -31782,12 +31787,26 @@
    "domain_guess": "game",
    "added": "2026-12-21T01:38:56Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 53,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "application",
+   "score": 10,
+   "tags": [
+    "兵棋推演",
+    "AI 风险",
+    "关键基础设施"
+   ],
+   "title_zh": "英国举行失控 AI 兵棋推演，模拟模型攻击银行与医院",
+   "summary_zh": "英国一场兵棋推演设定 AI 模型失控，推演其对银行、医院等关键基础设施的攻击。报道来自 Insurance Journal，材料只有标题，未给出推演规模、参与机构与结果细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-21T02:20:25Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 62,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "642b1319623de080": {
    "id": "642b1319623de080",
@@ -34348,7 +34367,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 88.96
+   "hot": 88.03
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -36812,12 +36831,17 @@
    "domain_guess": "application",
    "added": "2026-12-21T01:38:56Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "academic",
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-21T02:20:25Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "72af26774086d271": {
    "id": "72af26774086d271",
@@ -37081,7 +37105,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.82
+   "hot": 21.59
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37449,7 +37473,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.62,
+   "hot": 19.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -42996,7 +43020,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.39,
+   "hot": 10.28,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -43994,7 +44018,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.74,
+   "hot": 9.64,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -45672,6 +45696,36 @@
    "cluster_size": 1,
    "is_lead": true,
    "hot": 0.0
+  },
+  "8e605e7bf19c214f": {
+   "id": "8e605e7bf19c214f",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYi00R3VnOW4yU3NpX0xhRXNkVkg5dlRtcFpqdGctNXB6cC1KSElVel9VRGZ3cEJjVkNyMUh6RHpjbWJEVjZTZXJXLUM0SUZ1YWp2ZmotVVp0RWR6RWlEckJzQkw0UHVkNnRwczhWMF84bC1taEFDM0FKakRzU3V2blNxeXZjRmR3dlNzbHA4cjBVWEdsVXhzVDBJRTdMZERlYW9R?oc=5",
+   "title": "China Sinks US Warship in Taiwan Blockade War Game - ClashReport",
+   "text": "China Sinks US Warship in Taiwan Blockade War Game ClashReport",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-13T01:28:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-21T02:22:28Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "8e620500e70e2e0d": {
    "id": "8e620500e70e2e0d",
@@ -49129,7 +49183,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.01
+   "hot": 24.74
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49170,7 +49224,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.69,
+   "hot": 12.56,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -53470,7 +53524,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.32
+   "hot": 26.04
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55139,7 +55193,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.64,
+   "hot": 19.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -62406,7 +62460,7 @@
    "cluster": "b9c72c3f634fd94b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.22,
+   "hot": 6.15,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -66420,7 +66474,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 88.96
+   "hot": 88.03
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -70040,7 +70094,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.94,
+   "hot": 39.52,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -70519,6 +70573,62 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "d33839aa5efce9e9": {
+   "id": "d33839aa5efce9e9",
+   "url": "https://arxiv.org/abs/2612.29634",
+   "title": "ALDTwin - A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Semiconductor Innovation and Manufacturing",
+   "text": "Atomic layer deposition (ALD) enables conformal thin film growth in advanced semiconductor fabrication, where equipment monitoring and maintenance ensure atomic-scale precision and consistency. In shared cleanrooms, however, monitoring tool health and predicting outcomes are challenging because single tools run diverse recipes, users, materials, and conditions with scarce fault labels. We present ALDTwin, a hybrid physics-based and data-driven digital twin with an LLM agent-coordinated workflow for weakly labeled ALD monitoring. It distinguishes intentional recipe-induced chamber conditioning from unintended equipment changes - drift, contamination and malfunctions. Using sensor data from a shared lab-scale ALD tool, the LLM agent coordinates data preparation and qualification before invoking simulation and anomaly models. Validated logs become process-relevant features, and an authoritative monitoring layer evaluates tool state, run completeness and data quality. Forty-four metrics are compared against adaptive recipe-specific baselines to suppress expected recipe variation and isolate equipment deviations. Qualified runs enter physics-based feature-scale simulation to estimate deposition outcomes; incomplete or abnormal runs bypass simulation but stay in longitudinal tracking, with abnormal runs escalated for engineer inspection. In parallel, two LSTM autoencoders detect abrupt deviations in multivariate sensor traces and gradual cross-run drift from process metrics. Metric-based anomaly scores feed a Kalman forecasting layer to project near-term tool behavior. By separating probabilistic LLM coordination from deterministic qualification and physics-based evaluation, ALDTwin integrates safeguards, unsupervised learning, simulation, and forecasting in an interpretable, self-verifying framework for trustworthy monitoring.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-17T20:28:58Z",
+   "authors": [
+    "Jainil Dharmil Shah",
+    "Shao-Heng Yang",
+    "Xinyu Jia",
+    "Rishi Parikh",
+    "Shantanu Gupta",
+    "Vijay Gupta",
+    "Aditya Balu",
+    "Janhavi Giri",
+    "Gaurav Thareja",
+    "Santi Adavani",
+    "Zhihong Chen"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.29634",
+    "categories": [
+     "cs.CE"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 76,
+   "kw_terms": [
+    "digital twin",
+    "simulation",
+    "llm",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-21T02:22:28Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 76,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "d33839aa5efce9e9",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 24.68
   },
   "d338a18be53bc8f7": {
    "id": "d338a18be53bc8f7",
@@ -76613,7 +76723,7 @@
    "cluster": "e2f22621263b2a98",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.94,
+   "hot": 7.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T06:40:38Z",
    "relevant": true,
@@ -79162,7 +79272,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.35
+   "hot": 12.22
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -82851,7 +82961,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.79,
+   "hot": 11.66,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -84212,7 +84322,7 @@
    "cluster": "f93c621cb4c49edf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.5
+   "hot": 4.45
   },
   "f941a1a14faa0113": {
    "id": "f941a1a14faa0113",
