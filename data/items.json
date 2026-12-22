@@ -4407,7 +4407,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.13,
+   "hot": 23.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -5632,12 +5632,26 @@
    "domain_guess": "application",
    "added": "2026-12-21T19:17:23Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 10,
+   "tags": [
+    "机器人仿真",
+    "JEPA",
+    "真机部署"
+   ],
+   "title_zh": "浙大 JEPA 单卡 5090 训练 2 小时，仿真成功率 96.7% 并已上真机",
+   "summary_zh": "36Kr 报道称，浙江大学 JEPA 方法在单张 5090 显卡上训练 2 小时，仿真成功率达到 96.7%，并已在真机上落地。材料只有标题，未说明仿真环境与任务类型。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "relevant": false,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 45,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "1146fe24388c1baa": {
    "id": "1146fe24388c1baa",
@@ -7677,39 +7691,6 @@
    ],
    "applied": false
   },
-  "18338be2a6c2a90b": {
-   "id": "18338be2a6c2a90b",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yZ254LXVUU3RXVXV1dnJNU2NOMXZ1emQ5S1F5V3kycVZNRHRaQVJEYnFxbVJrRlUtMDA3NVhITDNPSGNiTHg2NXdJR0lJSHpHelV0Uk5n?oc=5",
-   "title": "超5万CUDA核心：英伟达Rubin HPC加速科学研究与工程仿真 - 腾讯新闻",
-   "text": "超5万CUDA核心：英伟达Rubin HPC加速科学研究与工程仿真 腾讯新闻",
-   "source_id": "gnews-zh-agent-sim",
-   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-17T03:15:17Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 35,
-   "kw_terms": [
-    "仿真"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-21T23:40:36Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 15,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:04Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "1836246dfbfb504c": {
    "id": "1836246dfbfb504c",
    "url": "https://doi.org/10.3389/fphy.2026.1963277",
@@ -8081,7 +8062,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.59,
+   "hot": 14.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -9816,12 +9797,26 @@
    "domain_guess": "platform",
    "added": "2026-12-21T19:17:23Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 20,
+   "tags": [
+    "数字孪生",
+    "咨询机构",
+    "投资"
+   ],
+   "title_zh": "Deloitte India 计划投入 10 亿卢比，推出数字孪生平台",
+   "summary_zh": "Deloitte India 宣布计划投入 10 亿卢比用于 AI，并推出数字孪生平台。材料仅有标题，未说明平台的具体用途与是否涉及智能体仿真。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "relevant": false,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 40,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "1f0a89853feac1e1": {
    "id": "1f0a89853feac1e1",
@@ -15785,7 +15780,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 68.25
+   "hot": 62.89
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16922,7 +16917,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.04
+   "hot": 11.09
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18721,7 +18716,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.99,
+   "hot": 11.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -20540,12 +20535,26 @@
    "domain_guess": "platform",
    "added": "2026-12-21T19:17:23Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "platform",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 52,
+   "tags": [
+    "开源框架",
+    "智能体仿真",
+    "Mesa"
+   ],
+   "title_zh": "Mesa 发布 v3.5.5 维护版，回移 4.0 分支的多项智能体仿真修复",
+   "summary_zh": "Mesa 3.5.5 是维护版本，从 4.0 开发分支回移多项修复，无破坏性变更。修复涉及 CellCollection 遍历时智能体移动、DataCollector 首次采集重复求值、反序列化后事件顺序等，部分修复会改变命中 bug 的模型结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "relevant": true,
+   "topics": [
+    "framework"
+   ],
+   "score1": 48,
+   "score2": 55,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "408457c46f4c7f25": {
    "id": "408457c46f4c7f25",
@@ -21190,7 +21199,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.5,
+   "hot": 6.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -21526,7 +21535,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.14,
+   "hot": 10.27,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22015,7 +22024,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 68.25,
+   "hot": 62.89,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22936,6 +22945,37 @@
    "score2": 15,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "4a11bf1b13b9ca60": {
+   "id": "4a11bf1b13b9ca60",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xYlZuWnE1NEM2Qnp4YTRoZ2hTWUNCamdKRXlyNWoyV2tUcHUtcXJqNUJjbHJaUzFVVjBLRDdrc1VzU2l2OEdFZFFMU0w2dE04RkN4RVNKeU9hV29FeGI5b1UyNE1UQmFHV0Vfc1FaY0hBcGtR?oc=5",
+   "title": "AMD Acquires Robotec.ai to Boost Physical AI Simulation - Emergent",
+   "text": "AMD Acquires Robotec.ai to Boost Physical AI Simulation Emergent",
+   "source_id": "gnews-biz-sim-startups",
+   "source_name": "Google 新闻 · AI 仿真创业与融资",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-08T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 33,
+   "kw_terms": [
+    "simulation",
+    "ai"
+   ],
+   "domain_guess": "business",
+   "added": "2026-12-22T01:39:36Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "business",
+   "score": 33,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "4a142e7b22bc3c77": {
    "id": "4a142e7b22bc3c77",
@@ -27934,7 +27974,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.4
+   "hot": 12.34
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -28231,6 +28271,43 @@
    ],
    "applied": false
   },
+  "5728abe138b81c50": {
+   "id": "5728abe138b81c50",
+   "url": "https://paxsims.wordpress.com/2026/12/21/simulation-and-gaming-miscellany-21-december-2026",
+   "title": "Simulation and gaming miscellany, 21 December 2026",
+   "text": "PAXsims is pleased to present some recent items on conflict simulation and serious (and not-so-serious) gaming that may be of interest to our readers. Many thanks to Aaron Danis and Stephen L. Nelson for suggesting some of the items in this latest collection. The Connections North / Connexions Nord professional wargaming conference will be held […]",
+   "source_id": "rss-paxsims",
+   "source_name": "PAXsims（兵棋推演）",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T20:52:57Z",
+   "authors": [
+    "Rex Brynen"
+   ],
+   "extra": {},
+   "kw_score": 65,
+   "kw_terms": [
+    "wargaming",
+    "simulation"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-22T01:39:36Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 65,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "5728abe138b81c50",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 60.67
+  },
   "57d282ad24a13238": {
    "id": "57d282ad24a13238",
    "url": "https://arxiv.org/abs/2312.15160",
@@ -28438,6 +28515,36 @@
    "score1": 52,
    "score2": 65,
    "model2": "Qwen3.8-27B"
+  },
+  "584dcab87dbe9b17": {
+   "id": "584dcab87dbe9b17",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLTh1STBVb1N6RFZMa1pIcC1Yd0U4c3Ryc1JoZG83NkI0U2RSTURvXzVlUWhvbmwtcTVVNmRGZDVHNXJiT3lfcVo0cHN5OGlyWWlfMURrYlFuUGV3VWhBcnlEY2lKelZHdE9KTG9fWXZqSzdaajVCb2Z6Ukd3Z3ZFZldJZXY1cTZaVVE?oc=5",
+   "title": "A New God Of War Game Starring Kratos Has Been Officially Confirmed - Yahoo Tech",
+   "text": "A New God Of War Game Starring Kratos Has Been Officially Confirmed Yahoo Tech",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T06:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-22T01:39:36Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "58b649a84f87fa06": {
    "id": "58b649a84f87fa06",
@@ -30468,7 +30575,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.28,
+   "hot": 13.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -31346,39 +31453,6 @@
    "summary_zh": "",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
-  "60c1880c6f103fa8": {
-   "id": "60c1880c6f103fa8",
-   "url": "https://news.google.com/rss/articles/CBMinAZBVV95cUxQRTNOZm84VC1oTkpYdkVpOWo2bGtzaDFXckhWRXpYbkJUVkRxeVFkSk5qZnF5by13Wmx1TUhLbzRnLTJQX0c1dUlqbHVwM3ZyLW9ZQVg3b0pBdzhMZHhtYk5xMTlUb0hxMHNIWnc4bzNwNm5NNjVKaGpXRUROd1NNc0NqT0U4RF9CSU5UZ1JsbDRscEFoU1BnVUxyTGtvT3A3bklwMS1IZjVRTENWZ2lhYlg1SjhOdWdYTlpfUk41TmZxd2pNWURTQjlqMnFwU1hsRG5HTWdyZFdFZjFKeDV0cWhFNElGRHBuZl9XZUNMSEFzVWtHU2EySTFwYjE1aXc1dGw3R0FfWklXdnhwaUg3b1cyeEtZbVdiY2NEX1k1bGRZRGF2TnRHRGE4ZHNwRlY2UDhlbG5PbGE5cks1SlhGeGZQOVZPNFBiakYxNHhXNFYtMVpPNnNQcEhWNWstVUJkdFV2X2hPdGpodDRyVEYwMlV4RnVhdnhjd1NEU3h2Ymg3VnhuaG5RRWpZNnZRMFhFYnNiamFFbGNaektPVlFfWXVSMGNCVzhkNzh6eVRZYTM3UDZDQkhjbGlyNXVMVFZ3V0M4LWpzNjUtNjRGYUIwbzJ6OHZWb3pWTGczLWFUdGlqaU5uX3VVZnRkZHpxU0pqamNadlJZZ1J0QlVhSlFDQy1zR2FlX1FUNnNTRV94SFFUZnUyeTEyWXhzcWV6V3E0OGJjMXpiMm01dFdMZXVHUW5VV2pwbEhzYS1pb2o5ZngzMEplOVZ1SDdoTTRYWEloaEkxbGRhaXpNT25VQUZlTGJ5Vk1ZUTBMSTRJZVB4SnowLXN3Qk9peldaR1A1U3ZsZDU1a3N6TFBVMUsxYnh2elY5Sm5LWGE4eU5Jcng4UDhHSHBMcWtSTFFONHpJNDNUanJJY0FPa2kweUI3eGtEN0dJQk4tcmpMcjdjZTlrbXVIUTh0dTAydm5OS3NQcDNCMXYxaE1BeFgzT1Y1SHBsZndjMzkyVWhRZlJqZHBFZDJienBzWWU0bzBvU01KMjBab0xHckJIU3ZUUm1m?oc=5",
-   "title": "适创科技携SupreCAST亮相世界铸造大会，国产铸造仿真软件加速出海 - 新浪网",
-   "text": "适创科技携SupreCAST亮相世界铸造大会，国产铸造仿真软件加速出海 新浪网",
-   "source_id": "gnews-zh-agent-sim",
-   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-12T10:01:00Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 35,
-   "kw_terms": [
-    "仿真"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-21T23:40:36Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 18,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:08Z",
    "relevant": false,
    "topics": [],
    "applied": false
@@ -34614,7 +34688,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 68.25
+   "hot": 62.89
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -35345,40 +35419,6 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": true
-  },
-  "6df6faba2f5bc2c6": {
-   "id": "6df6faba2f5bc2c6",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FMGNVaG1KM0RTU21zX3FWZlRfcW5tcDNJNzZZaUFBREE2R01IUzRUelZxN0hURWJFNlhUT1RDZklWZ1dlb2lsaUp5cUwtNFAtbS1aX0x6N3M3Mjg?oc=5",
-   "title": "AI时代工业软件如何进化？系统仿真软件公司找到新典范 - 风闻",
-   "text": "AI时代工业软件如何进化？系统仿真软件公司找到新典范 风闻",
-   "source_id": "gnews-zh-agent-sim",
-   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-21T00:22:05Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 43,
-   "kw_terms": [
-    "仿真",
-    "ai"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-21T23:40:36Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 25,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:10:14Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
   },
   "6e01ae41cb52ef94": {
    "id": "6e01ae41cb52ef94",
@@ -37352,7 +37392,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.74
+   "hot": 15.43
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37720,7 +37760,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.05,
+   "hot": 13.87,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -38353,6 +38393,36 @@
     "eval"
    ],
    "applied": false
+  },
+  "76874ca0996cb37c": {
+   "id": "76874ca0996cb37c",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfekFiZGMxYjZUdFJveHFsR2RhakV5dHRkeHRidDFXUWZUSGNDbHRIa2c5Wnk5ZTQyTjIyelpxYVNuN0pPQ1A4RzdfelNMdkJxbmNNeG4zT29QOXQwQWZPYTVRQmp3YmdheXp3?oc=5",
+   "title": "Steel Wolverines: review of the modern tactical wargame in Early Access - InsertCoins.press",
+   "text": "Steel Wolverines: review of the modern tactical wargame in Early Access InsertCoins.press",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T21:31:08Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargame"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-22T01:39:36Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "76aa00899a7d8b47": {
    "id": "76aa00899a7d8b47",
@@ -40778,6 +40848,41 @@
     "eval"
    ],
    "applied": true
+  },
+  "7f15d973a277472a": {
+   "id": "7f15d973a277472a",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ULU81dGM4SnVLMVVRaGl5X3U4V3dhTmNoRTdjMzFYcWZHUmRmUEowQVdOc0k5X29YTkFuN3pXM2daUFcxbl9XQnN1cGVSQVFncmlOeW4yazRLWk9PSU9N?oc=5",
+   "title": "Java实现多智能体博弈仿真：状态机与效用函数实战解析 - CSDN",
+   "text": "Java实现多智能体博弈仿真：状态机与效用函数实战解析 CSDN",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T07:29:16Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 55,
+   "kw_terms": [
+    "仿真",
+    "智能体"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-22T01:39:36Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 55,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "7f15d973a277472a",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 42.31
   },
   "7f16167cab3e5bdc": {
    "id": "7f16167cab3e5bdc",
@@ -43267,7 +43372,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.97,
+   "hot": 7.35,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -44265,7 +44370,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.47,
+   "hot": 6.89,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -49441,7 +49546,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.19
+   "hot": 17.68
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49482,7 +49587,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.74,
+   "hot": 8.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -53782,7 +53887,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.19
+   "hot": 18.61
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55451,7 +55556,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.07,
+   "hot": 13.88,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -55693,13 +55798,31 @@
    ],
    "domain_guess": "business",
    "added": "2026-12-21T19:17:23Z",
-   "status": "filtered",
-   "llm": false,
+   "status": "selected",
+   "llm": true,
    "domain": "business",
-   "score": 45,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 62,
+   "tags": [
+    "合成用户",
+    "市场调研",
+    "模拟受众"
+   ],
+   "title_zh": "Vurvey Labs 与 YouGov 合作，用真实市场调研数据构建更接近真人的模拟受众",
+   "summary_zh": "初创公司 Vurvey Labs 宣布与英国市场调研公司 YouGov 达成合作，将利用 YouGov 的大规模真实调研数据来构建模拟受众。目标是让 AI 生成的虚拟人群在态度和决策上更接近真实人类。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior"
+   ],
+   "score1": 58,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": true,
+   "cluster": "a56acb01c7dc8107",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 52.4
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -66802,7 +66925,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 68.25
+   "hot": 62.89
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67661,7 +67784,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.22,
+   "hot": 21.39,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -70486,7 +70609,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.64,
+   "hot": 28.24,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -75039,7 +75162,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.64,
+   "hot": 23.63,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -75333,6 +75456,38 @@
     "eval"
    ],
    "applied": false
+  },
+  "de4312281d83eaf5": {
+   "id": "de4312281d83eaf5",
+   "url": "https://paxsims.wordpress.com/2026/12/21/save-the-date-swedish-defence-university-wargaming-conference-28-29-october-2027",
+   "title": "Save the date: Swedish Defence University wargaming conference, 28-29 October 2027",
+   "text": "The Swedish Defence University has announced a forthcoming wargaming research conference to be held in Stockholm in October 2027. Additional details will be posted as they become available.",
+   "source_id": "rss-paxsims",
+   "source_name": "PAXsims（兵棋推演）",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T01:21:23Z",
+   "authors": [
+    "Rex Brynen"
+   ],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "wargaming"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-22T01:39:36Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "de46c983eb469b51": {
    "id": "de46c983eb469b51",
@@ -75964,7 +76119,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.82,
+   "hot": 18.27,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -78035,12 +78190,23 @@
    "domain_guess": "application",
    "added": "2026-12-21T19:17:23Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 38,
+   "tags": [
+    "兵棋推演",
+    "军事教育",
+    "乌克兰"
+   ],
+   "title_zh": "Open Access Government 刊文谈兵棋推演如何支撑乌克兰军事教育",
+   "summary_zh": "Open Access Government 刊发文章，讨论兵棋推演在乌克兰军事教育中提升韧性的作用。材料仅有标题，未说明是否使用 AI 智能体。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
   },
   "e6238cb2b4a4c1b0": {
    "id": "e6238cb2b4a4c1b0",
@@ -79793,7 +79959,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.47
+   "hot": 8.73
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -83482,7 +83648,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.04,
+   "hot": 8.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -84825,16 +84991,30 @@
    "domain_guess": "business",
    "added": "2026-12-21T19:17:23Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "business",
-   "score": 58,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 62,
+   "tags": [
+    "人类行为模拟",
+    "融资",
+    "合成用户"
+   ],
+   "title_zh": "首尔初创 Dalpha 获 3500 万美元 A 轮融资，研发预测人类行为的 AI",
+   "summary_zh": "首尔的 Dalpha Inc. 宣布完成 3500 万美元早期融资，用于开发能预测和模拟人类对现实决策反应的 AI 技术。Krafton、K2 Investment Partners、Legend Capital、NAU IB Capital、Mirae Asset Venture Investment 等多家机构参投。",
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 55.54
+   "hot": 54.71,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior"
+   ],
+   "score1": 52,
+   "score2": 72,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "f93c621cb4c49edf": {
    "id": "f93c621cb4c49edf",
@@ -85128,49 +85308,6 @@
    "triaged": "2026-12-07T01:57:14Z",
    "relevant": false,
    "topics": [],
-   "applied": false
-  },
-  "fa4d52a1cfeb11a7": {
-   "id": "fa4d52a1cfeb11a7",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoWlR2dmVBUW9RTHdFOHk5UW1iUTdiSE5VNXNORHlBZUlvZGZZdThERWxPbVNWQlFTaG1reEpTZ0JISkY0Uk5lNG4zMFJwMUdNY3c?oc=5",
-   "title": "物理AI的强化学习仿真环境来了，光轮智能推出RoboFinals RL Envs - Sohu",
-   "text": "物理AI的强化学习仿真环境来了，光轮智能推出RoboFinals RL Envs Sohu",
-   "source_id": "gnews-zh-agent-sim",
-   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-16T14:07:42Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 43,
-   "kw_terms": [
-    "仿真",
-    "ai"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-21T23:40:36Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 20,
-   "tags": [
-    "强化学习",
-    "仿真环境",
-    "具身智能"
-   ],
-   "title_zh": "光轮智能推出 RoboFinals RL Envs 强化学习仿真环境",
-   "summary_zh": "光轮智能发布面向物理 AI 的强化学习仿真环境 RoboFinals RL Envs。材料只有标题，环境规模、任务类型和开放情况均未披露。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:10:14Z",
-   "relevant": false,
-   "topics": [
-    "world-env"
-   ],
-   "score1": 48,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "fa89da6f96daaa86": {
