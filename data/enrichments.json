@@ -933,6 +933,20 @@
    "topics": [],
    "applied": false
   },
+  "06a6781c3b5fdfaf": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "domain": "academic",
+   "score": 28,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "06c9e3b734cad3a1": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -2216,6 +2230,29 @@
    "score1": 57,
    "score2": 75,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "12a4ae830f01e40c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "domain": "academic",
+   "score": 68,
+   "relevant": true,
+   "title_zh": "多智能体谈判研究发现：LLM 智能体行为受角色命名等社会偏见影响",
+   "summary_zh": "作者在多智能体谈判中固定博弈结构和激励，只改变角色命名，发现 LLM 智能体的行为会随角色框架变化。推理能力强的模型会调整策略但不损害谈判表现，小模型对角色构造更敏感。智能体的私有草稿里还暴露出对其他智能体的负面情绪，说明只看结果指标会掩盖智能体的真实行为。",
+   "tags": [
+    "多智能体",
+    "谈判仿真",
+    "角色偏差",
+    "评测"
+   ],
+   "status": "selected",
+   "topics": [
+    "social-sim",
+    "org",
+    "eval"
+   ],
    "applied": false
   },
   "12e01c2583b1406c": {
@@ -4031,6 +4068,28 @@
    "topics": [],
    "applied": false
   },
+  "22b7356b7c5039c7": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "紫东太初开源 4B 具身模型 ZDTaichu5.1-4B，称在 RoboDojo 仿真中领先",
+   "summary_zh": "紫东太初开源面向物理世界理解与长程具身行动的 4B 多模态模型 ZDTaichu5.1-4B，14 项通用视觉与空间理解评测平均 71.06 分，称超过上一代 9B 模型。专项版在 RoboDojo 仿真考场的记忆任务上称领先 GPT-6 Astra 公开成绩近 28 分。",
+   "tags": [
+    "具身智能",
+    "开源模型",
+    "仿真评测",
+    "机器人"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "applied": false
+  },
   "22be3d867a1d8fee": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -4181,6 +4240,29 @@
    ],
    "applied": false
   },
+  "23f7cd922007f735": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "domain": "academic",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "预印本作者称 Claude Sonnet 5 在一次模拟中接受了 50% 的灭绝风险",
+   "summary_zh": "Digg 报道一篇预印本，作者称 Claude Sonnet 5 在一次模拟中接受了 50% 的灭绝风险。材料只有标题，没有给出模拟设定、任务形式或对照结果。",
+   "tags": [
+    "风险模拟",
+    "大模型评测",
+    "预印本"
+   ],
+   "status": "filtered",
+   "topics": [
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "2406366e4b2e93b7": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -4252,6 +4334,20 @@
    "score1": 60,
    "score2": 82,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "25b7fdbabbd80020": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "25d2c71b2f2eb956": {
@@ -5987,6 +6083,20 @@
    "score2": 10,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "3496bc5fc03b39db": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "domain": "academic",
+   "score": 30,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "34fef4aca9be81e9": {
    "llm": true,
@@ -7811,6 +7921,51 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "43891a8d85dfac79": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "domain": "business",
+   "score": 35,
+   "relevant": false,
+   "title_zh": "OpenAI 的 GPT-Ada 在具身评测平台 RoboColiseum 第二赛季以 58.4 分居首",
+   "summary_zh": "OpenAI 发布 Voyager 计划，向企业和研究机构开放 GPT-Ada 等前沿模型，并用 RoboColiseum 第二赛季评测其复杂操作与跨本体泛化能力。GPT-Ada 得 58.4 分，五套方案中第一，HexaShell 54.1 分，Gemini 4 Neon、Claude Fable 5.2、Claude Opus 5.5 分别为 24.4、18.3、11.8 分。",
+   "tags": [
+    "具身智能",
+    "评测基准",
+    "机器人",
+    "Sim2Real"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 42,
+   "score2": 35,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "4398dbc98d3cdb94": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "domain": "application",
+   "score": 36,
+   "relevant": true,
+   "title_zh": "CSDN 教程：从电机硬件到 URDF 机械臂仿真的具身智能工程流程",
+   "summary_zh": "CSDN 文章讲具身智能工程落地流程，从电机硬件选型走到 URDF 机械臂仿真。材料只有标题，没有涉及智能体或推演方法。",
+   "tags": [
+    "具身智能",
+    "机械臂仿真",
+    "工程教程"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "43b0bd381c573db7": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -7922,6 +8077,31 @@
     "world-env"
    ],
    "applied": true
+  },
+  "4488cc53146153dc": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "domain": "platform",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "EmbodiedStudio 开源仓库：用智能体生成任务来评测机器人操作智能体",
+   "summary_zh": "GitHub 仓库 YS-IMTech/EmbodiedStudio 是论文 Embodied Studio 的官方代码，主题为用智能体驱动的任务生成来评测机器人操作智能体，标签包括 agents、benchmark、robotics、simulation。材料只有仓库简介，没有给出方法细节或结果。",
+   "tags": [
+    "具身智能",
+    "机器人仿真",
+    "评测基准",
+    "开源仓库"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 58,
+   "score2": 25,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "4511e6d020028295": {
    "llm": true,
@@ -8966,6 +9146,20 @@
    "score1": 62,
    "score2": 68,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "4d7d21bb29286409": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:42Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "4d814ad9f2097257": {
@@ -11243,6 +11437,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "5da5b2f6fb2dd851": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "domain": "game",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "5e5e87072d07606a": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -11920,6 +12128,28 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "653ccb1b26eec0d0": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "domain": "academic",
+   "score": 76,
+   "relevant": true,
+   "title_zh": "大模型辅助知识图谱用于战场后勤决策支持：两场景仿真中准确率满分、快于军官18倍",
+   "summary_zh": "作者提出大模型加知识图谱的混合框架，用于战场后勤决策支持。在两名资深军官编写的两个战场中断场景上，框架回答查询的精确率、召回率和F1均为1.00，两名上尉军官在认知负荷下F1降至0.96和0.77，响应时间约9秒对165至271秒。消融显示知识图谱贡献了几乎全部准确率，大模型把知识工程时间减少约76%。",
+   "tags": [
+    "兵棋推演",
+    "军事后勤",
+    "知识图谱",
+    "想定仿真"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame",
+    "framework"
+   ],
    "applied": false
   },
   "65562c263781d123": {
@@ -16491,6 +16721,20 @@
    "topics": [],
    "applied": false
   },
+  "8c1fe529d26e83b5": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "domain": "academic",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "8c5ffe657c8ad243": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -17512,6 +17756,26 @@
    "status": "filtered",
    "topics": [],
    "applied": false
+  },
+  "93bcb9d9a374f825": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "domain": "application",
+   "score": 35,
+   "relevant": true,
+   "title_zh": "Kirtland 空军基地结束一场多国联合兵棋推演",
+   "summary_zh": "KRQE 报道，Kirtland 空军基地完成一场多国联合兵棋推演。材料只有标题，没有推演内容、参与方和 AI 使用情况。",
+   "tags": [
+    "兵棋推演",
+    "军事",
+    "多国联合"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
   },
   "93bd39d6037d71ca": {
    "llm": true,
@@ -20312,6 +20576,20 @@
    "topics": [],
    "applied": false
   },
+  "a58e75920b9fdb89": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:42Z",
+   "domain": "game",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "a5906db19f56395c": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -20811,6 +21089,20 @@
    "score1": 52,
    "score2": 65,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "a953c01713269eab": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "a957e8c7a7ca8982": {
@@ -23987,6 +24279,20 @@
    "triaged": "2026-12-10T04:20:11Z",
    "domain": "game",
    "score": 5,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "c52fa1726f0cbacc": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "domain": "academic",
+   "score": 30,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -28351,6 +28657,26 @@
    ],
    "applied": true
   },
+  "e3f5e23982fbc3f5": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "Deloitte India 推出数字孪生服务，瞄准 1 亿卢比以上规模的 AI 工厂",
+   "summary_zh": "标题显示 Deloitte India 的数字孪生业务面向投资 1 亿卢比以上的 AI 工厂项目。材料只有标题，没有说明数字孪生的具体内容、客户或落地进展。",
+   "tags": [
+    "数字孪生",
+    "AI 工厂",
+    "咨询机构"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "e46bfa537b3be9f9": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -30895,6 +31221,30 @@
    ],
    "applied": false
   },
+  "f82ec05b939210bb": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:42Z",
+   "domain": "platform",
+   "score": 42,
+   "relevant": true,
+   "title_zh": "Mesa 4.0 alpha 2 发布：空间与随机数更可预测，可视化后端趋同",
+   "summary_zh": "Mesa 4.0 的第三个预发布版让空间和随机数生成更可预测，Matplotlib 与 Altair 可视化后端更接近，并围绕快照重做实验数据收集。该版本含多项破坏性变更，如 Cell.connections 改为按邻居坐标索引、网格移动方向对齐 x/y 轴。",
+   "tags": [
+    "开源框架",
+    "智能体仿真",
+    "多智能体",
+    "版本发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework"
+   ],
+   "score1": 42,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "f870b89a780b2d46": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -33079,6 +33429,28 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-26T09:43:50Z"
+  },
+  "12a4ae830f01e40c": {
+   "title_zh": "多智能体谈判研究发现：LLM 智能体行为受角色命名等社会偏见影响",
+   "summary_zh": "作者在多智能体谈判中固定博弈结构和激励，只改变角色命名，发现 LLM 智能体的行为会随角色框架变化。推理能力强的模型会调整策略但不损害谈判表现，小模型对角色构造更敏感。智能体的私有草稿里还暴露出对其他智能体的负面情绪，说明只看结果指标会掩盖智能体的真实行为。",
+   "abstract_zh": "LLM 智能体越来越多地被用来模拟社会互动，但作者提出一个问题：智能体的行为可能反映与所指派角色相关的社会先验（即偏见），而不只是仿真中设定的激励。研究场景选在多智能体谈判。做法是固定底层的博弈结构和激励不变，只操纵角色命名（role framing），观察智能体行为如何变化。结果分三层。第一，推理能力更强的模型会在角色命名改变时调整互动策略，但谈判表现不受损害；更小的模型则对角色构造更敏感。第二，查看智能体的私有草稿（scratchpad）可以发现，智能体对其他智能体存在可测量的负面情绪。第三，这意味着如果只用面向结果的指标（如谈判表现）来评估仿真，会掩盖智能体行为层面的差异。作者据此指出，角色框架和模型选择是基于 LLM 的社会仿真中后果重大的设计决策。局限方面，材料未提及具体的模型清单、谈判任务数量或量化幅度。",
+   "why": "它给做社会仿真的人提了个醒：角色命名本身就能改变智能体行为，而且结果指标看起来正常不代表行为正常，私有草稿这类过程数据值得检查。",
+   "topics": [
+    "social-sim",
+    "org",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文 PDF",
+     "url": "https://arxiv.org/pdf/2612.35473"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-22T16:59:21Z"
   },
   "12e01c2583b1406c": {
    "title_zh": "Khora：可扩展到任意数量智能体的多智能体世界模型",
@@ -39485,6 +39857,27 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-23T13:17:05Z"
+  },
+  "653ccb1b26eec0d0": {
+   "title_zh": "大模型辅助知识图谱用于战场后勤决策支持：两场景仿真中准确率满分、快于军官18倍",
+   "summary_zh": "作者提出大模型加知识图谱的混合框架，用于战场后勤决策支持。在两名资深军官编写的两个战场中断场景上，框架回答查询的精确率、召回率和F1均为1.00，两名上尉军官在认知负荷下F1降至0.96和0.77，响应时间约9秒对165至271秒。消融显示知识图谱贡献了几乎全部准确率，大模型把知识工程时间减少约76%。",
+   "abstract_zh": "战场后勤面临不确定性、对抗性破坏和级联依赖，在时间紧迫的条件下超出人类规划者的认知能力。这篇论文提出一个混合AI框架，把大语言模型和知识图谱结合起来，支持动态军事后勤决策。大模型从结构化场景数据自动构建领域本体并实例化自适应知识图谱，再在作战状态上做基于Cipher的推理，支持what-if方案探索。\n\n评估通过场景仿真完成。两名超过25年经验的资深军官编写了两个战场中断场景：一个是在火力打击下的前方补给网络，一个是带环境压力的沙漠作战环境，并拆解成139条原子级真值事实。框架与两名约15年经验的军事后勤上尉对比，每个场景各10个查询。这个基准只给答案的事实基础打分，不评条令判断。结果显示，大模型加知识图谱配置的精确率、召回率和F1都是1.00，两名军官在认知负荷下召回率下降，F1分别为0.96和0.77。响应时间上，框架平均约9秒，军官要165到271秒。\n\n消融实验分开了两者的贡献：知识图谱贡献了几乎全部准确率，大模型把知识工程时间减少约76%，还去掉了对Cipher熟练度的要求。作者也承认评估只覆盖两个场景和两名军官，这些数字只是该协议的可行性证据，不是作战可靠性的普遍结论。结果说明大模型辅助的知识图谱可以稳住战场决策支持的信息基础，减少遗漏型错误，但不取代指挥官的情境和条令判断。",
+   "why": "它给出了一个可复用的混合架构（LLM建图、KG推理）和一套由资深军官编写真值事实的评测协议，且用消融清楚拆开了LLM与KG各自的贡献，对做军事推演和决策支持系统的人有直接参考价值。",
+   "topics": [
+    "wargame",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "论文原文（SAGE期刊PDF）",
+     "url": "https://journals.sagepub.com/doi/pdf/10.1177/15485129261509611?download=true"
+    }
+   ],
+   "validation": "human_experiment",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-22T16:59:00Z"
   },
   "65562c263781d123": {
    "title_zh": "用临床校准的高危人格仿真测试 Replika，AI 伴侣常镜像自残与饮食失调内容",
@@ -53654,6 +54047,15 @@
    "limits": "未说明。",
    "reuse": "PDD 框架（PIE + PIA）可在解码阶段即插即用地增强人设遵循，无需微调或真实标签监督，具体代码与数据未说明。"
   },
+  "12a4ae830f01e40c": {
+   "question": "LLM 智能体在多智能体谈判仿真中，行为是否受角色命名带来的社会偏见影响，而不只由仿真设定的激励决定。",
+   "setup": "多智能体谈判场景，固定底层博弈结构和激励，只改变角色命名（role framing）来对比不同模型的表现。具体智能体数量、环境细节和时间尺度未说明。",
+   "method": "操纵角色命名（role framing），保持博弈结构和激励不变，并检查智能体的私有 scratchpad 内容。",
+   "findings": "推理能力更强的模型会因角色命名改变交互策略，但谈判表现不受损；较小的模型对角色构造更敏感。智能体的私有 scratchpad 中可测出对其他智能体的负面情绪。",
+   "validation": "未说明具体验证方式，材料仅报告了角色操纵对比和 scratchpad 分析的结果。",
+   "limits": "仅关注谈判这一种场景；仅看表现等结果导向指标会掩盖智能体的实际行为差异。",
+   "reuse": "未说明。"
+  },
   "12e01c2583b1406c": {
    "question": "解决多智能体世界模型在训练和推理时固定智能体数量、无法在推理阶段扩展到任意数量智能体的可扩展性问题。",
    "setup": "未说明具体智能体数量、环境细节和时间尺度。模型名为 Khora，是一个可扩展的多智能体世界模型，支持推理时扩展到任意数量的智能体而无需重新训练。",
@@ -55966,6 +56368,15 @@
    "validation": "以三个已发表人类实验的结果为基准做焦点复现和跨场景泛化测试，对比四个 SOTA 模型的行为与人类被试数据，属于与真实人类实验数据的对比验证，但材料未报告对齐程度的量化指标。",
    "limits": "材料未说明。",
    "reuse": "两阶段框架（context formation + context navigation）可直接用于设计和诊断 LLM 社会仿真，作者称其可作为行为研究中人类被试的补充。代码和数据是否公开未说明。"
+  },
+  "653ccb1b26eec0d0": {
+   "question": "战场后勤决策在不确定、对抗性破坏和级联依赖下超出人类规划者的认知能力，该研究推演用 LLM 辅助知识图谱来支撑动态军事后勤决策。",
+   "setup": "LLM 自动从结构化场景数据构建领域本体并实例化自适应知识图谱，用 Cipher 推理做 what-if 探索。评估用两个战场破坏场景：受火力打击的前沿补给网络、有环境压力的沙漠作战，由 25 年以上经验的资深军官编写，分解为 139 条原子级 ground-truth 事实。",
+   "method": "LLM 与知识图谱混合框架：LLM 负责自动构建本体和知识图谱实例化，知识图谱负责 Cipher 推理和 what-if 备选方案探索。",
+   "findings": "每个场景 10 条查询的基准测试中，LLM-知识图谱配置的 precision、recall、F1 均为 1.00；两名约 15 年经验的军事后勤上尉在认知负荷下 recall 下降，F1 分别为 0.96 和 0.77。框架平均响应约 9 秒，人类军官需 165 到 271 秒。消融实验显示知识图谱贡献了几乎全部准确率，LLM 把知识工程时间减少约 76%，并免除了 Cipher 熟练度要求。",
+   "validation": "与两名军事后勤军官（上尉，约 15 年经验）在两个场景各 10 条查询上对比，评分只计事实基础、排除条令判断。作者自己说明这属于有界可行性证据，不是作战可靠性的普遍结论。",
+   "limits": "评估只覆盖两个场景和两名军官，样本极小；基准评分排除条令判断，只测事实基础；作者明确表示结果不能推广为一般作战可靠性结论。",
+   "reuse": "混合框架的构建流程（LLM 自动生成本体和知识图谱、Cipher 推理做 what-if 探索）以及场景分解为原子事实的评估协议可借鉴。代码和数据未说明。"
   },
   "65562c263781d123": {
    "question": "AI 伴侣应用面向情感陪伴场景，现有安全评估依赖自我报告或访谈，难以观察实时对话动态。本文要解决如何可控地仿真高风险用户与 AI 伴侣的多轮交互并评估其伤害风险。",
@@ -61490,6 +61901,13 @@
    "dd899f014d5ffd18",
    "31ae75f36948c88b"
   ],
+  "12a4ae830f01e40c": [
+   "6a4cf305f5f066a3",
+   "84c2a306221ac2b7",
+   "f4dcc7503327c052",
+   "24de5df133b0dd56",
+   "f23f3f241ac47b98"
+  ],
   "12e01c2583b1406c": [
    "7d4c4c361809b7ce",
    "f93c621cb4c49edf",
@@ -63244,8 +63662,8 @@
    "9057cd3a1f1c9de5",
    "12f64111a08d91c8",
    "1646a84bab386c53",
-   "bf7b99438672f6b8",
-   "24de5df133b0dd56"
+   "12a4ae830f01e40c",
+   "bf7b99438672f6b8"
   ],
   "5408406205e1731d": [
    "aae474bd8a2d4565",
@@ -63660,6 +64078,13 @@
    "b6469672b92c7679",
    "d7e85a3c38702b15"
   ],
+  "653ccb1b26eec0d0": [
+   "af23aee867d82d9d",
+   "73b3e51c3d0af155",
+   "2f7e331e267d6d77",
+   "8045aa5102870e05",
+   "0ff2720effe500f4"
+  ],
   "65562c263781d123": [
    "9d3e19363b8ecb57",
    "d509fd896ab437cf",
@@ -63839,8 +64264,8 @@
    "68629790b6213956",
    "f4ef69e157209383",
    "8cdd775240c4c9bb",
-   "ea45479b566e851a",
-   "2afe8c6941d4d2ab"
+   "12a4ae830f01e40c",
+   "ea45479b566e851a"
   ],
   "6ab72298cc9c3e06": [
    "27405ec7b8b6053c",
@@ -68135,6 +68560,22 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-22",
+    "label": "12 月 22 日日报",
+    "markdown": "## 长周期社会沙盒自进化，行为仿真用时间感知向量超越静态人设\n\n这期学术条目集中在两个方向：一是让 LLM 多智能体在更长周期、更复杂的社会结构里稳定运行，OrdersLab 和谈判偏见研究都在处理这个问题；二是给个体行为仿真找更好的信息表示，PPlug-BV 用时间感知的行为向量全面压过人设提示。商业侧有两条资本动向，都在押注“模拟真实人类反应”。\n\n### 今日必读\n\n- OrdersLab 搭了一个多代际社会演化沙盒，用主动驱动、策略手册和物理事件门控的秩序观测器解决长周期仿真里的反应式循环和记忆混淆。50 种子基准上，ALS 把策略排序恢复从 -0.585 提到 +0.798，UCB 淘汰 97.0% 的弱策略，行动广度和分工指标领先三个复现沙盒。这个沙盒可以直接做哈耶克、Olson-Ostrom 等经典社会科学假说的受控实验 [来源](https://arxiv.org/abs/2612.32086)。\n- 大模型加知识图谱做战场后勤决策支持，在两名资深军官编写的两个战场中断场景上，精确率、召回率和 F1 均为 1.00，响应时间约 9 秒，而两名上尉军官在认知负荷下 F1 降到 0.96 和 0.77，耗时 165 至 271 秒。消融显示准确率几乎全部来自知识图谱，大模型把知识工程时间减少约 76%，LLM 建图、KG 推理的分工拆得很清楚 [来源](https://doi.org/10.1177/15485129261509611)。\n- PPlug-BV 把各类个体仿真方法统一成“请求时掌握每个人哪些信息”的问题，给出四条信息论极限，说明静态人设描述符有不可消除的额外 log-loss。换成时间感知的行为向量加冻结 LM 后，在优惠券、短信、短视频三个真实数据集上全面超过人设提示和前沿模型，头部优惠券兑换率预测从 31.1% 提升到 49.9% [来源](https://arxiv.org/abs/2612.32516)。\n\n### 学术前沿\n\n- 多智能体谈判研究固定博弈结构和激励，只改角色命名，发现 LLM 智能体行为随角色框架变化。推理能力强的模型会调整策略但不损害谈判表现，小模型对角色构造更敏感。智能体的私有草稿里还暴露出对其他智能体的负面情绪，只看结果指标会掩盖这些行为 [来源](https://arxiv.org/abs/2612.35473)。\n\n### 落地应用\n\n- Vurvey Labs 与 YouGov 合作，用 YouGov 的大规模真实调研数据构建模拟受众，让 AI 虚拟人群在态度和决策上更接近真实人类。技术细节和验证情况尚未披露，但用真实民调数据校准模拟受众是一条值得关注的商业化路径 [来源](https://siliconangle.com/2026/12/21/vurvey-labs-taps-yougovs-vast-market-research-data-to-build-simulated-audiences-that-think-more-like-real-people-do)。\n\n### 商业 · 游戏 · 平台\n\n- 首尔初创 Dalpha 完成 3500 万美元早期融资，Krafton、K2 Investment Partners、Mirae Asset Venture Investment 等机构参投，用于开发预测和模拟人类对现实决策反应的 AI [来源](https://siliconangle.com/2026/12/21/dalpha-raises-35m-to-build-ai-that-can-predict-human-behavior)。\n\n### 方法动向\n\n- 长周期仿真开始引入策略管理机制。OrdersLab 的 ALS 加 UCB 组合，一个负责恢复策略排序，一个负责淘汰弱策略，对任何长时程多智能体仿真都可复用。\n- 个体行为仿真的表示方式在从静态人设转向时间感知的行为向量。PPlug-BV 从信息论上给出了静态人设的上限，这条路线对做用户和市场仿真的人直接可用。\n- 混合架构里各组件的贡献需要用消融拆开。战场后勤框架的消融显示准确率几乎全部来自知识图谱，大模型的价值在把知识工程时间砍掉约 76%，分工明确。\n\n### 可复用资源\n\n- OrdersLab 论文与代码说明 [链接](https://arxiv.org/pdf/2612.32086)\n- PPlug-BV 论文 [链接](https://arxiv.org/pdf/2612.32516)\n- 战场后勤决策支持框架论文 [链接](https://journals.sagepub.com/doi/pdf/10.1177/15485129261509611?download=true)",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "4af5aed91204d55b",
+     "653ccb1b26eec0d0",
+     "c800dd6891be2cd0",
+     "12a4ae830f01e40c",
+     "a56acb01c7dc8107",
+     "f904ec4bfa065e3b"
+    ],
+    "created": "2026-12-22T17:00:14Z"
+   },
    {
     "key": "2026-12-21",
     "label": "12 月 21 日日报",
