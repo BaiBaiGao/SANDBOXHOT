@@ -4407,7 +4407,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.16,
+   "hot": 22.52,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -8062,7 +8062,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.37,
+   "hot": 13.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -15780,7 +15780,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 62.89
+   "hot": 61.15
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16819,6 +16819,56 @@
    ],
    "applied": false
   },
+  "35a9d12832fd9f3e": {
+   "id": "35a9d12832fd9f3e",
+   "url": "https://arxiv.org/abs/2612.31832",
+   "title": "Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput",
+   "text": "Large language model (LLM) agents can now write GPU kernels that beat vendor libraries on isolated benchmarks, but a kernel that is faster in its harness is not necessarily faster inside a serving engine. While building this system, we saw kernels that were 1.10 times faster in the harness cut end-to-end throughput by 55%, because one instruction form made the driver reserve 3 GiB of memory that would otherwise have held the KV cache. We present Assay, a system that raises the offline generation throughput of a model served by vLLM on one GPU and is designed to run unsupervised for weeks. Assay follows one rule: agents propose, code disposes. LLM agents choose what to try and produce candidates, kernels through an agentic evolutionary search and engine changes through a sandboxed optimizer agent, while deterministic code makes every measurement and every acceptance decision. Assay translates an end-to-end target into a time-weighted kernel speedup objective and validates candidates in a cheapest-first pipeline whose gates each answer an observed failure mode, from lost compiler fusion and hidden memory reservations to numerical drift and speedups produced by the candidate's own code. A sequential paired A/B test with a bar of 0.25% accepts small gains, and a crash-safe, quota-aware loop ranks work by expected gain per hour. Users can change the objectives and state new requirements while the loop runs, and roll back any accepted item. In a campaign that is still running, on Qwen3.5-4B served by vLLM on one RTX 5090, throughput reached 16,366 tokens/s, 1.92 times the original configuration, with text loss up by 0.002 nats per token and MMLU and GSM8K accuracy within 0.25 points of the original. Most of the gain came from two changes the user entered through the same gates; in its first 7.9 hours, the loop itself added a confirmed 13.3%.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-19T01:57:36Z",
+   "authors": [
+    "Sicheng Zhao"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.31832",
+    "categories": [
+     "cs.AI",
+     "cs.AR"
+    ],
+    "venue": "arXiv",
+    "comment": "39 pages, 2 figures, 15 tables. Interim results from an ongoing optimization campaign; final results will be added in a later version"
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "sandbox",
+    "llm",
+    "large language model",
+    "language model",
+    "agentic",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-22T03:36:16Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "35a9d12832fd9f3e",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 20.72
+  },
   "3637244f31d569d5": {
    "id": "3637244f31d569d5",
    "url": "https://doi.org/10.3390/aiagents1010001",
@@ -16917,7 +16967,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.09
+   "hot": 10.78
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18716,7 +18766,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.05,
+   "hot": 10.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -21199,7 +21249,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.91,
+   "hot": 6.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -21535,7 +21585,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.27,
+   "hot": 9.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22024,7 +22074,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 62.89,
+   "hot": 61.15,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -23163,6 +23213,36 @@
    "topics": [],
    "applied": false
   },
+  "4a6618dd81ac400f": {
+   "id": "4a6618dd81ac400f",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ORXJzYzNGYnp3cFgzRmgzTDFXTmoyM3RvaHM2UGhLZHBzOVpKZDUzb2Jka01yY2NnTDVtbndLSzlFUnI3a0pScXB0LXg2dw?oc=5",
+   "title": "单卡5090训练2小时，仿真成功率96.7%：浙大的JEPA还没发，天大已搬上真机 - 36Kr",
+   "text": "单卡5090训练2小时，仿真成功率96.7%：浙大的JEPA还没发，天大已搬上真机 36Kr",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T11:13:52Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-22T03:36:16Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "4a6a076799d7588a": {
    "id": "4a6a076799d7588a",
    "url": "https://doi.org/10.58346/jowua.2026.i4.085",
@@ -23488,6 +23568,58 @@
     "world-env"
    ],
    "applied": false
+  },
+  "4af5aed91204d55b": {
+   "id": "4af5aed91204d55b",
+   "url": "https://arxiv.org/abs/2612.32086",
+   "title": "OrdersLab: Proactive and Self-Evolving LLM Agents for Long-Horizon Social Evolution",
+   "text": "Large language model (LLM) multi-agent simulations enable computational study of emergent norms, division of labor, and spontaneous order, yet existing sandboxes stall over long horizons due to reactive loops, confounded memories, and text-only evaluation. We introduce OrdersLab, a multi-generational social evolution framework inside an institutionally sparse world combining a continuous local-priority Proactive Drive, a Strategy Playbook using recency-weighted additive ridge ALS and residual UCB pruning, and a physical-event-gated five-stage OrderObserver. This testbed supports controlled computational tests of Hayek's dispersed-knowledge and selection coupling alongside the Olson--Ostrom public-goods threshold. On a 50-seed confounded benchmark, ALS lifts strategy rank recovery from $-0.585$ to $+0.798$ while UCB retires $97.0\\%$ of weak tactics. Against three reproduced sandboxes on log-derived metrics, OrdersLab leads in action breadth (48--49 types) and division of labor (JSD $0.332$--$0.367$). Across eight 100-round worlds and a $2 \\times 2$ factorial intervention, proactive self-evolution sustains Stage-5 order and partner exit, local visibility crosses Olson's free-riding threshold to elicit non-coercive commons repairs, and dispersed local knowledge drives held-out transfer with positive selection synergy.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-13T14:34:59Z",
+   "authors": [
+    "Xian Gao",
+    "Ying Zhang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.32086",
+    "categories": [
+     "cs.MA",
+     "cs.CY"
+    ],
+    "venue": "arXiv",
+    "comment": "Work in progress"
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "multi-agent simulation",
+    "sandbox",
+    "simulation",
+    "llm",
+    "large language model",
+    "language model",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-22T03:36:16Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "4af5aed91204d55b",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 0.0
   },
   "4b21b4815c9b2d5c": {
    "id": "4b21b4815c9b2d5c",
@@ -27974,7 +28106,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.34
+   "hot": 12.0
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -28306,7 +28438,7 @@
    "cluster": "5728abe138b81c50",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 60.67
+   "hot": 58.99
   },
   "57d282ad24a13238": {
    "id": "57d282ad24a13238",
@@ -30575,7 +30707,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.16,
+   "hot": 12.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -34688,7 +34820,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 62.89
+   "hot": 61.15
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37392,7 +37524,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.43
+   "hot": 15.0
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37760,7 +37892,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.87,
+   "hot": 13.48,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -40882,7 +41014,7 @@
    "cluster": "7f15d973a277472a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 42.31
+   "hot": 41.13
   },
   "7f16167cab3e5bdc": {
    "id": "7f16167cab3e5bdc",
@@ -43372,7 +43504,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.35,
+   "hot": 7.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -44370,7 +44502,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.89,
+   "hot": 6.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -49546,7 +49678,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.68
+   "hot": 17.19
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49587,7 +49719,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.97,
+   "hot": 8.73,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -53887,7 +54019,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.61
+   "hot": 18.09
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55556,7 +55688,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.88,
+   "hot": 13.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -55822,7 +55954,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 52.4
+   "hot": 50.95
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -66925,7 +67057,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 62.89
+   "hot": 61.15
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67027,6 +67159,56 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "c800dd6891be2cd0": {
+   "id": "c800dd6891be2cd0",
+   "url": "https://arxiv.org/abs/2612.32516",
+   "title": "PPlug with Behavioral Vectors: Time-Aware Individual Simulation Beyond Static Personas",
+   "text": "Predicting how people respond to a product, offer, or message is attempted with persona prompting, silicon sampling, synthetic populations, interview twins, fine-tuned LLMs, ensembles, and persona embeddings such as PPlug. We unify these paradigms by what the simulator holds about each person at request time and establish four information-theoretic limits: static descriptors pay excess log-loss of at least I(Y; H_t | X, Z) and cannot separate behaviorally distinct segments with matching profiles; plurality voting over independent draws from a uniquely moded distribution asymptotically imposes a fidelity floor bounded below by the minimum mean absolute deviation; time-agnostic pooling and content-only attention degrade under drift while recursive filters stay bounded at constant cost; and recursive posteriors close the gap, reducing to exponential statistics in conjugate cases. We introduce PPlug with behavioral vectors (PPlug-BV), pairing PPlug's frozen LM and modular separation with a multi-scale, time-aware behavioral vector. Across three real-world logs (coupon campaigns, a 200,039-customer SMS study, and short video), PPlug-BV+ beats frozen, persona, PPlug-variant, and in-context simulators across every domain (10 of 12 comparisons separated on all 5 splits), and plain PPlug-BV leads all four on average. While evaluated simulators match aggregate rates within 2 points, top-tenth coupon redemption reaches 49.9% for PPlug-BV+ vs 31.1% for persona prompting and 30.0% for our PPlug baseline (within-campaign/stimulus AUC 0.813, 0.780, 0.695 vs 0.654, 0.577, 0.519). On 500-row coupon and 1,500-row video splits vs five Dec 2026 frontier models, tested personas add no gain; with matched prior summaries, flagships trail PPlug-BV+ by 0.040-0.052 nats on coupons (Astra W-AUC 0.833 vs 0.824), and 32-event models trail by 0.006-0.014 on video (Astra, Opus 5.5 separated).",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-19T19:09:42Z",
+   "authors": [
+    "Sai Dhruv",
+    "Ankit Das"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.32516",
+    "categories": [
+     "cs.LG",
+     "cs.AI",
+     "cs.CL"
+    ],
+    "venue": "arXiv",
+    "comment": "27 pages, 8 figures, 7 tables"
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "silicon sampling",
+    "simulation",
+    "simulator",
+    "synthetic population",
+    "llms"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-22T03:36:16Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "c800dd6891be2cd0",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 35.41
   },
   "c8c418961fdad3e7": {
    "id": "c8c418961fdad3e7",
@@ -67784,7 +67966,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.39,
+   "hot": 20.8,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -70609,7 +70791,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.24,
+   "hot": 27.46,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -73748,6 +73930,41 @@
    ],
    "applied": false
   },
+  "d980defc2821e798": {
+   "id": "d980defc2821e798",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOczkyUHZ6ZlZkaTBqUGx5TmFfX0ZSVHZONFBFMW5GY1diUVE1VnlYRDQtMWVEanhyQlpRYWtGcHZxSldYd1hDVGdzTUJkOEF5Tko5NnFrd2dtRUowYXU5eDJ0NUwtYWxOY2FLV2trN1RxZzdidlZBWkg4cFFMWnFBcmNSZzlJU2N4NVE?oc=5",
+   "title": "How AI is changing military wargaming - Asian Military Review",
+   "text": "How AI is changing military wargaming Asian Military Review",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T02:28:51Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 58,
+   "kw_terms": [
+    "wargaming",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-22T03:36:16Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 58,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "d980defc2821e798",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 57.07
+  },
   "d9884887bed5bbbe": {
    "id": "d9884887bed5bbbe",
    "url": "https://arxiv.org/abs/2604.07513",
@@ -75162,7 +75379,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.63,
+   "hot": 22.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -76119,7 +76336,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.27,
+   "hot": 17.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -79630,6 +79847,37 @@
    "score2": 75,
    "model2": "Qwen3.8-27B"
   },
+  "ea5e27575aadacc9": {
+   "id": "ea5e27575aadacc9",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XNjllR1ZObHdTU0liTXI4NUxpU0ZEOVFCNzZzbTk2RlVvTms0cTNsSHl5cmgyeG5BcG40TXp2aVN4Q2JJdklXVkk1c2p6MzQ4RXBGWmJFMmFRRUZVSEZNSTFaSEdFdEVPd3c?oc=5",
+   "title": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） - TradingView",
+   "text": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版） TradingView",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-12T09:00:01Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "数字孪生",
+    "ai"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-22T03:36:16Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "ea5f90641b83f068": {
    "id": "ea5f90641b83f068",
    "url": "https://doi.org/10.32604/sdhm.2026.087400",
@@ -79959,7 +80207,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.73
+   "hot": 8.49
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -83648,7 +83896,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.33,
+   "hot": 8.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -85004,7 +85252,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 54.71,
+   "hot": 53.2,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
