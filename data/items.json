@@ -748,6 +748,43 @@
    ],
    "applied": true
   },
+  "010fdcc978f8364b": {
+   "id": "010fdcc978f8364b",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651082050&idx=1&sn=aa401049881c13c73b09d6cf8aac6e64",
+   "title": "刚刚，OpenAI发布GPT-Ada，正式吞掉具身",
+   "text": "继 GPT-6.3 Astra 和 Skydive 之后，OpenAI 又放大招了。 刚刚，OpenAI 正式推出全新计划 OpenAI Voyager（旅行者），并公布了该计划的首个前沿模型——GPT-Ada。 这项计划旨在将最前沿的 AI 能力带出实验室，让企业和科研人员率先使用新一代模型，解决长期以来难以攻克的问题。 GPT-Ada 的名字源自 19 世纪数学家阿达·洛夫莱斯（Ada Lovelace）。早在近两个世纪前，她就曾设想，一台为算术运算而设计的机器，有朝一日也能够创作音乐。如今，OpenAI 希望用她的名字，命名一个能够加速人类科学发现的 AI 模型。 目前，AMD、Shopify、Epic Games、Higgsfield 等企业已经参与其中。 据介绍，GPT-Ada 在芯片设计、内核优化、软件工程、动画与游戏开发、机器人、物理工程、量化研究等多个领域都展现出了惊人的能力。 重点值得关注的是，该模型可以说是OpenAI正式对具身下手。在一项涵盖 50 种不同任务的内部评测中，从用钥匙打开挂锁，到在移动的传送带上分拣积木，无论是在仿真环境还是真实世界中，GPT-Ada 的整体表现都超越了 OpenAI 此前的模型。具体数据可以看截图！官方还放出了Demo展示。 此外，GPT-Ada 甚至还能像人类一样，在反馈中不断练习和改进自己的动作。 在软件工程领域，一名 OpenAI 工程师仅用两天时间，就借助 GPT-Ada 构建了一个全新的 JavaScript 引擎。 在芯片设计方面，GPT-Ada 能够根据一份书面规格，从零设计高性能的 64 位 RISC-V CPU 核。在最高推理强度下，90% 的设计满足全部评估标准，合格设计的平均估算吞吐量达到参考核的 5 倍，而 GPT-6.3 Astra 和 GPT-6.2 Astra 分别为 2.1 倍和 1.6 倍。 甚至，借助 GPT-Ada 驱动的智能体团队，OpenAI 在延迟相近的情况下，将 Codex 中 GPT-6.3 Astra 的吞吐量提升了 30% 以上。 GPT-Ada 已经开始参与前沿科学研究。物理学家借助 GPT-Ada，在宇宙加速膨胀和粒子物理标准模型模拟这两个困扰学界数十年的问题上取得了新进展。 目前，GPT-Ada 将率先向少数 Voyager 合作伙伴开放，支持通过 Codex、OpenAI API 及合作伙伴平台使用。OpenAI 表示，未来还将持续向 Voyager 引入新模型，并逐步将其中的诸多能力下放至面向公众的模型。 这下，被吞掉的不只是具身领域了。",
+   "source_id": "wechat-jiqizhixin",
+   "source_name": "机器之心",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T15:48:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "仿真",
+    "gpt",
+    "ai",
+    "智能体"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-22T17:06:49Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "010fdcc978f8364b",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 41.63
+  },
   "01b52659dea57c9d": {
    "id": "01b52659dea57c9d",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80cWgyeWx4THpDQ0c4aE0yTlRlanRSYlE0T3R5TEVQMU1zSmtZaUUtSEl2T3BDTHYxRHBQM3RyZEtmUTNrYnE2WQ?oc=5",
@@ -2688,17 +2725,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-22T09:13:43Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 60,
+   "score": 28,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "06a6781c3b5fdfaf",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.62
+   "hot": 39.62,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "06c9e3b734cad3a1": {
    "id": "06c9e3b734cad3a1",
@@ -4455,7 +4497,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.18,
+   "hot": 18.53,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -6225,16 +6267,30 @@
    "domain_guess": "academic",
    "added": "2026-12-22T09:13:43Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 68,
+   "tags": [
+    "多智能体",
+    "谈判仿真",
+    "角色偏差",
+    "评测"
+   ],
+   "title_zh": "多智能体谈判研究发现：LLM 智能体行为受角色命名等社会偏见影响",
+   "summary_zh": "作者在多智能体谈判中固定博弈结构和激励，只改变角色命名，发现 LLM 智能体的行为会随角色框架变化。推理能力强的模型会调整策略但不损害谈判表现，小模型对角色构造更敏感。智能体的私有草稿里还暴露出对其他智能体的负面情绪，说明只看结果指标会掩盖智能体的真实行为。",
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 60.04
+   "hot": 49.28,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "relevant": true,
+   "topics": [
+    "social-sim",
+    "org",
+    "eval"
+   ],
+   "applied": false
   },
   "12e01c2583b1406c": {
    "id": "12e01c2583b1406c",
@@ -8162,7 +8218,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.9,
+   "hot": 11.49,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -11249,17 +11305,30 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-22T09:13:43Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "platform",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "具身智能",
+    "开源模型",
+    "仿真评测",
+    "机器人"
+   ],
+   "title_zh": "紫东太初开源 4B 具身模型 ZDTaichu5.1-4B，称在 RoboDojo 仿真中领先",
+   "summary_zh": "紫东太初开源面向物理世界理解与长程具身行动的 4B 多模态模型 ZDTaichu5.1-4B，14 项通用视觉与空间理解评测平均 71.06 分，称超过上一代 9B 模型。专项版在 RoboDojo 仿真考场的记忆任务上称领先 GPT-6 Astra 公开成绩近 28 分。",
    "cluster": "43891a8d85dfac79",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 133.86
+   "hot": 133.86,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "applied": false
   },
   "22be3d867a1d8fee": {
    "id": "22be3d867a1d8fee",
@@ -11713,12 +11782,26 @@
    "domain_guess": "application",
    "added": "2026-12-22T09:13:43Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 15,
+   "tags": [
+    "风险模拟",
+    "大模型评测",
+    "预印本"
+   ],
+   "title_zh": "预印本作者称 Claude Sonnet 5 在一次模拟中接受了 50% 的灭绝风险",
+   "summary_zh": "Digg 报道一篇预印本，作者称 Claude Sonnet 5 在一次模拟中接受了 50% 的灭绝风险。材料只有标题，没有给出模拟设定、任务形式或对照结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "relevant": false,
+   "topics": [
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "2406366e4b2e93b7": {
    "id": "2406366e4b2e93b7",
@@ -11954,17 +12037,22 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-22T09:13:43Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "game",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "academic",
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "25b7fdbabbd80020",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 51.8
+   "hot": 51.8,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "25d2c71b2f2eb956": {
    "id": "25d2c71b2f2eb956",
@@ -15988,7 +16076,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 52.1
+   "hot": 50.31
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16714,12 +16802,17 @@
    "domain_guess": "academic",
    "added": "2026-12-22T09:13:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 50,
+   "score": 30,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "34fef4aca9be81e9": {
    "id": "34fef4aca9be81e9",
@@ -17233,7 +17326,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.19
+   "hot": 8.87
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -19032,7 +19125,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.15,
+   "hot": 8.84,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -21840,17 +21933,33 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-22T09:13:43Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "platform",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 35,
+   "tags": [
+    "具身智能",
+    "评测基准",
+    "机器人",
+    "Sim2Real"
+   ],
+   "title_zh": "OpenAI 的 GPT-Ada 在具身评测平台 RoboColiseum 第二赛季以 58.4 分居首",
+   "summary_zh": "OpenAI 发布 Voyager 计划，向企业和研究机构开放 GPT-Ada 等前沿模型，并用 RoboColiseum 第二赛季评测其复杂操作与跨本体泛化能力。GPT-Ada 得 58.4 分，五套方案中第一，HexaShell 54.1 分，Gemini 4 Neon、Claude Fable 5.2、Claude Opus 5.5 分别为 24.4、18.3、11.8 分。",
    "cluster": "43891a8d85dfac79",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 133.86
+   "hot": 133.86,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "relevant": false,
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 42,
+   "score2": 35,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "4398dbc98d3cdb94": {
    "id": "4398dbc98d3cdb94",
@@ -21875,12 +21984,23 @@
    "domain_guess": "application",
    "added": "2026-12-22T09:13:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 36,
+   "tags": [
+    "具身智能",
+    "机械臂仿真",
+    "工程教程"
+   ],
+   "title_zh": "CSDN 教程：从电机硬件到 URDF 机械臂仿真的具身智能工程流程",
+   "summary_zh": "CSDN 文章讲具身智能工程落地流程，从电机硬件选型走到 URDF 机械臂仿真。材料只有标题，没有涉及智能体或推演方法。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "43b0bd381c573db7": {
    "id": "43b0bd381c573db7",
@@ -21922,7 +22042,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.51,
+   "hot": 8.21,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22210,17 +22330,33 @@
    ],
    "domain_guess": "platform",
    "added": "2026-12-22T09:13:43Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "platform",
-   "score": 59,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 25,
+   "tags": [
+    "具身智能",
+    "机器人仿真",
+    "评测基准",
+    "开源仓库"
+   ],
+   "title_zh": "EmbodiedStudio 开源仓库：用智能体生成任务来评测机器人操作智能体",
+   "summary_zh": "GitHub 仓库 YS-IMTech/EmbodiedStudio 是论文 Embodied Studio 的官方代码，主题为用智能体驱动的任务生成来评测机器人操作智能体，标签包括 agents、benchmark、robotics、simulation。材料只有仓库简介，没有给出方法细节或结果。",
    "cluster": "4488cc53146153dc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.43
+   "hot": 11.43,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "relevant": false,
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 58,
+   "score2": 25,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "4511e6d020028295": {
    "id": "4511e6d020028295",
@@ -22454,7 +22590,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 52.1,
+   "hot": 50.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -25042,12 +25178,17 @@
    "domain_guess": "game",
    "added": "2026-12-22T09:13:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:42Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "4d814ad9f2097257": {
    "id": "4d814ad9f2097257",
@@ -28558,7 +28699,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.23
+   "hot": 9.88
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -31174,7 +31315,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.9,
+   "hot": 10.53,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -31210,12 +31351,17 @@
    "domain_guess": "game",
    "added": "2026-12-22T09:13:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 33,
+   "score": 20,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "5e5e87072d07606a": {
    "id": "5e5e87072d07606a",
@@ -33081,16 +33227,29 @@
    "domain_guess": "academic",
    "added": "2026-12-22T09:13:43Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 76,
+   "tags": [
+    "兵棋推演",
+    "军事后勤",
+    "知识图谱",
+    "想定仿真"
+   ],
+   "title_zh": "大模型辅助知识图谱用于战场后勤决策支持：两场景仿真中准确率满分、快于军官18倍",
+   "summary_zh": "作者提出大模型加知识图谱的混合框架，用于战场后勤决策支持。在两名资深军官编写的两个战场中断场景上，框架回答查询的精确率、召回率和F1均为1.00，两名上尉军官在认知负荷下F1降至0.96和0.77，响应时间约9秒对165至271秒。消融显示知识图谱贡献了几乎全部准确率，大模型把知识工程时间减少约76%。",
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.26
+   "hot": 29.68,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "relevant": true,
+   "topics": [
+    "wargame",
+    "framework"
+   ],
+   "applied": false
   },
   "65562c263781d123": {
    "id": "65562c263781d123",
@@ -33845,6 +34004,37 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "679376d5eacf8982": {
+   "id": "679376d5eacf8982",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aSGRrXy1EcjNxYmt4NTBxY1BDNFZTeXJUWjZHRzhMRkI5RlhOYnF0bUkxck40RUhROVRBM3h3QTM5eWlBODhacFN6WGUydVp1WmlSc2R4MA?oc=5",
+   "title": "赛目科技胡大林谈物理AI：仿真验证支撑安全落地 - 天脉财经",
+   "text": "赛目科技胡大林谈物理AI：仿真验证支撑安全落地 天脉财经",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-16T04:15:11Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "仿真",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-22T17:06:49Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "67a8c4f27cf53904": {
    "id": "67a8c4f27cf53904",
@@ -35364,7 +35554,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 52.1
+   "hot": 50.31
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -38068,7 +38258,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.78
+   "hot": 12.34
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -38436,7 +38626,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.49,
+   "hot": 11.09,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -45062,7 +45252,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.71,
+   "hot": 5.51,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -45862,17 +46052,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-22T09:13:43Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 60,
+   "score": 25,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "8c1fe529d26e83b5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.87
+   "hot": 41.87,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "8c5ffe657c8ad243": {
    "id": "8c5ffe657c8ad243",
@@ -48856,17 +49051,28 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-22T14:41:39Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "game",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "application",
+   "score": 35,
+   "tags": [
+    "兵棋推演",
+    "军事",
+    "多国联合"
+   ],
+   "title_zh": "Kirtland 空军基地结束一场多国联合兵棋推演",
+   "summary_zh": "KRQE 报道，Kirtland 空军基地完成一场多国联合兵棋推演。材料只有标题，没有推演内容、参与方和 AI 使用情况。",
    "cluster": "93bcb9d9a374f825",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 48.68
+   "hot": 48.68,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
   },
   "93bd39d6037d71ca": {
    "id": "93bd39d6037d71ca",
@@ -50325,7 +50531,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.65
+   "hot": 14.14
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -50366,7 +50572,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.43,
+   "hot": 7.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -54666,7 +54872,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.41
+   "hot": 14.88
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -56335,7 +56541,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.5,
+   "hot": 11.11,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -56601,7 +56807,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 43.41
+   "hot": 41.92
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -56662,12 +56868,17 @@
    "domain_guess": "game",
    "added": "2026-12-22T09:13:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 10,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:42Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a5906db19f56395c": {
    "id": "a5906db19f56395c",
@@ -58107,17 +58318,22 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-22T14:41:39Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "game",
-   "score": 57,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "43891a8d85dfac79",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 133.86
+   "hot": 133.86,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a957e8c7a7ca8982": {
    "id": "a957e8c7a7ca8982",
@@ -66909,17 +67125,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-22T09:13:43Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 60,
+   "score": 30,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "c52fa1726f0cbacc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.37
+   "hot": 26.37,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:35Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "c59039eeb7b8fc93": {
    "id": "c59039eeb7b8fc93",
@@ -67824,7 +68045,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 52.1
+   "hot": 50.31
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67980,7 +68201,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.66,
+   "hot": 27.68,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -68747,7 +68968,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.72,
+   "hot": 17.11,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -71572,7 +71793,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.39,
+   "hot": 22.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -72371,6 +72592,37 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "d3713495bec71667": {
+   "id": "d3713495bec71667",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoWTdnckgwQ0NrMHRJMmpBNnljenJKX3EzaUpWeEJqa25JdHhkLW5idWZITWdPelEySXZCWHFjM2swb2hURFZsQ2Z0Rnl5M2RkckJIMEJn?oc=5",
+   "title": "厘清智能发布Litchi World白皮书，面向Physical AI构建多尺度物理仿真平台 - 投资界",
+   "text": "厘清智能发布Litchi World白皮书，面向Physical AI构建多尺度物理仿真平台 投资界",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T13:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 43,
+   "kw_terms": [
+    "仿真",
+    "ai"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-22T17:06:49Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "d37cb47ed0ce0c4f": {
    "id": "d37cb47ed0ce0c4f",
@@ -76170,7 +76422,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.57,
+   "hot": 18.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -77132,7 +77384,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.13,
+   "hot": 14.61,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -78852,12 +79104,23 @@
    "domain_guess": "application",
    "added": "2026-12-22T14:41:39Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 43,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "数字孪生",
+    "AI 工厂",
+    "咨询机构"
+   ],
+   "title_zh": "Deloitte India 推出数字孪生服务，瞄准 1 亿卢比以上规模的 AI 工厂",
+   "summary_zh": "标题显示 Deloitte India 的数字孪生业务面向投资 1 亿卢比以上的 AI 工厂项目。材料只有标题，没有说明数字孪生的具体内容、客户或落地进展。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:39Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "e46bfa537b3be9f9": {
    "id": "e46bfa537b3be9f9",
@@ -81045,7 +81308,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.23
+   "hot": 6.98
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -84734,7 +84997,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.9,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -85799,12 +86062,27 @@
    "domain_guess": "platform",
    "added": "2026-12-22T09:13:43Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "platform",
-   "score": 0,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 42,
+   "tags": [
+    "开源框架",
+    "智能体仿真",
+    "多智能体",
+    "版本发布"
+   ],
+   "title_zh": "Mesa 4.0 alpha 2 发布：空间与随机数更可预测，可视化后端趋同",
+   "summary_zh": "Mesa 4.0 的第三个预发布版让空间和随机数生成更可预测，Matplotlib 与 Altair 可视化后端更接近，并围绕快照重做实验数据收集。该版本含多项破坏性变更，如 Cell.connections 改为按邻居坐标索引、网格移动方向对齐 x/y 轴。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T16:58:42Z",
+   "relevant": true,
+   "topics": [
+    "framework"
+   ],
+   "score1": 42,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "f870b89a780b2d46": {
    "id": "f870b89a780b2d46",
@@ -86123,7 +86401,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.32,
+   "hot": 43.77,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
