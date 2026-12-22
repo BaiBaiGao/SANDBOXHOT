@@ -2014,6 +2014,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "113ff5e46bb2be1a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "domain": "academic",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "浙大 JEPA 单卡 5090 训练 2 小时，仿真成功率 96.7% 并已上真机",
+   "summary_zh": "36Kr 报道称，浙江大学 JEPA 方法在单张 5090 显卡上训练 2 小时，仿真成功率达到 96.7%，并已在真机上落地。材料只有标题，未说明仿真环境与任务类型。",
+   "tags": [
+    "机器人仿真",
+    "JEPA",
+    "真机部署"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 45,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "1146fe24388c1baa": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3524,6 +3547,29 @@
     "social-sim"
    ],
    "brief_fail": 1,
+   "applied": false
+  },
+  "1ec08a76ef7cbd2a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "domain": "business",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "Deloitte India 计划投入 10 亿卢比，推出数字孪生平台",
+   "summary_zh": "Deloitte India 宣布计划投入 10 亿卢比用于 AI，并推出数字孪生平台。材料仅有标题，未说明平台的具体用途与是否涉及智能体仿真。",
+   "tags": [
+    "数字孪生",
+    "咨询机构",
+    "投资"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 40,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "1f0a89853feac1e1": {
@@ -5437,20 +5483,6 @@
    "score1": 48,
    "score2": 60,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "314f7938e2f3037e": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:11:08Z",
-   "domain": "business",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "31659b75c195d996": {
@@ -7404,6 +7436,29 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "405b311b75b441e1": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "domain": "platform",
+   "score": 52,
+   "relevant": true,
+   "title_zh": "Mesa 发布 v3.5.5 维护版，回移 4.0 分支的多项智能体仿真修复",
+   "summary_zh": "Mesa 3.5.5 是维护版本，从 4.0 开发分支回移多项修复，无破坏性变更。修复涉及 CellCollection 遍历时智能体移动、DataCollector 首次采集重复求值、反序列化后事件顺序等，部分修复会改变命中 bug 的模型结果。",
+   "tags": [
+    "开源框架",
+    "智能体仿真",
+    "Mesa"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework"
+   ],
+   "score1": 48,
+   "score2": 55,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "408457c46f4c7f25": {
    "llm": true,
@@ -9428,25 +9483,6 @@
    "score2": 30,
    "model2": "Qwen3.8-27B",
    "applied": true
-  },
-  "50fa9e7118f6b71e": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:10:14Z",
-   "domain": "application",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "2026 世界仿真大会在杭州余杭举行，主题为 AI 驱动仿真与协同治理",
-   "summary_zh": "2026 世界仿真大会在杭州余杭召开，议题围绕 AI 驱动仿真创新与协同治理。材料只有标题，没有具体成果或案例信息。",
-   "tags": [
-    "仿真大会",
-    "行业活动"
-   ],
-   "status": "filtered",
-   "topics": [
-    "policy"
-   ],
-   "applied": false
   },
   "5104910e7432bbd9": {
    "llm": true,
@@ -20131,6 +20167,29 @@
    ],
    "applied": false
   },
+  "a56acb01c7dc8107": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "domain": "business",
+   "score": 62,
+   "relevant": true,
+   "title_zh": "Vurvey Labs 与 YouGov 合作，用真实市场调研数据构建更接近真人的模拟受众",
+   "summary_zh": "初创公司 Vurvey Labs 宣布与英国市场调研公司 YouGov 达成合作，将利用 YouGov 的大规模真实调研数据来构建模拟受众。目标是让 AI 生成的虚拟人群在态度和决策上更接近真实人类。",
+   "tags": [
+    "合成用户",
+    "市场调研",
+    "模拟受众"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior"
+   ],
+   "score1": 58,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "a57dbc9408e6f0ef": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -27991,27 +28050,6 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
-  "e2f384caa48c7c68": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-21T17:39:30Z",
-   "domain": "application",
-   "score": 32,
-   "relevant": true,
-   "title_zh": "CSDN 文章介绍 AI 全息数字沙盘在智慧城市中的应用场景",
-   "summary_zh": "CSDN 一篇标题为《AI智能全息数字沙盘系统：从数字孪生到智慧城市应用场景》的文章，讨论数字孪生沙盘在智慧城市中的落地场景。抓取到的正文只有标题，没有具体系统、数据或案例细节。",
-   "tags": [
-    "数字孪生",
-    "智慧城市",
-    "沙盘"
-   ],
-   "status": "filtered",
-   "topics": [
-    "urban",
-    "world-env"
-   ],
-   "applied": false
-  },
   "e32658318982011d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -28274,6 +28312,26 @@
     "eval"
    ],
    "applied": false
+  },
+  "e57da30ac03043cd": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "domain": "application",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "Open Access Government 刊文谈兵棋推演如何支撑乌克兰军事教育",
+   "summary_zh": "Open Access Government 刊发文章，讨论兵棋推演在乌克兰军事教育中提升韧性的作用。材料仅有标题，未说明是否使用 AI 智能体。",
+   "tags": [
+    "兵棋推演",
+    "军事教育",
+    "乌克兰"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "applied": true
   },
   "e6238cb2b4a4c1b0": {
    "llm": true,
@@ -30748,6 +30806,29 @@
    "topics": [],
    "applied": false
   },
+  "f904ec4bfa065e3b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T01:37:17Z",
+   "domain": "business",
+   "score": 62,
+   "relevant": true,
+   "title_zh": "首尔初创 Dalpha 获 3500 万美元 A 轮融资，研发预测人类行为的 AI",
+   "summary_zh": "首尔的 Dalpha Inc. 宣布完成 3500 万美元早期融资，用于开发能预测和模拟人类对现实决策反应的 AI 技术。Krafton、K2 Investment Partners、Legend Capital、NAU IB Capital、Mirae Asset Venture Investment 等多家机构参投。",
+   "tags": [
+    "人类行为模拟",
+    "融资",
+    "合成用户"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior"
+   ],
+   "score1": 52,
+   "score2": 72,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "f93c621cb4c49edf": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -30916,29 +30997,6 @@
    ],
    "score1": 58,
    "score2": 70,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "fb0542118136d795": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T07:10:58Z",
-   "domain": "academic",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "模块化状态空间模型刻画感知、认知与决策链路，并给出稳定性条件",
-   "summary_zh": "作者把人类行为建模为感知、认知、决策三段流水线，用耦合的数学映射表示注意选择、预测推断、意图形成与动作选择，并证明有界性、Lipschitz 正则与认知状态动态的输入-状态稳定性。附一个闭环康复案例。",
-   "tags": [
-    "人类行为建模",
-    "状态空间模型",
-    "认知仿真"
-   ],
-   "status": "filtered",
-   "topics": [
-    "human-behavior"
-   ],
-   "score1": 52,
-   "score2": 25,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -45362,6 +45420,20 @@
    "model": "GLM-5.3",
    "at": "2026-11-20T02:35:51Z"
   },
+  "a56acb01c7dc8107": {
+   "title_zh": "Vurvey Labs 与 YouGov 合作，用真实市场调研数据构建更接近真人的模拟受众",
+   "summary_zh": "初创公司 Vurvey Labs 宣布与英国市场调研公司 YouGov 达成合作，将利用 YouGov 的大规模真实调研数据来构建模拟受众。目标是让 AI 生成的虚拟人群在态度和决策上更接近真实人类。",
+   "abstract_zh": "Vurvey Labs 是一家初创公司，目标是让 AI 建立在真实的人类经验之上。该公司宣布与英国市场调研公司 YouGov Plc 建立合作关系。通过这次合作，Vurvey 可以获取 YouGov 积累的海量市场调研数据，用来为客户构建更逼真的模拟受众，让这些虚拟人群的思考方式更接近真实的人。报道未给出具体的模型细节、数据规模或验证结果，也未说明合作的具体商业条款。",
+   "why": "它展示了用真实民调数据校准大模型模拟受众的一条商业化路径，对做合成样本和人类行为仿真的研究者是一个值得关注的行业动向，但技术细节和验证情况尚未披露。",
+   "topics": [
+    "human-behavior"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-22T01:37:28Z"
+  },
   "a5922f25d2db4b85": {
    "title_zh": "EconAgentic：用大模型智能体仿真 DePIN 去中心化基础设施市场的动态演化",
    "summary_zh": "作者提出 EconAgentic，一个用大语言模型驱动的仿真框架，研究去中心化物理基础设施（DePIN）市场中 AI 智能体如何响应代币激励、投资基础设施并适应市场条件。仿真将 AI 决策与人类启发式基准对比，评估这类市场的效率、包容性与稳定性。",
@@ -52373,6 +52445,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-22T07:13:21Z"
+  },
+  "f904ec4bfa065e3b": {
+   "title_zh": "首尔初创 Dalpha 获 3500 万美元 A 轮融资，研发预测人类行为的 AI",
+   "summary_zh": "首尔的 Dalpha Inc. 宣布完成 3500 万美元早期融资，用于开发能预测和模拟人类对现实决策反应的 AI 技术。Krafton、K2 Investment Partners、Legend Capital、NAU IB Capital、Mirae Asset Venture Investment 等多家机构参投。",
+   "abstract_zh": "Dalpha Inc. 是一家位于首尔的人工智能初创公司，正在开发能够预测和模拟人类对现实世界决策做出何种反应的技术。公司宣布完成 3500 万美元的早期阶段融资，这是一轮 A 轮。多家投资方参与，包括游戏公司 Krafton Inc.、K2 Investment Partners、Legend Capital、NAU IB Capital、Pinot Partners 和 Mirae Asset Venture Investment 等。报道本身较短，未披露技术细节、产品形态或验证结果，只说明了融资金额、投资方和公司的方向。",
+   "why": "这是一条融资新闻而非研究内容，材料里没有方法、数据或结果可复用，只能说明有资本在押注“预测人类反应”这类仿真方向，关注该领域的读者可以留意这家公司后续的公开工作。",
+   "topics": [
+    "human-behavior"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-22T01:37:24Z"
   },
   "f93c621cb4c49edf": {
    "title_zh": "Motus2：用世界模型统一策略、仿真与评估闭环",
@@ -65339,6 +65425,13 @@
    "8008636e1628a484",
    "d49a28d2bcc3bca0"
   ],
+  "a56acb01c7dc8107": [
+   "836a4191a63b4fea",
+   "ef61df5eb8c64c07",
+   "121799532d4ad4cb",
+   "18e57d3f4a25e11c",
+   "1ac2d5bc00227f6a"
+  ],
   "a5922f25d2db4b85": [
    "8fd97a711ddf77d3",
    "a3965db34d97bf3d",
@@ -66333,10 +66426,10 @@
   ],
   "ccf0e1c839b42618": [
    "d5521539f928ab61",
+   "f904ec4bfa065e3b",
    "bf27d5d9f81b7f18",
    "4c1924c740aaadaa",
-   "973e2c91c7063de9",
-   "65b1d9fdbd016b08"
+   "973e2c91c7063de9"
   ],
   "ccf98a938b2cc8ad": [
    "985bd6dd3b2c571d",
@@ -67653,6 +67746,13 @@
    "4c1924c740aaadaa",
    "73f80cc99c6921f6",
    "12f6125c2b6f37b3"
+  ],
+  "f904ec4bfa065e3b": [
+   "ccf0e1c839b42618",
+   "d23bd95d299f47a8",
+   "af73011e2a5a8e4e",
+   "7e1e75eafc2eabaf",
+   "cb7e66c2aaff6939"
   ],
   "f93c621cb4c49edf": [
    "12e01c2583b1406c",

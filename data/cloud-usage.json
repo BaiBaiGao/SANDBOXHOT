@@ -24829,6 +24829,56 @@
    "completion": 321,
    "reasoning": 0,
    "credits": 0.29992
+  },
+  {
+   "at": "2026-12-22T01:37:17Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 3117,
+   "cached": 0,
+   "completion": 751,
+   "reasoning": 0,
+   "credits": 0.12242
+  },
+  {
+   "at": "2026-12-22T01:37:19Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 1208,
+   "cached": 0,
+   "completion": 70,
+   "reasoning": 0,
+   "credits": 0.08928
+  },
+  {
+   "at": "2026-12-22T01:37:24Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1619,
+   "cached": 1024,
+   "completion": 287,
+   "reasoning": 0,
+   "credits": 0.29688
+  },
+  {
+   "at": "2026-12-22T01:37:28Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1626,
+   "cached": 1024,
+   "completion": 251,
+   "reasoning": 0,
+   "credits": 0.27784
+  },
+  {
+   "at": "2026-12-22T01:37:29Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 213,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 0.00011
   }
  ]
 }
