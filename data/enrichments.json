@@ -266,6 +266,29 @@
    ],
    "applied": true
   },
+  "010fdcc978f8364b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T22:10:49Z",
+   "domain": "business",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "OpenAI 发布 GPT-Ada，在仿真与真实环境中评测机器人任务",
+   "summary_zh": "OpenAI 推出 Voyager 计划及首个模型 GPT-Ada，面向芯片设计、软件工程、机器人等方向。内部评测覆盖 50 种任务，包括开锁和传送带分拣积木，仿真与真实世界表现均超过此前模型。",
+   "tags": [
+    "具身智能",
+    "机器人仿真",
+    "模型发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 42,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "01b52659dea57c9d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -1333,20 +1356,6 @@
    "score1": 54,
    "score2": 55,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "08d5c207591cc6ec": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T21:56:12Z",
-   "domain": "business",
-   "score": 12,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "0920620ba4b7b06d": {
@@ -12410,6 +12419,20 @@
    "topics": [],
    "applied": false
   },
+  "679376d5eacf8982": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T22:10:49Z",
+   "domain": "application",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "67a8c4f27cf53904": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -18329,20 +18352,6 @@
    "score1": 52,
    "score2": 80,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "970f9ee1c910e231": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-22T21:56:12Z",
-   "domain": "academic",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "971375198b0419b1": {
@@ -26319,6 +26328,26 @@
    "score1": 64,
    "score2": 75,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "d3713495bec71667": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T22:10:49Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 的多尺度物理仿真平台",
+   "summary_zh": "厘清智能发布 Litchi World 白皮书，介绍面向 Physical AI 的多尺度物理仿真平台。材料仅有标题，未给出平台细节或应用案例。",
+   "tags": [
+    "物理仿真",
+    "具身智能",
+    "平台发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
    "applied": false
   },
   "d37cb47ed0ce0c4f": {
