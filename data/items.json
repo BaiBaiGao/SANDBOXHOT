@@ -2652,6 +2652,54 @@
    "topics": [],
    "applied": false
   },
+  "06a6781c3b5fdfaf": {
+   "id": "06a6781c3b5fdfaf",
+   "url": "https://arxiv.org/abs/2612.34426",
+   "title": "ISL-OR-Agent: Autonomous Optimization Modeling for Traffic Engineering in LEO Satellite Networks",
+   "text": "Low Earth orbit satellite networks such as Starlink can relay traffic across satellites to multiple ground gateways, helping sustain broadband service during congestion or outages. Meeting bandwidth and delay guarantees in these networks requires coordinating flow admission, gateway selection, and per-path rates. Most satellite traffic engineering methods assume a predefined formulation, leaving operators to translate new service rules into optimization constraints and solver code. We propose ISL-OR-Agent, a framework that automates mathematical modeling and solving for multi-gateway satellite traffic engineering. A large language model (LLM) agent maps service rules to constraints and uses executable rule checks to refine the model and solver code, yielding a reusable program that produces independently verifiable allocations. In simulations of 256- and 512-satellite networks based on Starlink orbital data, ISL-OR-Agent achieves the highest mean weighted admission for guaranteed traffic among the evaluated state-of-the-art methods under both candidate-path settings. A single generated program also finds optimal allocations in under one second on each of 54 scalability instances, with up to 384 concurrent flows. These results show how automated modeling can help satellite networks accommodate new service rules while maintaining high-quality allocations as the number of flows grows.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T09:57:00Z",
+   "authors": [
+    "Pengcheng Luo",
+    "Bowen Zhang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.34426",
+    "categories": [
+     "eess.SY"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "large language model",
+    "language model",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "06a6781c3b5fdfaf",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 42.87
+  },
   "06c9e3b734cad3a1": {
    "id": "06c9e3b734cad3a1",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNR181QVcwZ19hdXd0UGgxOWpJa0xIdUh3S3I3WUcwaE5peUkzdEtGRVBialRCRUYxeFVFbWpKZm9aSnZJQ0syYmJsLTZ3c3MzcThLdUxvb1doTV9tU2hhWkRCaTN5V1RHMFdUaXc3OG9jbGpFcEhmcnlwNEVEYkxVd1ZkaTU0Z29qb0NycExLYzduRGZFaEp2MVNMRklWUFRVa25rY3ozdGhGWTVEVTMyQktucDhhM0d3WnhPRnpKR3dsQTZ2UlZybVVPNFZsa3NvSmFOa2E1TUM2LVB0YUJwc3RUVlpWa0xSanFKVkJ3?oc=5",
@@ -4407,7 +4455,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.52,
+   "hot": 20.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -6135,6 +6183,58 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "12a4ae830f01e40c": {
+   "id": "12a4ae830f01e40c",
+   "url": "https://arxiv.org/abs/2612.35473",
+   "title": "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+   "text": "Large language model (LLM) agents are increasingly used to simulate social interactions. However, their behavior may reflect social priors (i.e., biases) associated with assigned roles rather than solely the incentives specified by a simulation. We study this phenomenon in multi-agent negotiation by manipulating role framing while holding the underlying game structure and incentives fixed. In particular, models with stronger reasoning capabilities alter their interactive strategies in response to role naming without compromising negotiation performance, whereas smaller models are more sensitive to role construction. Nevertheless, agents' private scratchpads reveal measurable negative sentiments towards other agents. Our results highlight role framing and model choice as consequential design decisions in LLM-based social simulation and emphasize that only outcome-oriented metrics, such as performance, can mask agents' behavior.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T18:49:04Z",
+   "authors": [
+    "Yanru Jiang",
+    "Jay Patel"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.35473",
+    "categories": [
+     "cs.MA",
+     "cs.CL"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "social simulation",
+    "simulation",
+    "simulate",
+    "llm",
+    "llms",
+    "large language model",
+    "language model",
+    "agents"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "12a4ae830f01e40c",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 64.97
   },
   "12e01c2583b1406c": {
    "id": "12e01c2583b1406c",
@@ -8062,7 +8162,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.97,
+   "hot": 12.88,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -11122,6 +11222,45 @@
    "topics": [],
    "applied": false
   },
+  "22b7356b7c5039c7": {
+   "id": "22b7356b7c5039c7",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652750935&idx=1&sn=3bfb99613b719ca19b5fac2248a76dbc",
+   "title": "OpenAI刚引爆全网，中国队就杀来了！超硬核4B开源反超巨头",
+   "text": "ASI启示录 2026-12-22 12:31 美国 新智元报道 AI圈这几天最疯狂的一件事，就是大模型集体开始「长手」了！ 就在今天，OpenAI爆出的 全新模型GPT-Ada，竟已能操控机器人弹钢琴了 。 一段包含59个音符的旋律，GPT-Ada从弹错12个音符，到一个音符都没错，只用了不到20分钟。 几乎同一时间，Anthropic祭出的Claude Opus 5.6， 操控机械臂和上一代模型下起了棋。 两代模型轮流指挥机械臂在纸上画线、抢占方格。30局对决，Opus 5.6一口气赢下24局。 通用大模型纷纷开始「动手」，而专门为机器人打造的模型，也在不断挑战更复杂的任务。 就在前几天，VLA明星团队Physical Intelligence甩出了新一代机器人基础模型π₁。 一项衡量物理任务时域的指标，从39秒拉长至近7分钟。机器人也开始挑战做饭、整理衣物等长程任务。 但对于开发者来说，真正的难题才刚刚开始。 复杂任务动辄要经历几十轮甚至更多的观察、决策和执行。如果机械臂每动一下，都要等云端大模型重新推理，时间和Token成本该怎么算？闭源模型又怎么针对自家的机器人继续训练？ 能不能把这样一颗大脑，缩小到开发者自己就能下载、定制的程度？ 就在昨天，紫东太初正式发布并开源了 ZDTaichu5.1-4B，一颗面向物理世界理解和长程具身行动的4B级参数多模态具身大脑。 比起紫东太初9月发布的上一代ZDTaichu5.0-9B模型，参数砍掉一半还多。 但在14项通用视觉与空间理解综合评测中，ZDTaichu5.1-4B平均分达到71.06， 整体表现超过上一代9B模型 。 更有意思的是，这次AI不只要看懂世界，还要亲自动手。 在高难度的RoboDojo仿真考场上，ZDTaichu5.1-4B专项版的记忆任务成绩，直接甩开GPT-6 Astra直接执行公开成绩近28分，长程任务也领先近15分。 要知道，在具身智能领域，「小巧、通用、专业」一直是一个难以兼顾的「不可能三角」。 模型足够小，还要看懂千变万化的物理世界，更要指挥不同形态的机器人完成复杂操作。 一颗4B大脑，究竟是怎么做到的？ 直接上真机！ 一场七巧板挑战 揭开ZDTaichu5.1-4B大脑实力 眼前的两只机械臂，正在挑战一项我们再熟悉不过的童年游戏—— 七巧板 。 桌面上散落着七块形状、颜色各异的拼板，AI要做的，就是指挥机械臂把它们拼成一只小猫。 乍一看，这有什么难的？ 仔细看机械臂的动作就会发现，面对薄薄的拼板，它得找准下手的角度。左臂刚放下拼板，右臂紧接着就从侧面伸过来，轻轻把它推回严丝合缝的位置。 有时，机械臂还会松开夹爪，换个角度重新抓取。 而最见功力的，恰恰是这个「 再推一点 」。 人类拼七巧板，放偏了，顺手挪一下就是了。但机器得先看出来哪块偏了、偏了多少、该怎么挪，然后再组织下一串动作。 假如放第五块的时候碰歪了第四块，接下来是继续放第六块，还是先把第四块摆正？ 整个桌面的状态一直在变，七次抓取全部成功，也未必能拼出一只完整的小猫。 在这里，ZDTaichu5.1-4B负责看懂现场、拆任务、生成代码、控制机器人本体，随后根据新的画面判断任务走到哪了。 具体如何驱动机械臂，则由底层逆动力学执行器模块完成。 那么，把任务难度再往上抬一截呢？ 紫东太初将模型放进了RoboDojo仿真考场。这套基准包含精细操作、长程任务、记忆、开放指令、泛化等五个维度。 比如，有的任务要求机器人记住物体此前出现的位置。即便经历过几轮操作，它还得知道该去哪里找那件东西。 值得一提的是，这一次，AI不再依赖现成的VLA技能，而是通过原生EEF（末端执行器）接口，直接操控机器人。 最终，经过专项优化的ZDTaichu5.1-4B， 五维平均任务完成度达到38.77分，平均任务成功率达到34.17%。 仅凭一颗4B大脑，就已经能够承担颇为复杂的具身决策工作。 那么，它究竟是怎么学会干活的。别急，接下来让我们细细拆解背后的四大核心技术。 边干活边修Bug 机器人也有自己的「错题本」了 还记得这两年爆火的Coding Agent吗？ 给AI一个任务，它自己写代码、调用工具、运行程序。报错了，回来修Bug，再跑一遍。 紫东太初这次，把类似的机制搬进了物理世界。 只不过，程序的执行对象从电脑里的软件，变成了实验台上的机械臂。 这就是第一项核心技术， 代码即策略（Code as Policy） 。 拿刚才的七巧板来说，确定了拼板的位置和朝向之后，模型可以一次写出一段程序，把抓取、移动、旋转、放置等原子技能串起来。 总不能机械臂每挪一下，都让大模型重新思考一遍吧？ 代码交给执行框架Harness运行，走到关键节点，再把最新的视觉画面、环境状态和操作记录传回模型。 比如圆柱插孔，如果圆柱抵住孔沿，就得抬起来重新对准；如果半路掉了，先重新抓取才有意义。 程序执行完了，不代表事情办成了。机器人得再看一眼，才能决定下一段代码该怎么写。 这就把一段段连续动作和外部反馈接了起来，既省去了逐个动作重复调用模型的开销，也给现场纠错留出了余地。 不过，真正教机器人干活时，还有一道极其棘手的问题： 训练数据从哪来？ 紫东太初发现，即便是能力较强的大模型，在部分长尾具身任务上的成功率也不足10%。 如果只收集完整的成功轨迹，那么绝大多数尝试都很难直接进入训练集。反复刷题，又要付出大量计算资源。 紫东太初团队偏偏盯上了这些失败记录， 给机器人建起了一本「错题本」，让失败经验复用。 比如，机器人要把一只鞋放进盒子里，鞋被成功抓起来了，最后却没能放进去。 装箱这道题没做对，但抓鞋这道小题，它明明答对了。 于是，紫东太初把过程中的画面、代码和环境反馈重新拆开，在仿真环境中逐个验证，从失败轨迹中提炼出两类训练样本。 一类叫「纠偏示范」 ：从出错现场接着做，或者退回到出错前，找到行得通的修正办法。 另一类叫「子目标示范」 ：只要已经把鞋抬离桌面超过5厘米，就可以重新标注成一次成功的抓取示范。 最终，紫东太初从失败中挖出了551条纠偏示范、1398条子目标示范，足足1949条有效轨迹数据！ 在RoboDojo的消融实验中，两类示范结合使用，任务完成度从27.53分提高到30.79分，成功率从24.12%提升至26.63%。 另一组头部任务实验中，从出错的位置继续纠偏，相比于从头重来，模型调用次数还减少了约37%。 能回头修Bug，固然重要。可要是同一个Bug修了四次，依旧没搞定呢？ 接下来的这段仿真演示，就发生了一个相当有意思的反转。 在RoboTwin2.0里，机器人要把一辆小玩具车放到黑色卡盒的右侧。ZDTaichu5.1-4B模型首先使用原语指令控制VLA来实现具身操作，经过连续四次调用VLA抓取技能，夹爪明明合上了，小车却纹丝不动。 再试一遍？这回，AI突然换了个招。 它转而调用末端执行器（EEF）控制接口，重新调整左臂夹爪的角度，对准车身两侧。终于，小车被抓了起来，并放到了指定位置。 从调用已有技能，到主动换一种控制方式，这背后是另一项核心技术—— 面向长程决策的具身强化学习 。 紫东太初直接对Harness中负责认知决策的VLM做在线强化学习，让模型在与仿真环境不断交互的过程中调整自己的决策策略。 第一步，先挑对题。 简单的题早就会了，太难的题又可能一直拿不到奖励。因此，紫东太初根据模型近期的成功率，动态调整训练任务的难度。 以LIBERO-Pro的训练配置为例，每64组采样中，计划安排40组中等难度任务。随着模型越来越强，同一道题的难度分级也会跟着变化。 接下来，还得给每一步正确操作算分。 比如，机器人抓起圆柱后掉了，和稳稳抓住圆柱却没对准孔口，最终都没完成任务，但失手的原因完全不同。 只盯最后的0分或1分，AI根本不知道该改抓取还是改对准。 因此，除了最终任务的成败，紫东太初还引入强模型结合画面和环境反馈，评估中间操作对任务进展的贡献，给模型提供过程奖励。 如果从同一个起点做了四次，四次全部失败怎么办？训练还会引入历史成功轨迹作为参照，并过滤过期样本、限制负反馈权重，避免模型因为连连失败而出现训练坍缩。 结果，在固定验证集上，对比训练早期和后期各五次评测的平均成绩，LIBERO-PRO从49.5%提升到62.5%；RoboTwin则从11.2%升至33.2%，接近早期的3倍。 前面的代码即策略解决了怎么组织动作，「错题本」解决了失败的数据怎么用，在线强化学习则进一步教模型根据结果改变策略。 但一台机器人学会了纠错，换一台机器，原来学会的本事还能用吗？ 换一双手 还是同一颗大脑 这次，紫东太初特意展示了两个实验室Demo。 第一个，用 双臂夹爪 做实验。 机器人需要把横放的离心管拿起来，调整姿态，竖直插入试管架，再通过双臂协作完成移液操作。 第二段，直接换成了 灵巧手 。 一只手负责打开容器，另一只手握住移液器，随后移动到不同离心管上方进行移液。 手完全不同，动作也变了，但负责认知和决策的，依然是ZDTaichu5.1-4B。 这正是机器人领域一直在追求的 「一脑多形」 。 这里还有一个挺反直觉的现象，各种机器人的数据混在一起训练，模型甚至可能越学越乱。 同样是把圆柱插进孔里，底板固定在桌面上，一只机械臂就够了。 可要是底板一碰就滑呢？机器人还得腾出另一只手，把底板先稳住。看似同一道题，操作策略却可能完全不同。 为此，紫东太初将不同机械臂及仿真环境接入同一套Robot-Use Agent，把移动、旋转、抓取等基础操作抽象成模型可调用的原子动作。 换了机械臂，底层实现抓取的技能可以变，但大脑仍然能根据目标和现场状态，判断什么时候该抓、该移动",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T04:31:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "仿真",
+    "agent",
+    "gpt",
+    "claude",
+    "ai",
+    "大模型"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "22b7356b7c5039c7",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 56.05
+  },
   "22be3d867a1d8fee": {
    "id": "22be3d867a1d8fee",
    "url": "https://arxiv.org/abs/2607.12086",
@@ -11550,6 +11689,37 @@
    ],
    "applied": false
   },
+  "23f7cd922007f735": {
+   "id": "23f7cd922007f735",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1laGxBQzJpYkR6bjhpSEhfSFlYVUktdW0xalRmdlpPc0JWLVZKai1zNXRwRHRZdDBIRXRGUFJyX1pJQQ?oc=5",
+   "title": "Claude Sonnet 5 accepted 50% extinction risk in one simulation, preprint authors report - Digg",
+   "text": "Claude Sonnet 5 accepted 50% extinction risk in one simulation, preprint authors report Digg",
+   "source_id": "gnews-app-policy-sim",
+   "source_name": "Google 新闻 · 政策/城市/应急推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T12:20:12Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "simulation",
+    "claude"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "2406366e4b2e93b7": {
    "id": "2406366e4b2e93b7",
    "url": "https://arxiv.org/abs/2606.29957",
@@ -11757,6 +11927,44 @@
    "score2": 82,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "25b7fdbabbd80020": {
+   "id": "25b7fdbabbd80020",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652750935&idx=3&sn=2a4c70265b9b8a8c7bf2b7abbac271b0",
+   "title": "Claude 5.6首批全网实测炸了！把物理定律按在地上摩擦",
+   "text": "新智元Eden 2026-12-22 12:31 美国 以下文章来源于：新智元Eden 新智元Eden 新智元旗下，只发超级智能的大事 新智元报道 昨晚，AI圈的大战，只能用「疯狂」两个字来形容。 一觉醒来，两家又把AI的天花板捅破了！ 上半夜，OpenAI刚向少数受邀机构，秘密开放了内部大杀器GPT-Ada。 仅仅几个小时后，Anthropic直接掀桌了：新一代旗舰模型Claude Opus 5.6，以及「中杯」Sonnet 5.6，向全网公开！ 比起密集的跑分，这一夜网上的各种demo，更是让人坐不住。 看完这些demo，你恐怕会感慨：以后限制AI发挥的，恐怕只剩下我们的想象力了。 纯代码拍3D大片，连物理引擎都自己写 可以看到，Claude 5.6已经具备了脱离黑盒视频模型的代码级三维空间构建力与手写物理流体求解能力。 所有几何体、灯光机位和碰撞方程全写在代码里。 游戏与影视圈的末日狂欢：自己手写引擎？ 这次，两家火药味很明显。 OpenAI刚展示GPT-Ada靠文字描述在Blender里搭出带每秒480次悬挂检测的雨林拉力赛。 几小时后，Anthropic这笔就用Opus 5.6纯写代码一发直出30秒暴雨夜方程式赛车。 全程没调用任何图像或视频生成模型，Opus 5.6还专门手写了一套车身气流程序，让水珠绕着高速车身飞溅的轨迹符合真实流体力学。 沃顿商学院教授Ethan Mollick甚至透露，已有早期测试者用8.7万行纯代码一口气拍出了49分钟长片。 以前大家分享AI作品是晒截图，现在，网友直接甩给你一个可以玩的Demo。 把同一句「骑自行车的鹈鹕」分别喂给年初的Opus 4.5和年底的Opus 5.6，跨代差距一目了然。 年初的4.5只能拼出几块平面卡通色块；年底的5.6调起Blender 5.2路径追踪，写好海浪天气物理并从零合成配乐，渲染出了一部羽毛清晰的海边短片。 网友@SeTi553191给出单条提示词，Opus 5.6自主调用工具，埋头干了7小时，直接交出了一款开放世界3D赛车游戏原型，一句指令爆肝7小时。 开发者Leo Elory让它做冲浪游戏。耗时1小时，不用Unity和Blender，纯靠原生JS、WebGL2着色器和数学计算。网友惊呼：「你这不是做游戏，你这是写了个游戏引擎啊！」 还有人一句话让它把诺基亚经典的《Space Impact》打飞机游戏搬进了3D世界。 而在动画影视方面，它干脆连物理定律都不要了。 网友@Aigoodbro让AI自主工作12小时，驱动Blender造出一个不讲道理的世界：用镊子夹起了树叶的影子，用叉子戳破了天边的日落。 可以说，这是一个超现实大片。 手握鼠标键盘直控专业3D软件 除了在底层写渲染脚本，新模型还有 看懂并直接操作复杂工业3D图形软件的能力 。 在三维软件里输入同一提示词生成森林三角龙，Opus 5.6做出的头盾几何结构、皮肤光影与地表植被远比上代5.5精细。 另一组对照更苛刻，规则要求不准写脚本，只能像真人建模师一样用虚拟鼠标和键盘点击Blender菜单，Opus 5.6照样独立搭出了从黎明过渡到夜晚的金门大桥。 多刚体碰撞与物理自博弈沙盒 在更吃算力逻辑的 刚体动力学与空间重心转移 上，社区也跑出了好几组同类型高难度测试。 开发者Tyler Nishida用Opus 5.6搭出物理仿真教室，让A到Z共26个立体字母从摔跤翻滚开始摸索发力步态，学会穿屋后排成一排同场冲刺赛跑。 知名开发者Simon Willison则让模型先查清旧金山航站楼的平面图，再把所有航站楼原地立起合成巨型机甲，动作相当稳健。 我们也用一句中文提示词做了真机实测，要求在网页里搭出复杂场景：钢球连续撞倒多米诺骨牌并敲响终点的铜钟。 测试中默认状态下的Opus 5.6一口气空想了1.6万个推理Token都没来得及吐代码。 反倒是免费版Sonnet 5.6仅用66.5秒就一次直出成品，钢球加速、24块骨牌带实时阴影依次倾倒再到铜锤敲钟，全程零穿模零报错。 拆开机械表修好打火机，三维交互彻底打通 这一组案例展现的，则是复杂零件的内部装配拓扑推理与实时交互能力。 模型必须真正搞懂内部齿轮、弹簧怎么咬合，做出来的三维场景才经得起拆解。 精密齿轮啮合与日常维修爆炸图 官方演示里，Opus 5.6把一块三维机械表的发条盒、擒纵机构与层层齿轮逐级爆炸拆开，拖动滑块就能观察严丝合缝的啮合传动。 Ethan Mollick则晒出了一台由Opus 5.6构建、完全靠虚拟黄铜齿轮与滑轮联动的「机械版大语言模型」，把抽象的权重计算转化成了肉眼可见的机械传动。 网友Sid干脆把这种空间拆解能力用进了日常生活。 他不仅让模型把两套Airbnb房源转成三维漫游帮自己挑海景露台，还让模型给家里坏掉的打火机生成了9步三维零件爆炸组装指南，连「打火轮锯齿朝后装入」的装配方向都标得一清二楚。 钻进细胞核孔与一句话生成3D游戏 Sonnet 5.6做出了一堂三维生物交互课，镜头可以一路穿过磷脂双分子层，钻进动物细胞的核孔内部逐层拆解结构。 测评博主Matthew Berman只给了简短描述，Opus 5.6就一次性生成了带完整城防与投石交互的三维中世纪攻城游戏。 握笔赢棋调电路板，3D打印陶笛当场吹响 走出浏览器接上真实实验台和3D打印机，这组实测重点检验了 物理世界视觉定位、传感器异常自检 与 自带工程力学常识的制造预判能力 。 操控实体机械臂博弈与电路板探针自检 昨晚GPT-Ada刚展示了机械手弹钢琴；今天在Adom Industries电子实验室里，Opus 5.6就握起画笔操控实体机械臂。 它和上代Opus 5.5连下30局点格棋，最终一举赢下24局。 在自动化探针台，Opus 5.6测完一块实物电路板上21个焊盘触点的电压读数。 最体现工程直觉的细节在于，读到其中一处数值偏低时它没有盲目往下跑，而是主动回头重测核实排除接触误差，随后才把板上的螺旋桨电机精准调到三档设定转速。 家庭3D打印直出与自动急刹受力测试 配合上线的Claude 3D Builds，模型设计的三维零件能自动考虑打印热床拆分、内部腔体与现实受力强度，直接导出3D打印文件。 Anthropic产品高管给女儿建模、打印出一只陶笛，直接能吹出来。 博主DirtyTesLa让Opus 5.6给Starlink Mini 2设计车载打印支架。 模型拆出7个零件摆上热床后，没等博主开口就自动加跑了急刹车受力测试，逐一标出每个零件最容易断裂的薄弱点。 千处批注零失误，2像素错位当场揪出 在PPT与前端界面，以前多模态模型看图常常「看得懂大意、对不准坐标」。 这回新模型最明显的进步，是打通了 像素级画面位置与底层代码的双向映射能力。 手写红笔批注与白板草图一步落地 官方演示里，面对60页红笔圈改和箭头的模拟投行PPT，Sonnet 5.6把全部1048处一次改对。 面对白板上的社区菜园草图，Opus 5.6也能认清分区连线，一步转成带地块规划与浇水排班功能的可交互App原型。 为了验证它能不能认出中文手写批注和细微偏差，我们也做了一页带6处问题的中文评测简报，故意把按钮往下挪歪了5个像素，同时留出两处未批注数据。 把批注截图和原网页丢给Sonnet 5.6，仅耗时12.9秒就一次直出成品。 它表现优异，把几处错误基本都改对，歪了5像素的按钮也拉平了。 2像素前端捉虫 在另一组测试中，Sonnet 5.6对着渲染网页自己揪出了小至2像素的偏差，并修好代码，11处视觉瑕疵一次修对10处。 让Opus 5.6给社区面包店做预订网站，它一口气交出复古报刊、极简画廊等5套排版风格迥异且带完整菜单预订交互的页面，审美多样性提升肉眼可见。 令人抓狂的偏执狂，脾气古怪 同时，很多人发现，Anthropic造出的是一个技术牛逼、脾气古怪的资深架构师。 为了画一只鸟，它能写篇博士论文。 AI圈祖传考题「画一只骑自行车的鹈鹕」，网友给它加了配乐，或者要12种变体。 最炸裂的是，当思考档位推到Max，Claude单单「思考」这只鸟就烧掉了72674个Token，耗时10分钟。 当你觉得它卡住了，它其实是在脑海里为脚踏板写科幻小说。 如果不插电源？它会发短信骂你。 测评博主Berman让它在笔记本通宵跑任务，以为插了电。睡前，手机居然收到AI发来的短信：「算了一下，你这80%的电撑不到任务跑完，催你赶紧插电源！」 因为干什么都要批示，Berman试出了最管用的终极大法——下死命令：「下午5点前必须交活！」 模型就会主动取舍按时收工。全栈博主Theo建议：用新模型第一件事，删掉原来的CLAUDE.md规则文件，免得它死抠旧规矩。 最大的争议发生在安全门槛上。 多伦多大学数学教授刚输入一道纯算术几何题，转眼就被 强制降级回了旧版Opus 5.5 ！ 因为几十年前的代数几何成果曾攻破加密算法，新模型对密码学直接上了锁，宁可错杀也不放过。 看来，Claude 5.6虽然名义上敞开使用，但实际上的限制也不少啊。 编辑：摩西 Aeneas 跳转微信打开",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T04:31:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "仿真",
+    "gpt",
+    "claude",
+    "ai",
+    "语言模型"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "25b7fdbabbd80020",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 56.05
   },
   "25d2c71b2f2eb956": {
    "id": "25d2c71b2f2eb956",
@@ -15780,7 +15988,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 61.15
+   "hot": 56.38
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16460,6 +16668,59 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "3496bc5fc03b39db": {
+   "id": "3496bc5fc03b39db",
+   "url": "https://arxiv.org/abs/2612.35149",
+   "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+   "text": "Open-ended research is the next frontier for reasoning agents. On the live web, agents must navigate ambiguity, weigh conflicting evidence, and deeply investigate under tight cost and latency constraints. This paper introduces Hydra, a scalable asynchronous multi-agent reinforcement learning (RL) system for research. Teams of agents run web searches and parse pages in a code-execution sandbox and coordinate through direct peer messaging. Starting from a 321B-parameter GLM-5.3-Flash base model, Hydra is trained on a web curriculum of open-ended tasks verified directly against retrieved web sources, with large-scale asynchronous RL. Hydra substantially advances the quality-cost Pareto frontier across research benchmarks, including WANDR, DSQA-300, and BrowseComp-300. Independent evaluation from Vals AI also shows generalization to research tasks in unseen domains such as finance and law, with Hydra reaching the Pareto frontier on Legal Research Bench v2, ranking first among open-weight models while providing substantial cost savings. Scaling RL for research additionally reveals key insights that standard text-reasoning recipes miss: (i) a trained low-effort model can outperform the untrained base model at max effort; (ii) a joint latency and tool cost penalty reduces multi-agent runtime and leads to emergent organizational behavior as RL training scales; (iii) pricing web tools and model tokens on one scale while filtering tied rollout groups keeps deep research from being cut short by cost penalties; and (iv) at larger total token budgets, one policy trained across reasoning efforts outperforms a separate policy for each effort.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T16:32:31Z",
+   "authors": [
+    "Arnav Gudibande",
+    "Maksim Gaiduk",
+    "Jiayu Tang",
+    "Mark Tenenholtz",
+    "Arnav Dalal",
+    "Gavin Zhang",
+    "Danny Franklin",
+    "Paul Fryzel",
+    "Denis Yarats",
+    "Andrew Gordon Wilson"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.35149",
+    "categories": [
+     "cs.LG",
+     "cs.CL",
+     "cs.MA"
+    ],
+    "venue": "arXiv",
+    "comment": "Code and model weights available at https://github.com/perplexityai/hydra"
+   },
+   "kw_score": 50,
+   "kw_terms": [
+    "sandbox",
+    "agents",
+    "agent",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "34fef4aca9be81e9": {
    "id": "34fef4aca9be81e9",
    "url": "https://arxiv.org/abs/2409.13753",
@@ -16857,17 +17118,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-22T03:36:16Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 60,
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "35a9d12832fd9f3e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.72
+   "hot": 20.72,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "3637244f31d569d5": {
    "id": "3637244f31d569d5",
@@ -16967,7 +17233,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.78
+   "hot": 9.94
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18766,7 +19032,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.74,
+   "hot": 9.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -21249,7 +21515,7 @@
    "cluster": "42051bd3dc0dbcf7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.72,
+   "hot": 6.2,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -21545,6 +21811,77 @@
    "is_lead": true,
    "hot": 0.0
   },
+  "43891a8d85dfac79": {
+   "id": "43891a8d85dfac79",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652750935&idx=2&sn=854adffe08219a5eaae85b12fa4146e7",
+   "title": "OpenAI官方加入中国「角斗场」RoboColiseum！GPT-Ada登顶，排名第一",
+   "text": "ASI启示录 2026-12-22 12:31 美国 新智元报道 12月21日，OpenAI正式发布Voyager计划，向企业和研究机构开放包括GPT-Ada在内的前沿模型能力，机器人技术是此次发布的重点方向之一。 为衡量GPT-Ada在具身智能领域的性能，OpenAI选用具身智能评测平台RoboColiseum第二赛季（RoboColiseum II）作为评测基准，系统检验其复杂操作能力与跨本体泛化能力。 RoboColiseum由Hugging Face、NVIDIA、清华大学、斯坦福大学等全球近20家顶尖高校、企业、科研机构联合发起，是唯一一个OpenAI、Anthropic、Google、Meta、DeepSeek等顶尖AI公司共同参与打榜的具身评测平台。 根据OpenAI公布的评测结果，GPT-Ada在RoboColiseum第二赛季取得58.4分，位列此次公布的五套方案第一。 其余四套方案中，HexaShell得分为54.1分，Gemini 4 Neon、Claude Fable 5.2和Claude Opus 5.5分别取得24.4分、18.3分和11.8分。 除了各项得分，OpenAI还对不同模型所采用的机器人控制框架及评测条件作了详细说明。OpenAI称，此次RoboColiseum的评测结果同时反映了模型和机器人控制软件的表现。 其中，GPT-Ada采用Open-RUA进行评测，正式评测前未进行练习。Gemini 4 Neon、Claude Fable 5.2和Claude Opus 5.5均采用Agent2Act。 HexaShell团队则围绕GPT-6.2 Astra构建了定制执行框架，并在正式评测前通过练习为各项任务制定操作指导方案。 可以看出，通用大模型进入机器人领域，已有多种不同的实现路径。基础模型具备怎样的能力、采用何种控制框架，以及两者如何配合，都会影响机器人最终的操作表现。 在RoboColiseum提供的统一任务环境和评分体系下，这些技术方案也有了可供横向比较的共同标准。 在此次发布中，OpenAI将性能与通用性之间的权衡列为机器人领域数十年来最棘手的挑战之一。 一个模型能否操控机器人完成家庭和工厂中的多种任务，尤其是应对训练期间从未遇到过的任务和物体，成为其衡量模型能力进步的重要依据。 这也是RoboColiseum打造之初希望回答的问题。 什么是 RoboColiseum？对齐真实世界的「度量衡」 究竟是什么样的一个平台，能把这些全球顶尖大模型拉到同一条起跑线上，测出这么详尽、直击痛点的数据？ 在具身智能圈，一直有一个巨大的痛点： Sim2Real Gap（仿真到现实的鸿沟）。 很多模型在电脑模拟器里猛如虎，一放到真实物理世界里的机器人身上，遇到点光照变化、相机噪点，立马手忙脚乱、现出原形。测试成本极高，周期极长。 RoboColiseum 彻底打破了这一魔咒。 它基于高保真仿真环境构建，渲染和物理交互极限逼近真实世界。经过严苛测试， 其仿真评测与实机部署的相关性高达96.86%！ 相同模型在仿真与现实中的表现差异小于 10%。 这意味，虚拟即现实。 开发者完全可以把它当成真实世界的「可靠前哨站」。在花大价钱买真机、花几个月做调试之前，先在 RoboColiseum 里跑一圈，快速筛掉不靠谱的模型，精准定位能力短板。 而且，平台基于高保真仿真环境，将真实世界中的机器人操作转化为标准化、可复现的评测任务，让不同技术路线的模型能够在统一标准下检验能力、比较表现。 自内测以来，已有逾百支海内外团队注册参与仿真评测。 随着模型能力不断提升，RoboColiseum的评测难度也在持续升级。第一赛季主要围绕指令跟随、空间理解、通用操作与扰动适应，考察模型的基础具身能力。 OpenAI参与的第二赛季，则进一步将评测推向真实世界中更加复杂的长程操作，新增灵巧操作、全身协同、精细操作与本体迁移四大赛道，共计50项任务。 与此同时，RoboColiseum还在进一步拓展评测维度。11月23日，RoboColiseum正式上线世界模型（WorldOracle）和价值模型（RoboValue）两大评测方向。 至此，平台已覆盖动作执行、结果预测和过程判断三个维度，形成对具身智能「动手、推演、打分」能力的一站式评测。 此次OpenAI选用RoboColiseum评测其前沿模型，意味着RoboColiseum正逐步成为全球具身智能领域衡量技术进展的重要标尺。 随着更多前沿模型和创新技术路线的加入，我们期待与全球开发者共同完善这套持续演进、面向真实世界的具身智能评测标准。 目前，RoboColiseum三大评测方向均已开放。我们诚邀全球高校、科研机构、企业及开发者携模型走进具身「角斗场」，与全球顶尖模型同场竞技，共同探索具身智能的能力边界。 官网链接： https://robocoliseum.ai/ 编辑：Aeneas 秒追ASI ⭐ 点赞、转发、在看一键三连 ⭐ 点亮星标，锁定新智元极速推送！ 跳转微信打开",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T04:31:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 85,
+   "kw_terms": [
+    "推演",
+    "仿真",
+    "gpt",
+    "claude",
+    "gemini",
+    "deepseek",
+    "ai",
+    "大模型"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "43891a8d85dfac79",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 74.74
+  },
+  "4398dbc98d3cdb94": {
+   "id": "4398dbc98d3cdb94",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JNkJKMVpKdkQ4Y21jb2Vsb0oyUlRLNHNSOVdZT1pybXdBSW5FLXhSZTl3NW5mMmJkU1dfSmRBQko1Rk53TGV3M3RvenpWSnJXMEc4RmV5VmNQdEs3cDBB?oc=5",
+   "title": "从电机硬件到URDF机械臂仿真：具身智能工程落地全流程 - CSDN",
+   "text": "从电机硬件到URDF机械臂仿真：具身智能工程落地全流程 CSDN",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T20:55:46Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "43b0bd381c573db7": {
    "id": "43b0bd381c573db7",
    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPV01QSExYZHl5LTQxUDRLSng4RGR5R1Q3TGhsUUtSQTZmSHZUYTI4WTAzRGJlLTVBeXJZbUlQU3RaMkQxa1NNSjh5cXpMNzBPdXV0SHVlWnY4UFdWWU9zUFB1RTRMTnJmWXlkaTBObkx5Yl9kcnF1N2N2bDVxNHp5c0tMZEFnQnFDZ1NwQ2VxT0NDNF92a2hwOWxQckQ5TFh5aG5CN0gzTkR4MDhkVUFOOXpHMTlpR0c2REpYNDcwVW5PWlNZRXAtNnhqa0dyQXlHQ01NTnVSMEdSa2lfWngtNXBWcVZneWM5aHdMaF9qUW9pXzVI0gH6AUFVX3lxTE1fb29Mbk0zYTJWTTZmY2dTcGg5czlFYk5vS2tncEIwaTR1czBCZnRXRUpLQ2cxTWhfUWprQ3J6VGJObVRFODlmVlZpZ2dYN216V2RzU3hYZFFhclFjWkJWTW5BLVB1aDNQYzRpNUFZX09fVmdGbk9kZDBaeVBMa0w3UEQyajliOTBDdjFoUnRlb28yRndLWVpzckxCNThWNGZOcTBwYWFiMUEzRFhyaFVvUWpmUjVoY1RhU25PeElOWTBFZmpaUVl6NHktN3NEaFBjZG9rSlJBUzhPMHY3Um4ydmhETlktS05oaUlHMDctd2hlWHMxSDNGYkE?oc=5",
@@ -21585,7 +21922,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.98,
+   "hot": 9.21,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -21842,6 +22179,49 @@
    ],
    "applied": true
   },
+  "4488cc53146153dc": {
+   "id": "4488cc53146153dc",
+   "url": "https://github.com/YS-IMTech/EmbodiedStudio",
+   "title": "YS-IMTech/EmbodiedStudio",
+   "text": "Official repo for Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation Topics: agents, benchmark, llm, robot-use-agents, robotics, simulation",
+   "source_id": "github-llm-agent-sim",
+   "source_name": "GitHub · 新的 LLM 智能体仿真项目",
+   "source_group": "platform",
+   "kind": "repo",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-17T21:01:47Z",
+   "authors": [
+    "YS-IMTech"
+   ],
+   "extra": {
+    "stars": 5,
+    "language": "Python",
+    "pushed": "2026-12-22T06:06:45Z"
+   },
+   "kw_score": 59,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 59,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "4488cc53146153dc",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 12.37
+  },
   "4511e6d020028295": {
    "id": "4511e6d020028295",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9pQXY0VTdkRldnU1JQTy1WUWVUYTBCbTVVTUFWelpzYTBwS1h3SHM0MnU4dzExb1E1VzB5bkZGalM2UGJqWWhsVG9ZS1RteXQwY0RDWDl3cw?oc=5",
@@ -22074,7 +22454,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 61.15,
+   "hot": 56.38,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -23020,12 +23400,26 @@
    "domain_guess": "business",
    "added": "2026-12-22T01:39:36Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "business",
-   "score": 33,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 20,
+   "tags": [
+    "物理AI",
+    "机器人仿真",
+    "收购"
+   ],
+   "title_zh": "AMD收购Robotec.ai，加强物理AI仿真能力",
+   "summary_zh": "AMD收购Robotec.ai，用于加强物理AI仿真。材料只有标题，未披露交易金额、Robotec.ai的具体产品与整合计划。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:45Z",
+   "relevant": false,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 40,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "4a142e7b22bc3c77": {
    "id": "4a142e7b22bc3c77",
@@ -23236,12 +23630,26 @@
    "domain_guess": "application",
    "added": "2026-12-22T03:36:16Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 15,
+   "tags": [
+    "世界模型",
+    "机器人仿真",
+    "JEPA"
+   ],
+   "title_zh": "天大把浙大未发布的JEPA搬上真机，单卡5090训练2小时仿真成功率96.7%",
+   "summary_zh": "36Kr报道，浙大的JEPA尚未发布，天津大学已将其用于真机实验，单卡5090训练2小时，仿真成功率96.7%。材料只有标题，未说明仿真对象与验证方式。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:45Z",
+   "relevant": false,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 52,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "4a6a076799d7588a": {
    "id": "4a6a076799d7588a",
@@ -23610,16 +24018,30 @@
    "domain_guess": "academic",
    "added": "2026-12-22T03:36:16Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 78,
+   "tags": [
+    "社会仿真",
+    "多智能体",
+    "生成式智能体",
+    "开源框架"
+   ],
+   "title_zh": "OrdersLab：让 LLM 多智能体在长周期社会演化中主动自进化，秩序涌现指标全面领先",
+   "summary_zh": "作者提出 OrdersLab，一个多代际社会演化沙盒，用主动驱动、策略手册和物理事件门控的秩序观测器解决长周期仿真中的反应式循环和记忆混淆问题。在 50 种子基准上，ALS 把策略排序恢复从 -0.585 提到 +0.798，UCB 淘汰 97.0% 的弱策略。对比三个复现沙盒，它在行动广度和分工指标上领先。",
    "cluster": "4af5aed91204d55b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 0.0
+   "hot": 0.0,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:39Z",
+   "relevant": true,
+   "topics": [
+    "social-sim",
+    "generative-agents",
+    "framework"
+   ],
+   "applied": false
   },
   "4b21b4815c9b2d5c": {
    "id": "4b21b4815c9b2d5c",
@@ -24596,6 +25018,36 @@
    "score2": 68,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "4d7d21bb29286409": {
+   "id": "4d7d21bb29286409",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1cFpjTVd1c1JwRlN1c2xNbmVsOGVzT3FLVDU4cUczazh4eS0yZ3A5SGwwSi1XdHVPeTJ5dW0wbEhHakZJWk5oX1dUNEV2U2hZZzR6czF5ZVNqVUk?oc=5",
+   "title": "《GTA6》彩蛋曝光：NPC自认活在模拟世界，暗讽玩家吐槽 - 18183游戏网",
+   "text": "《GTA6》彩蛋曝光：NPC自认活在模拟世界，暗讽玩家吐槽 18183游戏网",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T00:18:48Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "4d814ad9f2097257": {
    "id": "4d814ad9f2097257",
@@ -28106,7 +28558,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.0
+   "hot": 11.07
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -28428,17 +28880,27 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-22T01:39:36Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "game",
-   "score": 65,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "application",
+   "score": 32,
+   "tags": [
+    "兵棋推演",
+    "严肃游戏"
+   ],
+   "title_zh": "PAXsims 汇总冲突仿真与严肃游戏近期动态",
+   "summary_zh": "PAXsims 的 12 月 21 日杂项合集列出冲突仿真与严肃游戏方面的近期条目，并提到 Connections North 专业兵棋会议将举办，材料未给出更多细节。",
    "cluster": "5728abe138b81c50",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 58.99
+   "hot": 58.99,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:39Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "applied": false
   },
   "57d282ad24a13238": {
    "id": "57d282ad24a13238",
@@ -28671,12 +29133,17 @@
    "domain_guess": "game",
    "added": "2026-12-22T01:39:36Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 8,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:45Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "58b649a84f87fa06": {
    "id": "58b649a84f87fa06",
@@ -30707,7 +31174,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.79,
+   "hot": 11.8,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -30718,6 +31185,37 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "5da5b2f6fb2dd851": {
+   "id": "5da5b2f6fb2dd851",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95cUdqdjZFdmtxandDWE1SZlZzenlaSVo3YXh2LW1GRWkwVkI4cjJXd2U0S25oMm56dVBxTFRnR0F5OXo1bXU2aERyRHBiT1BaMkdtVWx0SGZuQ0k?oc=5",
+   "title": "《GTA6》玩家呼吁R星修复警察AI：对敌对NPC视而不见 - 18183游戏网",
+   "text": "《GTA6》玩家呼吁R星修复警察AI：对敌对NPC视而不见 18183游戏网",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T16:40:34Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 33,
+   "kw_terms": [
+    "npc",
+    "ai"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 33,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "5e5e87072d07606a": {
    "id": "5e5e87072d07606a",
@@ -32547,6 +33045,52 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "653ccb1b26eec0d0": {
+   "id": "653ccb1b26eec0d0",
+   "url": "https://doi.org/10.1177/15485129261509611",
+   "title": "Large Language Model-assisted knowledge graphs for battlefield logistics decision support: A scenario-based simulation study",
+   "text": "Battlefield logistics faces uncertainty, adversarial disruption, and cascading dependencies that exceed human planners’ cognitive capacity under time-critical conditions. This paper presents a hybrid artificial intelligence framework combining large language models with knowledge graph technology to support decision-making in dynamic military logistics. Large language models automatically construct domain ontologies and instantiate adaptive knowledge graphs from structured scenario data, enabling Cipher-based reasoning over the operational state and what–if exploration of alternatives. We evaluate the framework through scenario-based simulation of two battlefield disruptions: a forward-area supply network under kinetic effects and a desert operations context with environmental stressors. Both were authored by senior officers (>25 years’ experience) and decomposed into 139 atomic ground-truth facts. The framework was benchmarked against two military logistics officers (Captains, ∼15 years’ experience) across 10 queries per scenario. On this benchmark, which scores the factual substrate of each answer and excludes doctrinal judgment, the large language model-knowledge graph configuration achieved precision, recall, and F1 of 1.00, while human officers showed recall degradation under cognitive load (F1 = 0.96 and 0.77). Response times averaged approximately 9 s for the framework versus 165 to 271 s for human officers. An ablation separates their contributions: the knowledge graph accounts for essentially all of the accuracy, while the large language model reduces knowledge-engineering time by approximately 76% and removes the requirement for Cipher proficiency. The evaluation covers two scenarios and two officers, so the reported figures are bounded feasibility evidence for this protocol rather than a general claim of operational reliability. The results suggest that large language model–assisted knowledge graphs can stabilize the informational foundation of battlefield decision support, mitigating omission-driven errors without displacing commanders’ contextual and doctrinal judgment.",
+   "source_id": "openalex-wargame-llm",
+   "source_name": "OpenAlex · 期刊/会议（兵棋推演与 AI）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-20T00:00:00Z",
+   "authors": [
+    "Dimitrios Doumanas",
+    "Konstantinos Kotis"
+   ],
+   "extra": {
+    "venue": "The Journal of Defense Modeling and Simulation: Applications, Methodology, Technology",
+    "pdf": "https://journals.sagepub.com/doi/pdf/10.1177/15485129261509611?download=true",
+    "doi": "https://doi.org/10.1177/15485129261509611",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "large language model",
+    "language model",
+    "artificial intelligence"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "653ccb1b26eec0d0",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 26.26
   },
   "65562c263781d123": {
    "id": "65562c263781d123",
@@ -34820,7 +35364,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 61.15
+   "hot": 56.38
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37524,7 +38068,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.0
+   "hot": 13.83
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37892,7 +38436,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.48,
+   "hot": 12.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -38549,12 +39093,17 @@
    "domain_guess": "application",
    "added": "2026-12-22T01:39:36Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 50,
+   "llm": true,
+   "domain": "game",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "76aa00899a7d8b47": {
    "id": "76aa00899a7d8b47",
@@ -41004,17 +41553,28 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-22T01:39:36Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 55,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "platform",
+   "score": 35,
+   "tags": [
+    "多智能体",
+    "博弈仿真",
+    "教程"
+   ],
+   "title_zh": "CSDN 教程：用 Java 状态机与效用函数实现多智能体博弈仿真",
+   "summary_zh": "CSDN 文章讲用 Java 状态机和效用函数实现多智能体博弈仿真，材料只有标题，没有说明是否涉及大模型智能体或具体验证。",
    "cluster": "7f15d973a277472a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.13
+   "hot": 41.13,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:39Z",
+   "relevant": true,
+   "topics": [
+    "framework"
+   ],
+   "applied": false
   },
   "7f16167cab3e5bdc": {
    "id": "7f16167cab3e5bdc",
@@ -43504,7 +44064,7 @@
    "cluster": "86ce370c0c1d7bc5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.14,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -44502,7 +45062,7 @@
    "cluster": "89921ab9d6407e0a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.7,
+   "hot": 6.17,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -45261,6 +45821,58 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "8c1fe529d26e83b5": {
+   "id": "8c1fe529d26e83b5",
+   "url": "https://arxiv.org/abs/2612.34802",
+   "title": "Autonomous Data Gathering with Radio Occupancy Planner",
+   "text": "Autonomous data gathering (ADG) aims to navigate a robot to harvest data from remote sensors. Existing ADG methods fail in handling obstacle-rich environments due to a lack of efficient tightly-coupled optimization over complex radio and occupancy conditions. To fill the gap, we propose Radio Occupancy Planner (ROP), which leverages two layers of maps (i.e., radio and occupancy layers), to enable accurate data-amount and mobility-time estimation. This leads to a co-space optimization framework that unifies radio contributions and occupancy costs for robot trajectory designs. To conduct high dimensional search over electromagnetic and physical co- spaces, we propose a memory-augmented graph optimization(MGO) algorithm, which evolves anchor sets by large language model inference over historical solver memories. This allows us to convert the original large problem into a sequence of small problems with robot routing on evolving graph. Extensive simulations experiments confirm the superiority of ROP over extensive benchmark schemes.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T13:46:28Z",
+   "authors": [
+    "Yujie Wan",
+    "Jiahui He",
+    "Guoliang Li",
+    "Chengyang Li",
+    "Ruihua Han",
+    "Shuai Wang",
+    "Kejiang Ye",
+    "Chengzhong Xu"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.34802",
+    "categories": [
+     "cs.RO"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "8c1fe529d26e83b5",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 45.3
   },
   "8c5ffe657c8ad243": {
    "id": "8c5ffe657c8ad243",
@@ -49678,7 +50290,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.19
+   "hot": 15.85
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -49719,7 +50331,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.73,
+   "hot": 8.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -54019,7 +54631,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.09
+   "hot": 16.68
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55688,7 +56300,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.5,
+   "hot": 12.45,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -55954,7 +56566,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 50.95
+   "hot": 46.97
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -55991,6 +56603,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "a58e75920b9fdb89": {
+   "id": "a58e75920b9fdb89",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sNTNhd19QdVhWRmtCVU00YlRWblpKb2gzLVBCQ1AtdmVzb0dReTdJN0lLdm4xay1TYnRzNi14bHNWN1FfNUpOaC1ISWdwQnlmQm9mbUVsZFVET185czRET2s1YlJodHh3?oc=5",
+   "title": "GTA 6：熟悉的NPC竟是连环杀手？令人不安的证据越来越多 - Notebookcheck CN",
+   "text": "GTA 6：熟悉的NPC竟是连环杀手？令人不安的证据越来越多 Notebookcheck CN",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-18T10:25:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "a5906db19f56395c": {
    "id": "a5906db19f56395c",
@@ -66154,6 +66796,56 @@
    "topics": [],
    "applied": false
   },
+  "c52fa1726f0cbacc": {
+   "id": "c52fa1726f0cbacc",
+   "url": "https://arxiv.org/abs/2612.32893",
+   "title": "SwiftDSR: Large Language Model Policy Learning for Efficient Distribution System Service Restoration",
+   "text": "Post-disaster distribution system restoration (DSR) requires coordinated repair crew (RC) dispatch, mobile power source (MPS) deployment, and network switching. Multi-period mixed-integer linear programming (MILP) captures these coupled decisions, but its computational cost limits timely dispatch on larger feeders. To address this challenge, SwiftDSR, an optimization-guided large language model (LLM) policy for multi-resource restoration, is proposed in this paper. Dispatch actions are generated through a unified structured command language. The policy is initialized by supervised fine-tuning (SFT) on offline MILP demonstrations and refined through closed-loop reinforcement learning (RL) with physical simulation feedback. At deployment, commands can be generated and validated at each decision period without solving an online mathematical program. Test results on the IEEE 13-, 33-, and 123-node feeders show that the proposed SwiftDSR can generate dispatch decisions within seconds to minutes, much faster than an MILP which often cannot find an optimal solution within hours. In addition, it is also shown that the SwiftDSR finds more effective restoration strategies than time-limited MILP and existing multi-agent reinforcement learning (MARL) frameworks, while maintaining a low voltage violation rate.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-20T05:45:05Z",
+   "authors": [
+    "Chenghao Yang",
+    "Heqing Huang",
+    "Yuzhang Lin",
+    "Sai Qian Zhang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.32893",
+    "categories": [
+     "eess.SY"
+    ],
+    "venue": "arXiv",
+    "comment": "10 pages"
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "large language model",
+    "language model",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "c52fa1726f0cbacc",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 28.53
+  },
   "c59039eeb7b8fc93": {
    "id": "c59039eeb7b8fc93",
    "url": "https://doi.org/10.1038/s44460-026-00144-x",
@@ -67057,7 +67749,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 61.15
+   "hot": 56.38
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67199,16 +67891,30 @@
    "domain_guess": "academic",
    "added": "2026-12-22T03:36:16Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 76,
+   "tags": [
+    "用户模拟",
+    "合成样本",
+    "行为预测",
+    "评测基准"
+   ],
+   "title_zh": "PPlug-BV：给行为向量加上时间感知，个体行为仿真全面超过静态人设方法",
+   "summary_zh": "作者把各类 LLM 个体仿真方法统一为“请求时掌握每个人哪些信息”的问题，并给出四条信息论极限，说明静态人设描述符有不可消除的额外 log-loss。在此基础上提出 PPlug-BV，在优惠券、短信和短视频三个真实数据集上，预测个体行为全面优于冻结模型、人设提示和各类基线，头部优惠券兑换率预测从 31.1% 提升到 49.9%。",
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 35.41
+   "hot": 31.01,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:39Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "economy",
+    "eval"
+   ],
+   "applied": true
   },
   "c8c418961fdad3e7": {
    "id": "c8c418961fdad3e7",
@@ -67966,7 +68672,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.8,
+   "hot": 19.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -70791,7 +71497,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.46,
+   "hot": 25.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -73953,17 +74659,27 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-22T03:36:16Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "application",
-   "score": 58,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 38,
+   "tags": [
+    "兵棋推演",
+    "军事AI"
+   ],
+   "title_zh": "Asian Military Review 报道 AI 正在改变军事兵棋推演",
+   "summary_zh": "Asian Military Review 刊文讨论 AI 如何改变军事兵棋推演，材料只有标题，没有具体案例、方法或数据。",
    "cluster": "d980defc2821e798",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 57.07
+   "hot": 57.07,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:39Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "applied": false
   },
   "d9884887bed5bbbe": {
    "id": "d9884887bed5bbbe",
@@ -75379,7 +76095,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.97,
+   "hot": 21.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -75699,12 +76415,17 @@
    "domain_guess": "application",
    "added": "2026-12-22T01:39:36Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 50,
+   "score": 15,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "de46c983eb469b51": {
    "id": "de46c983eb469b51",
@@ -76336,7 +77057,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.76,
+   "hot": 16.38,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -79871,12 +80592,23 @@
    "domain_guess": "platform",
    "added": "2026-12-22T03:36:16Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "数字孪生",
+    "企业平台",
+    "产品发布"
+   ],
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台（无限版）。材料只有标题，未给出平台功能、客户或落地案例。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-22T09:10:45Z",
+   "relevant": true,
+   "topics": [
+    "framework"
+   ],
+   "applied": false
   },
   "ea5f90641b83f068": {
    "id": "ea5f90641b83f068",
@@ -80207,7 +80939,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.49
+   "hot": 7.82
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -83896,7 +84628,7 @@
    "cluster": "f4ef69e157209383",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.1,
+   "hot": 7.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-16T18:08:09Z",
    "relevant": true,
@@ -84935,6 +85667,39 @@
    ],
    "applied": false
   },
+  "f82ec05b939210bb": {
+   "id": "f82ec05b939210bb",
+   "url": "https://github.com/mesa/mesa/releases/tag/v4.0.0a2",
+   "title": "mesa Mesa 4.0 alpha 2",
+   "text": "Highlights Mesa 4.0 alpha 2 is the third pre-release of Mesa 4.0. It makes spaces and random number generation more predictable, brings the Matplotlib and Altair visualization backends much closer together, and reworks the experimental data collection around snapshots. Fixes that were also released in Mesa 3.5.5 are not repeated here, so see its release notes as well. This is an alpha release for early testing: expect rough edges and further breaking changes before 4.0.0. Install it with pip install -U --pre mesa . Breaking changes Each of these has an entry with before-and-after code in the migration guide . Cell connections keyed by coordinate ( #4361 ): Cell.connections is keyed by the neighbour's coordinate in every space, so the same lookup on a grid now returns a different cell without an error. Use the new Cell.directions to look up a neighbour by offset. Cell.connect no longer takes a key , and move_relative only works on grids. Grid movement follows the x/y axes ( #4672 ): Grid2DMovingAgent and HexGridMovingAgent direction names now match the physical positions of cells, with x to the east and y to the north. Existing move() calls go somewhere else, which can change results. Random number generation ( #4772 , #4940 ): a model draws from a copy of the NumPy Generator it is given, so models built from the same generator or Scenario get the same draws instead of sharing one stream; spawn one generator per replication. model.random is seeded from 128 bits instead of 32, so seeded runs that use model.random give different results than before. Model runs ( #4905 ) no longer use model.running or run_model() . A run pauses when run_for() or run_until() reaches its time limit. Call model.stop() to end the run permanently and record a final row if collection is due. Cell.position is read-only ( #4604 ) on every space. Integer capacities ( #4405 , #4574 ): cell capacities must be an integer or None , including the result of a VoronoiGrid capacity function. VoronoiGrid also accepts NumPy centroids. ContinuousSpaceAgent requires a position ( #4393 ), so an agent is never in the space without a valid position. Visualization : grid lines take color , linestyle , linewidth and alpha in both backends, and the Altair-only names emit a FutureWarning ( #4593 ). Orthogonal grid lines are drawn as two line collections ( #4537 ), and NetworkSpaceDrawer drops its unused layout_alg and layout_kwargs ( #4441 ). Visualization The Altair backend now draws what the Matplotlib backend draws: Matplotlib markers, colors, line widths and marker sizes ( #4430 , #4431 , #4438 , #4444 , #4452 , #4535 , #4592 ), outlines ( #4435 , #4453 ), color normalization ( #4426 , #4533 ), grid cell proportions and lines ( #4436 , #4472 , #4512 ), and network drawing with agents ( #4464 ). setup_agents gets a colorbar option for agents colored by a number ( #4763 ). Many fixes cover property layers, agent portrayals, SolaraViz reset and stepping, and the command console. Experimental Data collection : datasets hand recorders a Snapshot , a pyarrow.RecordBatch with time as its first column, so all four recorders store the same data ( #4630 ). Recorders record just before time advances, on a new ModelSignals.TIME_ADVANCING signal, so a continuous state is no longer stored one step late ( #4418 ). RecordingPolicy replaces DatasetConfig and sets fixed recording times, so pausing and resuming a run leaves the recording schedule intact ( #4941 ). The DataRegistry decides which datasets new agents join ( #4342 ). Signals : classes declare the signals they send with enums in emitted_signals ( #4719 ), and computed properties track their evaluation with a single stack, which fixes cycle detection ( #4373 ). Scenarios, continuous space, states and meta-agents get many fixes, among them reproducible replications and manifests ( #4542 , #4727 , #4769 , #4863 , #4969 ) and stricter input checks in ContinuousSpace ( #4498 , #4665 , #4891 , #4898 ). Other improvements schedule_eve",
+   "source_id": "gh-release-mesa",
+   "source_name": "GitHub Releases · Mesa",
+   "source_group": "platform",
+   "kind": "rss",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": true,
+   "domain_hint": "platform",
+   "published": "2026-12-22T08:22:53Z",
+   "authors": [
+    "EwoutH"
+   ],
+   "extra": {},
+   "kw_score": 0,
+   "kw_terms": [
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-22T09:13:43Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 0,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "f870b89a780b2d46": {
    "id": "f870b89a780b2d46",
    "url": "https://arxiv.org/abs/2612.18054",
@@ -85252,7 +86017,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 53.2,
+   "hot": 49.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
