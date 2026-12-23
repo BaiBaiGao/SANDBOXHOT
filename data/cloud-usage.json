@@ -25079,6 +25079,46 @@
    "completion": 18,
    "reasoning": 0,
    "credits": 0.06174
+  },
+  {
+   "at": "2026-12-23T02:35:42Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 2441,
+   "cached": 0,
+   "completion": 199,
+   "reasoning": 0,
+   "credits": 0.06474
+  },
+  {
+   "at": "2026-12-23T02:35:44Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 402,
+   "cached": 0,
+   "completion": 23,
+   "reasoning": 0,
+   "credits": 0.02964
+  },
+  {
+   "at": "2026-12-23T02:35:50Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1548,
+   "cached": 1024,
+   "completion": 244,
+   "reasoning": 12,
+   "credits": 0.26144
+  },
+  {
+   "at": "2026-12-23T02:35:53Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 87,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 4e-05
   }
  ]
 }

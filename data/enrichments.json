@@ -5615,29 +5615,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "319dd34a4b4957b1": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T02:57:22Z",
-   "domain": "application",
-   "score": 10,
-   "relevant": false,
-   "title_zh": "菲律宾海军陆战队首次举行分析性兵棋推演，服务扩军建设",
-   "summary_zh": "菲律宾海军陆战队举行首次分析性兵棋推演，用于支撑更大规模部队的建设规划。报道未披露推演规模、想定内容与是否使用 AI 工具。",
-   "tags": [
-    "兵棋推演",
-    "军事仿真",
-    "菲律宾"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame"
-   ],
-   "score1": 52,
-   "score2": 10,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
   "31ae75f36948c88b": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -17512,20 +17489,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "9163bb3586353d3f": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T02:57:22Z",
-   "domain": "business",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "91c736e21d4e3552": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -17987,6 +17950,20 @@
    "score1": 45,
    "score2": 45,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "952a4bd0393291d9": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T02:35:42Z",
+   "domain": "business",
+   "score": 28,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "95400c766d84df02": {
@@ -26564,6 +26541,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "d4af3c3d677f5295": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T02:35:42Z",
+   "domain": "academic",
+   "score": 52,
+   "relevant": true,
+   "title_zh": "Project MoMaInf：为具身智能体构建可扩展、标准化的沙盒基础设施",
+   "summary_zh": "材料只有标题，没有正文。从标题看，这项工作叫 Project MoMaInf，目标是把具身智能体使用的沙盒基础设施做规模化并建立标准。具体做法和结果材料里没有给出。",
+   "tags": [
+    "具身智能体",
+    "沙盒环境",
+    "基础设施"
+   ],
+   "status": "selected",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 52,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "d4bcca6937551181": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -30980,6 +30980,20 @@
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-07T11:47:43Z",
    "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "f6180bef2599518b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T02:35:42Z",
+   "domain": "application",
    "score": 22,
    "relevant": false,
    "title_zh": "",
@@ -49873,6 +49887,20 @@
    "model": "GLM-5.3",
    "at": "2026-12-01T02:44:21Z"
   },
+  "d4af3c3d677f5295": {
+   "title_zh": "Project MoMaInf：为具身智能体构建可扩展、标准化的沙盒基础设施",
+   "summary_zh": "材料只有标题，没有正文。从标题看，这项工作叫 Project MoMaInf，目标是把具身智能体使用的沙盒基础设施做规模化并建立标准。具体做法和结果材料里没有给出。",
+   "abstract_zh": "材料是一条新闻条目，只包含标题“Project MoMaInf: Towards Scaling and Standardizing Sandbox Infrastructure for Embodied Agents”，没有摘要和正文。从标题可以确认两点：一是项目名为 MoMaInf，二是它面向具身智能体，试图解决沙盒基础设施的扩展和标准化问题。标题里的“Towards”表明这是一项进行中的工作。项目做了什么、怎么做的、效果如何，材料里都没有信息，无法进一步介绍。",
+   "why": "标题指向具身智能体的沙盒基础设施标准化，这个方向和仿真环境建设直接相关，但材料只有标题，需要找到原论文才能判断是否值得跟进。",
+   "topics": [
+    "world-env"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-23T02:35:50Z"
+  },
   "d505bfa61631993d": {
    "title_zh": "研究发现：朴素 AI 智能体在模拟劳动力市场中变成买方垄断者",
    "summary_zh": "Bioengineer.org 报道了一项研究，让朴素的 AI 智能体在模拟劳动力市场中行动，结果这些智能体表现出买方垄断行为。报道原文只有标题，未提供方法、数据或结果的细节。",
@@ -62108,9 +62136,9 @@
   "190a44380307393e": [
    "201dfa265061782f",
    "3ff3a56836e3598b",
+   "d4af3c3d677f5295",
    "8cc85d80917536c0",
-   "e2f22621263b2a98",
-   "d439fd83fa75fc11"
+   "e2f22621263b2a98"
   ],
   "1935913e72aeda5e": [
    "ef1fba0c494d4d22",
@@ -62269,9 +62297,9 @@
   "201dfa265061782f": [
    "190a44380307393e",
    "5d59a3058f09285b",
+   "d4af3c3d677f5295",
    "26cf1ab046ac0375",
-   "56532dce8567fc86",
-   "c5a70dd0609bfa7e"
+   "56532dce8567fc86"
   ],
   "2033c825a48f99e3": [
    "f23f3f241ac47b98",
@@ -67395,6 +67423,13 @@
    "01c601ab578c8adc",
    "a946d990e04e3f53"
   ],
+  "d4af3c3d677f5295": [
+   "3267ae0c43ad144a",
+   "31fde3164d228b7c",
+   "05b5c8f08e2dd040",
+   "26cf1ab046ac0375",
+   "c5a70dd0609bfa7e"
+  ],
   "d505bfa61631993d": [
    "4e37fb881d7ea17d",
    "24de5df133b0dd56",
@@ -67414,7 +67449,7 @@
    "ccf0e1c839b42618",
    "6e7e908a03c9b4d0",
    "e329687194d79e0a",
-   "765bdccb9324ca7b"
+   "d4af3c3d677f5295"
   ],
   "d579b2c009323c05": [
    "aae474bd8a2d4565",
