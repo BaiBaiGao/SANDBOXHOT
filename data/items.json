@@ -4433,7 +4433,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.61,
+   "hot": 12.92,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4721,16 +4721,29 @@
    "domain_guess": "academic",
    "added": "2026-12-23T10:29:50Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 72,
+   "tags": [
+    "硅基抽样",
+    "合成样本",
+    "社会期许偏差",
+    "问卷模拟"
+   ],
+   "title_zh": "硅采样调查发现大模型回避外貌相关选项且答案多样性远低于真人",
+   "summary_zh": "作者让三个大模型以1000个虚拟受访者身份回答日本大学生的匿名问卷，比较外貌相关选项的选择率。模型普遍回避“脸”这一真人最常选的选项，提示词干预能拉近分布中心，但答案组合数最多25种，真人有107种，多样性无法恢复。",
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 51.98
+   "hot": 44.41,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "applied": true
   },
   "0c62bc20e5192e24": {
    "id": "0c62bc20e5192e24",
@@ -6180,7 +6193,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 36.21,
+   "hot": 34.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -8080,7 +8093,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.44,
+   "hot": 8.02,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -13423,16 +13436,28 @@
    "domain_guess": "academic",
    "added": "2026-12-23T10:29:50Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 78,
+   "tags": [
+    "兵棋推演",
+    "智能对手",
+    "大模型智能体",
+    "条令建模"
+   ],
+   "title_zh": "用语言模型扮演敌军指挥官：AI 兵棋推演与作战规划的未来",
+   "summary_zh": "这篇文章认为，行动方案生成的自动化已经成熟，但用会思考的敌人来检验这些方案的兵棋自动化更关键。语言模型可以读取条令、情报报告和指挥官意图，在兵棋中扮演一支行为符合其条令特点的敌军，每一步行动都引用条令条款。作者用内部测试床展示了条令输入如何塑造 AI 指挥官，目前只跑到排级。",
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.46
+   "hot": 30.05,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "applied": false
   },
   "2a7c337d3195182a": {
    "id": "2a7c337d3195182a",
@@ -15760,7 +15785,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 36.96
+   "hot": 35.09
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16832,16 +16857,32 @@
    "domain_guess": "academic",
    "added": "2026-12-23T10:29:50Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 59,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 68,
+   "tags": [
+    "游戏智能体",
+    "反事实仿真",
+    "代码进化",
+    "记忆机制"
+   ],
+   "title_zh": "DCB：用反事实重放定位失误决策，让 LLM 游戏智能体从失败中学出可验证的经验",
+   "summary_zh": "作者提出 DCB 记忆机制，把 LLM 智能体的反思建立在程序执行之上。它用反事实重放找出代价高的决策，把每条经验转成候选代码补丁，再和不含该经验的重写版本对比，用证据决定经验是否保留。在 GuanDan 上，协同进化主线产出的启发式智能体击败全部十个比赛机器人，Botzone 排名第七。",
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.7
+   "hot": 43.44,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "relevant": true,
+   "topics": [
+    "game",
+    "framework"
+   ],
+   "score1": 62,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "359ffdb00118fb7c": {
    "id": "359ffdb00118fb7c",
@@ -17061,7 +17102,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.52
+   "hot": 6.19
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -18815,7 +18856,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.49,
+   "hot": 6.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -21732,7 +21773,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.04,
+   "hot": 5.73,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22280,7 +22321,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 36.96,
+   "hot": 35.09,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22907,12 +22948,17 @@
    "domain_guess": "academic",
    "added": "2026-12-23T10:29:50Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 43,
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "48a877f02d199009": {
    "id": "48a877f02d199009",
@@ -24631,12 +24677,17 @@
    "domain_guess": "application",
    "added": "2026-12-23T14:27:44Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 20,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "4d1a503f066ff4ee": {
    "id": "4d1a503f066ff4ee",
@@ -28366,16 +28417,32 @@
    "domain_guess": "academic",
    "added": "2026-12-23T10:29:50Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 59,
+   "tags": [
+    "用户模拟",
+    "长对话",
+    "评测基准",
+    "情感支持"
+   ],
+   "title_zh": "EmoLongBench：用能持续更新状态的用户模拟器评测长对话情感支持",
+   "summary_zh": "作者发布了 EmoLongBench，一个评测大模型长程情感支持的动态基准，单次对话最多 120 轮。配套一个基于人设的用户模拟器，能保持人格一致、逐步透露信息并根据支持者行为动态更新状态。实验发现多数模型随着对话推进提供的以人为中心的支持反而变少。",
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 48.35
+   "hot": 33.85,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "score1": 58,
+   "score2": 60,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "55bd82550e27be73": {
    "id": "55bd82550e27be73",
@@ -28424,7 +28491,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.26
+   "hot": 6.89
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -30941,7 +31008,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.73,
+   "hot": 7.34,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -32867,7 +32934,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.81,
+   "hot": 20.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -35087,7 +35154,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 36.96
+   "hot": 35.09
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37754,7 +37821,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.07
+   "hot": 8.61
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -38122,7 +38189,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.15,
+   "hot": 7.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -39495,17 +39562,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-23T14:27:44Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 25,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "7938c1d898fb82bc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.05
+   "hot": 46.05,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "7953b8a0a85dec59": {
    "id": "7953b8a0a85dec59",
@@ -41114,16 +41186,30 @@
    "domain_guess": "academic",
    "added": "2026-12-23T10:29:50Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
    "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "tags": [
+    "社会仿真",
+    "谣言传播",
+    "用户建模",
+    "校准"
+   ],
+   "title_zh": "HabitusSim 从历史事件学习用户习性，修正 LLM 舆论仿真中怀疑声浪的失真",
+   "summary_zh": "LLM 模拟网络人群对谣言的反应时，给定用户画像会抹平惯常怀疑者与其他人的差异，读历史评论则会夸大这种差异，导致怀疑声浪过早出现。HabitusSim 从过去事件学习每个用户的习性，以软 token 形式注入智能体并按观测到的群体怀疑率做校准，在留出事件上七项人群指标全部优于基线，轨迹误差 0.165 对 0.276。",
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 52.66
+   "hot": 49.99,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "relevant": true,
+   "topics": [
+    "social-sim",
+    "human-behavior",
+    "eval"
+   ],
+   "applied": true
   },
   "7e9b706954c1465a": {
    "id": "7e9b706954c1465a",
@@ -43752,17 +43838,33 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-23T10:29:50Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 59,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 15,
+   "tags": [
+    "场景仿真",
+    "多域自主系统",
+    "声明式语言",
+    "测试框架"
+   ],
+   "title_zh": "CommanDSL：面向多域异构自主系统的声明式场景描述语言与自动仿真框架",
+   "summary_zh": "针对现有场景测试框架只覆盖单一领域的问题，作者提出 CommanDSL 声明式语言和 Command 框架，支持在三维环境中描述无人机、地面车辆与船只的协同场景，包含类型化智能体、领域动作和航向相对空间关系，并自动生成运动规划、在高保真仿真中执行。",
    "cluster": "86ec5fe634b4ebbc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.3
+   "hot": 38.3,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "relevant": false,
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 58,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "87097a060214af63": {
    "id": "87097a060214af63",
@@ -48655,16 +48757,29 @@
    "domain_guess": "academic",
    "added": "2026-12-23T10:29:50Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 76,
+   "tags": [
+    "用户模拟",
+    "工具调用",
+    "评测基准",
+    "人机对话"
+   ],
+   "title_zh": "基于真实人机对话的用户动态建模：让工具调用智能体的评测与训练更贴近真实用户",
+   "summary_zh": "作者用真实人机对话归纳出六维用户交互状态，把七种固定目标的用户动态加入 τ³-bench，五个智能体的任务成功率下降 7.97 到 14.95 个百分点。轮级评测发现 71.0% 到 91.8% 的成功对话里至少有一次局部失败。只用同质化普通对话做 SFT 不可靠，改用动态轨迹做 SFT 后 pass¹ 提高 6.49 到 8.80 点，4B 模型超过 27B 基座。",
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 48.03
+   "hot": 43.31,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "relevant": true,
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "applied": false
   },
   "948975165c032795": {
    "id": "948975165c032795",
@@ -50086,7 +50201,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.39
+   "hot": 9.86
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -50127,7 +50242,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.27,
+   "hot": 5.01,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -54327,7 +54442,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.94
+   "hot": 10.38
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -54464,12 +54579,17 @@
    "domain_guess": "application",
    "added": "2026-12-23T10:29:50Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a117eac2d4c4b1fb": {
    "id": "a117eac2d4c4b1fb",
@@ -54759,17 +54879,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-23T02:37:33Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 80,
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "a1a7923c1e55644f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 43.21
+   "hot": 43.21,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a1e7eda82c695a3e": {
    "id": "a1e7eda82c695a3e",
@@ -56079,7 +56204,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.16,
+   "hot": 7.75,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -56112,12 +56237,23 @@
    "domain_guess": "platform",
    "added": "2026-12-23T14:27:44Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "platform",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 38,
+   "tags": [
+    "物理仿真",
+    "具身智能",
+    "仿真平台"
+   ],
+   "title_zh": "厘清智能发布面向物理智能的多尺度物理仿真平台",
+   "summary_zh": "厘清智能团队发布多尺度物理仿真平台，面向物理智能。材料只有标题，未给出平台名称、技术细节或使用案例。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:34Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "a4ecdc49ce458f14": {
    "id": "a4ecdc49ce458f14",
@@ -56375,7 +56511,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.8
+   "hot": 29.24
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -66207,17 +66343,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-23T10:29:50Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 65,
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "c417ea99fe6f5d33",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 61.38
+   "hot": 61.38,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "c419a6790d29db36": {
    "id": "c419a6790d29db36",
@@ -67433,7 +67574,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 36.96
+   "hot": 35.09
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67589,7 +67730,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.33,
+   "hot": 19.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -68311,7 +68452,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.57,
+   "hot": 11.94,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -69716,17 +69857,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-23T10:29:50Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 63,
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "cd44b6f9b74de01e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 56.16
+   "hot": 56.16,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "cd6d13577816f803": {
    "id": "cd6d13577816f803",
@@ -71172,7 +71318,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.6,
+   "hot": 15.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -72615,7 +72761,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.68
+   "hot": 22.48
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -74198,12 +74344,17 @@
    "domain_guess": "application",
    "added": "2026-12-23T10:29:50Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 35,
+   "score": 20,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "d96f224a74bf8a45": {
    "id": "d96f224a74bf8a45",
@@ -75724,7 +75875,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.89,
+   "hot": 13.18,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -76551,7 +76702,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.74,
+   "hot": 10.19,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -76984,12 +77135,17 @@
    "domain_guess": "business",
    "added": "2026-12-23T10:29:50Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "business",
-   "score": 35,
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:34Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "e134df5d6c9df5fb": {
    "id": "e134df5d6c9df5fb",
@@ -79588,6 +79744,37 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "e9549582d3127c2c": {
+   "id": "e9549582d3127c2c",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5URGlQbExtR3RTcThCNFNwVUlETjg4ZG5ub1AtWWRqLUpxYW9xcnF1TlRuS3NncHAxN2F0eTZQb2tCdHZ3TGZURU81bjdwM2pabHl0VHVnMk95QQ?oc=5",
+   "title": "Galaxies Funding: BRL 23M Seed Led by Google AI Futures Fund, Monashees and DGF for Synthetic Personas - AI Funding Tracker",
+   "text": "Galaxies Funding: BRL 23M Seed Led by Google AI Futures Fund, Monashees and DGF for Synthetic Personas AI Funding Tracker",
+   "source_id": "gnews-biz-synthetic-users",
+   "source_name": "Google 新闻 · 合成用户/合成样本公司",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-23T10:30:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 53,
+   "kw_terms": [
+    "synthetic personas",
+    "ai"
+   ],
+   "domain_guess": "business",
+   "added": "2026-12-23T18:03:42Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "business",
+   "score": 53,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "e981a8277e1cf193": {
    "id": "e981a8277e1cf193",
    "url": "https://arxiv.org/abs/2502.12813",
@@ -80445,12 +80632,17 @@
    "domain_guess": "business",
    "added": "2026-12-23T02:37:33Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "business",
-   "score": 35,
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:34Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "ebcf9a2daf2fca31": {
    "id": "ebcf9a2daf2fca31",
@@ -80971,12 +81163,17 @@
    "domain_guess": "application",
    "added": "2026-12-23T10:29:50Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:34Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "ed1eae350ecc65d0": {
    "id": "ed1eae350ecc65d0",
@@ -83126,16 +83323,33 @@
    "domain_guess": "academic",
    "added": "2026-12-23T02:37:33Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 65,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 61,
+   "tags": [
+    "城市排水",
+    "智能体环境",
+    "LLM 智能体",
+    "工程仿真"
+   ],
+   "title_zh": "SWMM-ACE：面向智能体的城市排水建模环境，提交版本通过独立评估的比例远高于预定义工具流程",
+   "summary_zh": "作者为暴雨洪水管理模型 SWMM 提出了一个以智能体为中心的建模环境 SWMM-ACE，用四层智能体-计算机接口把智能体的修改意图转成一致的模型输入，并自动分析和校验各版本。在 Astlingen 排水网络的 6 个任务、11 种 LLM 配置上评测，校准成功率与预定义工具流程接近，但设计优化中通过水力目标后提交并通过独立评估的比例是 76.7% 对 9.1%。",
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.18
+   "hot": 34.02,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "relevant": true,
+   "topics": [
+    "urban",
+    "framework",
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 70,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "f22c13987bf9ec77": {
    "id": "f22c13987bf9ec77",
@@ -85665,7 +85879,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.16,
+   "hot": 30.53,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
@@ -86476,6 +86690,36 @@
    "score2": 85,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "fcc2623cddff59dd": {
+   "id": "fcc2623cddff59dd",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9rRUxlY3dlZVdtMGZ6TUNSdk5HR3FnWVYtSWhLOHlXX2d6MDZ4RWx6dHhnSHBkd2lXNFV6QUMwOVdvY2xySktDeTAyVkg?oc=5",
+   "title": "象帝先推出机械臂数字孪生系统面向能源企业信息化 - www.itsdw.cn",
+   "text": "象帝先推出机械臂数字孪生系统面向能源企业信息化 www.itsdw.cn",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-23T17:31:14Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "数字孪生"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-23T18:03:42Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "fd0b4e5ac8bc7e59": {
    "id": "fd0b4e5ac8bc7e59",
