@@ -25319,6 +25319,36 @@
    "completion": 218,
    "reasoning": 0,
    "credits": 0.23824
+  },
+  {
+   "at": "2026-12-23T23:14:46Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 2453,
+   "cached": 0,
+   "completion": 278,
+   "reasoning": 0,
+   "credits": 0.0713
+  },
+  {
+   "at": "2026-12-23T23:14:48Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 502,
+   "cached": 0,
+   "completion": 69,
+   "reasoning": 0,
+   "credits": 0.04668
+  },
+  {
+   "at": "2026-12-23T23:14:49Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 72,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 4e-05
   }
  ]
 }

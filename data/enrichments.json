@@ -16647,6 +16647,29 @@
    ],
    "applied": false
   },
+  "8cc9258de61f73f5": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T23:14:46Z",
+   "domain": "application",
+   "score": 56,
+   "relevant": true,
+   "title_zh": "CNN 播出 AI 模拟针对美国国家安全的网络攻击演示",
+   "summary_zh": "CNN 播出一段 AI 模拟网络攻击的演示，场景设定为针对美国国家安全的攻击。材料只有标题，未给出所用模型、攻击路径或推演结论。",
+   "tags": [
+    "网络攻击模拟",
+    "危机推演",
+    "国家安全"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 48,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "8cdd775240c4c9bb": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -28825,6 +28848,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "e9549582d3127c2c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T23:14:46Z",
+   "domain": "business",
+   "score": 48,
+   "relevant": true,
+   "title_zh": "Galaxies 获 2300 万雷亚尔种子轮，Google AI Futures Fund 领投，做合成用户",
+   "summary_zh": "Galaxies 完成 2300 万雷亚尔种子轮融资，由 Google AI Futures Fund 领投，Monashees 与 DGF 参投，产品方向为合成用户（synthetic personas）。",
+   "tags": [
+    "合成用户",
+    "融资",
+    "AI 市场调研"
+   ],
+   "status": "filtered",
+   "topics": [
+    "human-behavior"
+   ],
+   "score1": 52,
+   "score2": 45,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "e981a8277e1cf193": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -31356,6 +31402,20 @@
    "score1": 63,
    "score2": 85,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "fcc2623cddff59dd": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T23:14:46Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "fd0b4e5ac8bc7e59": {
@@ -64062,7 +64122,7 @@
    "cbb1a4f0811584d7",
    "c22882e4d3451f8c",
    "eda5b4c9be66c4fd",
-   "43b0bd381c573db7"
+   "8cc9258de61f73f5"
   ],
   "65b2b307699344f2": [
    "8273230d7c7b38fd",
@@ -64450,11 +64510,11 @@
    "1465a55bff71e654"
   ],
   "7335986c297ed2ae": [
+   "8cc9258de61f73f5",
    "43b0bd381c573db7",
    "3c8b801a97b06734",
    "367ac758ecfef5ec",
-   "32ab069b240695ab",
-   "6b628469eeea4c7d"
+   "32ab069b240695ab"
   ],
   "73b3e51c3d0af155": [
    "b56883435d2a519d",
@@ -65169,6 +65229,13 @@
    "c355c1e5aaec6967",
    "4e4bd3ad705c8e2d",
    "fc1180f0851654b3"
+  ],
+  "8cc9258de61f73f5": [
+   "7335986c297ed2ae",
+   "43b0bd381c573db7",
+   "cbb1a4f0811584d7",
+   "3c8b801a97b06734",
+   "367ac758ecfef5ec"
   ],
   "8cdd775240c4c9bb": [
    "6a4cf305f5f066a3",
@@ -67035,7 +67102,7 @@
    "43b0bd381c573db7",
    "32ab069b240695ab",
    "d23bd95d299f47a8",
-   "ea4ec8bb42c1fcbf"
+   "8cc9258de61f73f5"
   ],
   "cbb3b808ee18d805": [
    "a6ecd6ad3dd5646e",
