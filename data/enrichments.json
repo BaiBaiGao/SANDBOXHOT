@@ -484,30 +484,6 @@
    ],
    "applied": false
   },
-  "035952cb5ffe3d7e": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:07Z",
-   "domain": "platform",
-   "score": 45,
-   "relevant": true,
-   "title_zh": "清华 AgentSociety2 发布 2.10.0，扩展组件升至 1.8.0",
-   "summary_zh": "清华 FIB Lab 的 AgentSociety2 发布 2.10.0 版本，配套扩展组件升到 1.8.0。发布说明没有列出功能变更内容。",
-   "tags": [
-    "开源框架",
-    "社会仿真",
-    "AgentSociety"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework",
-    "social-sim"
-   ],
-   "score1": 45,
-   "score2": 85,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "03850efcdc979f89": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -1699,6 +1675,28 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "0c62694f9f92a229": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "domain": "academic",
+   "score": 72,
+   "relevant": true,
+   "title_zh": "硅采样调查发现大模型回避外貌相关选项且答案多样性远低于真人",
+   "summary_zh": "作者让三个大模型以1000个虚拟受访者身份回答日本大学生的匿名问卷，比较外貌相关选项的选择率。模型普遍回避“脸”这一真人最常选的选项，提示词干预能拉近分布中心，但答案组合数最多25种，真人有107种，多样性无法恢复。",
+   "tags": [
+    "硅基抽样",
+    "合成样本",
+    "社会期许偏差",
+    "问卷模拟"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "applied": true
+  },
   "0c62bc20e5192e24": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -1861,20 +1859,6 @@
    "score1": 52,
    "score2": 60,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "0f1b399219a52c2c": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:56Z",
-   "domain": "academic",
-   "score": 28,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "0f4ac6f899ccd269": {
@@ -2103,29 +2087,6 @@
    ],
    "applied": false
   },
-  "11aae873123c3cbe": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:07Z",
-   "domain": "platform",
-   "score": 40,
-   "relevant": true,
-   "title_zh": "AgentSociety2 发布 2.10.1，修复 CI 中 webpack VSIX 校验并发问题",
-   "summary_zh": "AgentSociety2 发布 2.10.1，只修复了 CI 中适配 webpack VSIX 校验的并发问题。属于维护性小版本，没有功能变化。",
-   "tags": [
-    "开源框架",
-    "版本更新",
-    "AgentSociety"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework"
-   ],
-   "score1": 40,
-   "score2": 85,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "121799532d4ad4cb": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -2352,20 +2313,6 @@
    "score2": 80,
    "model2": "Qwen3.8-27B",
    "applied": true
-  },
-  "13697958c36a3feb": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:02Z",
-   "domain": "application",
-   "score": 30,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
   },
   "1390263b48ccc506": {
    "llm": true,
@@ -3672,29 +3619,6 @@
    ],
    "applied": false
   },
-  "1f6d2e4b92256f2c": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:11Z",
-   "domain": "platform",
-   "score": 10,
-   "relevant": false,
-   "title_zh": "Mesa 3.5.3 维护版发布，旧版空间绘图 API 弃用并修复事件调度",
-   "summary_zh": "Mesa 3.5.3 从 4.0 开发分支回移修复，支持 Python 3.15 与 Starlette 1.x，要求 Solara 1.65.2 以上。draw_space 等旧空间绘图 API 标记弃用，改用 SpaceRenderer，将在 Mesa 4.0 移除。事件系统修复了智能体移除后仍触发回调等问题，可能改变部分模型结果。",
-   "tags": [
-    "开源框架",
-    "智能体仿真",
-    "Mesa"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework"
-   ],
-   "score1": 52,
-   "score2": 10,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "1f8045a65d1958c0": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -4609,26 +4533,6 @@
    "topics": [],
    "applied": false
   },
-  "2718f3658bab11de": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:07Z",
-   "domain": "game",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "动视新专利拟用 Discord 语音聊天训练 NPC 垃圾话",
-   "summary_zh": "OpenCritic 报道动视一项专利，计划让 NPC 通过玩家在 Discord 语音聊天中的对话学习拟人化反应和垃圾话。材料只有标题，未给出专利号或实现细节。",
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "applied": false
-  },
   "2739c6970281805d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -4916,6 +4820,27 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "2a369fab4f1c333c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "domain": "academic",
+   "score": 78,
+   "relevant": true,
+   "title_zh": "用语言模型扮演敌军指挥官：AI 兵棋推演与作战规划的未来",
+   "summary_zh": "这篇文章认为，行动方案生成的自动化已经成熟，但用会思考的敌人来检验这些方案的兵棋自动化更关键。语言模型可以读取条令、情报报告和指挥官意图，在兵棋中扮演一支行为符合其条令特点的敌军，每一步行动都引用条令条款。作者用内部测试床展示了条令输入如何塑造 AI 指挥官，目前只跑到排级。",
+   "tags": [
+    "兵棋推演",
+    "智能对手",
+    "大模型智能体",
+    "条令建模"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
+   ],
+   "applied": false
+  },
   "2a7c337d3195182a": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -4936,26 +4861,6 @@
     "generative-agents",
     "eval",
     "framework"
-   ],
-   "applied": false
-  },
-  "2ab14ad06ea038e4": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:07Z",
-   "domain": "game",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "动视专利拟让游戏 NPC 从玩家语音聊天学习拟人化反应",
-   "summary_zh": "cnBeta 报道动视的专利申请，内容是让游戏 NPC 通过玩家语音聊天学习更拟人化的反应。与同批其他报道指向同一专利，材料未提供技术细节。",
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
    ],
    "applied": false
   },
@@ -5527,30 +5432,6 @@
     "economy",
     "eval"
    ],
-   "applied": false
-  },
-  "3020e0d2f4a02e07": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:56Z",
-   "domain": "business",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "Google DeepMind 发布 Genie 4：首个原生生成音频的实时世界模型",
-   "summary_zh": "Genie 4 是 DeepMind 迄今交互性最强的世界模型，也是其第一个原生生成音频的实时世界模型，发布视频里的声音全部由模型生成。相比 Genie 3，场景中人物更多、动作更自然，物体碰撞也会生成相应变化。",
-   "tags": [
-    "世界模型",
-    "Genie",
-    "实时交互",
-    "音频生成"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 63,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "305e12e9bf7b2167": {
@@ -6182,6 +6063,31 @@
    ],
    "applied": false
   },
+  "3521b7a6e4fc1459": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "domain": "academic",
+   "score": 68,
+   "relevant": true,
+   "title_zh": "DCB：用反事实重放定位失误决策，让 LLM 游戏智能体从失败中学出可验证的经验",
+   "summary_zh": "作者提出 DCB 记忆机制，把 LLM 智能体的反思建立在程序执行之上。它用反事实重放找出代价高的决策，把每条经验转成候选代码补丁，再和不含该经验的重写版本对比，用证据决定经验是否保留。在 GuanDan 上，协同进化主线产出的启发式智能体击败全部十个比赛机器人，Botzone 排名第七。",
+   "tags": [
+    "游戏智能体",
+    "反事实仿真",
+    "代码进化",
+    "记忆机制"
+   ],
+   "status": "selected",
+   "topics": [
+    "game",
+    "framework"
+   ],
+   "score1": 62,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "359ffdb00118fb7c": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -6400,26 +6306,6 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
-  },
-  "37ba2f427bad83c1": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T13:15:54Z",
-   "domain": "business",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "欧洲制造商在工程与生产中扩大AI与数字孪生应用",
-   "summary_zh": "材料只有标题，称欧洲制造商正在扩大人工智能与数字孪生在工程设计和生产环节的使用，没有给出企业名称、部署规模或效果数据。",
-   "tags": [
-    "数字孪生",
-    "制造业",
-    "行业动态"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "applied": true
   },
   "37ceeabda38f73d0": {
    "llm": true,
@@ -8376,27 +8262,6 @@
    ],
    "applied": false
   },
-  "47d09a9fa517e425": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:11Z",
-   "domain": "platform",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "CAMEL-AI 的 OASIS 发布 v0.2.6，升级 camel-ai 并修复推荐系统计数",
-   "summary_zh": "OASIS v0.2.6 把 camel-ai 升到 0.2.90，改动以文档、二维码、微信群和链接修复为主。推荐系统模块修了用户恰好点赞 5 条时丢赞的 off-by-one 问题，数据库 schema 加载显式指定 utf-8 编码。",
-   "tags": [
-    "开源框架",
-    "社会仿真",
-    "OASIS"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework",
-    "social-sim"
-   ],
-   "applied": false
-  },
   "482c787f6a942b2d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -8418,6 +8283,20 @@
     "eval"
    ],
    "applied": true
+  },
+  "48759e9820496c4a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "domain": "academic",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "48a877f02d199009": {
    "llm": true,
@@ -9043,6 +8922,20 @@
    ],
    "applied": false
   },
+  "4d10d286051b233d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "domain": "business",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "4d1a503f066ff4ee": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -9193,26 +9086,6 @@
     "economy"
    ],
    "applied": true
-  },
-  "4dca6a89e47d3f7e": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:51Z",
-   "domain": "academic",
-   "score": 32,
-   "relevant": true,
-   "title_zh": "Zhou Yu 谈用动态仿真测试 AI 智能体",
-   "summary_zh": "材料只有一条标题，称 Zhou Yu 解释如何用动态仿真做 AI 智能体测试，没有给出方法、数据或结论。",
-   "tags": [
-    "智能体测试",
-    "动态仿真"
-   ],
-   "status": "filtered",
-   "topics": [
-    "eval",
-    "world-env"
-   ],
-   "applied": false
   },
   "4e05c7e476cd91ae": {
    "llm": true,
@@ -10449,6 +10322,31 @@
    "topics": [],
    "applied": false
   },
+  "55530f586a87a20a": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "domain": "academic",
+   "score": 59,
+   "relevant": true,
+   "title_zh": "EmoLongBench：用能持续更新状态的用户模拟器评测长对话情感支持",
+   "summary_zh": "作者发布了 EmoLongBench，一个评测大模型长程情感支持的动态基准，单次对话最多 120 轮。配套一个基于人设的用户模拟器，能保持人格一致、逐步透露信息并根据支持者行为动态更新状态。实验发现多数模型随着对话推进提供的以人为中心的支持反而变少。",
+   "tags": [
+    "用户模拟",
+    "长对话",
+    "评测基准",
+    "情感支持"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "score1": 58,
+   "score2": 60,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "55bd82550e27be73": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10758,29 +10656,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "59e03b585f6f625f": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:02Z",
-   "domain": "game",
-   "score": 42,
-   "relevant": true,
-   "title_zh": "动视申请 AI 语音 NPC 专利，让 NPC 从玩家语音中学习",
-   "summary_zh": "动视提交一项 AI 语音 NPC 专利，NPC 通过玩家发言进行训练，以生成更自然的对话表现。材料只有标题，专利内容与实现方式不明。",
-   "tags": [
-    "AI NPC",
-    "语音合成",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 40,
-   "score2": 45,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "59ee4f144ebcc9f4": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10904,20 +10779,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "5ab33db9554f44ba": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T13:15:54Z",
-   "domain": "academic",
-   "score": 28,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
   },
   "5ac4688e5a147d3b": {
    "llm": true,
@@ -12610,53 +12471,6 @@
    "topics": [],
    "applied": false
   },
-  "6908bae80504eef1": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:51Z",
-   "domain": "game",
-   "score": 46,
-   "relevant": true,
-   "title_zh": "动视专利申请：让 AI NPC 从玩家语音聊天中学习",
-   "summary_zh": "动视提交的专利文件描述了一种 AI NPC，能从玩家的语音聊天中学习行为。材料只有标题，没有披露技术细节或落地计划。",
-   "tags": [
-    "AI NPC",
-    "游戏专利",
-    "动视"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 48,
-   "score2": 45,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "691f1afc65834650": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:02Z",
-   "domain": "academic",
-   "score": 10,
-   "relevant": false,
-   "title_zh": "NUS 发布 SO-Arena 基准，评测 System One 模型的决策可靠性与长程交互",
-   "summary_zh": "新加坡国立大学 xML Lab 为单次前向输出决策的 System One 模型构建 SO-Arena 基准，覆盖 11 个领域，按领域标准划分难度档位，并检验选项重排、正确选项缺席时的稳定性，以及在沙盒中连续多步完成网页与工具任务的能力。代码与数据已开源。",
-   "tags": [
-    "评测基准",
-    "智能体决策",
-    "开源框架"
-   ],
-   "status": "filtered",
-   "topics": [
-    "eval",
-    "world-env"
-   ],
-   "score1": 62,
-   "score2": 10,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "69206418dc564336": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -13731,20 +13545,6 @@
    "topics": [],
    "applied": false
   },
-  "7143eba643ba2709": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:02Z",
-   "domain": "application",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "71535539f911f54e": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -14561,6 +14361,20 @@
    ],
    "applied": false
   },
+  "7938c1d898fb82bc": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "domain": "business",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "7953b8a0a85dec59": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -15119,6 +14933,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "7e917938cbdf08ad": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "domain": "academic",
+   "score": 80,
+   "relevant": true,
+   "title_zh": "HabitusSim 从历史事件学习用户习性，修正 LLM 舆论仿真中怀疑声浪的失真",
+   "summary_zh": "LLM 模拟网络人群对谣言的反应时，给定用户画像会抹平惯常怀疑者与其他人的差异，读历史评论则会夸大这种差异，导致怀疑声浪过早出现。HabitusSim 从过去事件学习每个用户的习性，以软 token 形式注入智能体并按观测到的群体怀疑率做校准，在留出事件上七项人群指标全部优于基线，轨迹误差 0.165 对 0.276。",
+   "tags": [
+    "社会仿真",
+    "谣言传播",
+    "用户建模",
+    "校准"
+   ],
+   "status": "selected",
+   "topics": [
+    "social-sim",
+    "human-behavior",
+    "eval"
+   ],
+   "applied": true
+  },
   "7e9b706954c1465a": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -15348,29 +15185,6 @@
    ],
    "score1": 45,
    "score2": 60,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "8020ad6dad502dec": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:11Z",
-   "domain": "platform",
-   "score": 10,
-   "relevant": false,
-   "title_zh": "Mesa 3.5.2 修复事件系统：stop/pause 生效，取消事件自动压缩",
-   "summary_zh": "Mesa 3.5.2 回移 4.0 分支的修复与性能改进。EventGenerator 现在能响应自身回调里的 stop() 和 pause()，拒绝过去的 start 和非正的可调用间隔；EventList 在取消事件占多数时自动压缩，控制内存与运行时间。AgentSet.do() 会跳过同轮已移除的智能体。",
-   "tags": [
-    "开源框架",
-    "智能体仿真",
-    "Mesa"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework"
-   ],
-   "score1": 50,
-   "score2": 10,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -15627,26 +15441,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "8297e4d31071158e": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:56Z",
-   "domain": "application",
-   "score": 32,
-   "relevant": true,
-   "title_zh": "King's Wargaming Week 2027 定档 6 月，主题为欧洲战争与危机",
-   "summary_zh": "King's Wargaming Network 宣布 King's Wargaming Week 2027 将于 2027 年 6 月 1 日至 3 日在伦敦国王学院 Strand 校区举行，主题为欧洲的战争与危机。材料未提及 AI 相关内容。",
-   "tags": [
-    "兵棋推演",
-    "会议预告",
-    "危机模拟"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame"
-   ],
-   "applied": false
-  },
   "829aa8d0fdaf0a08": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -15765,30 +15559,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "830f636c953accac": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T13:15:54Z",
-   "domain": "platform",
-   "score": 42,
-   "relevant": true,
-   "title_zh": "CSDN介绍MiroFish多智能体沙盘：在共享画布上观察群体涌现",
-   "summary_zh": "材料只有标题，称MiroFish是一个多智能体沙盘，在共享画布上做可观测的群体涌现仿真。具体框架、智能体规模和验证方式均未给出。",
-   "tags": [
-    "多智能体",
-    "沙盘仿真",
-    "开源框架"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework",
-    "social-sim"
-   ],
-   "score1": 42,
-   "score2": 85,
-   "model2": "Qwen3.8-27B",
-   "applied": false
   },
   "83373cd47aba1066": {
    "llm": true,
@@ -16109,6 +15879,31 @@
     "framework"
    ],
    "applied": true
+  },
+  "86ec5fe634b4ebbc": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "domain": "academic",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "CommanDSL：面向多域异构自主系统的声明式场景描述语言与自动仿真框架",
+   "summary_zh": "针对现有场景测试框架只覆盖单一领域的问题，作者提出 CommanDSL 声明式语言和 Command 框架，支持在三维环境中描述无人机、地面车辆与船只的协同场景，包含类型化智能体、领域动作和航向相对空间关系，并自动生成运动规划、在高保真仿真中执行。",
+   "tags": [
+    "场景仿真",
+    "多域自主系统",
+    "声明式语言",
+    "测试框架"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 58,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "87097a060214af63": {
    "llm": true,
@@ -17786,6 +17581,28 @@
    ],
    "applied": false
   },
+  "944267a54d6deae3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "domain": "academic",
+   "score": 76,
+   "relevant": true,
+   "title_zh": "基于真实人机对话的用户动态建模：让工具调用智能体的评测与训练更贴近真实用户",
+   "summary_zh": "作者用真实人机对话归纳出六维用户交互状态，把七种固定目标的用户动态加入 τ³-bench，五个智能体的任务成功率下降 7.97 到 14.95 个百分点。轮级评测发现 71.0% 到 91.8% 的成功对话里至少有一次局部失败。只用同质化普通对话做 SFT 不可靠，改用动态轨迹做 SFT 后 pass¹ 提高 6.49 到 8.80 点，4B 模型超过 27B 基座。",
+   "tags": [
+    "用户模拟",
+    "工具调用",
+    "评测基准",
+    "人机对话"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "applied": false
+  },
   "948975165c032795": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -18620,29 +18437,6 @@
     "eval"
    ],
    "applied": false
-  },
-  "97df8d29f102265e": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:51Z",
-   "domain": "game",
-   "score": 15,
-   "relevant": false,
-   "title_zh": "HoYoverse 谈如何在 Petit Planet 中防止 AI NPC 骚扰玩家",
-   "summary_zh": "GameSpot 报道 HoYoverse 在 Petit Planet 中为 AI NPC 设置约束，避免其骚扰玩家。材料只有标题，具体机制未披露。",
-   "tags": [
-    "AI NPC",
-    "游戏安全",
-    "HoYoverse"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 50,
-   "score2": 15,
-   "model2": "Qwen3.8-27B",
-   "applied": true
   },
   "97f684f7c5000779": {
    "llm": true,
@@ -19903,6 +19697,20 @@
    ],
    "applied": false
   },
+  "a0decc48667e5ac8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "a117eac2d4c4b1fb": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -19993,6 +19801,20 @@
    "score1": 48,
    "score2": 75,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "a1a7923c1e55644f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "a1e7eda82c695a3e": {
@@ -20458,6 +20280,26 @@
     "eval"
    ],
    "applied": true
+  },
+  "a4d78300f9d2bcb6": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:34Z",
+   "domain": "platform",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "厘清智能发布面向物理智能的多尺度物理仿真平台",
+   "summary_zh": "厘清智能团队发布多尺度物理仿真平台，面向物理智能。材料只有标题，未给出平台名称、技术细节或使用案例。",
+   "tags": [
+    "物理仿真",
+    "具身智能",
+    "仿真平台"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "a4ecdc49ce458f14": {
    "llm": true,
@@ -21433,30 +21275,6 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
-   "applied": false
-  },
-  "acfaedf9a5efc8c2": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T13:15:54Z",
-   "domain": "platform",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "清华与无问芯穹开源系统级仿真平台Uni3Sim，面向下一代智算系统",
-   "summary_zh": "清华大学和无问芯穹开源了系统级仿真平台Uni3Sim，覆盖从单卡到超节点的AI推理基础设施，用于在仿真环境中试验智算系统设计。材料未给出仿真精度、规模或与实测的对比结果。",
-   "tags": [
-    "开源框架",
-    "系统仿真",
-    "智算基础设施"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework",
-    "world-env"
-   ],
-   "score1": 58,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "ad1a6f6f915b9c87": {
@@ -23323,30 +23141,6 @@
    ],
    "applied": false
   },
-  "bd08dbe23887c5fb": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:51Z",
-   "domain": "platform",
-   "score": 54,
-   "relevant": true,
-   "title_zh": "清华 FIB Lab 的 AgentSociety2 发布 2.11.0，补记忆 API 与回放示例",
-   "summary_zh": "AgentSociety2 2.11.0 增加公开记忆 API、离线配置与回放示例验证，扩展端接入 Codex 设备登录、MCP 官方 Registry 与技能市场，并补充研究助手、智能体、环境三类文档。",
-   "tags": [
-    "开源框架",
-    "智能体仿真",
-    "AgentSociety"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework",
-    "social-sim"
-   ],
-   "score1": 52,
-   "score2": 55,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "bd09d49016ed45ef": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -23630,29 +23424,6 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
-   "applied": false
-  },
-  "c09ce6ad939d17fe": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:07Z",
-   "domain": "game",
-   "score": 40,
-   "relevant": true,
-   "title_zh": "百度智能云探索让 NPC 记住玩家、剧情随玩家回应",
-   "summary_zh": "腾讯新闻报道百度智能云在游戏体验上的新探索，方向是让 NPC 记住玩家行为、剧情对玩家做出回应。材料只有标题，没有说明所用模型、接入游戏或效果数据。",
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "百度智能云"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 40,
-   "score2": 40,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "c0a18809d198e887": {
@@ -24101,20 +23872,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "c3c20e46784ca44a": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:56Z",
-   "domain": "business",
-   "score": 15,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "c3e83ff7286a1e0b": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -24159,6 +23916,20 @@
    "score1": 48,
    "score2": 60,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "c417ea99fe6f5d33": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "c419a6790d29db36": {
@@ -24392,29 +24163,6 @@
    ],
    "score1": 46,
    "score2": 60,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "c68a0687f9e6d9d1": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:51Z",
-   "domain": "game",
-   "score": 45,
-   "relevant": true,
-   "title_zh": "动视专利拟让 AI NPC 从《使命召唤》的毒性语音大厅中学习",
-   "summary_zh": "TheGamer 报道动视一项专利，让 AI NPC 从《使命召唤》玩家语音大厅的对话中学习，包括其中的攻击性言论。材料只有标题，无技术细节。",
-   "tags": [
-    "AI NPC",
-    "游戏专利",
-    "动视"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 45,
-   "score2": 45,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -24907,29 +24655,6 @@
    ],
    "score1": 45,
    "score2": 25,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "c9ac33da06fdfcf8": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:02Z",
-   "domain": "game",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "动视提交 AI 语音 NPC 专利，NPC 学习玩家发言以提升表现",
-   "summary_zh": "动视提交 AI 语音 NPC 专利，让 NPC 学习玩家发言，使角色表现更生动。与第 6 条为同一事件的中文报道，无额外细节。",
-   "tags": [
-    "AI NPC",
-    "语音合成",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 40,
-   "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -25487,6 +25212,20 @@
    "topics": [
     "wargame"
    ],
+   "applied": false
+  },
+  "cd44b6f9b74de01e": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "cd6d13577816f803": {
@@ -26651,26 +26390,6 @@
    ],
    "applied": false
   },
-  "d54b0023bd50eb6d": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T13:15:54Z",
-   "domain": "business",
-   "score": 35,
-   "relevant": true,
-   "title_zh": "至顶网转载：欧洲制造商扩大AI与数字孪生在工程生产中的应用",
-   "summary_zh": "与上一条为同一报道的中文版本，仅标题信息，称欧洲制造商扩大人工智能与数字孪生在工程及生产领域的应用，无具体案例与数据。",
-   "tags": [
-    "数字孪生",
-    "制造业",
-    "行业动态"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "applied": true
-  },
   "d5521539f928ab61": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -26819,20 +26538,6 @@
    ],
    "applied": false
   },
-  "d69357c152e6edca": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:02Z",
-   "domain": "academic",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "d6a16bd67c3e120c": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -26963,20 +26668,6 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": true
-  },
-  "d7996abb7723d18d": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:51Z",
-   "domain": "academic",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
   },
   "d7e85a3c38702b15": {
    "llm": true,
@@ -27157,6 +26848,20 @@
    "triaged": "2026-12-07T01:57:14Z",
    "domain": "academic",
    "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "d95a4a20babcd57b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:32Z",
+   "domain": "application",
+   "score": 20,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -27369,26 +27074,6 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
-   "applied": false
-  },
-  "da5ccf7840d46d27": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:07Z",
-   "domain": "game",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "动视申请专利：用玩家聊天内容训练个性化 NPC 台词",
-   "summary_zh": "动视提交一项专利，让 AI 学习玩家聊天内容，据此生成个性化 NPC 台词。材料只有标题，没有披露技术细节和落地时间。",
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
    "applied": false
   },
   "da66b8be327fba62": {
@@ -27807,20 +27492,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "ddd3909ac5aee689": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:56Z",
-   "domain": "business",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "de1c64e7e93f5d82": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -27896,29 +27567,6 @@
    "topics": [
     "game"
    ],
-   "applied": false
-  },
-  "de6f83a94f9c3ead": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:02:51Z",
-   "domain": "game",
-   "score": 46,
-   "relevant": true,
-   "title_zh": "explainx.ai 解释育碧 Motherbrain 子公司与 AI NPC 布局",
-   "summary_zh": "explainx.ai 发文解释育碧旗下 AI 子公司 Motherbrain 的定位及其在 AI NPC 上的工作。材料只有标题，没有具体内容。",
-   "tags": [
-    "AI NPC",
-    "育碧",
-    "游戏 AI"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 42,
-   "score2": 50,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "de9d54a5ca874df6": {
@@ -28021,20 +27669,6 @@
     "eval"
    ],
    "brief_fail": 1,
-   "applied": false
-  },
-  "decd40e17503709d": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T13:15:54Z",
-   "domain": "business",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "df139b75e220aeb3": {
@@ -28212,6 +27846,20 @@
    "score1": 52,
    "score2": 55,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "e110354e4a4107e5": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:34Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "e134df5d6c9df5fb": {
@@ -28917,20 +28565,6 @@
    "topics": [],
    "applied": false
   },
-  "e6c911bbd53068e0": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:02Z",
-   "domain": "application",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "e6d65daa2397dd51": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -29512,6 +29146,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "eb57a39ea39bf7d6": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:34Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "ebcf9a2daf2fca31": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -29693,6 +29341,20 @@
    "score1": 60,
    "score2": 75,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "ed0d3da907ceb949": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:34Z",
+   "domain": "business",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "ed1eae350ecc65d0": {
@@ -30446,6 +30108,32 @@
    ],
    "applied": false
   },
+  "f229fec7016564f5": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T17:58:28Z",
+   "domain": "academic",
+   "score": 61,
+   "relevant": true,
+   "title_zh": "SWMM-ACE：面向智能体的城市排水建模环境，提交版本通过独立评估的比例远高于预定义工具流程",
+   "summary_zh": "作者为暴雨洪水管理模型 SWMM 提出了一个以智能体为中心的建模环境 SWMM-ACE，用四层智能体-计算机接口把智能体的修改意图转成一致的模型输入，并自动分析和校验各版本。在 Astlingen 排水网络的 6 个任务、11 种 LLM 配置上评测，校准成功率与预定义工具流程接近，但设计优化中通过水力目标后提交并通过独立评估的比例是 76.7% 对 9.1%。",
+   "tags": [
+    "城市排水",
+    "智能体环境",
+    "LLM 智能体",
+    "工程仿真"
+   ],
+   "status": "selected",
+   "topics": [
+    "urban",
+    "framework",
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 70,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "f22c13987bf9ec77": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -30661,30 +30349,6 @@
     "economy",
     "framework"
    ],
-   "applied": false
-  },
-  "f34deb6a4ccb3fdc": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:02Z",
-   "domain": "game",
-   "score": 52,
-   "relevant": true,
-   "title_zh": "育碧成立生成式 AI 游戏工作室 Motherbrain，研发有记忆的 NPC 与主持人",
-   "summary_zh": "育碧成立生成式 AI 游戏开发工作室 Motherbrain，方向是具备记忆能力的 NPC 和虚拟主持人。材料只有标题，没有技术细节或上线时间。",
-   "tags": [
-    "AI NPC",
-    "生成式智能体",
-    "游戏"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game",
-    "generative-agents"
-   ],
-   "score1": 48,
-   "score2": 55,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "f3a3a0f38c500129": {
@@ -31956,20 +31620,6 @@
    "topics": [],
    "applied": false
   },
-  "ffb2ea135ab4d5bb": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T01:03:07Z",
-   "domain": "business",
-   "score": 12,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "ffe68dd3192d95ba": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -33100,6 +32750,27 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-30T11:56:05Z"
+  },
+  "0c62694f9f92a229": {
+   "title_zh": "硅采样调查发现大模型回避外貌相关选项且答案多样性远低于真人",
+   "summary_zh": "作者让三个大模型以1000个虚拟受访者身份回答日本大学生的匿名问卷，比较外貌相关选项的选择率。模型普遍回避“脸”这一真人最常选的选项，提示词干预能拉近分布中心，但答案组合数最多25种，真人有107种，多样性无法恢复。",
+   "abstract_zh": "大模型常被提议用作合成问卷受访者（硅采样），但已有研究指出其回答偏向社会期许答案、多样性不足。这篇论文检验基于提示词的干预能否跨模型、跨语言缓解社会期许偏差，并恢复回答多样性。实验的真人基准来自一项匿名调查，246名日本大学生从16个选项中选出他们认为最能吸引异性的三个因素。三个模型（Claude Opus 5.5、GPT-5.6 Sol、Gemini 3.1 Pro Preview）以1000个虚拟受访者的身份回答同一问题，共五种提示条件，操纵了人设、提示语言（日语或英语）和选项顺序，得到39000条回答。作者用Jensen-Shannon散度衡量与真人分布的偏离，用不同选项组合数衡量多样性。结果上，72.0%的真人选了“脸”，日语基线提示下Claude Opus 5.5和GPT-5.6 Sol分别只有2.9%和6.8%选它，Gemini 3.1 Pro Preview为59.6%。Gemini在无人设时回避“脸”（2.7%），英语提示下也回避（26.5%），且对男性人设97.8%选“脸”、女性人设只有22.1%，而真人男女分别是74.2%和71.3%。第三人称改写在六种模型-语言组合中的五种里降低了散度，前言式提示主要在日语中有效。但任何条件下模型的不同选项组合数都不超过25种，真人是107种。作者结论是，对外貌相关回答的回避取决于模型、人设和提示语言；提示词干预能移动回答分布的中心，但不能拓宽它。硅采样的效度需要同时检验中心趋势和回答多样性。",
+   "why": "它用真人对照实验给出了硅采样的一个具体反例：提示词工程能修正分布中心却修不回多样性，做合成样本或仿真校准的人需要把多样性当作单独的验证维度。",
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "论文PDF（arXiv）",
+     "url": "https://arxiv.org/pdf/2612.36546"
+    }
+   ],
+   "validation": "human_experiment",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-23T17:59:03Z"
   },
   "0c62bc20e5192e24": {
    "title_zh": "用选择数据训练 KEV 决策模型，让硅基受访者更接近真人",
@@ -35321,6 +34992,26 @@
    "model": "GLM-5.3",
    "at": "2026-11-21T01:43:04Z"
   },
+  "2a369fab4f1c333c": {
+   "title_zh": "用语言模型扮演敌军指挥官：AI 兵棋推演与作战规划的未来",
+   "summary_zh": "这篇文章认为，行动方案生成的自动化已经成熟，但用会思考的敌人来检验这些方案的兵棋自动化更关键。语言模型可以读取条令、情报报告和指挥官意图，在兵棋中扮演一支行为符合其条令特点的敌军，每一步行动都引用条令条款。作者用内部测试床展示了条令输入如何塑造 AI 指挥官，目前只跑到排级。",
+   "abstract_zh": "文章讨论 AI 在兵棋推演和作战规划中的应用。作者指出，行动方案（course of action）生成的自动化已经相当成熟，但用有思考能力的对手来检验这些方案的兵棋环节讨论得少，而他认为这一半更重要，因为对今天的规划者来说，智能对手才是最要紧的。\n\n做法上，语言模型以纯文本形式接收条令、情报报告和指挥官意图，然后在兵棋中扮演敌对力量，其行为反映所读部队的条令特点，每一步行动都关联到模型引用的具体条令条款。两项进展让这套做法变得可行：地理空间推理让计划落在真实地形上，而不是抽象网格；两级指挥结构让高级指挥官定意图、下级指挥官为单个单位做规划。\n\n作者综述了这些进展，指出基准测试暴露出的作战弱点，并用一个内部测试床展示条令输入如何塑造最终形成的 AI 指挥官。局限是，目前没有跑过排级以上的规模。",
+   "why": "它给出了一个可复用的思路：让语言模型带着条令引用来扮演敌军，加上真实地形和两级指挥结构，这对做兵棋推演和红蓝对抗的人是具体的方法参考；同时排级以上的规模限制也提示了当前能力边界。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文",
+     "url": "https://arxiv.org/pdf/2612.35591"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-23T17:58:49Z"
+  },
   "2a7c337d3195182a": {
    "title_zh": "用 ABM 脚手架约束 LLM 多智能体，历史叙事仿真实现确定性可复现",
    "summary_zh": "作者针对 LLM 仿真的随机性导致无法精确复现的问题，提出把 LLM 与基于 Agent-Based Modelling 的流水线耦合，在温度为零、本地固定执行环境下用 SHA-256 哈希验证产物完全一致。测试 4B 到 31B 的七种模型配置后发现，小于等于 8B 的模型陷入重复对话循环，而 12B 以上模型在脚手架支持下能自发扩展剧情且不升级为攻击，叙事保持开放（官方 12B 以上配置 9/9），无脚手架的消融组则全部提前闭合（0/21）。",
@@ -36163,6 +35854,27 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-25T05:00:56Z"
+  },
+  "3521b7a6e4fc1459": {
+   "title_zh": "DCB：用反事实重放定位失误决策，让 LLM 游戏智能体从失败中学出可验证的经验",
+   "summary_zh": "作者提出 DCB 记忆机制，把 LLM 智能体的反思建立在程序执行之上。它用反事实重放找出代价高的决策，把每条经验转成候选代码补丁，再和不含该经验的重写版本对比，用证据决定经验是否保留。在 GuanDan 上，协同进化主线产出的启发式智能体击败全部十个比赛机器人，Botzone 排名第七。",
+   "abstract_zh": "游戏智能体知道输赢，但单看结果无法判断该改代码的哪一部分。人类靠反思从失败中学习，LLM 智能体也在做类似的事，但看似合理的解释可能把代价高的决策定位错，把误导性的建议写进记忆。作者据此提出 DCB，一种把反思锚定在程序执行上的记忆机制。DCB 借鉴强化学习中 critic 的思路，用反事实重放来识别代价高的决策，并指导具体的代码修改。每条经验（lesson）被翻译成一个候选补丁，再与一个不含这条经验、只做代码重写的版本对比，衡量这条经验在重写之外带来的增量价值。依据这些证据，DCB 决定经验在协同进化搜索中如何保留和复用。作者在 Goofspiel-4、Liars' Dice 和 GuanDan 三个游戏上评测 DCB。DCB 在 Liars' Dice 上显著提高了最优程序的得分。在 GuanDan 上，协同进化主线产出一个启发式智能体，击败全部十个比赛机器人，在 Botzone 平台排名第七。作者认为这些结果表明，基于执行的反思可以支撑强规则型游戏智能体的进化。材料未报告与人类玩家或真实对局数据的进一步校准。",
+   "why": "它给出了一套可复用的做法：用反事实重放和补丁对照来过滤 LLM 反思产生的经验，直接解决反思式记忆里建议不可靠的问题，对做智能体自我改进和协同进化搜索的人有参考价值。",
+   "topics": [
+    "game",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文",
+     "url": "https://arxiv.org/pdf/2612.36782"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-23T17:59:09Z"
   },
   "359ffdb00118fb7c": {
    "title_zh": "MIT 团队发现“合成说服悖论”：LLM 能说服 AI 智能体却难以改变真人的环保行为",
@@ -38908,6 +38620,32 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-23T13:18:40Z"
+  },
+  "55530f586a87a20a": {
+   "title_zh": "EmoLongBench：用能持续更新状态的用户模拟器评测长对话情感支持",
+   "summary_zh": "作者发布了 EmoLongBench，一个评测大模型长程情感支持的动态基准，单次对话最多 120 轮。配套一个基于人设的用户模拟器，能保持人格一致、逐步透露信息并根据支持者行为动态更新状态。实验发现多数模型随着对话推进提供的以人为中心的支持反而变少。",
+   "abstract_zh": "现有的大模型情感支持基准主要依赖短对话，常常不到十轮，难以反映真实情感支持的复杂性。作者为此提出 EmoLongBench，一个通过多轮交互评测长程情感支持的动态基准。工作分三部分。第一，基准支持单次会话最多 120 轮，可以系统评测大模型的上下文理解和持续情感支持能力。第二，作者开发了一个基于人设的用户模拟器，它保持人格一致，支持逐步透露信息，并根据支持者的行为动态更新用户状态。第三，大量实验显示，多数被评测模型随着对话推进提供的以人为中心的支持变少，各模型在维持参与度和适应用户反馈上的能力差异明显。代码已在 GitHub 开源。局限方面材料未提及。",
+   "why": "它给了一个可复用的长对话情感支持评测方案，核心发现是模型在长对话中支持质量会衰减，这对用模拟用户做仿真推演的人是直接的警示。",
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "code",
+     "name": "EmoLongBench 代码仓库",
+     "url": "https://github.com/DZP-Intelligence/EmoLongBench"
+    },
+    {
+     "type": "benchmark",
+     "name": "EmoLongBench 基准",
+     "url": "https://github.com/DZP-Intelligence/EmoLongBench"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-23T17:59:21Z"
   },
   "55bd82550e27be73": {
    "title_zh": "英国在一场 AI 兵棋推演中的表现：Channel 4 新闻报道",
@@ -42086,6 +41824,28 @@
    "model": "GLM-5.3",
    "at": "2026-11-29T02:22:38Z"
   },
+  "7e917938cbdf08ad": {
+   "title_zh": "HabitusSim 从历史事件学习用户习性，修正 LLM 舆论仿真中怀疑声浪的失真",
+   "summary_zh": "LLM 模拟网络人群对谣言的反应时，给定用户画像会抹平惯常怀疑者与其他人的差异，读历史评论则会夸大这种差异，导致怀疑声浪过早出现。HabitusSim 从过去事件学习每个用户的习性，以软 token 形式注入智能体并按观测到的群体怀疑率做校准，在留出事件上七项人群指标全部优于基线，轨迹误差 0.165 对 0.276。",
+   "abstract_zh": "LLM 社会仿真常用来预判网络人群对谣言的反应。真实谣言事件里，怀疑评论的占比会从低滚雪球到高，而这场上涨往往由惯常怀疑者发起，也就是在更早事件中就表达过怀疑的用户。作者发现，与同样的真实用户相比，给定用户画像的 LLM 会抹平惯常怀疑者与其他用户之间的怀疑差距，而让模型阅读过往评论则会把这个差距漫画式放大。结果是模拟人群怀疑得太早，要么压低了滚雪球过程，要么在官方帖子进入信息流后冲过头。\n\nHabitusSim 从过去事件中学习每个用户的 habitus，即一种持久的行为倾向，把它作为软 token 喂给 LLM 智能体，再按观测到的群体怀疑率校准智能体。在留出事件上，它在全部七项人群指标上超过 LLM 智能体仿真器和前沿仿真器，轨迹误差 0.165 对 0.276，并且把怀疑放到了正确的智能体身上。\n\n干预实验进一步验证了习性的作用：替换掉怀疑倾向最强的 5% 智能体能降低人群怀疑水平，随机替换 5% 则没有这种效果；替换 10% 时，未被替换的智能体怀疑比例下降 6.7%。",
+   "why": "它指出了 LLM 舆论仿真里画像与上下文两种常见做法各自的系统性偏差，并给出一个可复用的方案：从历史行为学出个体习性再校准，让怀疑出现在该出现的用户身上。",
+   "topics": [
+    "social-sim",
+    "human-behavior",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文",
+     "url": "https://arxiv.org/pdf/2612.36631"
+    }
+   ],
+   "validation": "real_data",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-23T17:58:43Z"
+  },
   "7eedae3ee3b085c0": {
    "title_zh": "用大模型当城市交叉口交通控制器：微调 GPT-mini 冲突识别准确率 83%",
    "summary_zh": "作者提出把大语言模型直接用作城市交叉口的交通控制器，利用其推理和场景理解能力集中处理传统上彼此割裂的交通控制流程。他们在多车道四路交叉口仿真中生成数据集，用思维链提示引导模型识别冲突、按交通规则给出决策，微调后的 GPT-mini 准确率达 83%，F1 为 0.84。",
@@ -44006,6 +43766,27 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-20T02:36:27Z"
+  },
+  "944267a54d6deae3": {
+   "title_zh": "基于真实人机对话的用户动态建模：让工具调用智能体的评测与训练更贴近真实用户",
+   "summary_zh": "作者用真实人机对话归纳出六维用户交互状态，把七种固定目标的用户动态加入 τ³-bench，五个智能体的任务成功率下降 7.97 到 14.95 个百分点。轮级评测发现 71.0% 到 91.8% 的成功对话里至少有一次局部失败。只用同质化普通对话做 SFT 不可靠，改用动态轨迹做 SFT 后 pass¹ 提高 6.49 到 8.80 点，4B 模型超过 27B 基座。",
+   "abstract_zh": "工具调用基准通常用 LLM 模拟用户，把用户行为同质化为全程配合的对话，并只按最终结果打分。真实用户会在对话中提出顾虑、拒绝批准、修改约束、要求验证，智能体在这些变化下表现明显退化，同质化模拟器掩盖了真实失败。已有的非协作基准只测试不耐烦等固定特质，不建模用户跨轮次的反应；只看最终结果也会漏掉损害交互质量的中间失败。作者基于真实人机对话，形式化了一个六维用户交互状态，统一动态用户模拟和轮级评测。把七种固定目标的用户动态加入 τ³-bench 后，五个智能体的任务成功率下降 7.97 到 14.95 个百分点。轮级评测揭示出任务成功的假象：71.0% 到 91.8% 的成功动态对话至少包含一次局部失败，说明只看最终结果不够。训练方面，仅在同质化普通对话上做 SFT 不能可靠提升动态场景表现，甚至可能降低。改在动态轨迹上做 SFT，单次尝试动态成功率（pass¹）提高 6.49 到 8.80 点，局部失败相对减少 23.5% 到 33.9%。一个 4B 模型由此超过 27B 基座模型，并且在普通任务上也优于普通 SFT。局限方面材料未展开讨论。",
+   "why": "它指出了用 LLM 模拟用户做评测的一个具体盲区：同质化的配合式用户会掩盖智能体的真实失败，并给出了可复用的六维用户状态、动态化基准和训练数据方案。",
+   "topics": [
+    "human-behavior",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "τ³-bench 扩展（论文 PDF）",
+     "url": "https://arxiv.org/pdf/2612.36176"
+    }
+   ],
+   "validation": "real_data",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-23T17:58:56Z"
   },
   "948975165c032795": {
    "title_zh": "AutoSimTest：多个 LLM 智能体协作自动完成小型无人机系统的仿真测试",
@@ -52508,6 +52289,28 @@
    "model": "GLM-5.3",
    "at": "2026-11-21T01:43:10Z"
   },
+  "f229fec7016564f5": {
+   "title_zh": "SWMM-ACE：面向智能体的城市排水建模环境，提交版本通过独立评估的比例远高于预定义工具流程",
+   "summary_zh": "作者为暴雨洪水管理模型 SWMM 提出了一个以智能体为中心的建模环境 SWMM-ACE，用四层智能体-计算机接口把智能体的修改意图转成一致的模型输入，并自动分析和校验各版本。在 Astlingen 排水网络的 6 个任务、11 种 LLM 配置上评测，校准成功率与预定义工具流程接近，但设计优化中通过水力目标后提交并通过独立评估的比例是 76.7% 对 9.1%。",
+   "abstract_zh": "城市排水建模软件历来是为人机交互设计的：哪些模型输入要一起调整、每次修改后要重复哪些检查，都由工程师决定。当大模型智能体接手建模任务时，这些职责在智能体和软件之间如何划分会影响任务完成的可靠性。作者提出 SWMM-ACE，一个以智能体为中心的 SWMM 建模环境。智能体通过一个智能体-计算机接口声明要修改的产流参数或排水设施，接口分四层：把这些决策翻译成一致的模型输入、分析模拟响应、比较不同模型版本、校验最终提交的版本。\n\n评测在 Astlingen 排水网络上进行，覆盖 4 种工作流、6 个任务和 11 种 LLM 配置。使用相同搜索算法时，SWMM-ACE 和预定义工具工作流在 22 次运行中分别完成 13 和 14 次成功校准，两者接近。设计优化任务里，SWMM-ACE 达到水力目标的次数少于预定义工具流程（44 次运行中 30 对 33）。但在达到目标的设计中，SWMM-ACE 有 23/30（76.7%）被提交并通过独立评估，预定义工具流程只有 3/33（9.1%）。\n\n结果表明，把工程关系和检查嵌入智能体-计算机接口，在单次模型修改会牵动多个相互依赖约束的场景下尤其有用。局限方面，材料未展开讨论。",
+   "why": "它给出了一个具体证据：让环境替智能体承担一致性和校验职责，能大幅提高提交结果通过独立评估的比例，对设计仿真工具接口给 LLM 智能体用的人有直接参考价值。",
+   "topics": [
+    "urban",
+    "framework",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文 PDF",
+     "url": "https://arxiv.org/pdf/2612.36099"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-23T17:59:15Z"
+  },
   "f22c13987bf9ec77": {
    "title_zh": "用大语言模型自动生成驾驶仿真测试场景：SAE 旗下 Mobility Engineering Technology 报道",
    "summary_zh": "这条内容只有标题，没有正文。标题显示 Mobility Engineering Technology 刊发了一篇关于用大语言模型自动生成驾驶仿真测试场景的文章，具体做法和结果无法从材料中确认。",
@@ -53951,6 +53754,15 @@
    "limits": "材料未说明。作者自己指出，审计应报告实现行为而非配置设置，暗示现有研究普遍缺这一环。",
    "reuse": "可借鉴的做法是审计用户模拟器实现出的自然度行为而非配置，以及用语言学驱动的规则式注入算法替代纯 prompting。代码和数据是否公开材料未说明。"
   },
+  "0c62694f9f92a229": {
+   "question": "LLM 作为合成调查受访者（silicon sampling）时，回答会偏向社会期许答案且多样性下降。研究推演的问题是：基于提示词的缓解方法能否在不同模型和语言间降低社会期许偏差，并恢复回答多样性。",
+   "setup": "246 名日本大学生匿名调查，从 16 个选项中选出他们认为女性吸引异性的三个最重要因素。三个 LLM（Claude Opus 5.5、GPT-5.6 Sol、Gemini 3.1 Pro Preview）作为 1000 个虚拟受访者回答同一问题，共五种提示条件，操纵 persona、提示语言（日语或英语）和选项顺序，共 39000 条回答。",
+   "method": "用 Jensen-Shannon 散度量化 LLM 回答分布与人类分布的偏离，用不同选项组合数衡量回答多样性。比较基线、第三人称改写、前言（preamble）等提示条件的效果。",
+   "findings": "人类受访者 72.0% 选了“face”，日语基线下 Claude Opus 5.5 和 GPT-5.6 Sol 只有 2.9% 和 6.8% 选它，Gemini 3.1 Pro Preview 为 59.6%。Gemini 在无 persona 时选“face”仅 2.7%，英语提示下 26.5%；男性 persona 选它 97.8%，女性 persona 仅 22.1%（人类男女分别为 74.2% 和 71.3%）。第三人称改写在六种模型-语言组合中的五种降低了散度，前言主要在日语中有效。但所有条件下不同组合数都不超过 25，人类为 107。",
+   "validation": "与 246 名日本大学生的真实调查分布直接对比，用 Jensen-Shannon 散度量化偏离，并比较回答组合数。覆盖三个模型、两种提示语言、五种提示条件，共 39000 条回答。",
+   "limits": "外观相关回答的回避程度依赖模型、persona 和提示语言。提示词缓解只能移动回答分布的中心，无法恢复多样性。作者指出 silicon sampling 的效度需同时检验中心趋势和回答多样性。",
+   "reuse": "研究设计可直接借鉴：用真实小样本人类调查作为基准分布，以 Jensen-Shannon 散度和组合数两类指标同时评估 LLM 合成受访者的中心趋势与多样性，并系统操纵 persona、提示语言和选项顺序。代码和数据未说明。"
+  },
   "0c62bc20e5192e24": {
    "question": "现成生成式 LLM 作为合成受访者会产生有偏的选择数据，导致下游计量经济学推断（如市场研究、conjoint 分析、随机实验中的处理效应估计）出现偏差，专有模型和更高推理投入都无法可靠降低这种偏差，如何解决。",
    "setup": "研究对象是用于 silicon sampling 的决策模型（System One 架构，KEV 模型），在三个模型规模上测试，训练数据为两个离散选择实验的历史受访者级选择微数据，评估在四个新领域的留出研究上进行（疫苗、营养标签、消费者权益、AI），未说明具体智能体数量与环境设定。",
@@ -54815,6 +54627,15 @@
    "limits": "平均准确率或目标群体准确率的提升不一定带来更大的 representational equality；不平等的模拟可能在下游应用中复制或放大社会偏见。",
    "reuse": "两条干预路径（contextual adaptation 与 parametric modification）的具体做法可作为设计更平等 LLM 仿真的参考；代码和数据是否公开未说明。"
   },
+  "2a369fab4f1c333c": {
+   "question": "推演如何自动化兵棋推演中检验行动方案（course of action）的环节，让 AI 扮演有思考能力的敌方力量来测试指挥官的方案。",
+   "setup": "智能体为语言模型扮演的敌对指挥官，输入条令、情报报告和指挥官意图的纯文本。环境为兵棋推演，结合地理空间推理把计划落在真实地形而非抽象网格。指挥结构分两级：高级指挥官定意图，下级指挥官为单个单位做计划。推演层级未超过排级（platoon level）。",
+   "method": "语言模型读取条令文本后在推演中作为敌军行动，行为反映所读部队的条令特征，每一步行动都附带模型引用的条令条款。地理空间推理和两级指挥结构使这套方法可用。",
+   "findings": "文章综述了这些进展，基准测试暴露了若干作战层面的弱点，并用内部测试平台展示条令输入如何塑造生成的 AI 指挥官。具体数字未说明。",
+   "validation": "用基准测试（benchmarking）暴露作战弱点，并用内部测试平台（internal testbed）观察条令输入对 AI 指挥官的影响。与真实数据或人类对比的具体方式和误差未说明。",
+   "limits": "推演规模未超过排级（Nothing above platoon level has been run），更大层级单位的行为未验证。",
+   "reuse": "语言模型加条令文本生成敌军行为、每步行动引用条令条款、地理空间推理、两级指挥结构这套方法设计可借鉴。代码和数据未说明。"
+  },
   "2a7c337d3195182a": {
    "question": "历史社会仿真里 LLM 的随机性导致多轮运行无法精确复现，商业托管环境又控制不了底层服务器参数，论文要解决这个可复现性问题。",
    "setup": "本地运行，temperature 设为 0，每次调用前干净地重载模型，用 SHA-256 哈希验证产物完全一致。智能体框架把 LLM 接到基于 Theory of Mind（心智理论）和 Cognitive Archaeology（认知考古学）的 Agent-Based Modelling（ABM，基于智能体建模）流水线上。测试了 4B 到 31B 参数的七种模型配置，并与消融基线对比。",
@@ -55129,6 +54950,15 @@
    "validation": "未说明",
    "limits": "材料未说明具体局限，仅提到传统事后分析和规则式 ABM 难以刻画人类行为复杂性作为动机。",
    "reuse": "未说明（材料未提及公开代码或数据）"
+  },
+  "3521b7a6e4fc1459": {
+   "question": "LLM 游戏智能体从失败中反思时，看似合理的解释可能误判真正导致损失的决策，把误导性经验写进记忆。作者要解决如何让反思有依据、只保留有价值的经验。",
+   "setup": "在 Goefspiel-4、Liars' Dice 和 GuanDan 三个卡牌/骰子游戏上评估，智能体是 LLM 驱动的规则型游戏程序，通过共同进化搜索改进代码。具体 LLM 型号和时间尺度未说明。",
+   "method": "提出 DCB 记忆机制，用反事实重模拟（counterfactual re-simulation）定位高代价决策，把每条经验转成候选代码补丁，再与不含该经验的重写版本对比，衡量其超出单纯代码重写的增量价值，据此决定经验的保留与复用。",
+   "findings": "DCB 在 Liars' Dice 上显著提升 best-program 分数。在 GuanDan 上，共同进化主线产出的启发式智能体击败全部十个比赛 bot，在 Botzone 排名第七。",
+   "validation": "每条经验通过与“无该经验重写版”的对比评估增量价值，属于消融式验证；未说明与真实人类玩家或外部基准的对比。",
+   "limits": "未说明。",
+   "reuse": "DCB 的经验门控机制和反事实重模拟方法可直接借鉴，用于 LLM 智能体的记忆管理。代码和数据是否开源未说明。"
   },
   "359ffdb00118fb7c": {
    "question": "LLM 能否有效促进亲环境行为（PEB），以及用 LLM 模拟人类来预评估这类说服干预是否可靠。",
@@ -56065,6 +55895,15 @@
    "validation": "未说明（材料提到需要更严格的基于行动的评估框架，但未给出具体验证数据）。",
    "limits": "GPT-4 依赖浅层统计关联而非真推理，难以处理复杂社会互动并生成连贯因果效应，现有关于 LLM 涌现类 ToM 能力的说法受到质疑。",
    "reuse": "未说明（材料未提及公开的代码或数据）。"
+  },
+  "55530f586a87a20a": {
+   "question": "评估大语言模型在长对话中提供情感支持的能力。现有基准多依赖少于十轮的短对话，难以捕捉真实情感支持的复杂性。",
+   "setup": "EmoLongBench 是一个动态基准，每个会话最多支持 120 轮多轮交互。包含一个基于人物档案（profile-grounded）的用户模拟器，能保持人设一致性、实现渐进式自我披露，并根据支持者行为动态更新用户状态。",
+   "method": "构建长程多轮交互基准，配合 profile-grounded 用户模拟器，模拟用户状态随对话动态变化。",
+   "findings": "大量实验显示，大多数被评估模型随着对话推进提供的以人为中心的支持（person-centered support）减少，各模型在维持参与度和适应用户反馈方面差异明显。",
+   "validation": "未说明（材料仅提及 extensive experiments，未给出与真实数据或人类的对比细节）。",
+   "limits": "未说明。",
+   "reuse": "代码开源在 https://github.com/DZP-Intelligence/EmoLongBench。"
   },
   "563e5eb689c5c0c5": {
    "question": "解决 LLM 多智能体仿真中，全量仿真调用次数随人口规模和轮数线性增长、成本过高的问题，让千万级人口的多轮社会仿真变得可行。",
@@ -57254,6 +57093,15 @@
    "limits": "未说明。",
    "reuse": "可借鉴的方法包括 GAN 式对抗训练流程、基于关键信息的提示策略，以及把语法与情绪线索作为合成内容判别指标的做法，代码与数据未说明。"
   },
+  "7e917938cbdf08ad": {
+   "question": "推演在线人群对谣言的反应：现有 LLM 社会仿真器在复现真实谣言事件中怀疑评论从低到高的雪球式增长时表现如何，以及如何让仿真更贴近真实用户行为。",
+   "setup": "材料未说明智能体具体数量和环境细节。仿真对象是真实谣言事件中的在线用户群体，对比对象包括给定 profile 的 LLM、读取过往评论的 LLM，以及 HabitusSim（LLM 智能体）。时间尺度为跨事件的多次谣言事件。",
+   "method": "HabitusSim 从用户过去的事件中学习每个用户的 habitus（持久行为倾向），以 soft tokens 形式输入 LLM 智能体，并按观测到的群体怀疑率对智能体做校准。",
+   "findings": "给定 profile 的 LLM 会抹平 habitual skeptics 与其他用户之间的怀疑差距，读取过往评论的 LLM 则把差距漫画化；仿真人群怀疑得太早，官方帖子进入信息流后要么压低雪球要么过冲。HabitusSim 在留出事件上以轨迹误差 0.165 对 0.276 胜过 LLM-agent 和前沿仿真器，七项人群指标全部领先，且把怀疑分配到正确的智能体上。替换掉最怀疑的 5% 智能体会降低群体怀疑，随机替换 5% 则不会；替换 10% 时未被动过的智能体怀疑率降低 6.7%。",
+   "validation": "在留出事件（held-out events）上与 LLM-agent 和前沿仿真器对比，七项人群指标全部更优，轨迹误差 0.165 对 0.276；另有替换最怀疑智能体的干预实验验证怀疑确实落在对应智能体上。",
+   "limits": "材料未说明。",
+   "reuse": "HabitusSim 的方法：从历史事件学习用户 habitus、以 soft tokens 注入 LLM 智能体、按观测群体怀疑率校准。代码和数据未说明。"
+  },
   "7eedae3ee3b085c0": {
    "question": "用 LLM 做城市交叉口的交通控制器，替代传统分散的信号控制流程，实时给出让行、减速、停车等指令",
    "setup": "仿真多车道四路交叉口场景，生成详细数据集，用 Python 仿真作为 ground truth；评估了 GPT-mini、Gemini 和 Llama 三个模型作为控制器",
@@ -57955,6 +57803,15 @@
    "validation": "与真实用户在 τ-bench 上对比反应一致性（93.2 vs 93.5），并在 23 个任务的 SOUL-Index 上与各前沿模型排名比较。材料未说明其他消融细节。",
    "limits": "材料未说明。",
    "reuse": "作者开放了全部产物，包括 OdysSim 语料库、SOUL 分类体系、SOUL-Index 基准和 8B OSim 模型。"
+  },
+  "944267a54d6deae3": {
+   "question": "现有 tool-calling 基准用 LLM 模拟器把用户行为同质化为全程配合的对话，且只按最终结果评判，掩盖了真实用户会提出质疑、暂缓批准、修改约束、要求验证时智能体的真实失败。论文要建立基于真实人机对话的用户动态模拟与逐轮评估方法。",
+   "setup": "以真实人机对话为基础，形式化一个六维用户交互状态；在 τ³-bench 上加入七种固定目标的用户动态（user dynamics），测试五个智能体。未说明具体模型规模与对话轮数。",
+   "method": "提出六维用户交互状态，统一动态用户模拟和逐轮（turn-level）评估；用动态轨迹做 SFT 训练，与仅用同质化普通对话训练对比。",
+   "findings": "加入七种用户动态后，五个智能体的任务成功率下降 7.97–14.95 个百分点。逐轮评估揭示任务成功假象：71.0–91.8% 的成功动态运行中至少含一次局部失败。仅用同质化对话做 SFT 不能可靠提升动态表现，甚至可能降低；用动态轨迹做 SFT 使单次动态成功率（pass¹）提高 6.49–8.80 点，局部失败相对减少 23.5–33.9%。4B 模型由此超过 base 27B 模型，且在普通任务上也优于普通 SFT。",
+   "validation": "用户交互状态以真实人机对话为依据（human-grounded），并与仅用同质化对话训练的 SFT 做了对比实验。未说明与真实用户行为的定量误差对比或消融细节。",
+   "limits": "未说明。材料提到同质化模拟器会掩盖失败、最终结果不足以反映中间失败，属于动机而非本文方法的局限。",
+   "reuse": "六维用户交互状态的形式化、七种固定目标用户动态的构造方式、动态轨迹 SFT 训练流程，以及逐轮评估方法。未说明是否开源代码或数据。"
   },
   "948975165c032795": {
    "question": "小型无人机系统（sUAS）的仿真测试流程目前基本靠手工完成：开发者要自己设计测试场景、搭建仿真环境、接入被测系统（SuT）、编写任务计划、收集分析结果，难以覆盖恶劣天气（风、雾）、山地或城市地形、监视跟踪等多样场景。AutoSimTest 要推演的是用 LLM 智能体协作把这套流程自动化。",
@@ -61070,6 +60927,15 @@
    "limits": "作者自己说明 reason states 本身不能识别自然因果效应，只提供仿真器理由与人类证据是否对齐的可解释检验。样本小、品类单一。",
    "reuse": "可复用的是这套审计框架：把开放式理由编码为带符号 reason states，在固定描述符和处理的条件下对比仿真理由与人类理由的预测力和对齐度。代码和数据未说明是否公开。"
   },
+  "f229fec7016564f5": {
+   "question": "LLM 智能体接手城市排水建模任务时，智能体与软件之间如何分工会影响任务完成的可靠性，SWMM-ACE 探讨把工程关系和检查机制放进智能体-计算机接口能否提升可靠性。",
+   "setup": "在 Astlingen 排水网络上评估了四种工作流、六项任务和 11 种 LLM 配置。智能体通过一个四层接口指定径流参数或排水设施的修改意图，接口负责把这些决策转成一致的模型输入、分析模拟响应、比较不同模型版本并校验待提交版本。",
+   "method": "提出以智能体为中心的建模环境 SWMM-ACE，核心是四层 agent-computer 接口，把工程关系和检查机制内嵌到接口中，由接口而非智能体承担输入一致性、版本比较和提交前校验。",
+   "findings": "使用相同搜索算法时，SWMM-ACE 与预定义工具工作流在 22 次运行中分别完成 13 和 14 次成功校准。设计优化任务中 SWMM-ACE 达到水力目标的次数更少（44 次运行中 30 对 33），但在达标设计里，SWMM-ACE 有 23/30（76.7%）被提交并通过独立评估，预定义工具只有 3/33（9.1%）。",
+   "validation": "与使用预定义工具的工作流在相同搜索算法下对比，结果通过独立评估确认，共覆盖六项任务、11 种 LLM 配置。",
+   "limits": "未说明。",
+   "reuse": "SWMM-ACE 的四层 agent-computer 接口设计思路可直接借鉴，尤其是把工程关系和检查机制嵌入接口的做法，适用于单次模型修改会牵动多个相互依赖约束的场景。"
+  },
   "f23f3f241ac47b98": {
    "question": "检验一个常被默认的假设：LLM 智能体在意见动力学实验中的行为完全由 prompt 决定。作者推演多个 LLM 智能体就一个有争议的政策议题反复讨论，看立场会不会漂移。",
    "setup": "六个 LLM 作为智能体，带固定人设（committed personas），就一个争议政策议题进行多轮讨论；立场用独立于动力学模型的固定心理测量工具量化；还测试了人口翻倍、轮数加倍和第二个议题。",
@@ -61519,10 +61385,10 @@
   ],
   "00da88d06d38246b": [
    "13a0c3ba04fb07c9",
+   "2a369fab4f1c333c",
    "6e7e908a03c9b4d0",
    "a143f272725d55c7",
-   "4f3478ffa33165fa",
-   "865095d9af647288"
+   "4f3478ffa33165fa"
   ],
   "00ea8f9ea2f21b5d": [
    "d92930fcc996cf26",
@@ -61563,8 +61429,8 @@
    "3314461fbb1f6834",
    "4be2ddb84408c0d9",
    "d509fd896ab437cf",
-   "3506bb1bd75fa315",
-   "683312c695b48d5d"
+   "944267a54d6deae3",
+   "3506bb1bd75fa315"
   ],
   "02810f49d1f1f23a": [
    "960c320a15656b5d",
@@ -61832,6 +61698,13 @@
    "c9b413341b8399d5",
    "fc1180f0851654b3"
   ],
+  "0c62694f9f92a229": [
+   "5c674a806a042351",
+   "37ceeabda38f73d0",
+   "cb6229cd294bf5b8",
+   "5aedb5cd1c2bb28c",
+   "1ac2d5bc00227f6a"
+  ],
   "0c62bc20e5192e24": [
    "909cf98459a6c189",
    "fe57e8b5ade2c0ca",
@@ -61878,8 +61751,8 @@
    "2ad3f59f9bf9c34f",
    "04ec9875fe98aa04",
    "1413a4ddc72a2582",
-   "0fc6fd9e1ddf0bb2",
-   "a325dd6e0ced6f34"
+   "7e917938cbdf08ad",
+   "0fc6fd9e1ddf0bb2"
   ],
   "0fc6fd9e1ddf0bb2": [
    "0541b4d3134738d8",
@@ -62002,10 +61875,10 @@
   ],
   "13a0c3ba04fb07c9": [
    "00da88d06d38246b",
+   "2a369fab4f1c333c",
    "3c963032cb39ba26",
    "6e7e908a03c9b4d0",
-   "a143f272725d55c7",
-   "27586cc6f39d01bf"
+   "a143f272725d55c7"
   ],
   "1413a4ddc72a2582": [
    "b98fd10f807d82f2",
@@ -62324,10 +62197,10 @@
   ],
   "20c65377ad84dad8": [
    "3c963032cb39ba26",
+   "2a369fab4f1c333c",
    "42e3321c3032dfca",
    "e329687194d79e0a",
-   "43b0bd381c573db7",
-   "6b628469eeea4c7d"
+   "43b0bd381c573db7"
   ],
   "20c9449be10622d2": [
    "31fde3164d228b7c",
@@ -62512,11 +62385,11 @@
    "93830379823a1268"
   ],
   "27586cc6f39d01bf": [
+   "2a369fab4f1c333c",
    "8045aa5102870e05",
    "6e7e908a03c9b4d0",
    "13a0c3ba04fb07c9",
-   "3c963032cb39ba26",
-   "979b0111a3cd4e96"
+   "3c963032cb39ba26"
   ],
   "277505ef833dfd66": [
    "1f2084c00375fe51",
@@ -62573,6 +62446,13 @@
    "a01788b2fa92731b",
    "f51b1a25cbc11509",
    "ed60a97cf8c262a7"
+  ],
+  "2a369fab4f1c333c": [
+   "3c963032cb39ba26",
+   "13a0c3ba04fb07c9",
+   "8045aa5102870e05",
+   "27586cc6f39d01bf",
+   "00da88d06d38246b"
   ],
   "2a7c337d3195182a": [
    "80469b978b756760",
@@ -62701,11 +62581,11 @@
    "bf7b99438672f6b8"
   ],
   "2f7e331e267d6d77": [
+   "2a369fab4f1c333c",
    "6e7e908a03c9b4d0",
    "13a0c3ba04fb07c9",
    "3c963032cb39ba26",
-   "8045aa5102870e05",
-   "af23aee867d82d9d"
+   "8045aa5102870e05"
   ],
   "2f8b67e3b7616708": [
    "3b4f92832d18160f",
@@ -62860,6 +62740,13 @@
    "f4dcc7503327c052",
    "b41cc1d199c45efc",
    "c15926900741d563"
+  ],
+  "3521b7a6e4fc1459": [
+   "9b3a113a53bfffb1",
+   "ef1fba0c494d4d22",
+   "5a90bf61fac82f10",
+   "6af879439337f5d5",
+   "1e96458cce8597a5"
   ],
   "359ffdb00118fb7c": [
    "ee0c7cde2128367e",
@@ -63017,10 +62904,10 @@
   ],
   "3c963032cb39ba26": [
    "8045aa5102870e05",
+   "2a369fab4f1c333c",
    "ef6896c9ba5f0dcd",
    "13a0c3ba04fb07c9",
-   "6e7e908a03c9b4d0",
-   "af23aee867d82d9d"
+   "6e7e908a03c9b4d0"
   ],
   "3cbcf6022a9093ab": [
    "3693489937970375",
@@ -63244,7 +63131,7 @@
    "00da88d06d38246b",
    "3c963032cb39ba26",
    "20c65377ad84dad8",
-   "90d59ad88cb08ab4"
+   "2a369fab4f1c333c"
   ],
   "436a3b350c536cc1": [
    "18e57d3f4a25e11c",
@@ -63326,9 +63213,9 @@
   "470728d15e4847e8": [
    "c3808aacf816453d",
    "98deb96c6c2a1194",
+   "944267a54d6deae3",
    "482c787f6a942b2d",
-   "de1c64e7e93f5d82",
-   "3c096beab19bc742"
+   "de1c64e7e93f5d82"
   ],
   "4751ecf297a616b0": [
    "5ea45868345c2dad",
@@ -63361,9 +63248,9 @@
   "49cd6dfdad394a02": [
    "1728a397ee3eeb8c",
    "cd177b8645612a0e",
+   "0c62694f9f92a229",
    "5a913b506f75dfba",
-   "67a8c4f27cf53904",
-   "1146fe24388c1baa"
+   "67a8c4f27cf53904"
   ],
   "49ed99001b9bec92": [
    "f04285849dcf3cb2",
@@ -63572,8 +63459,8 @@
    "979b0111a3cd4e96",
    "13a0c3ba04fb07c9",
    "55bd82550e27be73",
-   "367ac758ecfef5ec",
-   "00da88d06d38246b"
+   "2a369fab4f1c333c",
+   "367ac758ecfef5ec"
   ],
   "4f3f0ec482f63826": [
    "8d9a67c180135d02",
@@ -63594,7 +63481,7 @@
    "e62663c24c5cbe47",
    "026607611efdcaa8",
    "a4ed1dfafff3f816",
-   "41eb86fc12b0f0e8"
+   "944267a54d6deae3"
   ],
   "4ffb0b30102d6038": [
    "5f1635be7ca5efe7",
@@ -63791,6 +63678,13 @@
    "b779dd73e7ae4534",
    "1bb3936b158dde39",
    "f23f3f241ac47b98"
+  ],
+  "55530f586a87a20a": [
+   "9118441302b6edff",
+   "8a40abdadfe1e5c3",
+   "1f2084c00375fe51",
+   "2ad3f59f9bf9c34f",
+   "3f42c133d5d0291f"
   ],
   "55bd82550e27be73": [
    "367ac758ecfef5ec",
@@ -64068,9 +63962,9 @@
   "61b12aa14f6ed0b8": [
    "752ce991dc5562e0",
    "29a1de3b43f527d5",
+   "944267a54d6deae3",
    "afa2cc5c72af1d76",
-   "f04285849dcf3cb2",
-   "d509fd896ab437cf"
+   "f04285849dcf3cb2"
   ],
   "61ceb6376b1ec092": [
    "3c32ca0a17b73697",
@@ -64123,10 +64017,10 @@
   ],
   "6444f774fc995eff": [
    "05b34358031c0070",
+   "944267a54d6deae3",
    "65b2b307699344f2",
    "5841c527683b9974",
-   "482c787f6a942b2d",
-   "d509fd896ab437cf"
+   "482c787f6a942b2d"
   ],
   "64ba320ff86d757a": [
    "8ad5220a89a9bd3a",
@@ -64334,9 +64228,9 @@
   "6af879439337f5d5": [
    "aa8e964eeccef16d",
    "21a916e5f77a85a5",
+   "3521b7a6e4fc1459",
    "056049c248a6ef9d",
-   "bf7b99438672f6b8",
-   "53b605b3df0308b7"
+   "bf7b99438672f6b8"
   ],
   "6b628469eeea4c7d": [
    "32ab069b240695ab",
@@ -64424,10 +64318,10 @@
   ],
   "6e7e908a03c9b4d0": [
    "13a0c3ba04fb07c9",
+   "2a369fab4f1c333c",
    "90d59ad88cb08ab4",
    "27586cc6f39d01bf",
-   "00da88d06d38246b",
-   "3c963032cb39ba26"
+   "00da88d06d38246b"
   ],
   "6eeaceb0ac81243d": [
    "a4ed1dfafff3f816",
@@ -64863,6 +64757,13 @@
    "9755cd21fabb05ab",
    "a8f1b664902247e4"
   ],
+  "7e917938cbdf08ad": [
+   "836a4191a63b4fea",
+   "80469b978b756760",
+   "8ad5220a89a9bd3a",
+   "25e24a63821a39cb",
+   "0f7dc95c65968084"
+  ],
   "7eedae3ee3b085c0": [
    "ec67226e90f076de",
    "3dccb41c2cc4ab54",
@@ -64921,10 +64822,10 @@
   ],
   "8045aa5102870e05": [
    "3c963032cb39ba26",
+   "2a369fab4f1c333c",
    "27586cc6f39d01bf",
    "979b0111a3cd4e96",
-   "6e7e908a03c9b4d0",
-   "13a0c3ba04fb07c9"
+   "6e7e908a03c9b4d0"
   ],
   "80469b978b756760": [
    "ea45479b566e851a",
@@ -65125,9 +65026,9 @@
   "88d4bd38c0b9feb3": [
    "b73647dc4bc61749",
    "6faa3fc99118a25c",
+   "944267a54d6deae3",
    "65a6177cefba9d11",
-   "3314461fbb1f6834",
-   "0e9de469b0948ab1"
+   "3314461fbb1f6834"
   ],
   "88d84db85dd4ea17": [
    "f4dcc7503327c052",
@@ -65300,9 +65201,9 @@
   "8e3f54a6d8f726d2": [
    "aeca006546bc4198",
    "ef61df5eb8c64c07",
+   "944267a54d6deae3",
    "551842910b5fbf4b",
-   "d509fd896ab437cf",
-   "8518e446044bad12"
+   "d509fd896ab437cf"
   ],
   "8e5d8a17cf8cbd9f": [
    "a4b1c87ebdc54e86",
@@ -65397,10 +65298,10 @@
   ],
   "9118441302b6edff": [
    "cdaff7db1b0526dc",
+   "55530f586a87a20a",
    "1185b77e483bd667",
    "d509fd896ab437cf",
-   "e90a112adb83b530",
-   "697acf0a52c6dd5e"
+   "e90a112adb83b530"
   ],
   "91403e38602c1d0b": [
    "95e33ecfe0ac0232",
@@ -65464,6 +65365,13 @@
    "697acf0a52c6dd5e",
    "f207c43561f2124b",
    "ae8822a42f91d324"
+  ],
+  "944267a54d6deae3": [
+   "3314461fbb1f6834",
+   "470728d15e4847e8",
+   "c3808aacf816453d",
+   "88d4bd38c0b9feb3",
+   "65a6177cefba9d11"
   ],
   "948975165c032795": [
    "f124886f790e661d",
@@ -65573,9 +65481,9 @@
   "96b55961c3fa70d8": [
    "6e7e908a03c9b4d0",
    "13a0c3ba04fb07c9",
+   "2a369fab4f1c333c",
    "979b0111a3cd4e96",
-   "4f3478ffa33165fa",
-   "3c963032cb39ba26"
+   "4f3478ffa33165fa"
   ],
   "970f99305e120c72": [
    "a117eac2d4c4b1fb",
@@ -65634,11 +65542,11 @@
    "9947314626cf5e94"
   ],
   "979b0111a3cd4e96": [
+   "2a369fab4f1c333c",
    "43b0bd381c573db7",
    "4f3478ffa33165fa",
    "3c963032cb39ba26",
-   "8045aa5102870e05",
-   "32ab069b240695ab"
+   "8045aa5102870e05"
   ],
   "97d20f0e1995d57f": [
    "64ba320ff86d757a",
@@ -65802,11 +65710,11 @@
    "6052a20540fdca38"
   ],
   "9b3a113a53bfffb1": [
+   "3521b7a6e4fc1459",
    "8610b5b796c6e117",
    "a690c1c7cb0107d6",
    "9057cd3a1f1c9de5",
-   "c97630a3b46c30b7",
-   "65a6177cefba9d11"
+   "c97630a3b46c30b7"
   ],
   "9b65454511cb7536": [
    "5a90bf61fac82f10",
@@ -66009,7 +65917,7 @@
    "979b0111a3cd4e96",
    "00da88d06d38246b",
    "6e7e908a03c9b4d0",
-   "8045aa5102870e05"
+   "2a369fab4f1c333c"
   ],
   "a19bf5b7231a2d8c": [
    "1413a4ddc72a2582",
@@ -66348,9 +66256,9 @@
   "ae5f160a3b7bf44f": [
    "67a8c4f27cf53904",
    "f941a1a14faa0113",
+   "0c62694f9f92a229",
    "05b34358031c0070",
-   "39b497b33ba98095",
-   "470728d15e4847e8"
+   "39b497b33ba98095"
   ],
   "ae8822a42f91d324": [
    "ee0c7cde2128367e",
@@ -66532,7 +66440,7 @@
    "3c963032cb39ba26",
    "6e7e908a03c9b4d0",
    "979b0111a3cd4e96",
-   "8045aa5102870e05"
+   "2a369fab4f1c333c"
   ],
   "b3871885fa350a70": [
    "27405ec7b8b6053c",
@@ -67446,10 +67354,10 @@
   ],
   "d5521539f928ab61": [
    "26cf1ab046ac0375",
+   "2a369fab4f1c333c",
    "ccf0e1c839b42618",
    "6e7e908a03c9b4d0",
-   "e329687194d79e0a",
-   "d4af3c3d677f5295"
+   "e329687194d79e0a"
   ],
   "d579b2c009323c05": [
    "aae474bd8a2d4565",
@@ -67622,9 +67530,9 @@
   "db83adb19c3dac72": [
    "4a9036644eac9d36",
    "ef6896c9ba5f0dcd",
+   "2a369fab4f1c333c",
    "dffe5b6218143f26",
-   "af23aee867d82d9d",
-   "187e7616f25666c9"
+   "af23aee867d82d9d"
   ],
   "dbc161157636202c": [
    "9c4e7d91600a5cfc",
@@ -67831,10 +67739,10 @@
   ],
   "e329687194d79e0a": [
    "3c963032cb39ba26",
+   "2a369fab4f1c333c",
    "9abfee5a01f3dabf",
    "27586cc6f39d01bf",
-   "13a0c3ba04fb07c9",
-   "f124886f790e661d"
+   "13a0c3ba04fb07c9"
   ],
   "e330d7ac8c0ab8d0": [
    "b9226356760a196a",
@@ -67973,8 +67881,8 @@
    "de1c64e7e93f5d82",
    "470728d15e4847e8",
    "3314461fbb1f6834",
-   "afa2cc5c72af1d76",
-   "1f2084c00375fe51"
+   "944267a54d6deae3",
+   "afa2cc5c72af1d76"
   ],
   "e9b4f62a38c35c8e": [
    "277505ef833dfd66",
@@ -68277,6 +68185,13 @@
    "697acf0a52c6dd5e",
    "9c4e7d91600a5cfc"
   ],
+  "f229fec7016564f5": [
+   "f88b32686a7aa762",
+   "6b987741a5287104",
+   "209cd4cf1b6a1f41",
+   "26cf1ab046ac0375",
+   "b26520b5a9125200"
+  ],
   "f22c13987bf9ec77": [
    "097be1c351b00ee3",
    "50d86d7ce623d9b1",
@@ -68455,9 +68370,9 @@
   "f88b32686a7aa762": [
    "1244abc79f2a8731",
    "b9c72c3f634fd94b",
+   "f229fec7016564f5",
    "75aeec2a61b44c0e",
-   "6a0e10d4cd044515",
-   "4d814ad9f2097257"
+   "6a0e10d4cd044515"
   ],
   "f89e61b266b78ea2": [
    "d63f03e2dcb1fcf4",
@@ -68541,7 +68456,7 @@
    "22549d09f11263fb",
    "6e7e908a03c9b4d0",
    "27586cc6f39d01bf",
-   "9057cd3a1f1c9de5"
+   "3521b7a6e4fc1459"
   ],
   "fca4351615a523ee": [
    "b0518dd9386e624b",
@@ -68624,6 +68539,24 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-23",
+    "label": "12 月 23 日日报",
+    "markdown": "## 舆论仿真的个体习性校准，与用条令扮演敌军的 AI 指挥官\n\n这期集中在 LLM 仿真的可信度上：模拟用户、模拟受访者、模拟敌军，都有人拿真实数据做了对照，发现的偏差很具体。另一条线是给智能体配基础设施，排水建模和长对话情感支持都出现了环境替智能体承担校验职责的设计。\n\n### 今日必读\n\n- HabitusSim 指出 LLM 舆论仿真的两种常见做法各有系统性偏差：给定用户画像会抹平惯常怀疑者与其他人的差异，读历史评论则会夸大这种差异。它从过去事件学出每个用户的习性，以软 token 注入智能体并按观测到的群体怀疑率校准，留出事件上七项人群指标全部优于基线，轨迹误差 0.165 对 0.276。[来源](https://arxiv.org/abs/2612.36631)\n- 一篇兵棋推演论文让语言模型读取条令、情报报告和指挥官意图，在兵棋中扮演一支行为符合条令特点的敌军，每步行动都引用条令条款。作者用内部测试床展示条令输入如何塑造 AI 指挥官，目前只跑到排级，这个规模边界本身就有参考价值。[来源](https://arxiv.org/abs/2612.35591)\n- 有人用真实人机对话归纳出六维用户交互状态，把七种固定目标的用户动态加入 τ³-bench，五个智能体的任务成功率下降 7.97 到 14.95 个百分点。轮级评测发现 71.0% 到 91.8% 的成功对话里至少有一次局部失败，说明同质化的配合式用户会掩盖真实失败。改用动态轨迹做 SFT 后 pass¹ 提高 6.49 到 8.80 点，4B 模型超过 27B 基座。[来源](https://arxiv.org/abs/2612.36176)\n\n### 学术前沿\n\n- 硅采样调查的反例：三个大模型以 1000 个虚拟受访者身份回答日本大学生的匿名问卷，普遍回避真人最常选的“脸”这一选项。提示词干预能拉近分布中心，但答案组合数最多 25 种，真人有 107 种，多样性修不回来。做合成样本校准的人需要把多样性当单独的验证维度。[来源](https://arxiv.org/abs/2612.36546)\n- DCB 记忆机制把 LLM 游戏智能体的反思建立在程序执行之上：用反事实重放找出代价高的决策，把每条经验转成候选代码补丁，再和不含该经验的重写版本对比，用证据决定是否保留。在 GuanDan 上，协同进化产出的启发式智能体击败全部十个比赛机器人，Botzone 排名第七。[来源](https://arxiv.org/abs/2612.36782)\n- SWMM-ACE 为暴雨洪水管理模型提供以智能体为中心的建模环境，用四层智能体-计算机接口把修改意图转成一致的模型输入并自动校验。在 Astlingen 网络 6 个任务、11 种 LLM 配置上，校准成功率与预定义工具流程接近，但设计优化中通过水力目标后提交并通过独立评估的比例是 76.7% 对 9.1%。[来源](https://arxiv.org/abs/2612.36099)\n- EmoLongBench 评测大模型长程情感支持，单次对话最多 120 轮，配套的用户模拟器能保持人格一致、逐步透露信息并根据支持者行为动态更新状态。实验发现多数模型随着对话推进提供的以人为中心的支持反而变少。[来源](https://arxiv.org/abs/2612.36213)\n\n### 方法动向\n\n- 个体习性正在取代静态画像。HabitusSim 从历史行为学出个体习性再按群体统计校准，τ³-bench 那篇用真实对话归纳用户状态，都在把“用户是谁”从一段描述文字变成可学习、可校准的动态对象。\n- 反思式记忆开始接受程序级验证。DCB 用反事实重放和补丁对照来过滤 LLM 反思产出的经验，直接回应了反思式记忆里建议不可靠的问题。\n- 环境替智能体承担校验职责。SWMM-ACE 的接口自动分析和校验各版本，提交通过率从 9.1% 提到 76.7%，这个分工值得做仿真工具接口的人参考。\n\n### 可复用资源\n\n- EmoLongBench，长对话情感支持动态基准及用户模拟器 [GitHub](https://github.com/DZP-Intelligence/EmoLongBench)",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "7e917938cbdf08ad",
+     "2a369fab4f1c333c",
+     "944267a54d6deae3",
+     "0c62694f9f92a229",
+     "3521b7a6e4fc1459",
+     "f229fec7016564f5",
+     "55530f586a87a20a",
+     "d4af3c3d677f5295"
+    ],
+    "created": "2026-12-23T17:59:36Z"
+   },
    {
     "key": "2026-12-22",
     "label": "12 月 22 日日报",

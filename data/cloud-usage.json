@@ -25119,6 +25119,206 @@
    "completion": 0,
    "reasoning": 0,
    "credits": 4e-05
+  },
+  {
+   "at": "2026-12-23T17:58:28Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 4492,
+   "cached": 0,
+   "completion": 1253,
+   "reasoning": 0,
+   "credits": 0.19008
+  },
+  {
+   "at": "2026-12-23T17:58:32Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 3547,
+   "cached": 0,
+   "completion": 563,
+   "reasoning": 0,
+   "credits": 0.11598
+  },
+  {
+   "at": "2026-12-23T17:58:34Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 2527,
+   "cached": 0,
+   "completion": 222,
+   "reasoning": 0,
+   "credits": 0.0683
+  },
+  {
+   "at": "2026-12-23T17:58:36Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 1442,
+   "cached": 0,
+   "completion": 62,
+   "reasoning": 0,
+   "credits": 0.1014
+  },
+  {
+   "at": "2026-12-23T17:58:43Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1804,
+   "cached": 0,
+   "completion": 532,
+   "reasoning": 0,
+   "credits": 0.58656
+  },
+  {
+   "at": "2026-12-23T17:58:49Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1747,
+   "cached": 0,
+   "completion": 450,
+   "reasoning": 5,
+   "credits": 0.53152
+  },
+  {
+   "at": "2026-12-23T17:58:56Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1870,
+   "cached": 1024,
+   "completion": 562,
+   "reasoning": 0,
+   "credits": 0.49104
+  },
+  {
+   "at": "2026-12-23T17:59:03Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1983,
+   "cached": 1024,
+   "completion": 583,
+   "reasoning": 0,
+   "credits": 0.52088
+  },
+  {
+   "at": "2026-12-23T17:59:09Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1801,
+   "cached": 1024,
+   "completion": 505,
+   "reasoning": 0,
+   "credits": 0.44808
+  },
+  {
+   "at": "2026-12-23T17:59:15Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1860,
+   "cached": 1024,
+   "completion": 564,
+   "reasoning": 0,
+   "credits": 0.49056
+  },
+  {
+   "at": "2026-12-23T17:59:21Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1793,
+   "cached": 1024,
+   "completion": 396,
+   "reasoning": 0,
+   "credits": 0.38576
+  },
+  {
+   "at": "2026-12-23T17:59:22Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 1003,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 0.0005
+  },
+  {
+   "at": "2026-12-23T17:59:36Z",
+   "model": "GLM-5.3",
+   "purpose": "digest-daily",
+   "prompt": 3037,
+   "cached": 0,
+   "completion": 1106,
+   "reasoning": 58,
+   "credits": 1.10528
+  },
+  {
+   "at": "2026-12-23T17:59:42Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1137,
+   "cached": 0,
+   "completion": 424,
+   "reasoning": 0,
+   "credits": 0.41936
+  },
+  {
+   "at": "2026-12-23T17:59:46Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1104,
+   "cached": 0,
+   "completion": 334,
+   "reasoning": 0,
+   "credits": 0.36368
+  },
+  {
+   "at": "2026-12-23T17:59:52Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1205,
+   "cached": 512,
+   "completion": 438,
+   "reasoning": 0,
+   "credits": 0.37664
+  },
+  {
+   "at": "2026-12-23T17:59:57Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1332,
+   "cached": 512,
+   "completion": 517,
+   "reasoning": 0,
+   "credits": 0.4412
+  },
+  {
+   "at": "2026-12-23T18:00:02Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1131,
+   "cached": 512,
+   "completion": 312,
+   "reasoning": 0,
+   "credits": 0.29424
+  },
+  {
+   "at": "2026-12-23T18:00:07Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1192,
+   "cached": 512,
+   "completion": 380,
+   "reasoning": 0,
+   "credits": 0.34208
+  },
+  {
+   "at": "2026-12-23T18:00:10Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1110,
+   "cached": 512,
+   "completion": 218,
+   "reasoning": 0,
+   "credits": 0.23824
   }
  ]
 }
