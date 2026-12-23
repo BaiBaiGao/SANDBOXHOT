@@ -4478,7 +4478,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.21,
+   "hot": 16.15,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -6262,7 +6262,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.77,
+   "hot": 42.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -8199,7 +8199,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.67,
+   "hot": 10.02,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -16011,7 +16011,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 46.73
+   "hot": 43.85
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -17261,7 +17261,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.24
+   "hot": 7.73
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -19060,7 +19060,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.21,
+   "hot": 7.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -21977,7 +21977,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.63,
+   "hot": 7.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22525,7 +22525,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 46.73,
+   "hot": 43.85,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -28634,7 +28634,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.17
+   "hot": 8.61
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -31250,7 +31250,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.78,
+   "hot": 9.17,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -33176,7 +33176,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.56,
+   "hot": 25.87,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -35494,7 +35494,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 46.73
+   "hot": 43.85
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -38198,7 +38198,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.46
+   "hot": 10.76
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -38566,7 +38566,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.3,
+   "hot": 9.67,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -49527,12 +49527,17 @@
    "domain_guess": "platform",
    "added": "2026-12-22T22:13:58Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
+   "llm": true,
+   "domain": "business",
+   "score": 28,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T02:35:42Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "95400c766d84df02": {
    "id": "95400c766d84df02",
@@ -50468,7 +50473,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.13
+   "hot": 12.33
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -50509,7 +50514,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.67,
+   "hot": 6.26,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -54759,7 +54764,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.82
+   "hot": 12.97
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55119,6 +55124,59 @@
    "score1": 48,
    "score2": 75,
    "model2": "Qwen3.8-27B"
+  },
+  "a1a7923c1e55644f": {
+   "id": "a1a7923c1e55644f",
+   "url": "https://arxiv.org/abs/2612.35741",
+   "title": "It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection",
+   "text": "While prior work has produced effective models for detecting cyberbullying content, less attention has been given to identifying the distinct roles: bully, bully assistant, victim, victim defender, and passive bystander. In addition, existing cyberbullying role taxonomies overlook a crucial behavioral distinction: whether victims and defenders themselves respond aggressively or non-aggressively. We present three contributions toward fine-grained cyberbullying role detection on Instagram. First, we introduce a new human-annotated dataset of 35,000+ Instagram comments across 439 posts. Each comment is annotated for previously defined roles while distinguishing aggressive from non-aggressive victims and defenders. Second, we benchmark contemporary commercial large language models (e.g., OpenAI GPT, Claude, Grok) against the gold standard of human annotators. Third, we fine-tune transformer-based classifiers for the expanded taxonomy, alongside reimplementations of prior role-detection models on this dataset, with our best model achieving a weighted F1 score of 0.703. We further analyze how classification performance varies with the amount of preceding conversational context, revealing that role detection is highly sensitive to conversational window size. These results highlight the feasibility of fine-grained role detection and its potential to inform role-specific interventions for healthier online social networks. We believe these contributions are especially important for researchers developing agent-based models of cyberbullying and for those deploying language models to annotate cyberbullying datasets.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T19:48:15Z",
+   "authors": [
+    "Manuel Sandoval",
+    "Arslan Bisharat",
+    "Mohammed Abuhamad",
+    "Deborah L. Hall",
+    "Yasin N. Silva"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.35741",
+    "categories": [
+     "cs.CL",
+     "cs.SI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 85,
+   "kw_terms": [
+    "agent-based model",
+    "large language model",
+    "language model",
+    "agent",
+    "gpt",
+    "claude"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T02:37:33Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "a1a7923c1e55644f",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 51.26
   },
   "a1e7eda82c695a3e": {
    "id": "a1e7eda82c695a3e",
@@ -56428,7 +56486,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.32,
+   "hot": 9.68,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -56694,7 +56752,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.93
+   "hot": 36.54
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -67932,7 +67990,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 46.73
+   "hot": 43.85
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -68088,7 +68146,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.7,
+   "hot": 24.12,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -68855,7 +68913,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.89,
+   "hot": 14.92,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -71680,7 +71738,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.98,
+   "hot": 19.69,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -73099,13 +73157,31 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-22T22:13:58Z",
-   "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 36,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "status": "selected",
+   "llm": true,
+   "domain": "academic",
+   "score": 52,
+   "tags": [
+    "具身智能体",
+    "沙盒环境",
+    "基础设施"
+   ],
+   "title_zh": "Project MoMaInf：为具身智能体构建可扩展、标准化的沙盒基础设施",
+   "summary_zh": "材料只有标题，没有正文。从标题看，这项工作叫 Project MoMaInf，目标是把具身智能体使用的沙盒基础设施做规模化并建立标准。具体做法和结果材料里没有给出。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T02:35:42Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 52,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false,
+   "cluster": "d4af3c3d677f5295",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 28.1
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -76351,7 +76427,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.55,
+   "hot": 16.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -77313,7 +77389,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.57,
+   "hot": 12.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -81191,6 +81267,36 @@
    "score2": 72,
    "model2": "Qwen3.8-27B"
   },
+  "eb57a39ea39bf7d6": {
+   "id": "eb57a39ea39bf7d6",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9MMUQzeVJCXzNrdTRNWTczU1A2eXR3T0xHVGNROS12dXVlbk91VTJjWGQ5OEhJM25HbzBhOVZ2a2lmcmN3XzhyQXZHWnRsdG9xOWtJYQ?oc=5",
+   "title": "米其林携手理想汽车，在中国推动轮胎数字孪生技术首个商业化应用 - TOM",
+   "text": "米其林携手理想汽车，在中国推动轮胎数字孪生技术首个商业化应用 TOM",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-23T01:06:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "数字孪生"
+   ],
+   "domain_guess": "business",
+   "added": "2026-12-23T02:37:33Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "business",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "ebcf9a2daf2fca31": {
    "id": "ebcf9a2daf2fca31",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEWWh4SFVwVHdWdzZFUENYZ3lWQ1pwZVZOdE9hZnowOENPd1JJU20tQTEzQTRFbGtEV0Fqc0NnZ1ZqQUNxTWtJMFVySVprUDFrVXJYcjh4dkRIZVFXX29IU1NkZlN3WG1QLTlCVGFHOXo?oc=5",
@@ -81237,7 +81343,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.48
+   "hot": 6.09
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -83790,6 +83896,62 @@
    ],
    "applied": false
   },
+  "f229fec7016564f5": {
+   "id": "f229fec7016564f5",
+   "url": "https://arxiv.org/abs/2612.36099",
+   "title": "SWMM-ACE: An Agent-Centric Modelling Environment for Urban Drainage Systems",
+   "text": "Urban drainage modelling software has traditionally been designed for human-computer interaction. Engineers determine which model inputs to adjust together and which checks to repeat after each revision. As large language model (LLM) agents undertake modelling tasks, it remains unclear how the division of these responsibilities between the agent and the software affects the reliability of task completion. This study proposes an Agent-Centric Environment for the Storm Water Management Model (SWMM-ACE). An agent specifies the intended changes to runoff parameters or drainage facilities through an agent-computer interface. The four layers of the interface translate these decisions into consistent model inputs, analyse the simulated response, compare alternative model versions and verify the version selected for submission. We evaluated four workflows across six tasks and 11 LLM configurations on the Astlingen drainage network. With the same search algorithms, SWMM-ACE and a workflow with predefined tools achieved 13 and 14 successful calibrations in 22 runs, respectively. In design optimisation, SWMM-ACE met the hydraulic targets less often than the workflow with predefined tools (30 versus 33 of 44 runs). Of the designs meeting these targets, 23 of 30 (76.7%) with SWMM-ACE and three of 33 (9.1%) with predefined tools were submitted and passed independent evaluation. These findings suggest that incorporating engineering relationships and checks into the agent-computer interface is particularly useful when a single model revision affects several interdependent constraints.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T01:37:11Z",
+   "authors": [
+    "Yue Zheng",
+    "Weitian Chen",
+    "Chengna Xu",
+    "Run Lin",
+    "Shengnan Fu",
+    "Yiping Zhang",
+    "Yongchao Zhou",
+    "Tuqiao Zhang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.36099",
+    "categories": [
+     "cs.CE"
+    ],
+    "venue": "arXiv",
+    "comment": "25 pages, 13 figures and 6 tables, including supplementary material"
+   },
+   "kw_score": 65,
+   "kw_terms": [
+    "simulated",
+    "simulate",
+    "llm",
+    "large language model",
+    "language model",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T02:37:33Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 65,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "f229fec7016564f5",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 45.3
+  },
   "f22c13987bf9ec77": {
    "id": "f22c13987bf9ec77",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObnhwSFFKV1A0bGRId205MnUzQW9EMnkxTWxUdUhqRUpLNW43TzZ4aUV2ZGVzcDh5OC15Nk1mcHBjVDdZMXRJZDdjSmpocWhHWmpYYTFxMjluNEtzaUlJbXdpU1lzVmlSN3E4eWtXODFwV1BGaEc5dkFyTExRUUx3ZThmajlHZC1oRVYzSG5IRFl4MzlCQVhwTTFiSjRVWm43MXJnTjFJOFY5TGNiQ1IzRGM3U21yZVlXemFDQWpaOVpoTFk2VlhYRnhDOVhEMVNtQUNQRXdLY3g?oc=5",
@@ -85272,12 +85434,17 @@
    "domain_guess": "game",
    "added": "2026-12-22T22:13:58Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "game",
-   "score": 45,
+   "llm": true,
+   "domain": "application",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-23T02:35:42Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "f6a3f0a7e259b443": {
    "id": "f6a3f0a7e259b443",
@@ -86360,7 +86527,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 40.65,
+   "hot": 38.15,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
