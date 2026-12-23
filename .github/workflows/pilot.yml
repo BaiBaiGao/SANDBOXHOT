@@ -1,0 +1,55 @@
+name: Metro v15 format pilot
+on:
+  push:
+    branches: ['metro/pilot15-1cf4794215']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    if: github.event.created && github.actor == 'BaiBaiGao' && github.run_attempt == 1 && github.repository == 'BaiBaiGao/SANDBOXHOT'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq openconnect dnsutils python3-cryptography > /dev/null
+      - name: Verify sealed pilot
+        env:
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+        run: /usr/bin/python3 -B pilot_worker.py verify > /dev/null 2>&1
+      - name: Connect
+        env:
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          TONGJI_API_KEY: ${{ secrets.WBX_APIKEY }}
+        run: |
+          bash scripts/cloud_vpn.sh up > /dev/null 2>&1 || {
+            bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true
+            sleep 15
+            bash scripts/cloud_vpn.sh up > /dev/null 2>&1
+          }
+      - name: Single pass
+        env:
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+        run: /usr/bin/python3 -B pilot_worker.py send > /dev/null 2>&1
+      - name: Disconnect
+        if: always()
+        run: bash scripts/cloud_vpn.sh down > /dev/null 2>&1 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sealed-pilot
+          path: trial.enc
+          retention-days: 1
+          if-no-files-found: ignore
