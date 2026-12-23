@@ -4478,7 +4478,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.06,
+   "hot": 14.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4725,6 +4725,57 @@
    "score1": 48,
    "score2": 55,
    "model2": "Qwen3.8-27B"
+  },
+  "0c62694f9f92a229": {
+   "id": "0c62694f9f92a229",
+   "url": "https://arxiv.org/abs/2612.36546",
+   "title": "Avoidance of appearance-related responses and reduced response diversity in silicon sampling: A comparison of three large language models with Japanese university students",
+   "text": "Large language models (LLMs) have been proposed as synthetic survey respondents (silicon sampling). However, their responses shift toward socially desirable answers and show reduced diversity. It is unclear whether prompt-based mitigation of social desirability bias works across models and languages, and whether it restores response diversity. In an anonymous survey, 246 Japanese university students selected the three most important factors that make a woman attractive to the opposite sex from 16 options. Three LLMs (Claude Opus 5.5, GPT-5.6 Sol, and Gemini 3.1 Pro Preview) answered the same question as 1,000 virtual respondents under five prompt conditions. The persona, prompt language (Japanese or English), and option order were manipulated (39,000 responses). Divergence from the human distribution was quantified by the Jensen-Shannon divergence, and response diversity by the number of distinct combinations. \"Face\" was selected by 72.0% of the human respondents, but by 2.9% and 6.8% of the Claude Opus 5.5 and GPT-5.6 Sol responses at baseline with the Japanese prompts, compared with 59.6% for Gemini 3.1 Pro Preview. This model also avoided \"face\" without a persona (2.7%) and with the English prompts (26.5%), and selected it for 97.8% of the personas of men but 22.1% of those of women (human men and women: 74.2% and 71.3%). The third-person reformulation reduced the divergence in five of six model-language combinations, whereas the preamble was effective mainly in Japanese. However, the number of distinct combinations did not exceed 25 in any condition (humans, 107). The avoidance of an appearance-related response depended on the model, persona, and prompt language. Prompt-based mitigation moved the center of the response distribution but did not widen it. The validity of silicon sampling should be examined for both the central tendency and the diversity of responses.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T08:36:04Z",
+   "authors": [
+    "Shogo Arisawa",
+    "Satoshi Tanaka"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.36546",
+    "categories": [
+     "cs.HC",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "28 pages, 5 figures, 4 tables, with supplementary material (6 tables, 1 figure)"
+   },
+   "kw_score": 85,
+   "kw_terms": [
+    "silicon sampling",
+    "llms",
+    "large language model",
+    "language model",
+    "gpt",
+    "claude",
+    "gemini"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "0c62694f9f92a229",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 55.04
   },
   "0c62bc20e5192e24": {
    "id": "0c62bc20e5192e24",
@@ -6262,7 +6313,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 42.73,
+   "hot": 38.34,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -8199,7 +8250,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.96,
+   "hot": 8.94,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -13595,6 +13646,52 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "2a369fab4f1c333c": {
+   "id": "2a369fab4f1c333c",
+   "url": "https://arxiv.org/abs/2612.35591",
+   "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+   "text": "The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and commander's intent as plain text, then act within a wargame as an opposing force whose behaviour reflects the doctrinal character of the force it has read, with each move linked to the clause the model cites. Two further advances make this practical. Geospatial reasoning grounds a plan in real terrain rather than an abstract grid, and a two-level command structure lets a senior commander set the intent while junior commanders plan for individual units. The article reviews these developments, identifies the operational weaknesses that benchmarking exposes, and uses an internal testbed to show how doctrinal input shapes the AI commander that emerges. Nothing above platoon level has been run.",
+   "source_id": "openalex-wargame-llm",
+   "source_name": "OpenAlex · 期刊/会议（兵棋推演与 AI）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T00:00:00Z",
+   "authors": [
+    "Timothy Wong"
+   ],
+   "extra": {
+    "venue": "arXiv",
+    "pdf": "https://arxiv.org/pdf/2612.35591",
+    "doi": "",
+    "cited_by": 0,
+    "type": "preprint"
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "wargame",
+    "wargaming",
+    "language model",
+    "artificial intelligence",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "2a369fab4f1c333c",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 34.37
+  },
   "2a7c337d3195182a": {
    "id": "2a7c337d3195182a",
    "url": "https://arxiv.org/abs/2611.11212",
@@ -16011,7 +16108,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 43.63
+   "hot": 39.14
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -17043,6 +17140,57 @@
    ],
    "applied": false
   },
+  "3521b7a6e4fc1459": {
+   "id": "3521b7a6e4fc1459",
+   "url": "https://arxiv.org/abs/2612.36782",
+   "title": "A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents",
+   "text": "A game agent knows when it loses, but the outcome alone tells it little about which part of its code should change. Humans learn from failures through reflection; LLM-driven agents attempt the same, yet plausible explanations can misidentify costly decisions and introduce misleading advice into memory. We present DCB, a memory mechanism that grounds reflection in program execution. Inspired by the role of a critic in reinforcement learning, DCB uses counterfactual re-simulation to identify costly decisions and guide concrete code modifications. Each lesson is translated into a candidate patch and evaluated against a rewrite generated without that lesson, measuring its incremental value beyond code rewriting. The resulting evidence determines how lessons are retained and reused during co-evolutionary search. We evaluate DCB on Goofspiel-4, Liars' Dice, and GuanDan. DCB significantly improves the best-program score on Liars' Dice. On GuanDan, the co-evolutionary mainline produces a heuristic agent that defeats all ten competition bots and ranks seventh on Botzone. These results demonstrate how execution-grounded reflection can support the evolution of strong rule-based game agents.",
+   "source_id": "arxiv-npc-narrative",
+   "source_name": "arXiv · AI NPC/互动叙事",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T11:01:48Z",
+   "authors": [
+    "Guokai Chen",
+    "Haoran Li",
+    "Annan Li",
+    "Dou Shen",
+    "Xiaomin Yuan",
+    "Jinhui Ren"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.36782",
+    "categories": [
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "9 pages, 2 figures. Accepted at AAMAS 2027 (Findings)"
+   },
+   "kw_score": 59,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 59,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "3521b7a6e4fc1459",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 42.04
+  },
   "359ffdb00118fb7c": {
    "id": "359ffdb00118fb7c",
    "url": "https://arxiv.org/abs/2503.02067",
@@ -17261,7 +17409,7 @@
    "cluster": "367ac758ecfef5ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.69
+   "hot": 6.9
   },
   "367ae1e863e9021b": {
    "id": "367ae1e863e9021b",
@@ -17684,51 +17832,6 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
-  },
-  "37ba2f427bad83c1": {
-   "id": "37ba2f427bad83c1",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdG5QN29pVThrU3d2cndfYW90Y015WXFjdmFqYUdtX1M4RnVaUFFKT2ZTTzRDRTlOQkdSN1hPbGtUTFBCeFBTSlgwYThYdDNsVWcycFJsQ0YwQUJseVFpSlJCVFhMSENqSzFIdldRWllSaDhienVlVFpNZTJpR3dGdHNzdlFMSVhPQVowN1gxRXZKQ2R5XzhiUm5Gd1hPYTJ1MG9vUkdGSVdYUjVHTFprWVNNdXA2N2c2UDUyd3ZVcENrU1VrbEdoNnYxOWdnajJUUTR0X093M0cxNzVm?oc=5",
-   "title": "European manufacturers expand use of AI and digital twins in engineering and production - Robotics & Automation News",
-   "text": "European manufacturers expand use of AI and digital twins in engineering and production Robotics & Automation News",
-   "source_id": "gnews-biz-digital-twin-agents",
-   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-22T19:54:24Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 68,
-   "kw_terms": [
-    "digital twin",
-    "digital twins",
-    "ai"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-23T03:02:28Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 38,
-   "tags": [
-    "数字孪生",
-    "制造业",
-    "行业动态"
-   ],
-   "title_zh": "欧洲制造商在工程与生产中扩大AI与数字孪生应用",
-   "summary_zh": "材料只有标题，称欧洲制造商正在扩大人工智能与数字孪生在工程设计和生产环节的使用，没有给出企业名称、部署规模或效果数据。",
-   "cluster": "37ba2f427bad83c1",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 64.45,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T13:15:54Z",
-   "relevant": true,
-   "topics": [
-    "world-env"
-   ],
-   "applied": true
   },
   "37ceeabda38f73d0": {
    "id": "37ceeabda38f73d0",
@@ -19060,7 +19163,7 @@
    "cluster": "3c8b801a97b06734",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.66,
+   "hot": 6.88,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -21977,7 +22080,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.12,
+   "hot": 6.39,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22525,7 +22628,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 43.63,
+   "hot": 39.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -23158,6 +23261,50 @@
     "eval"
    ],
    "applied": true
+  },
+  "48759e9820496c4a": {
+   "id": "48759e9820496c4a",
+   "url": "https://doi.org/10.32604/cmc.2026.089528",
+   "title": "Emerging Sensor Array and Multichannel Signal Processing Algorithms: A Comparative Review of Methods, Computational Complexity, and Applications",
+   "text": "The rapid growth in the size, dimensionality, and deployment complexity of modern sensor arrays has created new challenges for conventional sensor array and multichannel (SAM) signal processing, particularly in terms of computational complexity, data dimensionality, hardware constraints, and robustness to irregular sensing configurations. This paper provides an extensive overview of recent progress in sensor arrays and multichannel signal processing, focusing on approaches that address these challenges. Many recently developed and promising techniques in the area are considered, including graph signal processing for handling irregular and dynamic graph networks; one-bit and non-coherent processing in energy- and hardware-constrained environments; quaternion-valued and tensor signal processing for efficient multichannel processing; and machine learning/artificial intelligence (ML/AI) approaches for sensor arrays. In addition, the paper covers the role of orthogonal matching pursuit (OMP)-based sparse signal recovery approaches in recently emerging sensor array processing techniques. The significance of OMP-based sparse recovery for improving estimation precision and reducing complexity in underdetermined and noisy cases is highlighted. The theoretical foundations of these methods and their algorithmic approaches are discussed, their suitability is assessed, and their performances are compared using representative examples. Representative baseline simulations replicating the results of previously published works are provided to demonstrate and compare the performance of representative algorithms in five SAM techniques in terms of estimation accuracy and computational cost. With the help of both theoretical knowledge and practical assessments, this paper seeks to guide researchers and practitioners through the changing field of signal processing. The limitations of each approach, as well as their opportunities, are discussed. Some areas which should be developed in the future have also been identified, such as hybrid modeling, real-time embedded systems, and interpretable machine learning.",
+   "source_id": "openalex-generative-agents",
+   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-01T00:00:00Z",
+   "authors": [
+    "Baipaki Pakson Hikwama",
+    "Joseph Chuma",
+    "Shedden Masupe",
+    "Bokamoso Basutli",
+    "Abid Yahya"
+   ],
+   "extra": {
+    "venue": "Computers, Materials & Continua",
+    "pdf": "https://cdn.techscience.cn/files/onlinefirst/2026/11.17/TSP_CMC_89528/TSP_CMC_89528.pdf",
+    "doi": "https://doi.org/10.32604/cmc.2026.089528",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 43,
+   "kw_terms": [
+    "simulation",
+    "artificial intelligence",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "48a877f02d199009": {
    "id": "48a877f02d199009",
@@ -28587,6 +28734,57 @@
    "topics": [],
    "applied": false
   },
+  "55530f586a87a20a": {
+   "id": "55530f586a87a20a",
+   "url": "https://arxiv.org/abs/2612.36213",
+   "title": "EmoLongBench: Evaluating Emotional Support Across Long Conversations",
+   "text": "Evaluating the emotional support capabilities of large language models (LLMs) requires realistic, sustained interactions. However, existing benchmarks primarily rely on short dialogues, often limited to fewer than ten turns. Such brief interactions make it difficult to capture the complexity of real-world emotional support. To address this gap, we introduce EmoLongBench, a dynamic benchmark for evaluating long-horizon emotional support through multi-turn interactions. Our contributions are threefold: (1) We establish a benchmark supporting up to 120 turns per session, enabling systematic evaluation of LLMs' contextual understanding and sustained emotional support capabilities. (2) We develop a profile-grounded user simulator that maintains persona consistency, enables gradual disclosure, and dynamically updates user states in response to supporter behavior. (3) Extensive experiments reveal that most evaluated models provide less person-centered support as conversations progress, with substantial differences in their ability to sustain engagement and adapt to user feedback. Code is available at https://github.com/DZP-Intelligence/EmoLongBench.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T03:35:24Z",
+   "authors": [
+    "Yuxiang Chu",
+    "Ziheng Li",
+    "Mengxi Xiao",
+    "Yu Song",
+    "Erjun Xiao"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.36213",
+    "categories": [
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 90,
+   "kw_terms": [
+    "user simulator",
+    "simulator",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "55530f586a87a20a",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 51.2
+  },
   "55bd82550e27be73": {
    "id": "55bd82550e27be73",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SOS1zZ21WVzRXQ3RXRmZQSkd3QTJhWklzLUdrRlBvY09QTVFKTldYQktNRkRrOG54QTIxWE1nR05SYXJhS0UtUnQ3dlE4dHNYYjZNS096TFRlMnZFSG1jS2IwUDNrM2UtZHdNc3pqZkhmaUVUOU9V?oc=5",
@@ -28634,7 +28832,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.56
+   "hot": 7.68
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -29812,60 +30010,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "5ab33db9554f44ba": {
-   "id": "5ab33db9554f44ba",
-   "url": "https://arxiv.org/abs/2611.26912",
-   "title": "Self-Evolving Beyond Human-Crafted Experience for EDA Scripting",
-   "text": "The growing complexity of electronic systems demands efficient design flows, yet EDA scripting remains a bottleneck: proprietary APIs are sparsely documented, and errors often appear as silent failures or cryptic exceptions. Hand-crafted knowledge helps but is difficult to maintain as toolchains evolve. We present ZhuLong-SE (Self-Evolution), an execution-grounded LLM agent that learns reusable knowledge from prior task traces. Building on ZhuLong, it enhances the task-level harness with API retrieval, documentation responses, isolated sandbox execution, and static checking, then adds governed cross-task self-evolution. Beyond solving individual tasks, ZhuLong-SE distills past execution traces into a three-tier memory store governed by ground-truth anchoring, disconfirmation filtering, held-out rollback, and anti-leakage retrieval. On the 158-task EDA-Eval-PyAether benchmark, the full task-level harness, with self-evolution disabled, achieves 92.4% pass@1 and outperforms ZhuLong on all five tested LLM backbones. On a harder instance-disjoint test set, self-evolution from the bare configuration surpasses a human-crafted-experience baseline by 2.5 percentage points (80.0% vs. 77.5% pass@1).",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "published": "2026-11-19T23:55:30Z",
-   "authors": [
-    "Yang Liu",
-    "Shengbo Tong",
-    "Xiyuan Chen",
-    "Shiwei Hou",
-    "Sen Yuan",
-    "Hao Wang",
-    "Yanfeng Li",
-    "Hongwen Li",
-    "Yiming Zhu",
-    "Zhuolun He",
-    "Wenjian Yu"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.26912",
-    "categories": [
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": "Submitted to DATE 2027. 7 pages, 3 figures, 5 tables"
-   },
-   "kw_score": 54,
-   "kw_terms": [
-    "sandbox",
-    "llm",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-23T03:02:28Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 28,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T13:15:54Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
   },
   "5ac4688e5a147d3b": {
    "id": "5ac4688e5a147d3b",
@@ -31250,7 +31394,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.13,
+   "hot": 8.19,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -33176,7 +33320,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.73,
+   "hot": 23.09,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -35494,7 +35638,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 43.63
+   "hot": 39.14
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -38198,7 +38342,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.7
+   "hot": 9.6
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -38566,7 +38710,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.62,
+   "hot": 8.63,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -41479,6 +41623,61 @@
    "score2": 70,
    "model2": "Qwen3.8-27B"
   },
+  "7e917938cbdf08ad": {
+   "id": "7e917938cbdf08ad",
+   "url": "https://arxiv.org/abs/2612.36631",
+   "title": "Flattened or Caricatured? Grounding LLM Social Simulators in Cross-Event Behavioral Habitus",
+   "text": "LLM social simulators are used to anticipate how an online crowd reacts to a rumour. In real rumour events, the share of doubting comments can snowball from low to high, a rise often started by habitual skeptics (users who doubted in earlier events). Compared with the same real users, LLMs given a profile flatten the doubt gap between habitual skeptics and others, while those reading past comments caricature it. Simulated crowds doubt too early, damping the snowball or overshooting it once official posts enter the stream. HabitusSim learns each user's habitus (a durable tendency to act) from past events, feeds it to an LLM agent as soft tokens and calibrates the agent to observed group doubt rates. On held-out events it beats LLM-agent and frontier simulators on all seven crowd metrics (trajectory error 0.165 against 0.276) and puts the doubt in the right agents. Replacing the 5% most skeptical agents lowers crowd doubt, unlike a random 5%, and at 10% the untouched agents doubt 6.7% less.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T09:30:04Z",
+   "authors": [
+    "Zou Li",
+    "Jinzhi Liao",
+    "Hao Guo",
+    "Chengye Wang",
+    "Xiang Zhao"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.36631",
+    "categories": [
+     "cs.CL",
+     "cs.AI",
+     "cs.MA"
+    ],
+    "venue": "arXiv",
+    "comment": "27 pages, 11 figures, 21 tables"
+   },
+   "kw_score": 80,
+   "kw_terms": [
+    "simulator",
+    "simulated",
+    "simulate",
+    "llm",
+    "llms",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "7e917938cbdf08ad",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 55.76
+  },
   "7e9b706954c1465a": {
    "id": "7e9b706954c1465a",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWEhWQWtnQU5VenluQXB4aWdLZ0ZRQkNDNTVOaE42MzVjdVBaMXVUelRrdklIT1gwa1VwSXFJWHVSVV94MV9lZ3pBVFFLcllRUk1vRWRLNEJqbktrQ04xaG80cWN0anZTcWt5QS1ZZ1JUQWRpcXlscnYybmpkYnBod3hyZ1JicUtfS1ZnMTJOdWdSQU5MQ1Z0VDFHZTBlNXhER09FQU9RSjlmRDNUa1VQRTlVNVYzRm5PX2NMSGFkc1lKSHRzeWhtcXY3Qkc0T3FoZGtDOXJqWnY0WVg0MG040gHkAUFVX3lxTE9feml1QjlVUmxVcVM5SjJGclBwZmQxN3R4OFFxX0xGV29sTEp1VUlDanJpREhadmFnc2ZKNmV0QmFWTjkwWFktQjdBTkxnV3YxZi1TMXQxVmVfaVkyZUREaEMtS1RMa1JKc2R1b2lVQnR5dk93b0wzcVV3NW00ZUV6cUFXQXJBc01UNG5Qcks0cUxIZXM2dzgyRGV4VkZHVUtQb1A1eU12QnYxbHp5bmtJTWxpMkVfY0RzelVsU3hZMi04bE1LVGhoUWZNQVpQSnJzTkxRdnRXd3J0OF82OHhFWXRZNw?oc=5",
@@ -44203,6 +44402,59 @@
     "framework"
    ],
    "applied": true
+  },
+  "86ec5fe634b4ebbc": {
+   "id": "86ec5fe634b4ebbc",
+   "url": "https://arxiv.org/abs/2612.36544",
+   "title": "Multi-Domain Scenario Specification and Simulation",
+   "text": "Multi-domain autonomous systems, in which heterogeneous agents, such as unmanned aerial vehicles, ground vehicles, and ships operate together, are becoming central in many critical domains, including disaster response, environmental monitoring, and logistics. Scenario-based testing in simulation environments provides a safe and efficient means of validating these systems across diverse operational situations. However, existing scenario-based testing frameworks predominantly target individual domains and lack support for specifying and executing multi-domain scenarios involving heterogeneous autonomous systems. We bridge this gap by introducing CommanDSL, a declarative multi-domain scenario specification language and Command, a framework for automatically translating CommanDSL scenario descriptions into high-fidelity simulations. CommanDSL enables the specification of cooperative scenarios in three-dimensional environments by providing typed agents, domain-specific actions, and heading-relative spatial relations to express mission objectives and constraints. Command concretizes CommanDSL scenarios by generating motion plans, executing them through trajectory tracking in physically accurate simulations, and validating the resulting executions using runtime monitoring. We illustrate CommanDSL and Command by generating seven multi-domain scenarios across five environments. Our experiments demonstrate Command's ability to efficiently instantiate and execute valid multi-domain scenarios across different environments and planner configurations, enabling systematic evaluation of heterogeneous multi-agent autonomous systems without modifying the underlying scenario specifications.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T08:32:06Z",
+   "authors": [
+    "Mihaela-Larisa Clement",
+    "Ezio Bartocci",
+    "Michele Chiari",
+    "Alessio Gambi",
+    "Cristinel Mateis",
+    "Dejan Nickovic",
+    "Benjamin Rainer"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.36544",
+    "categories": [
+     "cs.RO",
+     "cs.MA"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 59,
+   "kw_terms": [
+    "simulation environment",
+    "simulation",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 59,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "86ec5fe634b4ebbc",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 40.55
   },
   "87097a060214af63": {
    "id": "87097a060214af63",
@@ -49053,6 +49305,59 @@
    ],
    "applied": false
   },
+  "944267a54d6deae3": {
+   "id": "944267a54d6deae3",
+   "url": "https://arxiv.org/abs/2612.36176",
+   "title": "Human-Grounded User Dynamics for Evaluating and Training Tool-Calling Agents",
+   "text": "Tool-calling benchmarks evaluate agents with LLM simulators that homogenize user behavior into uniformly cooperative dialogues and judge mainly by final outcomes. In practice, real users raise concerns, withhold approval, revise constraints, and request verification during dialogue. Agents degrade sharply under these shifts, so homogenized simulators mask real failures. Prior non-collaborative benchmarks test only fixed traits such as impatience rather than modeling how users react across turns. Meanwhile, final outcomes alone miss intermediate failures that degrade interaction quality. Grounded in real human-agent conversations, we formalize a six-dimensional user interaction state unifying dynamic user simulation and turn-level evaluation. Adding seven fixed-goal user dynamics to $τ^3$-bench reduces task success across five agents by 7.97-14.95 percentage points. Turn-level evaluation exposes an illusion of task success: 71.0-91.8% of successful dynamics runs contain at least one local failure, showing that final outcomes alone are insufficient. Finally, fine-tuning solely on homogenized ordinary dialogues does not reliably improve dynamic performance and can even degrade it. By contrast, supervised fine-tuning (SFT) on dynamics trajectories raises single-trial dynamics success ($pass^1$) by 6.49-8.80 points and reduces local failures by 23.5-33.9% (relative). A 4B model then surpasses a base 27B model and outperforms ordinary SFT even on ordinary tasks.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T03:07:30Z",
+   "authors": [
+    "Yike Shi",
+    "Lyuxin Xue",
+    "Jiangming Yang",
+    "Wei Wu",
+    "Hua Shen"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.36176",
+    "categories": [
+     "cs.CL",
+     "cs.HC"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "user simulation",
+    "simulation",
+    "simulator",
+    "llm",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "944267a54d6deae3",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 50.86
+  },
   "948975165c032795": {
    "id": "948975165c032795",
    "url": "https://arxiv.org/abs/2501.11864",
@@ -50473,7 +50778,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.26
+   "hot": 11.0
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -50514,7 +50819,7 @@
    "cluster": "970f99305e120c72",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.23,
+   "hot": 5.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-17T06:16:04Z",
    "relevant": true,
@@ -54764,7 +55069,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.91
+   "hot": 11.58
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -54877,6 +55182,36 @@
     "eval"
    ],
    "applied": false
+  },
+  "a0decc48667e5ac8": {
+   "id": "a0decc48667e5ac8",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wdDJ0bGFpQmZJTVRRV0s1Ujd4MHU0T3FWcU40NDU3YkhqQ0F5QWJrc3hZaTB3bjQ2WC1LWXcySU4zejhiMHU2VFpIb2VvUXItZ2FsNDVja0VvbzhFb1dnUm14NWpoNm9OSllEM2h2RzdvV1RTUjNOMkNB?oc=5",
+   "title": "Rapidus teams with Nvidia on digital twin push to challenge TSMC on speed - Crypto Briefing",
+   "text": "Rapidus teams with Nvidia on digital twin push to challenge TSMC on speed Crypto Briefing",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-10T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "digital twin"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "a117eac2d4c4b1fb": {
    "id": "a117eac2d4c4b1fb",
@@ -55176,7 +55511,7 @@
    "cluster": "a1a7923c1e55644f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 50.99
+   "hot": 45.75
   },
   "a1e7eda82c695a3e": {
    "id": "a1e7eda82c695a3e",
@@ -56486,7 +56821,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.63,
+   "hot": 8.64,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -56752,7 +57087,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 36.35
+   "hot": 32.61
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -66726,6 +67061,60 @@
    "score2": 60,
    "model2": "Qwen3.8-27B"
   },
+  "c417ea99fe6f5d33": {
+   "id": "c417ea99fe6f5d33",
+   "url": "https://doi.org/10.32604/cmc.2026.090136",
+   "title": "A Privacy-Preserving Edge Generative AI Framework for Autonomous Marketing Intelligence Using Internet of Things Data Streams",
+   "text": "The rapid advancement of Internet of Things (IoT) technologies has enabled access to real-time customer data, creating new opportunities for intelligent marketing decision-making. However, current IoT-based marketing intelligence solutions suffer from issues such as centralized data processing, privacy concerns, computational latency, and a lack of autonomous decision-making. This study proposes a privacy-preserving edge Generative Artificial Intelligence (GAI) framework for autonomous marketing intelligence over IoT data streams. The proposed framework integrates IoT analytics, edge Artificial Intelligence (AI), Federated Learning (FL), and GAI-based marketing agents into a unified architecture. IoT devices capture customer behavioral and contextual data, and edge nodes process it locally to minimize communication latency. A FL mechanism enables distributed model training while preserving customer privacy by avoiding the exchange of sensitive customer data. In addition, the GAI marketing agent leverages the analytical performance to generate personalized recommendations, customer engagement tactics, and adaptive promotional decisions. The framework is evaluated using a simulated smart retail environment, then compared with the conventional machine learning and cloud-based analytics method. Experimental results have shown that the proposed framework achieves better prediction accuracy, lower decision-making latency, a better degree of personalization, and better privacy protection. Combining edge AI, FL, and GAI would prove to be an effective solution to create secure, adaptive, and autonomous marketing intelligence systems based on IoT.",
+   "source_id": "openalex-generative-agents",
+   "source_name": "OpenAlex · 期刊/会议（生成式智能体/社会模拟）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-01T00:00:00Z",
+   "authors": [
+    "Jameel Ahmad Khader",
+    "Wasfi Yengui",
+    "Mohammad Aljawarneh",
+    "Walaa Mahfouz",
+    "Helmi Ali Mkaouar",
+    "Ghassan Jbarah",
+    "Wajdi Alahmad"
+   ],
+   "extra": {
+    "venue": "Computers, Materials & Continua",
+    "pdf": "https://www.techscience.com/cmc/online/detail/28879/TSP_CMC_90136.pdf",
+    "doi": "https://doi.org/10.32604/cmc.2026.090136",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 65,
+   "kw_terms": [
+    "simulated",
+    "simulate",
+    "agents",
+    "agent",
+    "generative ai",
+    "artificial intelligence",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 65,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "c417ea99fe6f5d33",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 65.0
+  },
   "c419a6790d29db36": {
    "id": "c419a6790d29db36",
    "url": "https://arxiv.org/abs/2312.13303",
@@ -67990,7 +68379,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 43.63
+   "hot": 39.14
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -68146,7 +68535,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.0,
+   "hot": 21.53,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -68913,7 +69302,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.84,
+   "hot": 13.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -70293,6 +70682,42 @@
     "wargame"
    ],
    "applied": false
+  },
+  "cd44b6f9b74de01e": {
+   "id": "cd44b6f9b74de01e",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uV09mWkVhZHRxZzJHeXhJQWdpUTZyNThkNjlrbmFQYl9fZUgzQ3hMUGxONEFTZGpyNk52cXN1S2pKVGNXRjJDZlZKYS1IN0VLUUxsbVllUzRrZw?oc=5",
+   "title": "COMSOL Multiphysics v2027 新功能：系统级仿真和 AI 智能体工作流 - 荣格工业传媒",
+   "text": "COMSOL Multiphysics v2027 新功能：系统级仿真和 AI 智能体工作流 荣格工业传媒",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-23T06:29:52Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 63,
+   "kw_terms": [
+    "仿真",
+    "ai",
+    "智能体"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 63,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "cd44b6f9b74de01e",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 59.46
   },
   "cd6d13577816f803": {
    "id": "cd6d13577816f803",
@@ -71738,7 +72163,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.59,
+   "hot": 17.57,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -73181,7 +73606,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.95
+   "hot": 25.08
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -73412,51 +73837,6 @@
     "eval"
    ],
    "applied": false
-  },
-  "d54b0023bd50eb6d": {
-   "id": "d54b0023bd50eb6d",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pZHM4NHVEX2Y2cEVpUDUzRjhKNDYyM0RZbTdJZ2tjNFNxNTBlQjZIN3FUS1I3dFNUSjY0TGdUdGhGMGlLV2tHTDdYUGtHY1dlQjYyREJjYTJIRXlEaGhFVmd0NjlRMFQtSEg1Yi1hUQ?oc=5",
-   "title": "欧洲制造商扩大人工智能与数字孪生在工程及生产领域的应用-AI应用 - 至顶网",
-   "text": "欧洲制造商扩大人工智能与数字孪生在工程及生产领域的应用-AI应用 至顶网",
-   "source_id": "gnews-zh-digital-twin",
-   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "published": "2026-11-23T00:05:24Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 58,
-   "kw_terms": [
-    "数字孪生",
-    "ai",
-    "人工智能"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-23T03:02:28Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 35,
-   "tags": [
-    "数字孪生",
-    "制造业",
-    "行业动态"
-   ],
-   "title_zh": "至顶网转载：欧洲制造商扩大AI与数字孪生在工程生产中的应用",
-   "summary_zh": "与上一条为同一报道的中文版本，仅标题信息，称欧洲制造商扩大人工智能与数字孪生在工程及生产领域的应用，无具体案例与数据。",
-   "cluster": "d54b0023bd50eb6d",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 57.23,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-23T13:15:54Z",
-   "relevant": true,
-   "topics": [
-    "world-env"
-   ],
-   "applied": true
   },
   "d5521539f928ab61": {
    "id": "d5521539f928ab61",
@@ -74865,6 +75245,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "d95a4a20babcd57b": {
+   "id": "d95a4a20babcd57b",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcjNkajg2MG5TU0RZamJtSkN4aGdNOV9INFYwd0otYnhkX0ZRUkEzZVA2dzZKMEtaZlQtNWhQLXdTQkJfMXc2M2oxb2lJMzdHMzZWNHdfV1FHSUREUDlXMmVYMEE2WENmbVVkV1FYMkZBSVJPQThweWNablpCNGVmVjd1VEdsU2NEbnFYdnhTT1FUSERjd2NEZUM5bWZtZDAwVDNWT2ktenNTZ2RmcFE?oc=5",
+   "title": "NASA and Johns Hopkins Build Digital Twin for 3D-Printed Superalloy Engine Parts - https://3dprinting.com/",
+   "text": "NASA and Johns Hopkins Build Digital Twin for 3D-Printed Superalloy Engine Parts https://3dprinting.com/",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T16:27:10Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "digital twin"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "d96f224a74bf8a45": {
    "id": "d96f224a74bf8a45",
@@ -76427,7 +76837,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.39,
+   "hot": 14.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -77389,7 +77799,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.67,
+   "hot": 11.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -77798,6 +78208,36 @@
    "score1": 52,
    "score2": 55,
    "model2": "Qwen3.8-27B"
+  },
+  "e110354e4a4107e5": {
+   "id": "e110354e4a4107e5",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9tN1piUk53MlJ6UUtxeDFjNE8yclg3NDYtOXFrajRaVUFqSUlHOS1hYjRPTTMybGJMemlOX3Vac2w2MThnZFlKZUlpenU?oc=5",
+   "title": "米其林携手理想汽车 轮胎数字孪生迎来首个商业化应用 - www.itsdw.cn",
+   "text": "米其林携手理想汽车 轮胎数字孪生迎来首个商业化应用 www.itsdw.cn",
+   "source_id": "gnews-zh-digital-twin",
+   "source_name": "Google 新闻 · 中文：数字孪生与大模型",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-23T06:34:27Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "数字孪生"
+   ],
+   "domain_guess": "business",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "business",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "e134df5d6c9df5fb": {
    "id": "e134df5d6c9df5fb",
@@ -81343,7 +81783,7 @@
    "cluster": "ebcf9a2daf2fca31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.05
+   "hot": 5.43
   },
   "ebeab6ce4fd0b974": {
    "id": "ebeab6ce4fd0b974",
@@ -81792,6 +82232,36 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "ed0d3da907ceb949": {
+   "id": "ed0d3da907ceb949",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVUh6OW1TTkJKYzdHVUpBVk9jQlZpbTFhZjlyam1vUXZ4NEdSdHNLYjZreURCZHhUT1RoWUl0TFU5N3YydmRBc0M5QU5IcVUtc09jYUxqZl9ZdjMtQXpsZkdFdFcteVUzOFNpREZqaDdteXJ1RjJ2bUVQdmN0ZE5WNFNRYnVISEdHNXB3REkyc3dmRVBOQk0xNzY2SWhRM0lvUzQw?oc=5",
+   "title": "Your digital twin is ready to act on your behalf - Escudo Digital",
+   "text": "Your digital twin is ready to act on your behalf Escudo Digital",
+   "source_id": "gnews-biz-digital-twin-agents",
+   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-23T05:00:01Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "digital twin"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-23T10:29:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "ed1eae350ecc65d0": {
    "id": "ed1eae350ecc65d0",
@@ -83950,7 +84420,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.06
+   "hot": 40.43
   },
   "f22c13987bf9ec77": {
    "id": "f22c13987bf9ec77",
@@ -86527,7 +86997,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.95,
+   "hot": 34.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
