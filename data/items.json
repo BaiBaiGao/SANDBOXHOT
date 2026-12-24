@@ -4338,7 +4338,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.84,
+   "hot": 8.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4640,7 +4640,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.38,
+   "hot": 28.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -6053,7 +6053,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.52,
+   "hot": 22.42,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -13238,7 +13238,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.56,
+   "hot": 19.6,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -15573,7 +15573,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 15.02
+   "hot": 14.33
   },
   "32bb8cc7362be29c": {
    "id": "32bb8cc7362be29c",
@@ -16584,7 +16584,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.72,
+   "hot": 28.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -21981,7 +21981,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 15.02,
+   "hot": 14.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -28055,7 +28055,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.16,
+   "hot": 22.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -31715,57 +31715,6 @@
    "is_lead": true,
    "hot": 0.0
   },
-  "61c209643dc0c7ef": {
-   "id": "61c209643dc0c7ef",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHdNQlBCTTFOSnE3WGFMZVhOT1lBX29qbWViaFJJcXlvcUE3dzdwS0NEZE9fRUxtZDdBUFlkNDk1THRtaVFsbEREQ1R6ak9lQlFWRkJBeXJyVm9ocXNjaWJMOE9oTUZSbzNlc2NFQ2dwQTFQR1M5enVTbWdTZ0F5VnAySXVNekVRQ0hrS0daUkVyRC1fS1ptUjNveDVtOVJPNXNGUXlsSElzcUNnOVBXMg?oc=5",
-   "title": "The Rise of AI NPCs: What Happens When Video Game Characters Remember You? - Geektown",
-   "text": "The Rise of AI NPCs: What Happens When Video Game Characters Remember You? Geektown",
-   "source_id": "gnews-game-ai-npc",
-   "source_name": "Google 新闻 · AI NPC",
-   "source_group": "game",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T09:51:58Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 63,
-   "kw_terms": [
-    "ai npcs",
-    "npcs",
-    "ai"
-   ],
-   "domain_guess": "game",
-   "added": "2026-11-24T21:36:03Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "game",
-   "score": 45,
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "记忆"
-   ],
-   "title_zh": "Geektown 文章讨论会记住玩家的 AI NPC 带来什么变化",
-   "summary_zh": "Geektown 一篇报道讨论 AI NPC 的兴起，以及游戏角色能记住玩家之后对互动体验的影响。材料只有标题，没有具体产品、模型或测试数据。",
-   "cluster": "61c209643dc0c7ef",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 55.15,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "relevant": true,
-   "topics": [
-    "game",
-    "generative-agents"
-   ],
-   "score1": 45,
-   "score2": 45,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "61ceb6376b1ec092": {
    "id": "61ceb6376b1ec092",
    "url": "https://arxiv.org/abs/2505.12001",
@@ -32499,7 +32448,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.16,
+   "hot": 13.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -34719,7 +34668,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 15.02
+   "hot": 14.33
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37145,51 +37094,6 @@
    "brief_fail": 2,
    "applied": false
   },
-  "72b033b720971280": {
-   "id": "72b033b720971280",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA3b2pVa1hUVUxfVGIxdXhxM3hDcTI3U2NfUUZZNnFtVFlPb1ItYUZ6THEycGx1VEplVHlPcWNPQlEyeU00TG94aFI5eDdFb0p3aUE?oc=5",
-   "title": "动视提交AI语音NPC专利 AI学习玩家发言让NPC更生动 - Sohu",
-   "text": "动视提交AI语音NPC专利 AI学习玩家发言让NPC更生动 Sohu",
-   "source_id": "gnews-zh-game-npc",
-   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
-   "source_group": "game",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-23T10:27:32Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 33,
-   "kw_terms": [
-    "npc",
-    "ai"
-   ],
-   "domain_guess": "game",
-   "added": "2026-11-24T21:36:03Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "game",
-   "score": 41,
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "专利"
-   ],
-   "title_zh": "动视提交 AI 语音 NPC 专利，让角色学习玩家发言",
-   "summary_zh": "据搜狐报道，动视提交了一项 AI 语音 NPC 专利，NPC 通过学习玩家发言让对话更生动。材料只有标题，专利内容与实现细节未披露。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "relevant": true,
-   "topics": [
-    "game"
-   ],
-   "score1": 42,
-   "score2": 40,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "72c8a0dd04955d48": {
    "id": "72c8a0dd04955d48",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORklHSVAtUmlUTy1uYXRpazhrYllQQVFDTE9JSGRjSmJ3Q0hPUWhjbUN6Sm84Zkg1WVBvZ3hzZzhvb0RwVVkxaGFJR05IS1pwQXp6MUxKeXYxM0FoLTZtQXZidTlyeGl1OHVJakVnVS11a2YxTXYxWFVNSGJwaWdWTW5rZ0R2UU5BUk9KUHFYRDhEZGxPdkE?oc=5",
@@ -37339,7 +37243,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.89
+   "hot": 5.61
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -40668,7 +40572,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 34.2,
+   "hot": 32.61,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -45482,7 +45386,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 5.89
+   "hot": 5.61
   },
   "8cdd775240c4c9bb": {
    "id": "8cdd775240c4c9bb",
@@ -45598,42 +45502,6 @@
    "score1": 58,
    "score2": 20,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "8d5bf121da42618f": {
-   "id": "8d5bf121da42618f",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hS1gyVkRsQkxfblBpWXZ0clgxMzd2RHpMMWVGdUIxY2VfNzgzaE00aVB0Q1J0TEpnYUtsSmZ3T0lwS2VLMHlOTEdtWEZJbTZIZ0lmWHZsTWlBaFFRQlpMTkNwaDBFZkpT?oc=5",
-   "title": "AI赋能结构仿真创新- 新思科技助力产品高效研发与性能突破 - 盖世汽车",
-   "text": "AI赋能结构仿真创新- 新思科技助力产品高效研发与性能突破 盖世汽车",
-   "source_id": "gnews-zh-agent-sim",
-   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-23T14:17:58Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 43,
-   "kw_terms": [
-    "仿真",
-    "ai"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-24T21:36:03Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 18,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "relevant": false,
-   "topics": [],
    "applied": false
   },
   "8d9a67c180135d02": {
@@ -48164,7 +48032,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.63,
+   "hot": 28.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49594,7 +49462,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.75
+   "hot": 6.43
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -53835,7 +53703,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.1
+   "hot": 6.77
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -54608,6 +54476,36 @@
     "framework"
    ],
    "applied": false
+  },
+  "a28306aa22a4316d": {
+   "id": "a28306aa22a4316d",
+   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMk1KOHFfYkNDbkRnTVVwd0cyOHMzYXAzN1BETjZWUXNVQlhOMDNBSTk4QWZaWkhFZXRGNW1LN01HWGdvNXU3VEtqYVBET192VHVwcE9KZDltc1BFaktUOXZnSzYwUUdrdG1MZzJCTktZTUdOSEpCU1JFcmFHdFN5TUdrd0RralRSWDkyV2pFWE55ZS02bU9GRlc0ZVIyRHVZZGQtSWpFZlNxNVN2Y25fbWdnLXBXbEdlTl9jVjdKSFNFUlFubF9mWXBBd3FPRDFYUTIxZzZnQTB0SU9pbGZ3azQxTWR2QWlwbXlyMUVBbVBrVlBJR0NoZTN0RzU5MWVmenp3WERRNFBFQmgyZlRld3RBTVZmN3pPS25aNHFtOHRKcm9EekMyVHlJQlc?oc=5",
+   "title": "堡垒之夜姜饼队还是巧克力树皮队：任务与NPC位置选择攻略 - games.gg",
+   "text": "堡垒之夜姜饼队还是巧克力树皮队：任务与NPC位置选择攻略 games.gg",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-24T22:22:15Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-24T23:39:11Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "a295251fe41cc0da": {
    "id": "a295251fe41cc0da",
@@ -55854,7 +55752,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.0
+   "hot": 19.07
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -66154,7 +66052,7 @@
    "cluster": "c5ef54bbd6792520",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.56,
+   "hot": 19.6,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-24T18:56:52Z",
    "relevant": true,
@@ -66912,7 +66810,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 15.02
+   "hot": 14.33
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67068,7 +66966,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.21,
+   "hot": 12.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -67790,7 +67688,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.17,
+   "hot": 7.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -68178,6 +68076,42 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "cb194b21db6bb785": {
+   "id": "cb194b21db6bb785",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZzVvYTU0ZEFWOVhsZndudC1VRTZnZEprMHh6ZlU1YVF2OFpFR1F0amlSbjdPOVI4Vi1LTXdmUHVwcHhvZ0cxZGQ2dkVSLUR1b2t1dWNpSGxOUTNvcGR2dXB6Vld6T25sM2h6ajExUjJWQU1sZWJPdkJMOUdrT2FRV1lIOWVucFBV?oc=5",
+   "title": "国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra - 搜狐网",
+   "text": "国产具身Harness出手，DeepSeek仿真成绩反超GPT-6 Astra 搜狐网",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-24T08:21:24Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 55,
+   "kw_terms": [
+    "仿真",
+    "gpt",
+    "deepseek"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-24T23:39:11Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 55,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "cb194b21db6bb785",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 44.1
   },
   "cb517d005a384349": {
    "id": "cb517d005a384349",
@@ -70576,7 +70510,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.78,
+   "hot": 10.28,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -72019,7 +71953,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.38
+   "hot": 14.67
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -75143,7 +75077,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.02,
+   "hot": 8.6,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -75970,7 +75904,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.97,
+   "hot": 6.65,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -82632,7 +82566,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.27,
+   "hot": 22.19,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -85209,7 +85143,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.89,
+   "hot": 19.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
@@ -86520,12 +86454,23 @@
    "domain_guess": "business",
    "added": "2026-12-24T20:20:59Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "business",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 32,
+   "tags": [
+    "具身智能",
+    "仿真数据",
+    "行业动态"
+   ],
+   "title_zh": "OpenAI 连发新模型，具身智能领域重新评估仿真数据与真机数据价值",
+   "summary_zh": "PANews 报道称，OpenAI 连发新模型后，具身智能领域对仿真数据与真机数据的价值判断出现变化，仿真数据被认为价值上升，真机数据被重新估值。材料只有标题，没有给出模型名称、数据规模或具体结论。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T23:36:45Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "fdee03918f5df971": {
    "id": "fdee03918f5df971",
