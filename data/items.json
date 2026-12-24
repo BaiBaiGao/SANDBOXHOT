@@ -4338,7 +4338,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.62,
+   "hot": 9.02,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4640,7 +4640,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 33.07,
+   "hot": 30.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -6053,7 +6053,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.59,
+   "hot": 23.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -13238,7 +13238,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.37,
+   "hot": 20.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -15573,7 +15573,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 16.35
+   "hot": 15.32
   },
   "32bb8cc7362be29c": {
    "id": "32bb8cc7362be29c",
@@ -16584,7 +16584,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.34,
+   "hot": 30.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -21981,7 +21981,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 16.35,
+   "hot": 15.32,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -28055,7 +28055,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.2,
+   "hot": 23.62,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -28115,7 +28115,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.13
+   "hot": 0.0
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -32499,7 +32499,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.41,
+   "hot": 14.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -34719,7 +34719,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 16.35
+   "hot": 15.32
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -35217,12 +35217,17 @@
    "domain_guess": "application",
    "added": "2026-12-24T11:45:40Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 20,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "6c72b4665c55a27f": {
    "id": "6c72b4665c55a27f",
@@ -37334,7 +37339,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.41
+   "hot": 6.01
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -40663,7 +40668,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 37.22,
+   "hot": 34.88,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -45477,7 +45482,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 6.41
+   "hot": 6.01
   },
   "8cdd775240c4c9bb": {
    "id": "8cdd775240c4c9bb",
@@ -46423,12 +46428,23 @@
    "domain_guess": "platform",
    "added": "2026-12-24T11:45:40Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "物理仿真",
+    "世界模型",
+    "白皮书"
+   ],
+   "title_zh": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理仿真平台",
+   "summary_zh": "厘清智能发布 Litchi World 白皮书，介绍一个面向 Physical AI 的多尺度物理仿真平台。材料只有标题，没有给出平台能力、规模或验证结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:55Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "8fd97a711ddf77d3": {
    "id": "8fd97a711ddf77d3",
@@ -47345,12 +47361,28 @@
    "domain_guess": "platform",
    "added": "2026-12-24T11:45:40Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 45,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 25,
+   "tags": [
+    "自动驾驶",
+    "4D占用预测",
+    "世界模型",
+    "开源基准"
+   ],
+   "title_zh": "港理工 UniCORN 用 7B VLM 统一 4D 占用预测与场景推理，并开源 DriveReason-4D",
+   "summary_zh": "香港理工大学团队提出纯视觉框架 UniCORN，在共享的 7B VLM 内联合建模 4D 占用预测与 4D 场景推理，并开源 4D VQA 基准 DriveReason-4D。在测试集上，7B 模型在 4D 感知问答中取得 67.16% 准确率，比 Qwen2.5-VL-32B 高 8.76 个百分点。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "relevant": false,
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 55,
+   "score2": 25,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "9225170b8e4b3397": {
    "id": "9225170b8e4b3397",
@@ -48132,7 +48164,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.25,
+   "hot": 30.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49562,7 +49594,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.34
+   "hot": 6.88
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -53803,7 +53835,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.73
+   "hot": 7.24
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55822,7 +55854,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.77
+   "hot": 20.4
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -57329,12 +57361,17 @@
    "domain_guess": "application",
    "added": "2026-12-24T14:29:21Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a957e8c7a7ca8982": {
    "id": "a957e8c7a7ca8982",
@@ -64098,12 +64135,27 @@
    "domain_guess": "application",
    "added": "2026-12-24T11:45:40Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 45,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "platform",
+   "score": 42,
+   "tags": [
+    "具身智能",
+    "仿真评测",
+    "Harness"
+   ],
+   "title_zh": "国产具身 Harness 在仿真评测中让 DeepSeek 成绩反超 GPT-6 Astra",
+   "summary_zh": "机器之心报道称，具身智能的竞争焦点从模型能力转向 Harness，国产具身 Harness 在仿真评测中让 DeepSeek 的成绩反超 GPT-6 Astra。材料只有一句导语，没有给出评测环境、任务和分数。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 42,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "c072e6560a4655bd": {
    "id": "c072e6560a4655bd",
@@ -66088,16 +66140,28 @@
    "domain_guess": "academic",
    "added": "2026-12-24T11:45:40Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 78,
+   "tags": [
+    "兵棋推演",
+    "大模型智能体",
+    "对抗方模拟",
+    "条令"
+   ],
+   "title_zh": "用语言模型扮演敌方指挥官：AI 兵棋推演与行动方案检验的进展与短板",
+   "summary_zh": "文章认为行动方案拟制的自动化已较成熟，更关键的是用 AI 扮演有思考的敌方来检验方案。语言模型能读取条令、情报报告和指挥官意图，在兵棋中充当敌军，每步行动都引用所依据的条令条款。地理空间推理和两级指挥结构让这套做法更实用。作者用内部测试环境做了验证，目前只跑到排级。",
    "cluster": "c5ef54bbd6792520",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.94
+   "hot": 20.96,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "relevant": true,
+   "topics": [
+    "wargame"
+   ],
+   "applied": false
   },
   "c5fad41f7b61d2ec": {
    "id": "c5fad41f7b61d2ec",
@@ -66848,7 +66912,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 16.35
+   "hot": 15.32
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67004,7 +67068,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.37,
+   "hot": 13.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -67726,7 +67790,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.89,
+   "hot": 8.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -70512,7 +70576,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.73,
+   "hot": 10.99,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -71955,7 +72019,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.74
+   "hot": 15.69
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -73008,17 +73072,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-24T11:45:40Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 60,
+   "score": 38,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "d7b1ab889cb350a4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.21
+   "hot": 17.21,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "d7e85a3c38702b15": {
    "id": "d7e85a3c38702b15",
@@ -75074,7 +75143,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.82,
+   "hot": 9.2,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -75901,7 +75970,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.59,
+   "hot": 7.11,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -80256,17 +80325,22 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-24T11:45:40Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "game",
-   "score": 80,
+   "score": 12,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "ed0922e521d5d7fc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 74.49
+   "hot": 74.49,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "ed0bbbb9f0d78bc8": {
    "id": "ed0bbbb9f0d78bc8",
@@ -82558,7 +82632,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.33,
+   "hot": 23.73,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -84860,12 +84934,17 @@
    "domain_guess": "application",
    "added": "2026-12-24T11:45:40Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 35,
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "f88b32686a7aa762": {
    "id": "f88b32686a7aa762",
@@ -85130,7 +85209,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.73,
+   "hot": 21.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
