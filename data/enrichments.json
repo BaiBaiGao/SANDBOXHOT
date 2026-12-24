@@ -1215,27 +1215,6 @@
    ],
    "applied": true
   },
-  "07b147ab15ce1da5": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:36Z",
-   "domain": "application",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "NIDS 将于 2027 年 2 月在东京举办 Connections Japan 政策仿真会议",
-   "summary_zh": "日本防卫研究所（NIDS）主办的 Connections Japan 2027 定于 2027 年 2 月 16 日在东京举行，会议聚焦政策仿真方法与实践者交流。材料只有会议通知，没有议程和论文信息。",
-   "tags": [
-    "兵棋推演",
-    "政策仿真",
-    "会议"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame",
-    "policy"
-   ],
-   "applied": false
-  },
   "07beeb34aa17a4da": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -2357,29 +2336,6 @@
     "wargame",
     "eval"
    ],
-   "applied": true
-  },
-  "13d643cfa8d60ee7": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:45Z",
-   "domain": "application",
-   "score": 10,
-   "relevant": false,
-   "title_zh": "CNN Academy Global 2026 因海湾战事改为线上周末模拟演练",
-   "summary_zh": "PAXsims 报道，由于海湾战争未平息，CNN Academy 今年没有把全球学生集中到阿布扎比，而是把模拟演练搬到线上，用周末两天让学生远程参与。材料未说明演练使用的 AI 工具。",
-   "tags": [
-    "媒体模拟",
-    "危机演练",
-    "线上推演"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame"
-   ],
-   "score1": 48,
-   "score2": 10,
-   "model2": "Qwen3.8-27B",
    "applied": true
   },
   "1413a4ddc72a2582": {
@@ -4625,6 +4581,30 @@
    "topics": [],
    "applied": false
   },
+  "27ff797382badac7": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "domain": "platform",
+   "score": 48,
+   "relevant": true,
+   "title_zh": "VoxStrategica 3D：全球外交政策与安全舆论图谱及模拟器",
+   "summary_zh": "Global Security.org 收录 EUCLID MOD-26 项目 VoxStrategica 3D，定位为全球外交政策与安全领域的公众舆论图谱与模拟器。材料只有标题，未说明建模方法与数据来源。",
+   "tags": [
+    "舆论仿真",
+    "外交政策",
+    "安全推演"
+   ],
+   "status": "filtered",
+   "topics": [
+    "social-sim",
+    "wargame"
+   ],
+   "score1": 48,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "28387b513cb58ee0": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -5705,20 +5685,6 @@
    "topics": [
     "human-behavior"
    ],
-   "applied": false
-  },
-  "32bb6c566a8f68e3": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:36Z",
-   "domain": "business",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "32bb8cc7362be29c": {
@@ -9452,20 +9418,6 @@
    ],
    "applied": true
   },
-  "50574f9dcc973c1d": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:45Z",
-   "domain": "game",
-   "score": 15,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "5071f896f798eb83": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10429,6 +10381,20 @@
     "framework",
     "eval"
    ],
+   "applied": false
+  },
+  "5643e52a176fb14c": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "domain": "application",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "56532dce8567fc86": {
@@ -13265,20 +13231,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "6f7d7b4549099b4d": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:36Z",
-   "domain": "academic",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "6f92e125de72515f": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -13523,20 +13475,6 @@
    "triaged": "2026-12-10T19:55:37Z",
    "domain": "academic",
    "score": 12,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "711da6179b7bf888": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:45Z",
-   "domain": "application",
-   "score": 18,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -13912,29 +13850,6 @@
     "framework",
     "eval"
    ],
-   "applied": false
-  },
-  "745be6574136fa99": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:36Z",
-   "domain": "game",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "动视申请专利：用玩家语音聊天训练 AI NPC 说垃圾话",
-   "summary_zh": "18183 游戏网报道，动视提交专利，用游戏内语音聊天数据训练 AI NPC 学会骂人和嘲讽。材料只有标题，没有专利细节。",
-   "tags": [
-    "AI NPC",
-    "专利",
-    "游戏"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 40,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "748a0788900c8286": {
@@ -16984,6 +16899,29 @@
    ],
    "applied": true
   },
+  "8f918870d672ca7b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "domain": "business",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级 AI 原生数字孪生平台（无限版）。材料只有标题，未给出平台功能、客户或落地案例。",
+   "tags": [
+    "数字孪生",
+    "企业平台",
+    "产品发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 42,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "8fd97a711ddf77d3": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -17029,29 +16967,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "8ffd03588e73aa81": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:49Z",
-   "domain": "game",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "动视新专利：NPC 可学习玩家语音中的反应",
-   "summary_zh": "中文报道称动视新专利披露 NPC 能学习玩家语音中的反应。除标题外没有方法、数据或落地信息。",
-   "tags": [
-    "AI NPC",
-    "游戏智能体",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 40,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": false
   },
   "901276a189efe2d9": {
    "llm": true,
@@ -17194,29 +17109,6 @@
    ],
    "score1": 55,
    "score2": 60,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "9112ebda10d2c0c7": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:45Z",
-   "domain": "business",
-   "score": 48,
-   "relevant": true,
-   "title_zh": "动视新专利：用玩家聊天内容生成个性化 NPC 台词",
-   "summary_zh": "与上一条为同一专利的另一家媒体报道，称动视的 AI 系统学习玩家聊天内容，为 NPC 生成个性化台词。材料同样只有标题级信息。",
-   "tags": [
-    "AI NPC",
-    "专利",
-    "个性化台词"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 46,
-   "score2": 50,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -20074,29 +19966,6 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
-  "a339165995651c20": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:36Z",
-   "domain": "game",
-   "score": 46,
-   "relevant": true,
-   "title_zh": "Wccftech 报道动视专利：用玩家语音聊天教游戏角色互喷",
-   "summary_zh": "Wccftech 报道动视一项专利，拟用玩家语音聊天内容训练 AI NPC 说出嘲讽台词。与中文报道为同一专利，材料仅标题。",
-   "tags": [
-    "AI NPC",
-    "专利",
-    "游戏"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 42,
-   "score2": 50,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "a38783bd4d4b64e0": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -21314,29 +21183,6 @@
    "topics": [],
    "applied": false
   },
-  "ad3517dce916ff9a": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:36Z",
-   "domain": "game",
-   "score": 50,
-   "relevant": true,
-   "title_zh": "动视专利：用神经网络和大模型从游戏内语音聊天训练 NPC",
-   "summary_zh": "GamesIndustry.biz 报道动视提交专利，用神经网络和大语言模型从游戏内语音聊天中训练 NPC。三条报道指向同一专利，均无技术细节。",
-   "tags": [
-    "AI NPC",
-    "专利",
-    "游戏"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 45,
-   "score2": 55,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "ada2b4d5f7f1b58f": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -22273,6 +22119,20 @@
     "framework",
     "human-behavior"
    ],
+   "applied": false
+  },
+  "b42b0f1b7792b735": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "domain": "application",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "b434787ed8f3ea8b": {
@@ -23434,20 +23294,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "c0928d0c6cc7696d": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:36Z",
-   "domain": "academic",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
   },
   "c0a18809d198e887": {
    "llm": true,
@@ -25288,20 +25134,6 @@
    ],
    "applied": true
   },
-  "cd81024da68b581f": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:45Z",
-   "domain": "academic",
-   "score": 12,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "cdab4a057c3298fa": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -25363,29 +25195,6 @@
    "topics": [
     "game"
    ],
-   "applied": false
-  },
-  "ce4fa7ae886c81b5": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:49Z",
-   "domain": "game",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "动视申请专利：用玩家语音聊天训练游戏 NPC 的反应",
-   "summary_zh": "动视提交的一项专利显示，游戏 NPC 可以从玩家的语音聊天中学习，从而做出更拟人的反应。材料只有标题，没有披露训练方法、数据规模和是否已用于实际游戏。",
-   "tags": [
-    "AI NPC",
-    "游戏智能体",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 42,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "cea02f2b5c275d28": {
@@ -28083,29 +27892,6 @@
    ],
    "applied": false
   },
-  "e2724a6487b2c51a": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T11:09:49Z",
-   "domain": "game",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "动视专利拟让 NPC 通过玩家语音聊天学习拟人化反应",
-   "summary_zh": "cnBeta 报道动视一项专利申请，设想让游戏 NPC 通过玩家语音聊天学习更拟人的反应。材料仅一句话，未涉及技术细节或实际应用。",
-   "tags": [
-    "AI NPC",
-    "游戏智能体",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 40,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "e27d0d3403156b20": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -28918,6 +28704,20 @@
    "score2": 10,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "e99da5d7430a9bb7": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "e9b4f62a38c35c8e": {
    "llm": true,
