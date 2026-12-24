@@ -4,15 +4,15 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-24T03:30:17Z",
+ "generated": "2026-12-24T11:45:40Z",
  "counts": {
-  "academic": 964,
+  "game": 2,
+  "academic": 965,
   "application": 235,
   "business": 20,
-  "platform": 9,
-  "game": 1
+  "platform": 9
  },
- "total": 1031,
+ "total": 1033,
  "reads": 1027,
  "research": 15,
  "ai_items": 1030,
@@ -243,7 +243,7 @@
    "items": 0,
    "home": "https://importai.substack.com/feed",
    "query": "",
-   "ok": true
+   "ok": false
   },
   {
    "id": "rss-latent-space",
@@ -300,7 +300,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 110,
+   "items": 109,
    "home": "",
    "query": "(abs:sandbox OR abs:\"open-ended environment\" OR abs:\"world simulator\" OR abs:\"simulation environment\" OR abs:\"digital twin\") AND (abs:\"LLM agents\" OR abs:\"language agents\" OR abs:\"LLM-based agents\" OR abs:\"multi-agent\")",
    "ok": true
@@ -375,7 +375,7 @@
    "items": 10,
    "home": "",
    "query": "large language model agent-based simulation",
-   "ok": true
+   "ok": false
   },
   {
    "id": "openalex-generative-agents",
@@ -396,7 +396,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 15,
+   "items": 17,
    "home": "",
    "query": "wargaming artificial intelligence large language model",
    "ok": true
@@ -684,7 +684,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 3,
+   "items": 4,
    "home": "https://paxsims.wordpress.com/feed/",
    "query": "",
    "ok": true
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-24T03:30:17Z",
+  "at": "2026-12-24T11:45:40Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1224,
-  "kept_7d": 137,
-  "selected_7d": 33,
+  "collected_7d": 1277,
+  "kept_7d": 142,
+  "selected_7d": 34,
   "digests_7d": 8
  }
 }
