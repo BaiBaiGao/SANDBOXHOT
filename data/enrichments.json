@@ -1229,29 +1229,6 @@
    "topics": [],
    "applied": false
   },
-  "07d3626d5fa79992": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "domain": "game",
-   "score": 44,
-   "relevant": true,
-   "title_zh": "动视申请专利：用玩家语音聊天训练 NPC",
-   "summary_zh": "动视提交的专利方案让 NPC 从玩家语音聊天中学习，用于生成更贴合情境的 NPC 行为与台词。材料只有标题，专利号与具体技术细节未披露。",
-   "tags": [
-    "AI NPC",
-    "游戏AI",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 52,
-   "score2": 35,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "0845b64e0b270500": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -2108,29 +2085,6 @@
     "social-sim",
     "generative-agents"
    ],
-   "applied": false
-  },
-  "123b0f2c27303d87": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "domain": "business",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "Tiltan 推出传感器与 AI 仿真工具，把外场测试搬进实验室",
-   "summary_zh": "以色列 Tiltan 发布传感器与 AI 仿真工具，主打在实验室环境中复现外场条件。材料只有标题和来源，没有给出具体产品参数或客户案例。",
-   "tags": [
-    "仿真平台",
-    "传感器仿真",
-    "国防"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 45,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "1244abc79f2a8731": {
@@ -3068,20 +3022,6 @@
     "framework"
    ],
    "brief_fail": 1,
-   "applied": false
-  },
-  "1a28a78961b1d2a7": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "domain": "business",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "1a38e1c70c696f8a": {
@@ -4567,20 +4507,6 @@
    ],
    "applied": false
   },
-  "27ed584f4436af63": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "domain": "business",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "27ff797382badac7": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -5667,25 +5593,6 @@
    "score2": 70,
    "model2": "Qwen3.8-27B",
    "applied": true
-  },
-  "32b647726470b0e5": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "domain": "business",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "tolunacorporate 发文谈合成人格中的动态感知为何重要",
-   "summary_zh": "一篇企业博客文章，讨论合成人格（synthetic personas）需要具备动态感知能力。材料只有标题，没有给出方法、数据或案例。",
-   "tags": [
-    "合成用户",
-    "合成人格"
-   ],
-   "status": "filtered",
-   "topics": [
-    "human-behavior"
-   ],
-   "applied": false
   },
   "32bb8cc7362be29c": {
    "llm": true,
@@ -7826,20 +7733,6 @@
    "score2": 80,
    "model2": "Qwen3.8-27B",
    "applied": true
-  },
-  "43ed9b01ea6440c7": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "domain": "academic",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
   },
   "43ee0feed772de49": {
    "llm": true,
@@ -10599,29 +10492,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "599d0f68d1b62980": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:03Z",
-   "domain": "game",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "动视申请 AI NPC 专利：从玩家语音聊天中学习",
-   "summary_zh": "动视提交了一项 AI NPC 专利，让游戏角色从玩家的语音聊天中学习。材料只有标题，未披露方法细节和是否落地。",
-   "tags": [
-    "AI NPC",
-    "专利",
-    "动视"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 42,
-   "score2": 35,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "59ee4f144ebcc9f4": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10745,29 +10615,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "5ac4688e5a147d3b": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "domain": "game",
-   "score": 44,
-   "relevant": true,
-   "title_zh": "动视新专利：AI 学习玩家聊天内容生成个性化 NPC 台词",
-   "summary_zh": "专利描述让 AI 从玩家聊天内容中学习，为 NPC 生成个性化台词。目前处于专利申请阶段，没有落地产品或效果数据。",
-   "tags": [
-    "AI NPC",
-    "游戏AI",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 52,
-   "score2": 35,
-   "model2": "Qwen3.8-27B",
-   "applied": false
   },
   "5aca4c38bba36ada": {
    "llm": true,
@@ -12919,6 +12766,20 @@
    "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "6c67a035bcd03f68": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "domain": "business",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "6c72b4665c55a27f": {
    "llm": true,
@@ -16100,29 +15961,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "89872fbf4b4ef20d": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:03Z",
-   "domain": "game",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "动视 AI NPC 专利被解读为让角色用玩家语音聊天学垃圾话",
-   "summary_zh": "Wccftech 报道动视的 AI NPC 专利，称其可能让游戏角色利用玩家语音聊天学会嘲讽对手。报道未给出专利号或技术细节。",
-   "tags": [
-    "AI NPC",
-    "专利",
-    "动视"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 40,
-   "score2": 35,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "8989e4a2b381cbaa": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -16922,6 +16760,26 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "8fcf3c5fe44c4d90": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:55Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "厘清智能发布 Litchi World 白皮书，面向 Physical AI 构建多尺度物理仿真平台",
+   "summary_zh": "厘清智能发布 Litchi World 白皮书，介绍一个面向 Physical AI 的多尺度物理仿真平台。材料只有标题，没有给出平台能力、规模或验证结果。",
+   "tags": [
+    "物理仿真",
+    "世界模型",
+    "白皮书"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "8fd97a711ddf77d3": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -17221,18 +17079,29 @@
    ],
    "applied": false
   },
-  "91d4028eebb33b1b": {
+  "91ce4d5499c2e48b": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:24:57Z",
+   "triaged": "2026-12-24T18:56:52Z",
    "domain": "academic",
-   "score": 28,
+   "score": 25,
    "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "title_zh": "港理工 UniCORN 用 7B VLM 统一 4D 占用预测与场景推理，并开源 DriveReason-4D",
+   "summary_zh": "香港理工大学团队提出纯视觉框架 UniCORN，在共享的 7B VLM 内联合建模 4D 占用预测与 4D 场景推理，并开源 4D VQA 基准 DriveReason-4D。在测试集上，7B 模型在 4D 感知问答中取得 67.16% 准确率，比 Qwen2.5-VL-32B 高 8.76 个百分点。",
+   "tags": [
+    "自动驾驶",
+    "4D占用预测",
+    "世界模型",
+    "开源基准"
+   ],
    "status": "filtered",
-   "topics": [],
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 55,
+   "score2": 25,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "9225170b8e4b3397": {
@@ -17321,20 +17190,6 @@
     "org",
     "framework"
    ],
-   "applied": false
-  },
-  "92f4aa2f18321e5f": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:24:57Z",
-   "domain": "academic",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "92fcbde12bb6fdc0": {
@@ -20770,23 +20625,6 @@
    ],
    "applied": false
   },
-  "a92f101804c02843": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:03Z",
-   "domain": "business",
-   "score": 32,
-   "relevant": true,
-   "title_zh": "积墨 AI 称大模型自动研究闭环让仿真任务成功率一周从 45% 升到 95%",
-   "summary_zh": "材料只有一条标题，称积墨 AI 的自动研究闭环落地后，仿真任务成功率在一周内从 45% 提升到 95%。没有说明仿真任务类型、验证方式和数据来源。",
-   "tags": [
-    "自动研究",
-    "仿真任务"
-   ],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "a946d990e04e3f53": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -20815,6 +20653,20 @@
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:39Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "a9558359547873df": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
    "domain": "business",
    "score": 22,
    "relevant": false,
@@ -21538,20 +21390,6 @@
    ],
    "applied": false
   },
-  "b01ac4be12d4ef74": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:24:57Z",
-   "domain": "academic",
-   "score": 30,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "b027be94af8fb24d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -22155,20 +21993,6 @@
    "triaged": "2026-12-14T15:51:00Z",
    "domain": "business",
    "score": 24,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "b461c6e693303a9d": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:03Z",
-   "domain": "academic",
-   "score": 20,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -23288,6 +23112,30 @@
    "topics": [],
    "applied": false
   },
+  "bff7ab7b750eb7bb": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "domain": "platform",
+   "score": 42,
+   "relevant": true,
+   "title_zh": "国产具身 Harness 在仿真评测中让 DeepSeek 成绩反超 GPT-6 Astra",
+   "summary_zh": "机器之心报道称，具身智能的竞争焦点从模型能力转向 Harness，国产具身 Harness 在仿真评测中让 DeepSeek 的成绩反超 GPT-6 Astra。材料只有一句导语，没有给出评测环境、任务和分数。",
+   "tags": [
+    "具身智能",
+    "仿真评测",
+    "Harness"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 42,
+   "score2": 65,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "c072e6560a4655bd": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -23974,6 +23822,27 @@
     "eval",
     "framework",
     "world-env"
+   ],
+   "applied": false
+  },
+  "c5ef54bbd6792520": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "domain": "academic",
+   "score": 78,
+   "relevant": true,
+   "title_zh": "用语言模型扮演敌方指挥官：AI 兵棋推演与行动方案检验的进展与短板",
+   "summary_zh": "文章认为行动方案拟制的自动化已较成熟，更关键的是用 AI 扮演有思考的敌方来检验方案。语言模型能读取条令、情报报告和指挥官意图，在兵棋中充当敌军，每步行动都引用所依据的条令条款。地理空间推理和两级指挥结构让这套做法更实用。作者用内部测试环境做了验证，目前只跑到排级。",
+   "tags": [
+    "兵棋推演",
+    "大模型智能体",
+    "对抗方模拟",
+    "条令"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame"
    ],
    "applied": false
   },
@@ -26515,6 +26384,20 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "d7b1ab889cb350a4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "domain": "academic",
+   "score": 38,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "d7e85a3c38702b15": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -27214,29 +27097,6 @@
    ],
    "score1": 64,
    "score2": 80,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "dc762b2277af52c5": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "domain": "game",
-   "score": 42,
-   "relevant": true,
-   "title_zh": "动视提交 AI 语音 NPC 专利，让 NPC 学习玩家发言",
-   "summary_zh": "动视的专利申请让 NPC 通过玩家语音发言学习表达方式，目标是让 NPC 对话更生动。与同日其他报道为同一专利，无额外技术细节。",
-   "tags": [
-    "AI NPC",
-    "游戏AI",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 50,
-   "score2": 35,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -29153,6 +29013,20 @@
    "topics": [],
    "applied": false
   },
+  "ed0922e521d5d7fc": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "ed0bbbb9f0d78bc8": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -29745,26 +29619,6 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
-   "applied": false
-  },
-  "f0acb4c9236d2fe3": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:08Z",
-   "domain": "business",
-   "score": 33,
-   "relevant": true,
-   "title_zh": "Tiltan 推出传感器与 AI 仿真工具，把外场测试搬进实验室",
-   "summary_zh": "Tiltan 发布传感器与 AI 仿真工具，宣称可在实验室环境中复现外场条件。材料只有标题，未披露工具名称、技术细节或客户。",
-   "tags": [
-    "仿真工具",
-    "传感器仿真",
-    "产品发布"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
    "applied": false
   },
   "f0b6d5016bfdb11b": {
@@ -30826,6 +30680,20 @@
    "topics": [],
    "applied": false
   },
+  "f87c5f88661caad7": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T18:56:52Z",
+   "domain": "application",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "f88b32686a7aa762": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -31486,20 +31354,6 @@
    "triaged": "2026-12-15T12:50:54Z",
    "domain": "game",
    "score": 5,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "ffe68dd3192d95ba": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:24:57Z",
-   "domain": "academic",
-   "score": 22,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -48084,6 +47938,26 @@
    "model": "GLM-5.3",
    "at": "2026-11-25T15:49:37Z"
   },
+  "c5ef54bbd6792520": {
+   "title_zh": "用语言模型扮演敌方指挥官：AI 兵棋推演与行动方案检验的进展与短板",
+   "summary_zh": "文章认为行动方案拟制的自动化已较成熟，更关键的是用 AI 扮演有思考的敌方来检验方案。语言模型能读取条令、情报报告和指挥官意图，在兵棋中充当敌军，每步行动都引用所依据的条令条款。地理空间推理和两级指挥结构让这套做法更实用。作者用内部测试环境做了验证，目前只跑到排级。",
+   "abstract_zh": "这篇文章讨论 AI 在兵棋推演中的应用。作者指出，行动方案拟制的自动化已经进展较多，但用兵棋检验这些方案、对抗一个会思考的敌人这一半讨论得少，而作者认为它更重要，因为对今天的计划人员来说，智能对手才是最要紧的。\\n\\n做法上，语言模型以纯文本形式接收条令、情报报告和指挥官意图，然后在兵棋中扮演敌对一方，其行为反映它所读部队的条令特征，每一步行动都关联到它引用的具体条款。两项进展让这套做法变得可行：地理空间推理把计划落到真实地形而不是抽象网格；两级指挥结构让高级指挥官定下意图，下级指挥官为各自单位做计划。\\n\\n作者综述了这些进展，指出基准测试暴露出的作战弱点，并用一个内部测试环境展示条令输入如何塑造生成的 AI 指挥官。局限是，目前没有跑过排级以上的推演。",
+   "why": "它给出了把条令文本直接变成可解释敌方行为的具体做法，行动与条款挂钩这一点对做兵棋推演和红蓝对抗的人有直接参考价值，同时作者也坦白了排级以上的能力边界。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "arXiv 论文 PDF",
+     "url": "https://arxiv.org/pdf/2612.35591"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-24T18:57:04Z"
+  },
   "c5fad41f7b61d2ec": {
    "title_zh": "动视申请专利：AI 学习玩家聊天内容为 NPC 生成语音",
    "summary_zh": "动视（Activision）的一项专利申请被媒体披露，该系统会学习玩家的聊天内容，据此为游戏 NPC 生成语音。目前只有专利标题层面的信息，没有技术细节、实验结果或验证数据。",
@@ -59307,6 +59181,15 @@
    "limits": "部分 LLM 决策模拟不真实（如疫苗接受率预测为普遍接受）；Llama 3 引入真实数据中不存在的偏差；prompt 策略本身也可能带来偏差。",
    "reuse": "基于人口统计特征的 prompt engineering 构建数字孪生、与真实调查数据对比评估 LLM 模拟保真度的方法可直接借鉴；代码和数据未说明。"
   },
+  "c5ef54bbd6792520": {
+   "question": "探讨如何用 AI 自动化兵棋推演中检验行动方案（course of action）的环节，即让一个能体现条令特征的智能对手在推演中对抗测试方案，而不只是自动生成方案。",
+   "setup": "使用语言模型作为对抗方（opposing force）智能体，输入条令、情报报告和指挥官意图的纯文本；引入地理空间推理使计划落在真实地形而非抽象网格；采用两级指挥结构，高级指挥官定意图、下级指挥官为各单位做计划。排级以上规模未运行。",
+   "method": "语言模型读取条令文本后在兵棋中扮演敌军，行为反映所读部队的条令特征，每一步行动都附带模型引用的条令条款；配合地理空间推理和两级指挥结构实现。",
+   "findings": "作者认为自动化兵棋推演比自动化方案生成更关键，因为智能对手对今天的计划制定者最重要；基准测试暴露了若干作战层面的弱点；内部测试平台显示条令输入塑造了最终形成的 AI 指挥官。材料未给出具体数字。",
+   "validation": "通过基准测试（benchmarking）暴露作战弱点，并用内部测试平台（internal testbed）展示条令输入对 AI 指挥官的塑造作用。未说明与真实推演或人类对手的定量对比。",
+   "limits": "未运行排级（platoon level）以上的推演；基准测试暴露了作战层面的弱点（材料未具体列出）。",
+   "reuse": "语言模型作为引用条令条款的对抗方智能体的做法、地理空间推理接地、两级指挥结构（高级定意图、下级做计划）的推演设计。代码和数据未说明。"
+  },
   "c6693bb7de7b2dd9": {
    "question": "两个目标对立的 LLM 智能体多轮对话时，缺少共享目标函数会导致对话崩溃而非有效竞争，论文推演能否用控制论治理层替代这个缺失的目标函数，让对话达成目标。",
    "setup": "模拟金融服务环境，一个 site agent 引导 visitor 联系顾问，visitor 保持心理上真实的抗拒。共 60,000 次仿真，全部为 LLM-to-LLM 仿真，未说明具体模型和时间尺度。",
@@ -61259,10 +61142,10 @@
   ],
   "00da88d06d38246b": [
    "13a0c3ba04fb07c9",
+   "c5ef54bbd6792520",
    "2a369fab4f1c333c",
    "6e7e908a03c9b4d0",
-   "a143f272725d55c7",
-   "4f3478ffa33165fa"
+   "a143f272725d55c7"
   ],
   "00ea8f9ea2f21b5d": [
    "d92930fcc996cf26",
@@ -61750,9 +61633,9 @@
   "13a0c3ba04fb07c9": [
    "00da88d06d38246b",
    "2a369fab4f1c333c",
+   "c5ef54bbd6792520",
    "3c963032cb39ba26",
-   "6e7e908a03c9b4d0",
-   "a143f272725d55c7"
+   "6e7e908a03c9b4d0"
   ],
   "1413a4ddc72a2582": [
    "b98fd10f807d82f2",
@@ -62260,10 +62143,10 @@
   ],
   "27586cc6f39d01bf": [
    "2a369fab4f1c333c",
+   "c5ef54bbd6792520",
    "8045aa5102870e05",
    "6e7e908a03c9b4d0",
-   "13a0c3ba04fb07c9",
-   "3c963032cb39ba26"
+   "13a0c3ba04fb07c9"
   ],
   "277505ef833dfd66": [
    "1f2084c00375fe51",
@@ -62322,11 +62205,11 @@
    "ed60a97cf8c262a7"
   ],
   "2a369fab4f1c333c": [
+   "c5ef54bbd6792520",
    "3c963032cb39ba26",
    "13a0c3ba04fb07c9",
    "8045aa5102870e05",
-   "27586cc6f39d01bf",
-   "00da88d06d38246b"
+   "27586cc6f39d01bf"
   ],
   "2a7c337d3195182a": [
    "80469b978b756760",
@@ -62456,10 +62339,10 @@
   ],
   "2f7e331e267d6d77": [
    "2a369fab4f1c333c",
+   "c5ef54bbd6792520",
    "6e7e908a03c9b4d0",
    "13a0c3ba04fb07c9",
-   "3c963032cb39ba26",
-   "8045aa5102870e05"
+   "3c963032cb39ba26"
   ],
   "2f8b67e3b7616708": [
    "3b4f92832d18160f",
@@ -62779,9 +62662,9 @@
   "3c963032cb39ba26": [
    "8045aa5102870e05",
    "2a369fab4f1c333c",
+   "c5ef54bbd6792520",
    "ef6896c9ba5f0dcd",
-   "13a0c3ba04fb07c9",
-   "6e7e908a03c9b4d0"
+   "13a0c3ba04fb07c9"
   ],
   "3cbcf6022a9093ab": [
    "3693489937970375",
@@ -63334,7 +63217,7 @@
    "13a0c3ba04fb07c9",
    "55bd82550e27be73",
    "2a369fab4f1c333c",
-   "367ac758ecfef5ec"
+   "c5ef54bbd6792520"
   ],
   "4f3f0ec482f63826": [
    "8d9a67c180135d02",
@@ -63907,8 +63790,8 @@
    "af23aee867d82d9d",
    "73b3e51c3d0af155",
    "2f7e331e267d6d77",
-   "8045aa5102870e05",
-   "0ff2720effe500f4"
+   "c5ef54bbd6792520",
+   "8045aa5102870e05"
   ],
   "65562c263781d123": [
    "9d3e19363b8ecb57",
@@ -64193,9 +64076,9 @@
   "6e7e908a03c9b4d0": [
    "13a0c3ba04fb07c9",
    "2a369fab4f1c333c",
+   "c5ef54bbd6792520",
    "90d59ad88cb08ab4",
-   "27586cc6f39d01bf",
-   "00da88d06d38246b"
+   "27586cc6f39d01bf"
   ],
   "6eeaceb0ac81243d": [
    "a4ed1dfafff3f816",
@@ -64697,9 +64580,9 @@
   "8045aa5102870e05": [
    "3c963032cb39ba26",
    "2a369fab4f1c333c",
+   "c5ef54bbd6792520",
    "27586cc6f39d01bf",
-   "979b0111a3cd4e96",
-   "6e7e908a03c9b4d0"
+   "979b0111a3cd4e96"
   ],
   "80469b978b756760": [
    "ea45479b566e851a",
@@ -65362,9 +65245,9 @@
   "96b55961c3fa70d8": [
    "6e7e908a03c9b4d0",
    "13a0c3ba04fb07c9",
+   "c5ef54bbd6792520",
    "2a369fab4f1c333c",
-   "979b0111a3cd4e96",
-   "4f3478ffa33165fa"
+   "979b0111a3cd4e96"
   ],
   "970f99305e120c72": [
    "a117eac2d4c4b1fb",
@@ -65425,9 +65308,9 @@
   "979b0111a3cd4e96": [
    "2a369fab4f1c333c",
    "43b0bd381c573db7",
+   "c5ef54bbd6792520",
    "4f3478ffa33165fa",
-   "3c963032cb39ba26",
-   "8045aa5102870e05"
+   "3c963032cb39ba26"
   ],
   "97d20f0e1995d57f": [
    "64ba320ff86d757a",
@@ -65796,9 +65679,9 @@
   "a143f272725d55c7": [
    "13a0c3ba04fb07c9",
    "979b0111a3cd4e96",
+   "c5ef54bbd6792520",
    "00da88d06d38246b",
-   "6e7e908a03c9b4d0",
-   "2a369fab4f1c333c"
+   "6e7e908a03c9b4d0"
   ],
   "a19bf5b7231a2d8c": [
    "1413a4ddc72a2582",
@@ -66729,6 +66612,13 @@
    "d439fd83fa75fc11",
    "5620a73c87bd97ec"
   ],
+  "c5ef54bbd6792520": [
+   "2a369fab4f1c333c",
+   "3c963032cb39ba26",
+   "8045aa5102870e05",
+   "13a0c3ba04fb07c9",
+   "00da88d06d38246b"
+  ],
   "c5fad41f7b61d2ec": [
    "b1a8d7dbad71f0b4",
    "7432b440937e54f8",
@@ -67237,8 +67127,8 @@
    "26cf1ab046ac0375",
    "2a369fab4f1c333c",
    "ccf0e1c839b42618",
-   "6e7e908a03c9b4d0",
-   "e329687194d79e0a"
+   "c5ef54bbd6792520",
+   "6e7e908a03c9b4d0"
   ],
   "d579b2c009323c05": [
    "aae474bd8a2d4565",
@@ -67412,8 +67302,8 @@
    "4a9036644eac9d36",
    "ef6896c9ba5f0dcd",
    "2a369fab4f1c333c",
-   "dffe5b6218143f26",
-   "af23aee867d82d9d"
+   "c5ef54bbd6792520",
+   "dffe5b6218143f26"
   ],
   "dbc161157636202c": [
    "9c4e7d91600a5cfc",
@@ -68420,6 +68310,17 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-24",
+    "label": "12 月 24 日日报",
+    "markdown": "## 当敌方指挥官学会引用条令之后\n\n今天只有一条新内容，来自兵棋推演方向，其余篇幅留给头脑风暴。\n\n### 今日新闻\n\n- 一篇关于 AI 兵棋推演的进展综述指出，行动方案拟制的自动化已较成熟，更关键的是用语言模型扮演有思考的敌军来检验方案。模型能读取条令、情报报告和指挥官意图，在兵棋中每步行动都引用所依据的条令条款，配合地理空间推理和两级指挥结构。作者在内部测试环境做了验证，目前只跑到排级，能力边界也写得很清楚 [来源](https://doi.org/10.48550/arxiv.2612.35591)。\n\n### 头脑风暴\n\n- **敌方指挥官的“习性”校准**：HabitusSim 发现 LLM 模拟人群时，用户画像会抹平个体差异、历史上下文会夸大差异（[来源](https://arxiv.org/abs/2612.36631)）。兵棋里的 AI 敌军很可能有同样的毛病：只喂条令可能让每个敌方指挥官打法趋同，喂战例又可能让某支敌军过度复刻历史。可以试试把 HabitusSim 的“从历史行为学出个体习性再按观测校准”搬到红方上，用真实演习日志校准不同敌方部队的保守/激进倾向，看推演结论会不会变。\n- **条令引用的可信度评测**：敌方行动都挂条令条款（[来源](https://doi.org/10.48550/arxiv.2612.35591)），这个可解释性本身需要验证。可以做一个对照实验：让军事裁判员盲评 AI 敌军的行动序列和真人红队的行动序列，看引用了正确条款的行动是否真的更符合该方部队的实际行为，还是条款引用只是给错误决策穿了件合规外衣。\n- **排级天花板怎么破**：目前只跑到排级（[来源](https://doi.org/10.48550/arxiv.2612.35591)）。一个可检验的问题是：失败是地理空间推理、上下文长度，还是多级指挥的信息传递？可以固定其中两个变量做消融，比如用知识图谱承载地形和单位状态（参考 [来源](https://doi.org/10.1177/15485129261509611) 的 LLM+KG 混合架构），看连级、营级能不能跑通。\n- **用 AlphaPoké 式复盘改进红方**：AlphaPoké 不改参数，靠复盘对局、修改提示词和技能就拿下天梯第一，实战量不到对手工作的 0.3%（[来源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652749737&idx=3&sn=a235da295ac438742dd0f86a3e5d28a7)）。如果让蓝方方案生成器也走这条路，每场推演后复盘失败点、迭代方案模板，能否在少量推演次数内显著提升方案存活率？这比堆推演场次便宜得多。\n\n### 值得追问\n\n- S2Bench 显示通用基准成绩几乎不能预测仿真保真度（[来源](https://arxiv.org/abs/2612.30427)），那么兵棋里 AI 敌军的“像不像”，该用什么基准来盲评？\n- 条令驱动的敌军在不同地形和不同指挥官意图下，行为会不会坍缩成同一套打法？",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "c5ef54bbd6792520"
+    ],
+    "created": "2026-12-24T18:57:20Z"
+   },
    {
     "key": "2026-12-23",
     "label": "12 月 23 日日报",
