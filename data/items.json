@@ -4338,7 +4338,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.01,
+   "hot": 9.62,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4640,7 +4640,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 34.39,
+   "hot": 33.07,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -5863,51 +5863,6 @@
    ],
    "applied": false
   },
-  "123b0f2c27303d87": {
-   "id": "123b0f2c27303d87",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa1dRNnc2bEpKUVhwSmg4Q0M1NTg5bGlzdjl6UTk2ZjcyRlF4QTJ1NjlDVkFVeUNOZDBDTGtpM25XbmF1c2pXeTFEdnlHYVVkLXRrUm5EOW5PdVEwSU5ZM0gtWkVBZDM1RXdMaW1laVZzbWljWWF4SzQ2WVpnOXRhYWJtUk5xVDE2X0FGNzlkeHh4eTVOV2dzLU5HQVdEakNIVWh6WkZGbzdXZkk?oc=5",
-   "title": "Tiltan launches sensor and AI simulation tools that bring the field into the Lab - EDR Magazine - European Defence Review",
-   "text": "Tiltan launches sensor and AI simulation tools that bring the field into the Lab EDR Magazine - European Defence Review",
-   "source_id": "gnews-biz-sim-startups",
-   "source_name": "Google 新闻 · AI 仿真创业与融资",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T11:46:44Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 33,
-   "kw_terms": [
-    "simulation",
-    "ai"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-24T13:14:43Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 20,
-   "tags": [
-    "仿真平台",
-    "传感器仿真",
-    "国防"
-   ],
-   "title_zh": "Tiltan 推出传感器与 AI 仿真工具，把外场测试搬进实验室",
-   "summary_zh": "以色列 Tiltan 发布传感器与 AI 仿真工具，主打在实验室环境中复现外场条件。材料只有标题和来源，没有给出具体产品参数或客户案例。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "relevant": false,
-   "topics": [
-    "world-env"
-   ],
-   "score1": 45,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "1244abc79f2a8731": {
    "id": "1244abc79f2a8731",
    "url": "https://arxiv.org/abs/2603.22904",
@@ -6098,7 +6053,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.62,
+   "hot": 25.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -7952,7 +7907,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.21,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -13283,7 +13238,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.27,
+   "hot": 22.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -15618,47 +15573,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 17.01
-  },
-  "32b647726470b0e5": {
-   "id": "32b647726470b0e5",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcWEtdFJsNmFvdi1CVHlEbUE1Y0w2M1psUHZWX2J2TDVxZzBsMWVNWVFVdDNVNHBQOUtnTEJDTGlPQXRjdlQ3eV9iTTdHZG1TSzRUUE1Hb1lzcVFkaFZKOGVnTDhGeFQ5Q01BQmVKWGM2QnAzS0g1V01HZVlRNnNDbHFxaTNQVkRnYXpn?oc=5",
-   "title": "The importance of Dynamic Awareness in synthetic personas - tolunacorporate.com",
-   "text": "The importance of Dynamic Awareness in synthetic personas tolunacorporate.com",
-   "source_id": "gnews-biz-synthetic-users",
-   "source_name": "Google 新闻 · 合成用户/合成样本公司",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T10:06:03Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 45,
-   "kw_terms": [
-    "synthetic personas"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-24T13:14:43Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 38,
-   "tags": [
-    "合成用户",
-    "合成人格"
-   ],
-   "title_zh": "tolunacorporate 发文谈合成人格中的动态感知为何重要",
-   "summary_zh": "一篇企业博客文章，讨论合成人格（synthetic personas）需要具备动态感知能力。材料只有标题，没有给出方法、数据或案例。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:06Z",
-   "relevant": true,
-   "topics": [
-    "human-behavior"
-   ],
-   "applied": false
+   "hot": 16.35
   },
   "32bb8cc7362be29c": {
    "id": "32bb8cc7362be29c",
@@ -16669,7 +16584,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 33.64,
+   "hot": 32.34,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -22066,7 +21981,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 17.01,
+   "hot": 16.35,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -28140,7 +28055,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.22,
+   "hot": 25.2,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -28200,7 +28115,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.33
+   "hot": 5.13
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -28955,56 +28870,6 @@
    ],
    "score1": 63,
    "score2": 70,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "599d0f68d1b62980": {
-   "id": "599d0f68d1b62980",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZEZXNXVhSUx2NHNQeXRoZ2JOYi0yc1E2MTRTWUQyd3RTVWItLUNTWDUtYmw4WXlYNTg1VndmUHZRVDZzR2ZfZHdhNFRZRkFnZ09qNmhiRXVMcDk3dHdBUXYxOWc1dTBqZERPTlZtY05fUVdFVXQteFM2dGxpalNSYXg4M3JJejl2NTBhdXJKaWRxQWxGWVNkSzZxUzV1UlpCOGc?oc=5",
-   "title": "Activision Files Patent for AI NPCs That Learn From Players’ Voice Chats - GamerBraves",
-   "text": "Activision Files Patent for AI NPCs That Learn From Players’ Voice Chats GamerBraves",
-   "source_id": "gnews-game-ai-npc",
-   "source_name": "Google 新闻 · AI NPC",
-   "source_group": "game",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T10:40:08Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 63,
-   "kw_terms": [
-    "ai npcs",
-    "npcs",
-    "ai"
-   ],
-   "domain_guess": "game",
-   "added": "2026-11-24T13:14:43Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "game",
-   "score": 38,
-   "tags": [
-    "AI NPC",
-    "专利",
-    "动视"
-   ],
-   "title_zh": "动视申请 AI NPC 专利：从玩家语音聊天中学习",
-   "summary_zh": "动视提交了一项 AI NPC 专利，让游戏角色从玩家的语音聊天中学习。材料只有标题，未披露方法细节和是否落地。",
-   "cluster": "89872fbf4b4ef20d",
-   "cluster_size": 2,
-   "is_lead": false,
-   "hot": 82.97,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:03Z",
-   "relevant": true,
-   "topics": [
-    "game"
-   ],
-   "score1": 42,
-   "score2": 35,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -30708,7 +30573,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.69,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -32634,7 +32499,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.03,
+   "hot": 15.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -34854,7 +34719,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 17.01
+   "hot": 16.35
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37469,7 +37334,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.67
+   "hot": 6.41
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -37837,7 +37702,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.99,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -40798,7 +40663,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.72,
+   "hot": 37.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -45612,7 +45477,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 6.67
+   "hot": 6.41
   },
   "8cdd775240c4c9bb": {
    "id": "8cdd775240c4c9bb",
@@ -48267,7 +48132,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 33.54,
+   "hot": 32.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49697,7 +49562,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.64
+   "hot": 7.34
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -53938,7 +53803,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.04
+   "hot": 7.73
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55957,7 +55822,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.64
+   "hot": 21.77
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -57324,50 +57189,6 @@
    ],
    "applied": false
   },
-  "a92f101804c02843": {
-   "id": "a92f101804c02843",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYjltODJMX3JqZ2dIM3BHa0JDc01SLTByREMwcm9SR1FKcmRqcGFpWUNLNWZsMmppeFB4OWNoV0NmZl94YXlweDBIYXRmai1kdHRJa1lNRElNNl9fR0tPaWFaYktJVjFhUkZuZ1o3bHJmZ1VTUHdWQU03dUJMRXlpaC1sR0xKaVFZM3VLUFdmcDVjLXM3bXFxUDlOMFM4R3Z1azA3OWRB?oc=5",
-   "title": "大模型自动研究闭环落地：仿真任务成功率一周从45%跃升至95% - 积墨 AI",
-   "text": "大模型自动研究闭环落地：仿真任务成功率一周从45%跃升至95% 积墨 AI",
-   "source_id": "gnews-zh-agent-sim",
-   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T00:00:00Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 68,
-   "kw_terms": [
-    "仿真",
-    "ai",
-    "大模型"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-24T13:14:43Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 32,
-   "tags": [
-    "自动研究",
-    "仿真任务"
-   ],
-   "title_zh": "积墨 AI 称大模型自动研究闭环让仿真任务成功率一周从 45% 升到 95%",
-   "summary_zh": "材料只有一条标题，称积墨 AI 的自动研究闭环落地后，仿真任务成功率在一周内从 45% 提升到 95%。没有说明仿真任务类型、验证方式和数据来源。",
-   "cluster": "a92f101804c02843",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 65.84,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-24T21:25:03Z",
-   "relevant": true,
-   "topics": [],
-   "applied": false
-  },
   "a946d990e04e3f53": {
    "id": "a946d990e04e3f53",
    "url": "https://arxiv.org/abs/2601.10025",
@@ -57484,6 +57305,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "a9558359547873df": {
+   "id": "a9558359547873df",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hSVVMZ0gyMVpJWHF5WmxncVZZbDVrakNjRXlkTUUzRV9Obl9HbGo4d3IzbzdGN1haTGxMVHZwUFM4d0U1OE5xYnJzdWkyMHhQSi1xSHdfWldRZjVKN3dHLVlB?oc=5",
+   "title": "OpenAI新模型从零设计芯片内核 业内人士：验证和仿真越来越重要 - 中国经营网",
+   "text": "OpenAI新模型从零设计芯片内核 业内人士：验证和仿真越来越重要 中国经营网",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-24T01:55:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-24T14:29:21Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "a957e8c7a7ca8982": {
    "id": "a957e8c7a7ca8982",
@@ -66246,7 +66097,7 @@
    "cluster": "c5ef54bbd6792520",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.87
+   "hot": 22.94
   },
   "c5fad41f7b61d2ec": {
    "id": "c5fad41f7b61d2ec",
@@ -66997,7 +66848,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 17.01
+   "hot": 16.35
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67153,7 +67004,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.95,
+   "hot": 14.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -67875,7 +67726,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.24,
+   "hot": 8.89,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -70661,7 +70512,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.2,
+   "hot": 11.73,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -72104,7 +71955,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.41
+   "hot": 16.74
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -73167,7 +73018,7 @@
    "cluster": "d7b1ab889cb350a4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.9
+   "hot": 17.21
   },
   "d7e85a3c38702b15": {
    "id": "d7e85a3c38702b15",
@@ -75223,7 +75074,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.21,
+   "hot": 9.82,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -76050,7 +75901,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.89,
+   "hot": 7.59,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -80415,7 +80266,7 @@
    "cluster": "ed0922e521d5d7fc",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 77.48
+   "hot": 74.49
   },
   "ed0bbbb9f0d78bc8": {
    "id": "ed0bbbb9f0d78bc8",
@@ -82707,7 +82558,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.34,
+   "hot": 25.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -85279,7 +85130,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.64,
+   "hot": 22.73,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
