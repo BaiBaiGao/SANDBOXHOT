@@ -4383,7 +4383,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.36,
+   "hot": 11.27,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4685,7 +4685,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.05,
+   "hot": 38.75,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -6143,7 +6143,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 30.23,
+   "hot": 29.99,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -7997,7 +7997,7 @@
    "cluster": "190a44380307393e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.05,
+   "hot": 6.99,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -12767,12 +12767,27 @@
    "domain_guess": "application",
    "added": "2026-12-24T02:57:51Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 25,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "platform",
+   "score": 48,
+   "tags": [
+    "舆论仿真",
+    "外交政策",
+    "安全推演"
+   ],
+   "title_zh": "VoxStrategica 3D：全球外交政策与安全舆论图谱及模拟器",
+   "summary_zh": "Global Security.org 收录 EUCLID MOD-26 项目 VoxStrategica 3D，定位为全球外交政策与安全领域的公众舆论图谱与模拟器。材料只有标题，未说明建模方法与数据来源。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "relevant": true,
+   "topics": [
+    "social-sim",
+    "wargame"
+   ],
+   "score1": 48,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "28387b513cb58ee0": {
    "id": "28387b513cb58ee0",
@@ -13384,7 +13399,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.42,
+   "hot": 26.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -15719,7 +15734,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 25.27
+   "hot": 25.07
   },
   "32b647726470b0e5": {
    "id": "32b647726470b0e5",
@@ -16770,7 +16785,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.2,
+   "hot": 37.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -21672,7 +21687,7 @@
    "cluster": "43b0bd381c573db7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.04,
+   "hot": 5.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -22220,7 +22235,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 25.27,
+   "hot": 25.07,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -28294,7 +28309,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.77,
+   "hot": 29.54,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -28354,7 +28369,7 @@
    "cluster": "55bd82550e27be73",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.06
+   "hot": 6.01
   },
   "5620a73c87bd97ec": {
    "id": "5620a73c87bd97ec",
@@ -28557,12 +28572,17 @@
    "domain_guess": "application",
    "added": "2026-12-24T02:57:51Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 43,
+   "score": 20,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "56532dce8567fc86": {
    "id": "56532dce8567fc86",
@@ -30902,7 +30922,7 @@
    "cluster": "5d8c0d46382670ec",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.46,
+   "hot": 6.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -32828,7 +32848,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.2,
+   "hot": 18.06,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -35048,7 +35068,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 25.27
+   "hot": 25.07
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37633,7 +37653,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.57
+   "hot": 7.51
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -38001,7 +38021,7 @@
    "cluster": "7432b440937e54f8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.8,
+   "hot": 6.75,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -40962,7 +40982,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 43.96,
+   "hot": 43.62,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -45826,7 +45846,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 7.57
+   "hot": 7.51
   },
   "8cdd775240c4c9bb": {
    "id": "8cdd775240c4c9bb",
@@ -46727,12 +46747,26 @@
    "domain_guess": "platform",
    "added": "2026-12-24T02:57:51Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 43,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 20,
+   "tags": [
+    "数字孪生",
+    "企业平台",
+    "产品发布"
+   ],
+   "title_zh": "远光软件发布九天灵境企业级AI原生数字孪生平台无限版",
+   "summary_zh": "远光软件发布九天灵境企业级 AI 原生数字孪生平台（无限版）。材料只有标题，未给出平台功能、客户或落地案例。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "relevant": false,
+   "topics": [
+    "world-env"
+   ],
+   "score1": 42,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "8fd97a711ddf77d3": {
    "id": "8fd97a711ddf77d3",
@@ -48525,7 +48559,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.09,
+   "hot": 37.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49955,7 +49989,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.67
+   "hot": 8.61
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -54196,7 +54230,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.13
+   "hot": 9.06
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55908,7 +55942,7 @@
    "cluster": "a4b1c87ebdc54e86",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.81,
+   "hot": 6.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -56215,7 +56249,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.71
+   "hot": 25.51
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -59387,6 +59421,60 @@
    ],
    "applied": false
   },
+  "af8c067bef66cbc4": {
+   "id": "af8c067bef66cbc4",
+   "url": "https://arxiv.org/abs/2612.38674",
+   "title": "AI-Native Networks for the Intelligent Internet: Architecture, Key Technologies, and Future Directions",
+   "text": "The development of the intelligent Internet and the Internet of Agents has created new requirements for network autonomy, deterministic transmission, and computing resource coordination in emerging workloads such as large-model training and inference and multi-agent collaboration. To address the limited integration of artificial intelligence (AI) into existing network architectures, difficulties in cross-domain resource coordination, and inadequate quality-of-service assurance for intelligent workloads, this paper reviews emerging requirements, related research, industrial developments, and standardization efforts and proposes an AI-native network architecture jointly driven by AI for Networking and Networking for AI. The architecture comprises a heterogeneous resource layer, a data and knowledge plane, an intelligent function layer, and a service exposure layer, with a self-enhancement loop and performance gain evaluation mechanism to support the co-evolution of network autonomy and AI workload support. We elaborate its key technologies: AI-enhanced in-network computing, deterministic transport over converged optical and packet networks, network knowledge framework construction, large-model-based network reasoning and decision-making, simulation-based validation using network digital twins, multi-agent collaboration for network autonomy, integrated transmission, computing, and inference, and agent interconnection and service exposure. We discuss three representative applications: autonomous network operations and maintenance, device-network collaborative inference, and collaborative agent services. Finally, we outline future directions in agent-native networks, AI-native computing-network convergence, and cognitive digital twin networks.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-23T09:18:37Z",
+   "authors": [
+    "Kexian Liu",
+    "Zhengjie Sun",
+    "Jiasen Wang",
+    "Shanqing Jiang",
+    "Shuo Wang",
+    "Tao Huang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.38674",
+    "categories": [
+     "cs.NI"
+    ],
+    "venue": "arXiv",
+    "comment": "25pages, 4 figures"
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "digital twin",
+    "simulation",
+    "digital twins",
+    "agents",
+    "agent",
+    "artificial intelligence",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-24T03:30:17Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "af8c067bef66cbc4",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 61.52
+  },
   "afa2cc5c72af1d76": {
    "id": "afa2cc5c72af1d76",
    "url": "https://arxiv.org/abs/2604.21480",
@@ -61378,17 +61466,22 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-24T02:57:51Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "application",
-   "score": 63,
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "b42b0f1b7792b735",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 0.0
+   "hot": 0.0,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "b434787ed8f3ea8b": {
    "id": "b434787ed8f3ea8b",
@@ -67211,7 +67304,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 25.27
+   "hot": 25.07
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -67367,7 +67460,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.98,
+   "hot": 16.84,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -68089,7 +68182,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.5,
+   "hot": 10.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -70875,7 +70968,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.86,
+   "hot": 13.75,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -72318,7 +72411,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.77
+   "hot": 19.62
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -75432,7 +75525,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.59,
+   "hot": 11.5,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -76259,7 +76352,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.96,
+   "hot": 8.89,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -79453,17 +79546,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-24T02:57:51Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 63,
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "e99da5d7430a9bb7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 42.47
+   "hot": 42.47,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-24T03:28:20Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "e9b4f62a38c35c8e": {
    "id": "e9b4f62a38c35c8e",
@@ -82916,7 +83014,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.91,
+   "hot": 29.68,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -85458,7 +85556,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.85,
+   "hot": 26.64,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
