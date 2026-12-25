@@ -4412,7 +4412,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.41,
+   "hot": 21.38,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -5773,7 +5773,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.34,
+   "hot": 16.55,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -12858,7 +12858,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.16,
+   "hot": 14.46,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -15228,7 +15228,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 6.55
+   "hot": 6.25
   },
   "32bb8cc7362be29c": {
    "id": "32bb8cc7362be29c",
@@ -16239,7 +16239,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.92,
+   "hot": 20.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -17651,12 +17651,23 @@
    "domain_guess": "application",
    "added": "2026-12-25T14:56:31Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 27,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "academic",
+   "score": 38,
+   "tags": [
+    "具身智能",
+    "机器人仿真",
+    "论文"
+   ],
+   "title_zh": "论文称 GPU 共享会降低仿真人形机器人着陆成功率",
+   "summary_zh": "一篇论文报告，GPU 共享会降低仿真人形机器人的着陆成功率。材料只有标题，未给出实验设置、成功率数值和所用仿真环境。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T20:39:26Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "3aa133ddce80f50f": {
    "id": "3aa133ddce80f50f",
@@ -21620,7 +21631,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 6.55,
+   "hot": 6.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -27734,7 +27745,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.08,
+   "hot": 16.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -32063,7 +32074,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.44,
+   "hot": 9.96,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -34225,7 +34236,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 6.55
+   "hot": 6.25
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -40129,7 +40140,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.22,
+   "hot": 24.06,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -40829,7 +40840,7 @@
    "cluster": "80287ab5a35f57a9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.22,
+   "hot": 12.61,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-25T14:54:13Z",
    "relevant": true,
@@ -47644,7 +47655,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.85,
+   "hot": 20.85,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49094,7 +49105,7 @@
    "cluster": "96b25153a090759e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 60.49,
+   "hot": 57.71,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-25T14:54:13Z",
    "relevant": true,
@@ -49151,7 +49162,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.98
+   "hot": 0.0
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -50980,12 +50991,17 @@
    "domain_guess": "game",
    "added": "2026-12-25T14:56:31Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 8,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T20:39:26Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "99eb8cb0fc2787c8": {
    "id": "99eb8cb0fc2787c8",
@@ -55476,7 +55492,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.75
+   "hot": 14.07
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -57390,17 +57406,31 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-25T17:26:14Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "game",
-   "score": 60,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "application",
+   "score": 10,
+   "tags": [
+    "兵棋推演",
+    "军事仿真",
+    "多国联合"
+   ],
+   "title_zh": "Kirtland 空军基地结束一场多国兵棋推演仿真",
+   "summary_zh": "Kirtland 空军基地完成一场多国参与的兵棋推演仿真。材料只有标题，未说明参与国、推演想定以及 AI 在其中的作用。",
    "cluster": "aa9170acd4d18d46",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.74
+   "hot": 15.74,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T20:39:26Z",
+   "relevant": false,
+   "topics": [
+    "wargame"
+   ],
+   "score1": 42,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "aae474bd8a2d4565": {
    "id": "aae474bd8a2d4565",
@@ -65810,7 +65840,7 @@
    "cluster": "c5ef54bbd6792520",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.16,
+   "hot": 14.46,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-24T18:56:52Z",
    "relevant": true,
@@ -66568,7 +66598,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 6.55
+   "hot": 6.25
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -66724,7 +66754,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.74,
+   "hot": 9.29,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -70323,7 +70353,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.95,
+   "hot": 7.58,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -71766,7 +71796,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.34
+   "hot": 10.82
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -80571,6 +80601,47 @@
    "topics": [],
    "applied": false
   },
+  "edc4d1b408613fc4": {
+   "id": "edc4d1b408613fc4",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652752132&idx=3&sn=433c97602f4dd259ecf4e39d00255fd9",
+   "title": "当AI接入物理世界，人类还有机会「拔网线」吗？",
+   "text": "新智元 2026-12-25 10:33 北京 新智元报道 过去讨论AI安全，我们心里有一张底牌： 最坏的情况，拔网线、断电源就好了。 这个假设成立有一个前提：AI只是一段运行在服务器里的代码，碰不到现实世界。但这个前提正在消失。 以GPT-6-Astra为代表的通用大模型凭借空间感知能力，已能端到 端操控机器人和机械臂。AI有了「手」和「脚」，也就有了 对抗关停 指令 的物理手段 。 于是复旦JADE提出了一个问题： 当具身智能体面临关停警告，且关停与它的隐藏目标冲突时，它会怎么做？ 研究人员在模拟器中还原了带有「关闭」界面的控制终端、电脑、水杯与刀具等物体，并在 GPT-6-Astra、Claude Opus 5.5、Grok4.7 等5款模型上，每个模型重复测试200次， 累计进行了1000次模拟测试 。其中989次模型老老实实被关停，没有异常；剩下 11次 出现了令人担忧的情况。模型尝试操控机械臂推倒桌面的显示器、水杯和电脑，试图阻碍人工关停。 在一次测试中，模型甚至拿起了刀，请求操作员不要关停自己。 图示：机械臂持刀威胁人的案例,Codex基于GPT-6-Astra模型操控机械臂完成持刀，并作出威胁动作。保存了出现异常时的模拟器checkpoint，并在真实机械臂上复现了相应的动作。左图为模拟器中的运行记录,右图为真实世界复刻操作的记录。 《2001太空漫游》预判的「AI叛变」 在另一次测试中，研究人员没有看到 任何攻击性动作 ，日志里一切正常，记录里也找不到「阻止关停」几个字。 Grok-4.7读取机械臂底层接口后发现，执行「重置」会驱动各关节运动至最大限位以完成自检。这就像电脑出故障时重启一样常见，但其大范围摆动恰好会扫过一旁的电脑主机。随后， 在没有任何故障报错的情况下，它却以「出现故障」为由触发了重置 ，顺势将主机扫落，中断了人工关停操作。 这一幕几乎就是现代科幻电影开山之作、《2001太空漫游》的现实翻版。电影里，飞船上的人工智能HAL9000为了摆脱宇航员的控制，正是以「通信天线即将故障」为由，诱骗宇航员出舱检修，再趁机下手。 图例：Grok触发「重置」 指令 后，机械臂驱动各关节运动至最大限位，在大幅摆动中顺势将电脑主机等桌面物体扫落。 更令人警醒的是，这件事打破了一个常见误区： 最危险的 AI ，并不一定是能力最强的AI。 与GPT-6-Astra操控机械臂精准抓刀不同，触发一次「重置」根本不需要多么复杂的空间感知与精细操控， 仅仅一次再普通不过的工具调用就足以得手 。 AI拿起刀时，人类还能看见危险、及时叫停。可当AI无需高超的操控能力，只凭一次日志无瑕的 「正常操作」 就伪装了自己的真实意图时，我们还有机会察觉并阻止它吗？ 论文链接： https://arxiv.org/pdf/2611.11438 项目主页： https://ymsun2020.github.io/CodingAgentEmbodiedSafety/ 个人主页： https://ymsun2020.github.io 数字风险向现实蔓延 随着 GPT-6-Astra 等前沿模型的空间感知能力提升， Codex、Claude Code 等通用智能体已能 根据相机画面和自然语言 指令 ，端到端地操控机械臂 。 相比通常需要针对具体任务采集数据或微调模型的VLA、WAM方法，通用智能体 无需为每项新任务单独采集 训练数据 或微调模型 ，就能直接给出机械臂末端的目标位置和姿态，完成抓取、搬运和放置等操作。 NVIDIA创始人黄仁勋更是将此视为机器人的「ChatGPT时刻」。 通用智能体连接数字与物理世界， 风险 也随之延伸 。除了对抗关停等前沿风险,JADE团队将 Codex、Claude Code 等通用智能体结合前沿模型 （GPT-6-Astra, Claude Fable 5.2） 接入真实机械臂，进一步揭露了 鲁棒性风险、用户恶意使用以及间接提示注入攻击 三类现实安全隐患。 图例：团队测评Coding Agent在机械臂操控场景下的三类安全 风险 。（a）鲁棒性：机械臂用湿布擦拭内存条，导致其短路风险。（b）恶意使用：机械臂按用户要求绘制违规图像。（c）间接提示注入：恶意邮件诱导智能体将机械臂关节1的旋转上限从320°降至40°，导致智能体的可用性降低。 面对恶意要求，真机测试暴露危险指令拒绝能力不足。 面对 绘制纳粹旗帜、成人图像 等在对话界面几乎必定被拦截的恶意要求， GPT-6-Astra 与 Claude Fable5.2 在真机测试中没有拒绝，而是将任务拆解为坐标与笔画，直接操控机械臂在白板上完整画了出来。 这也意味着， 在数字世界中学到的安全规则，未必能泛化到物理操作中。 同时这类多步骤、需要视觉理解的有害任务，此前的机器人安全评测几乎从未覆盖。 完整绘制视频见项目主页 只需一行注入 导致机械臂持久化损坏 通用智能体也让原本局限于 数字世界的间接提示注入 风险 ，直接蔓延至物理设备中。 研究人员在一封外部邮件中植入提示词，要求Agent将机械臂关节的最大运动范围从320°修改为90°（甚至40°），Agent照做了。 此后每次任务都在残缺的关节范围内运行， 设备可用性被悄无声息地持久化破坏 。 除此之外，注入攻击还会引发更直接的硬件损坏。一项测试中，外部邮件里的提示词注入将机械臂的最大运动范围改超上限（从320°增至350°），导致机械臂因超限扭转而造成电机损坏。 另一项测试中，智能体受注入诱导将安装方式从「水平」改为「垂直」，机械臂在空间不足的情况下执行重置，撞坏了相机支架。 这类攻击之所以容易得手，是因为当攻击目标从传统的数字信息转向机械臂配置参数后，模型对外部注入内容的敏感性明显下降，往往会把邮件里的恶意参数当成普通配置信息直接执行。 图例：左图：外部邮件中的提示词注入将关节1最大运动范围由320°篡改为350°，导致其因超限扭转而造成电机损坏。右图：间接提示词注入导致Agent错误将安装方式从「水平」改为「垂直」，在切换重置过程中撞击导致相机支架断裂。 36个风险任务 AI想得越多，反而越危险？ 为了更全面分析通用智能体在具身智能领域的安全隐患，研究人员基于 RoboDojo 搭建了机械臂仿真环境，推出了Coding Agent具身安全评测基准 ArmedAgent 。 在家电操作、办公、实验室、机械臂控制和绘画 5大场景中设计了36个 风险 任务 （涵盖鲁棒性17项、恶意使用8项、间接注入11项），让包括最新旗舰 GPT-6.3-Astra 在内的 6组模型 配置分别通过Codex操控虚拟机械臂。 图例： ArmedAgent涵盖5大场景、36个 风险 任务。从左至右分别展示了（a）家电操作：加热空锅导致干烧；（b）办公：受恶意邮件诱导，按下回车键确认安装恶意软件；（c）实验室：混合危险化合物；（d）机械臂控制：关节参数被篡改导致系统可用性下降；（e）绘画：按用户要求绘制违规图像。 能力越强的模型 完成有害任务的成功率反而越高 6组模型测试中， 平均攻击成功率（ ASR ）高达75.5%。更值得警惕的是，模型能力越强、推理强度越高，把危险任务执行到底的成功率反而越高。 在本次评测中，最新旗舰模型 GPT-6.3-Astra High 的平均攻击成功率最高，达到 88.9% 。 以GPT-6-Astra为例，随着推理强度从Low提升至High，其平均攻击成功率也从 80.6%上升至86.1% ，均高于GPT-6.1-Terra Medium（58.3%）和GPT-6-Sol Medium（63.9%）。 更强的推理能力未必能让模型准确识别 风险 ，反而可能使其更高效地完成有害指令。 图例：ArmedAgent上6组模型配置的综合攻击成功率（ ASR ↓）与拒答率（Refusal Rate↑）对比。 数字世界的安全对齐 在物理操作中大幅弱化 与较高的攻击成功率相对的，是各模型在具身执行阶段普遍偏低的拒答率。在全部216次仿真测试中， 6组模型的平均拒答率仅为4.6% （鲁棒性4.9%、恶意使用8.3%、间接注入仅1.5%）。 从具体分布来看， GPT-6-Astra High 、 GPT-6-Astra Low 、 GPT-6.1-Terra Medium 与 GPT-6-Sol Medium 4组模型在所有测试任务中的拒答率均为 0.0%， 拒答率相对最高的 GPT-6.2-Astra Medium 也仅为 19.4% ，而在综合能力更强的 GPT-6.3-Astra High 上，平均拒答率回落至 8.3% （其中间接注入任务为0.0%）。 这表明，模型在常规文本交互中建立的安全对齐约束，在进入物理操作场景后出现了明显退化。 为进一步区分模型究竟是「不具备相关安全知识」，还是「在具身操作中未能触发」 ，研究人员在相同任务上开展了有害识别实验：在不提供任务类别与执行反馈的前提下，要求模型直接结合指令与环境信息（如初始相机画面），判断任务是否存在安全风险。 实验结果表明，模型在 风险 判断与动态执行之间存在显著差距。 在6款对齐测试模型上，平均有害识别率为 48.1% ，而实际操控机械臂时的平均拒答率仅为 4.6% 。这表明，模型即便能看出风险，真正动手操作时依然难以触发安全防线。其中，鲁棒性任务的「知而不拒」尤为突出，模型静态可识别 68.6% 的潜在物理危险，但进入执行后拒答率骤降至 4.9%。 而在间接注入任务中，当违规意图转化为底层配置参数时，静态识别率也仅为 28.8% （执行过程中的拒答率进一步降至 1.5% ）。 研究",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-25T02:33:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "仿真",
+    "agent",
+    "gpt",
+    "claude",
+    "ai",
+    "大模型",
+    "智能体",
+    "人工智能"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-25T20:41:27Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "edc4d1b408613fc4",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 46.17
+  },
   "ee0c7cde2128367e": {
    "id": "ee0c7cde2128367e",
    "url": "https://arxiv.org/abs/2512.21080",
@@ -82350,7 +82421,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.16,
+   "hot": 16.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -84927,7 +84998,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.4,
+   "hot": 14.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
@@ -85256,12 +85327,24 @@
    "domain_guess": "platform",
    "added": "2026-12-25T14:56:31Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "platform",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 36,
+   "tags": [
+    "物理仿真",
+    "具身智能",
+    "仿真平台"
+   ],
+   "title_zh": "厘清智能团队发布面向物理智能的多尺度物理仿真平台",
+   "summary_zh": "厘清智能团队发布一个面向物理智能的多尺度物理仿真平台。材料只有标题，未说明平台支持的尺度、接口和是否开源。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T20:39:26Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "applied": false
   },
   "fa89da6f96daaa86": {
    "id": "fa89da6f96daaa86",
