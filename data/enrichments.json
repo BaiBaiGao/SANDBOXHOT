@@ -591,20 +591,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "0499cded437cfbf6": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
-   "domain": "academic",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "04a560ef92b97705": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -1296,29 +1282,6 @@
     "human-behavior",
     "eval"
    ],
-   "applied": false
-  },
-  "095a984fa41f3aee": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:35Z",
-   "domain": "academic",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "综述提出 RAN 决策四能力分类法，把预测与仿真列为 AI 原生网络控制的一环",
-   "summary_zh": "这篇综述按表征与推理、预测与仿真、自适应控制、决策综合四种能力，梳理 AI 与模型方法在无线接入网控制中的分工，并盘点数据集、基准、仿真器与数字孪生对决策流程和可复现性的支持。",
-   "tags": [
-    "网络仿真",
-    "数字孪生",
-    "综述"
-   ],
-   "status": "filtered",
-   "topics": [
-    "eval"
-   ],
-   "score1": 42,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "097be1c351b00ee3": {
@@ -3275,20 +3238,6 @@
    "triaged": "2026-12-11T10:25:55Z",
    "domain": "platform",
    "score": 35,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "1d74e541b40f402b": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
-   "domain": "academic",
-   "score": 28,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -9450,6 +9399,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "510e2e54c70472f2": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "domain": "application",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "5161e9f679ba8559": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -11241,29 +11204,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "5fd18052ea8ac541": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:48Z",
-   "domain": "game",
-   "score": 41,
-   "relevant": true,
-   "title_zh": "动视申请专利：用 AI 学习玩家聊天内容生成个性化 NPC 台词",
-   "summary_zh": "动视提交一项专利，让 AI 从玩家聊天内容中学习，据此为 NPC 生成个性化台词。材料只有标题，没有说明模型、数据范围或是否已用于实际游戏。",
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 42,
-   "score2": 40,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "5fd6365f055b5fa9": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -12007,20 +11947,6 @@
     "urban"
    ],
    "applied": true
-  },
-  "6704b72bdfd16ceb": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:35Z",
-   "domain": "academic",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
   },
   "679376d5eacf8982": {
    "llm": true,
@@ -14893,6 +14819,31 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "80287ab5a35f57a9": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "domain": "academic",
+   "score": 68,
+   "relevant": true,
+   "title_zh": "面向行动方案生成与评估的智能决策支持系统综述：多智能体与 LLM 方法的研究缺口",
+   "summary_zh": "这篇论文系统梳理了智能决策支持系统中行动方案（CoA）的生成、评估与更新方法，覆盖从参谋作业、兵棋推演到优化方法、大语言模型和多智能体系统五类方向。比较分析发现现有研究大多只解决单一环节，缺少对动态态势下有界方案集的自适应管理。作者据此提出了方法的概念基础与需求。",
+   "tags": [
+    "兵棋推演",
+    "多智能体",
+    "决策支持",
+    "综述"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame",
+    "framework"
+   ],
+   "score1": 62,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "8045aa5102870e05": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -16972,6 +16923,27 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "9196cf12ad456954": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "domain": "platform",
+   "score": 34,
+   "relevant": true,
+   "title_zh": "京东开源 AUA 框架上手教程：语音控制电脑与机器人仿真",
+   "summary_zh": "材料只有标题，称这是一份 AnyDive 语音控制电脑的上手教程，包含京东开源 AUA 框架的安装配置与机器人仿真部分，没有更多细节。",
+   "tags": [
+    "开源框架",
+    "机器人仿真",
+    "语音控制"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "applied": false
+  },
   "91c736e21d4e3552": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -17785,6 +17757,29 @@
    "status": "filtered",
    "topics": [],
    "applied": false
+  },
+  "96b25153a090759e": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "domain": "academic",
+   "score": 86,
+   "relevant": true,
+   "title_zh": "SocietyFold：用社会世界模型自适应选择推演个体，级联预测误差降六成",
+   "summary_zh": "作者提出 SocietyFold，训练一个统一的社会世界模型，自底上聚合个体行为为群体和总体计数，再在推理时用总体预测指导选择性推演个体。在千万级账号网络和一万条信息级联上微调后，SocietyFold-4B 把下一代转发量预测误差降低 29.4%，自适应推理把最终级联规模误差降低 61%，token 消耗减少 93.4%。",
+   "tags": [
+    "社会仿真",
+    "世界模型",
+    "信息扩散",
+    "评测基准"
+   ],
+   "status": "selected",
+   "topics": [
+    "social-sim",
+    "eval"
+   ],
+   "brief_fail": 1,
+   "applied": true
   },
   "96b55961c3fa70d8": {
    "llm": true,
@@ -23065,6 +23060,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "c00fa1b58bc9d319": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "domain": "application",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "c072e6560a4655bd": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -25315,6 +25324,25 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "d180e4d2d0a03b13": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "domain": "application",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "厘清智能用物理仿真训练机器人做精细操作",
+   "summary_zh": "材料只有标题，称厘清智能用物理仿真训练机器人完成精细操作，没有给出方法、规模或结果。",
+   "tags": [
+    "机器人仿真",
+    "具身智能"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "d1961dc2056e3fac": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -26317,6 +26345,20 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "d78e29ed563933af": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "d7b1ab889cb350a4": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -27308,20 +27350,6 @@
     "eval"
    ],
    "brief_fail": 1,
-   "applied": false
-  },
-  "df139b75e220aeb3": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
-   "domain": "academic",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "df963671d80fa43c": {
@@ -31299,6 +31327,20 @@
    "score1": 63,
    "score2": 85,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "fe65df6c14c80576": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "domain": "game",
+   "score": 8,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "ff0261495c05f99e": {
@@ -41713,6 +41755,27 @@
    "model": "GLM-5.3",
    "at": "2026-11-30T11:57:12Z"
   },
+  "80287ab5a35f57a9": {
+   "title_zh": "面向行动方案生成与评估的智能决策支持系统综述：多智能体与 LLM 方法的研究缺口",
+   "summary_zh": "这篇论文系统梳理了智能决策支持系统中行动方案（CoA）的生成、评估与更新方法，覆盖从参谋作业、兵棋推演到优化方法、大语言模型和多智能体系统五类方向。比较分析发现现有研究大多只解决单一环节，缺少对动态态势下有界方案集的自适应管理。作者据此提出了方法的概念基础与需求。",
+   "abstract_zh": "论文面向作战规划中的智能决策支持系统，系统梳理并比较了行动方案（CoA）生成、评估与更新的各类方法，目标是论证一套在态势动态变化、时间受限条件下对一组完整 CoA 进行自适应管理的方法的概念基础与需求。作者回顾了从参谋作业法和兵棋推演，到优化方法、大语言模型和多智能体系统的 CoA 生成路径，并分析了五个方向：CoA 的多准则评估、用大语言模型和多智能体系统生成 CoA、考虑时间因素的武器目标分配、环境变化后解集的更新，以及多智能体判断的聚合。作者按替代方案来源、评估方法、时间处理方式和对变化的响应方式对这些方法做了分类。比较分析显示，现有研究大多只孤立地处理生成、评估或更新中的某个问题。论文指出了一个研究缺口：在动态态势下，方案价值随时间衰减、计算成本受限、基于大语言模型的生成又带有随机性，如何对有界的 CoA 集合进行集成控制尚无成熟方案。作者论证了按方案相关性和操作成本来决定保留、重评估、局部修复或重新生成 CoA 的自适应更新思路，最后给出了科学矛盾表述、后续研究的子问题以及该方法的概念基础与需求。",
+   "why": "它把兵棋推演、优化、LLM 和多智能体这几条 CoA 生成路线放进同一个分类框架里比较，并明确指出了动态态势下方案集自适应管理这个缺口，对做作战规划类推演系统的研究者是直接的选题参考。",
+   "topics": [
+    "wargame",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "论文原文（期刊 PDF）",
+     "url": "https://journal.viti.edu.ua/index.php/cicst/article/download/237/202"
+    }
+   ],
+   "validation": "none",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-25T14:54:29Z"
+  },
   "8045aa5102870e05": {
    "title_zh": "美学者用214名专家兵棋实验对比大模型与人类，发现LLM推演更激进且忽略玩家性格",
    "summary_zh": "研究团队设计了一场虚构的中美危机升级兵棋，让214名国家安全专家真人参与，再让大语言模型在相同想定下模拟推演并对比。结果显示LLM给出的回应整体更激进，且对想定变化高度敏感。虽然宏观层面与人类有相当的一致性，但在具体行动和战略倾向上差异明显，提示决策者不应轻易把自主权交给AI。",
@@ -43784,6 +43847,32 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-28T04:01:02Z"
+  },
+  "96b25153a090759e": {
+   "title_zh": "SocietyFold：用社会世界模型自适应选择推演个体，级联预测误差降六成",
+   "summary_zh": "作者提出 SocietyFold，训练一个统一的社会世界模型，自底上聚合个体行为为群体和总体计数，再在推理时用总体预测指导选择性推演个体。在千万级账号网络和一万条信息级联上微调后，SocietyFold-4B 把下一代转发量预测误差降低 29.4%，自适应推理把最终级联规模误差降低 61%，token 消耗减少 93.4%。",
+   "abstract_zh": "作者问了一个问题：LLM 模拟社会时，必须对每个个体都做推理吗？他们发现，学习预测个体动作确实能改进总体预测，但准确的社会仿真不需要推演每一个人。基于这个观察，他们提出 SocietyFold，保留个体间交互，同时自适应调整预测的尺度。方法上，他们用 Cross-Scale Social Reasoning（CSSR）训练一个统一的社会世界模型：自底向上把个体动作聚合成群体和总体计数，自顶向下推理时，用总体预测来指导选择性地推演哪些个体会行动。数据方面，他们从公开社交媒体记录构建了 TRACE-TREE，把一万条信息级联连接到一个 2200 万账号的网络。实验结果：联合微调在三个尺度上都优于单尺度训练；在个体推理设置下，SocietyFold-4B 相比九个通用 LLM 中最好的零样本结果，把下一代转发量预测的平均绝对误差降低 29.4%；在全部 11 个话题和 5 个语言组上，SocietyFold 用同一个模型取得了比两个高效仿真基线更低的预测误差。从个体推理切换到自适应推理后，最终级联规模的 MAE 降低 61%，token 消耗减少 93.4%。局限方面材料未展开讨论。",
+   "why": "它给出了一个可复用的思路：用世界模型加跨尺度推理替代逐个体 LLM 仿真，在大幅降误差的同时把 token 成本砍掉九成以上，对做大规模社会与舆论仿真的人是直接相关的方法和资源。",
+   "topics": [
+    "social-sim",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "data",
+     "name": "TRACE-TREE",
+     "url": "https://arxiv.org/pdf/2612.41259"
+    },
+    {
+     "type": "model",
+     "name": "SocietyFold-4B",
+     "url": "https://arxiv.org/pdf/2612.41259"
+    }
+   ],
+   "validation": "real_data",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-25T14:54:22Z"
   },
   "96b55961c3fa70d8": {
    "title_zh": "美国太空司令部举办第三届聚焦太空域机动作战的兵棋推演系列",
@@ -56866,6 +56955,15 @@
    "limits": "作者自己指出的局限：LLM 固有能力限制和仿真设计缺陷是偏差的主要来源。材料未说明其他风险。",
    "reuse": "作者提供了精选文献与资源列表，开源在 https://github.com/Persdre/awesome-llm-human-simulation；提出的系统性框架和结构化算法可作为设计可信 LLM 仿真的参考。"
   },
+  "80287ab5a35f57a9": {
+   "question": "作战规划中，智能决策支持系统如何在态势动态变化、时间有限且行动方案（CoA）价值随时间衰减的条件下，对一组行动方案进行生成、评估与更新的一体化管理。",
+   "setup": "未说明。本文是综述与概念论证，未报告具体的智能体数量、环境或时间尺度。",
+   "method": "系统梳理并比较了 CoA 生成、评估与更新的现有方法，覆盖参谋作业、兵棋推演、优化方法、大语言模型与多智能体系统五个方向，并按方案来源、评估方法、时间处理方式和对变化的响应方式对方法分类。",
+   "findings": "现有研究大多只单独处理生成、评估或更新中的某一环节。作者识别出一个研究空白：在动态态势下，面对方案价值的时间衰减、计算开销和大语言模型生成的随机性，缺少对有界 CoA 集合的一体化控制。据此论证了按方案相关性与操作成本，采用保留、重评估、局部修复或重新生成四种方式自适应更新方案集合的必要性，并提出了方法的概念基础与需求。",
+   "validation": "未说明。材料仅称做了对比分析，未给出与真实数据或实验的验证结果。",
+   "limits": "材料自述的局限是现有研究碎片化，且大语言模型生成存在随机性、计算成本高、方案价值随时间衰减；本文本身停留在概念层面，未给出实现或实验。",
+   "reuse": "可直接借鉴的是其方法分类框架（按方案来源、评估方法、时间处理、变化响应四维分类）以及 CoA 集合自适应更新的四种操作（保留、重评估、局部修复、重新生成）这一概念方案。代码与数据未说明。"
+  },
   "8045aa5102870e05": {
    "question": "在美中危机升级这类高风险军事决策场景里，LLM 模拟的人类兵棋推演行为和真人专家有多大差别，能不能放心用 LLM 做战略推演或决策辅助。",
    "setup": "一场虚构的美中危机升级兵棋实验，有 214 名国家安全专家作为真人玩家队伍参与，另在独立仿真中用 LLM 模拟队伍响应。材料未说明具体用了哪些 LLM 模型、智能体数量和时间尺度。",
@@ -61551,9 +61649,9 @@
   "12e01c2583b1406c": [
    "7d4c4c361809b7ce",
    "f93c621cb4c49edf",
+   "96b25153a090759e",
    "9882d1af5aaeedfa",
-   "c77f3861f45a1958",
-   "4f0be4d4dee704a6"
+   "c77f3861f45a1958"
   ],
   "12f6125c2b6f37b3": [
    "1112027d5901b6f1",
@@ -64530,6 +64628,13 @@
    "95e33ecfe0ac0232",
    "380cd9d6e38b5a37"
   ],
+  "80287ab5a35f57a9": [
+   "31fde3164d228b7c",
+   "744027e9c36633ac",
+   "fff530bb331cdaab",
+   "d9cd081eaeb919b3",
+   "045163ecd1444c47"
+  ],
   "8045aa5102870e05": [
    "3c963032cb39ba26",
    "2a369fab4f1c333c",
@@ -65194,6 +65299,13 @@
    "d579b2c009323c05",
    "6f0d4e9cad97d88a",
    "6fae7a1f202935b0"
+  ],
+  "96b25153a090759e": [
+   "8ab8901fd780d2c6",
+   "9340b30660ad2496",
+   "4e4bd3ad705c8e2d",
+   "ea45479b566e851a",
+   "18a0dc9a34751113"
   ],
   "96b55961c3fa70d8": [
    "6e7e908a03c9b4d0",
