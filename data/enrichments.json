@@ -994,20 +994,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "06f1a7a23fd06f34": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "domain": "academic",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "06f85e10d9dc84db": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -1734,30 +1720,6 @@
     "framework"
    ],
    "applied": false
-  },
-  "0e51d95569e7a699": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "domain": "application",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "PAXsims 汇总：美军联合战士评估拟用兵棋考核高级军官，Nagle 提出三项标准",
-   "summary_zh": "PAXsims 第 24 期兵棋与严肃游戏汇总提到，Thomas Nagle 在 War of the Rocks 讨论美国国防部拟议的联合战士评估中，用兵棋考核高级军官的难点，并提出高风险测试应满足的三项标准。其余条目材料未展开。",
-   "tags": [
-    "兵棋推演",
-    "军官评估",
-    "美军"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame",
-    "eval"
-   ],
-   "score1": 55,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": true
   },
   "0e6d5f93ea75d5b0": {
    "llm": true,
@@ -5109,6 +5071,20 @@
    "score2": 88,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "2e4f6b607be435ba": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T06:27:36Z",
+   "domain": "game",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "2e5c60e4eba8ecaf": {
    "llm": true,
@@ -10542,20 +10518,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "5a71f45f1b225ad4": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "domain": "business",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "5a7bb30ba449f63d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -11436,6 +11398,20 @@
    "topics": [],
    "applied": false
   },
+  "60dbd8c713740b5e": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T06:27:36Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "616f0082da2dba38": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -11512,30 +11488,6 @@
     "framework",
     "human-behavior"
    ],
-   "applied": false
-  },
-  "61c209643dc0c7ef": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "domain": "game",
-   "score": 45,
-   "relevant": true,
-   "title_zh": "Geektown 文章讨论会记住玩家的 AI NPC 带来什么变化",
-   "summary_zh": "Geektown 一篇报道讨论 AI NPC 的兴起，以及游戏角色能记住玩家之后对互动体验的影响。材料只有标题，没有具体产品、模型或测试数据。",
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "记忆"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game",
-    "generative-agents"
-   ],
-   "score1": 45,
-   "score2": 45,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "61ceb6376b1ec092": {
@@ -13469,29 +13421,6 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "brief_fail": 2,
-   "applied": false
-  },
-  "72b033b720971280": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "domain": "game",
-   "score": 41,
-   "relevant": true,
-   "title_zh": "动视提交 AI 语音 NPC 专利，让角色学习玩家发言",
-   "summary_zh": "据搜狐报道，动视提交了一项 AI 语音 NPC 专利，NPC 通过学习玩家发言让对话更生动。材料只有标题，专利内容与实现细节未披露。",
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 42,
-   "score2": 40,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "72c8a0dd04955d48": {
@@ -16468,20 +16397,6 @@
    "score1": 58,
    "score2": 20,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "8d5bf121da42618f": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "domain": "business",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "8d9a67c180135d02": {
@@ -19695,6 +19610,20 @@
     "generative-agents",
     "framework"
    ],
+   "applied": false
+  },
+  "a28306aa22a4316d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T06:27:36Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "a295251fe41cc0da": {
@@ -23396,26 +23325,6 @@
    "topics": [],
    "applied": false
   },
-  "c26557d6066acbee": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:28Z",
-   "domain": "game",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "动视提交专利申请：用游戏内语音聊天训练 NPC 神经网络",
-   "summary_zh": "动视提交了一项专利申请，内容是一种神经网络，通过游戏内语音聊天数据训练非玩家角色。材料只有标题，未披露模型结构、训练方式和效果。",
-   "tags": [
-    "AI NPC",
-    "游戏智能体",
-    "专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "applied": false
-  },
   "c2e5f6a5bcc1a417": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -24601,6 +24510,30 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "cb194b21db6bb785": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T06:27:36Z",
+   "domain": "academic",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "国产具身 Harness 评测中 DeepSeek 仿真成绩超过 GPT-6 Astra",
+   "summary_zh": "搜狐网报道称，国产具身 Harness 在仿真评测中让 DeepSeek 的成绩反超 GPT-6 Astra。材料只有标题，没有给出评测任务、环境或分数。",
+   "tags": [
+    "具身智能",
+    "仿真评测",
+    "基准"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "cb517d005a384349": {
