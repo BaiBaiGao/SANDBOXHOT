@@ -4165,7 +4165,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.64,
+   "hot": 7.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4467,7 +4467,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.24,
+   "hot": 25.09,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -5828,7 +5828,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.31,
+   "hot": 19.42,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -12966,7 +12966,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.76,
+   "hot": 16.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -15336,7 +15336,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 7.67
+   "hot": 7.33
   },
   "32bb8cc7362be29c": {
    "id": "32bb8cc7362be29c",
@@ -16347,7 +16347,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.67,
+   "hot": 24.54,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -21744,7 +21744,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 7.67,
+   "hot": 7.33,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -25925,6 +25925,41 @@
    "score2": 65,
    "model2": "Qwen3.8-27B"
   },
+  "510e2e54c70472f2": {
+   "id": "510e2e54c70472f2",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMGlfOGdtbzF5LUhSbWtSLUdESFN6RTlLXzlYdW1TcVJ6cjU1U2h6Y0x3Vm9xZzRIbHpEbkczd0g1eDlGekRWREdWYnVkbVFlNm9kTDhFWUdaTzJpLWZVOUppT3JYTWY0TlZJR1BHN05XVDRBUmFXb3RlX2pETk5SV0dJTE5jeFFTQUdtQ0gyRkdHNHlLZy1NdzM0VFpkSENnWUdnUlRNVVUzMTQxRXlzYdIBtgFBVV95cUxQUE9IZVd6NUg4SUFuWkRScWMyT1hMU0hYcDNQWmJ5NklqcEwycTk1c1hqSnBvTlozM1hOWFV3bXdOdXQwVWp3TWtnR05mbW5LN1BiRk54Z3NOaktXSUZ3S182cXRncWNFUUtFeE5ROEdld0NmTlMwcUxEcEVjanNDVk4yZGxrT2hqYVBCUzNNWko0OXl6YkdnUHNfQWN0Sk9YdVhzT1Z3R3p4SC1XUXNiRVk0RkxZZw?oc=5",
+   "title": "Kirtland Air Force Base wraps up multinational war game simulation - KRQE",
+   "text": "Kirtland Air Force Base wraps up multinational war game simulation KRQE",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T20:47:34Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "war game",
+    "simulation"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-25T09:35:42Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "510e2e54c70472f2",
+   "cluster_size": 2,
+   "is_lead": true,
+   "hot": 35.27
+  },
   "5161e9f679ba8559": {
    "id": "5161e9f679ba8559",
    "url": "https://arxiv.org/abs/2603.26005",
@@ -27818,7 +27853,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.0,
+   "hot": 19.13,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -32191,7 +32226,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.23,
+   "hot": 11.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -34353,7 +34388,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 7.67
+   "hot": 7.33
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -36928,7 +36963,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.09
+   "hot": 4.86
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -40257,7 +40292,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.54,
+   "hot": 28.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -40906,6 +40941,53 @@
    "score1": 45,
    "score2": 60,
    "model2": "Qwen3.8-27B"
+  },
+  "80287ab5a35f57a9": {
+   "id": "80287ab5a35f57a9",
+   "url": "https://doi.org/10.58254/viti.10.2026.02.25.367",
+   "title": "Generation and evaluation of courses of action in intelligent decision support systems using multi-agent systems",
+   "text": "The paper systematises and compares approaches to the generation, evaluation and updating of courses of action (CoA) in intelligent decision support systems for operations planning. Its aim is to substantiate the conceptual foundations and requirements for a method of adaptive management of a set of integral CoAs in an intelligent decision support system under dynamic changes in the situation and limited time. Existing approaches to CoA generation are reviewed, from staff methods and wargaming to optimisation methods, large language models and multi-agent systems. Five directions are analysed, namely multi-criteria evaluation of CoAs, their generation by large language models and multi-agent systems, time-aware weapon–target assignment, updating of solution sets after environmental changes, and aggregation of agents’ judgements. The approaches are classified by source of alternatives, evaluation method, treatment of time and response to changes. The comparative analysis shows that existing studies mostly address separate problems of generating, evaluating or updating alternatives. A research gap is identified concerning integrated control of a bounded set of CoAs in a dynamic situation under time decay of their value, computational cost and stochasticity of large language model-based generation. The need for adaptive updating of the set by keeping, re-evaluating, locally repairing or regenerating CoAs depending on their relevance and the cost of operations is substantiated. A scientific contradiction is formulated, partial problems for further research are identified, and the conceptual foundations and requirements for the method are substantiated.",
+   "source_id": "openalex-wargame-llm",
+   "source_name": "OpenAlex · 期刊/会议（兵棋推演与 AI）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T00:00:00Z",
+   "authors": [
+    "Ye. Redziuk",
+    "D. Ustynov"
+   ],
+   "extra": {
+    "venue": "Communication informatization and cybersecurity systems and technologies",
+    "pdf": "https://journal.viti.edu.ua/index.php/cicst/article/download/237/202",
+    "doi": "https://doi.org/10.58254/viti.10.2026.02.25.367",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 85,
+   "kw_terms": [
+    "wargaming",
+    "large language model",
+    "language model",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-25T09:35:42Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "80287ab5a35f57a9",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 17.41
   },
   "8045aa5102870e05": {
    "id": "8045aa5102870e05",
@@ -45071,7 +45153,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 5.09
+   "hot": 4.86
   },
   "8cdd775240c4c9bb": {
    "id": "8cdd775240c4c9bb",
@@ -46823,6 +46905,36 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "9196cf12ad456954": {
+   "id": "9196cf12ad456954",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GUHNMRU9hSVRLaE9fYkNxVVRnb3lxYUdJaENpMmtkclE4eV9nVmdvSnVZYWpvQXdkZUUyeHFBbmw1MElkN296MUxya29zTThOdkFEdzAxbzYtQUlSRkE1Yg?oc=5",
+   "title": "AnyDive 语音控制电脑上手教程：京东开源 AUA 框架安装配置与机器人仿真 - 腾讯云",
+   "text": "AnyDive 语音控制电脑上手教程：京东开源 AUA 框架安装配置与机器人仿真 腾讯云",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T07:22:51Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-25T09:35:42Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "91c736e21d4e3552": {
    "id": "91c736e21d4e3552",
    "url": "https://arxiv.org/abs/2602.18481",
@@ -47717,7 +47829,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.6,
+   "hot": 24.47,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49162,7 +49274,7 @@
    "cluster": "96b25153a090759e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 65.91
+   "hot": 63.02
   },
   "96b55961c3fa70d8": {
    "id": "96b55961c3fa70d8",
@@ -49210,7 +49322,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.83
+   "hot": 5.57
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -55505,7 +55617,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.28
+   "hot": 16.52
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -63808,6 +63920,41 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "c00fa1b58bc9d319": {
+   "id": "c00fa1b58bc9d319",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMnI2ZHBZdUdHMHhzX0xNNVRmcjVUV1ctS0RfOWEyRHRxR0hrVHdZWVY2bFZ5UThlSnFoY2tLblAydzdJaVdCLXBEdnY4c2F4bHV6Mm0zRU5aWjUxVUZQLU55WUxlZDhOaXd4SkJBMnRkVzVFUkZkR25ULVdzd1VhZ2hvTU5VUGtx?oc=5",
+   "title": "Kirtland Air Force Base wraps up multinational war game simulation - AOL.ca",
+   "text": "Kirtland Air Force Base wraps up multinational war game simulation AOL.ca",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T20:47:36Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "war game",
+    "simulation"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-25T09:35:42Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "510e2e54c70472f2",
+   "cluster_size": 2,
+   "is_lead": false,
+   "hot": 35.27
+  },
   "c072e6560a4655bd": {
    "id": "c072e6560a4655bd",
    "url": "https://arxiv.org/abs/2607.20589",
@@ -65764,7 +65911,7 @@
    "cluster": "c5ef54bbd6792520",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.76,
+   "hot": 16.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-24T18:56:52Z",
    "relevant": true,
@@ -66522,7 +66669,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 7.67
+   "hot": 7.33
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -66678,7 +66825,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.41,
+   "hot": 10.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -67400,7 +67547,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.05,
+   "hot": 6.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -70267,7 +70414,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.31,
+   "hot": 8.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -71710,7 +71857,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.29
+   "hot": 12.7
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -72782,7 +72929,7 @@
    "cluster": "d78e29ed563933af",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.13
+   "hot": 39.33
   },
   "d7b1ab889cb350a4": {
    "id": "d7b1ab889cb350a4",
@@ -74893,7 +75040,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.79,
+   "hot": 7.45,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -75662,7 +75809,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.02,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -82324,7 +82471,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.1,
+   "hot": 19.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -84901,7 +85048,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.04,
+   "hot": 17.25,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
@@ -86452,6 +86599,36 @@
    "score2": 85,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "fe65df6c14c80576": {
+   "id": "fe65df6c14c80576",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYVlYQUxMY1c1UkQ4RWRrZHFNcnhPTzNDb1gxbERsQkJ5RGRlRnJCOFA0YVpDYm4ydGllcldEY3RKdUlmYVVXc0pONnpmcmE4SjVId0lPeFVWb2RxUnZDaEhRa2xWSW5Zd1l1SDM1UTBtTzY1b3RpTGFPOGNYczBteXJTS3RQUS1zQ1BsbXhJTzhDUTdKdzBsUDRkcHUxQ1NDd1RpVXVVMXRPRDJDYVNiUkdSamh0ejA1a0dOTVZ3?oc=5",
+   "title": "Santa Monica Studio confirmed the development of a new God of War game with Kratos after Laufey - GameGPU",
+   "text": "Santa Monica Studio confirmed the development of a new God of War game with Kratos after Laufey GameGPU",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-24T23:44:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-25T09:35:42Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "ff0261495c05f99e": {
    "id": "ff0261495c05f99e",
