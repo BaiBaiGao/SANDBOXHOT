@@ -1608,70 +1608,6 @@
    "score2": 75,
    "model2": "Qwen3.8-27B"
   },
-  "0499cded437cfbf6": {
-   "id": "0499cded437cfbf6",
-   "url": "https://arxiv.org/abs/2611.31983",
-   "title": "Discovering Bandwidth-Efficient Prefetchers to Shrink the Cache Hierarchy",
-   "text": "Shared last-level caches (LLCs) increasingly dominate server processor die area, forcing architects to trade core counts for cache capacity. While intelligent data prefetching offers a pathway to reclaim this silicon, designing coordinated, multi-level prefetching policies for multi-core systems is bottlenecked by day-long, cycle-level simulations. This simulation wall limits even LLM-based microarchitecture discovery; the state-of-the-art ArchAgent system evolves one cache level at a time on single-core benchmarks, adds multi-core configurations only at the end, and trails the human champion under multi-core shared cache contention. We introduce DuoArchitect, an autonomous agentic framework for multi-fidelity, multi-core co-discovery of prefetchers. Agents jointly evolve evaluation proxies and coordinated prefetching policies across the L1D, L2, and LLC hierarchies, constructing simulation proxies 3-26x faster than cluster evaluation and hardware diagnostic oracles to guide the search. To study how much cache silicon a smarter prefetcher can replace, we evaluate and evolve prefetchers under reduced cache budgets, and find that evolving under our tightest cache constraint (with both the L2 and LLC halved) produced our strongest prefetcher overall at every cache size we tested: DuoArch-Nano. On the Fourth Data Prefetching Championship (DPC4) benchmarks with full-size caches, DuoArch-Nano delivers a 9.2% geomean IPC speedup (+10.5% on four-core mixes) while reducing four-core DRAM traffic by 11.4%, more than doubling the gains of the human champion BertiGO and the agentic ArchAgent v2. When the LLC is halved, DuoArch-Nano erases the baseline's 8.6% overall slowdown and edges out the full-LLC baseline overall (+0.88%), showing that agentic frameworks can generate prefetchers that reclaim megabytes of LLC SRAM per core with zero overall IPC penalty.",
-   "source_id": "arxiv-urban-mobility",
-   "source_name": "arXiv · 城市/交通/出行仿真",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T05:38:18Z",
-   "authors": [
-    "Patrick Tser Jern Kon",
-    "Akanksha Jain",
-    "Abraham Gonzalez",
-    "Rui Meng",
-    "Dilara Soylu",
-    "Shubham Agarwal",
-    "Yawen Wang",
-    "Iman Hosseini",
-    "Hanna Alam",
-    "Jinsung Yoon",
-    "Tomas Pfister",
-    "Nanyun Peng"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.31983",
-    "categories": [
-     "cs.AI",
-     "cs.AR",
-     "cs.LG"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 60,
-   "kw_terms": [
-    "simulation",
-    "llm",
-    "agentic",
-    "agents"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-25T05:04:57Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 25,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "0499cded437cfbf6",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 49.36,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "04a560ef92b97705": {
    "id": "04a560ef92b97705",
    "url": "https://arxiv.org/abs/2312.13126",
@@ -3651,72 +3587,6 @@
    ],
    "applied": false
   },
-  "095a984fa41f3aee": {
-   "id": "095a984fa41f3aee",
-   "url": "https://arxiv.org/abs/2611.33035",
-   "title": "Hybrid AI for AI-Native RAN Control: A Functional Perspective",
-   "text": "AI-native radio access network (RAN) control involves interdependent decisions across network entities, protocol layers, and timescales. Understanding how AI and conventional methods can jointly support these decisions requires a common basis for comparing their functional roles. This survey introduces a technique-agnostic taxonomy of RAN decision-making organized around four complementary capabilities: Representation and Reasoning, Prediction and Simulation, Adaptive Control, and Decision Synthesis. These capabilities are defined by their roles in the control process, independently of the techniques used to implement them. Through this perspective, we examine representative AI and model-based approaches, including foundation models, world models, reinforcement learning, and optimization. We then apply the taxonomy to representative RAN control solutions across slow, medium, fast, and cross-timescale applications to identify which capabilities they implement and how these capabilities are combined in hybrid AI systems. We also review datasets, benchmarks, simulators, digital twins, and experimental platforms according to their support for the decision-making process and reproducible evaluation. The review highlights a gap between the availability of resources for closed-loop experimentation and the standardization of tasks, metrics, and evaluation protocols needed for meaningful comparisons.Finally, we identify research directions for hybrid AI in AI-native RAN, including capability integration, multi-agent and cross-timescale coordination, constraint handling, and reproducible closed-loop evaluation. A curated list of surveyed works and evaluation resources is available at https://github.com/pegahani/Hybrid-AI-RAN-Survey.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T17:47:24Z",
-   "authors": [
-    "Sabrine Aroua",
-    "Osama Arouk",
-    "Pegah Alizadeh"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.33035",
-    "categories": [
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 100,
-   "kw_terms": [
-    "digital twin",
-    "world model",
-    "simulation",
-    "simulator",
-    "digital twins",
-    "agent",
-    "foundation model",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-25T05:04:57Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 20,
-   "tags": [
-    "网络仿真",
-    "数字孪生",
-    "综述"
-   ],
-   "title_zh": "综述提出 RAN 决策四能力分类法，把预测与仿真列为 AI 原生网络控制的一环",
-   "summary_zh": "这篇综述按表征与推理、预测与仿真、自适应控制、决策综合四种能力，梳理 AI 与模型方法在无线接入网控制中的分工，并盘点数据集、基准、仿真器与数字孪生对决策流程和可复现性的支持。",
-   "cluster": "095a984fa41f3aee",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 73.98,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:35Z",
-   "relevant": false,
-   "topics": [
-    "eval"
-   ],
-   "score1": 42,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "097be1c351b00ee3": {
    "id": "097be1c351b00ee3",
    "url": "https://arxiv.org/abs/2311.12144",
@@ -4295,7 +4165,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.05,
+   "hot": 7.64,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4597,7 +4467,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.67,
+   "hot": 26.24,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -5958,7 +5828,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.41,
+   "hot": 20.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -9179,53 +9049,6 @@
    "summary_zh": "",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-11T10:25:55Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
-  "1d74e541b40f402b": {
-   "id": "1d74e541b40f402b",
-   "url": "https://arxiv.org/abs/2611.31873",
-   "title": "RepoEviAgent: Scalable Synthesis of Evidence-Grounded Repository-Level Question Answering Tasks",
-   "text": "Real-world software engineering (SWE) tasks require agents to understand repository structures, cross-module dependencies, and runtime behaviors, posing significant challenges for constructing high-quality training and evaluation data. To address this, we propose RepoEviAgent, a scalable SWE data construction framework that integrates quality-aware data curation and role-specialized multi-agent task synthesis. Starting from 8,477 open-source repositories and approximately 2.48 million pull request records, we employ semantic alignment, complexity constraints, and multidimensional quality assessment to identify valuable SWE data. We further develop a sandbox-based multi-agent framework that integrates automated environment construction, execution validation, repository exploration, and evidence-grounded Q&A synthesis. Based on this framework, we construct RepoEviQA, a benchmark for Repository-Level Evidence-Grounded Question Answering, comprising 334 tasks across five programming languages and diverse SWE categories, with rigorous rubric-based evaluation. We evaluate five frontier coding models on RepoEviQA, revealing substantial performance differences across task categories and programming languages.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T03:24:30Z",
-   "authors": [
-    "Aoqi Hu",
-    "Yueao Xing"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.31873",
-    "categories": [
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 42,
-   "kw_terms": [
-    "sandbox",
-    "agents",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-25T05:04:57Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 28,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
    "relevant": false,
    "topics": [],
    "applied": false
@@ -13143,7 +12966,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.72,
+   "hot": 17.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -14162,12 +13985,17 @@
    "domain_guess": "game",
    "added": "2026-12-25T02:49:54Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 18,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T06:27:36Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "2e5c60e4eba8ecaf": {
    "id": "2e5c60e4eba8ecaf",
@@ -15508,7 +15336,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 8.08
+   "hot": 7.67
   },
   "32bb8cc7362be29c": {
    "id": "32bb8cc7362be29c",
@@ -16519,7 +16347,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 27.06,
+   "hot": 25.67,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -21916,7 +21744,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 8.08,
+   "hot": 7.67,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -27990,7 +27818,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.09,
+   "hot": 20.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -30985,51 +30813,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "5fd18052ea8ac541": {
-   "id": "5fd18052ea8ac541",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40U20zeTlBb3Y5Y2xkblA2RGoxVXJPTG1sb1dOZ2E5N2dkWVN5Z1ZDVWtfY2ZYbllIa3VBYlcwN2t2WEtPejhOWkVyQWp3c0cweEE?oc=5",
-   "title": "动视新专利：AI学习玩家聊天内容，生成个性化NPC台词 - Sohu",
-   "text": "动视新专利：AI学习玩家聊天内容，生成个性化NPC台词 Sohu",
-   "source_id": "gnews-zh-game-npc",
-   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
-   "source_group": "game",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-23T09:40:39Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 33,
-   "kw_terms": [
-    "npc",
-    "ai"
-   ],
-   "domain_guess": "game",
-   "added": "2026-11-25T05:04:57Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "game",
-   "score": 41,
-   "tags": [
-    "AI NPC",
-    "游戏",
-    "专利"
-   ],
-   "title_zh": "动视申请专利：用 AI 学习玩家聊天内容生成个性化 NPC 台词",
-   "summary_zh": "动视提交一项专利，让 AI 从玩家聊天内容中学习，据此为 NPC 生成个性化台词。材料只有标题，没有说明模型、数据范围或是否已用于实际游戏。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:48Z",
-   "relevant": true,
-   "topics": [
-    "game"
-   ],
-   "score1": 42,
-   "score2": 40,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "5fd6365f055b5fa9": {
    "id": "5fd6365f055b5fa9",
    "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics",
@@ -31434,17 +31217,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-25T02:49:54Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 60,
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "60dbd8c713740b5e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.14
+   "hot": 39.14,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T06:27:36Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "616f0082da2dba38": {
    "id": "616f0082da2dba38",
@@ -32403,7 +32191,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.9,
+   "hot": 12.23,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -33108,64 +32896,6 @@
     "urban"
    ],
    "applied": true
-  },
-  "6704b72bdfd16ceb": {
-   "id": "6704b72bdfd16ceb",
-   "url": "https://arxiv.org/abs/2611.32255",
-   "title": "TimeTravelContainer: A Live Forking Sandbox for Stateful Agent Exploration",
-   "text": "LLM agents that drive stateful tools (e.g., interactive shells, design environments, simulation engines) frequently need to clone, backtrack, and parallelize live sessions to support exploration. However, cloning a live session today requires serializing the tool's in-memory state to disk or relaunching from scratch, both prohibitively slow for interactive exploration. Existing agent sandboxes based on microVMs or kernel patches either serialize full guest memory to storage or require privileged deployment, limiting use on shared compute farms, personal computers, and other restricted environments. We present TimeTravelContainer (TTC), a rootless container runtime that live-forks an entire running container, including processes, memory, filesystem, and network, with copy-on-write (CoW) semantics. Because the bulk of a tool session's memory is typically read-only after the fork point, clones share it automatically and only diverged pages consume additional memory. TTC requires no kernel modifications, hardware virtualization, or root privileges, and runs on all major platforms including Linux, macOS (Apple Silicon), and Windows (WSL 2), making it deployable as a portable foundation for agent harnesses. We evaluate TTC on two agentic electronic design automation (EDA) flows as representative stateful-tool workloads: MAGE (Innovus) and EvoDRC (KLayout). TTC achieves 84.1$\\times$ environment cloning speedup, 31--72% memory reduction, and 1.7--9.4$\\times$ end-to-end speedup, demonstrating that live forking removes a scaling barrier for agent-driven exploration of stateful tool environments.",
-   "source_id": "arxiv-sandbox-env",
-   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T09:29:45Z",
-   "authors": [
-    "Zizheng Guo",
-    "Yanqing Zhang",
-    "Nathaniel Pinckney",
-    "Cunxi Yu",
-    "Brucek Khailany"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.32255",
-    "categories": [
-     "cs.OS",
-     "cs.MA"
-    ],
-    "venue": "arXiv",
-    "comment": "8 pages, 1 figure, https://github.com/NVlabs/TimeTravelContainer"
-   },
-   "kw_score": 78,
-   "kw_terms": [
-    "sandbox",
-    "simulation",
-    "llm",
-    "agentic",
-    "agents",
-    "agent"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-25T05:04:57Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 25,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "6704b72bdfd16ceb",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 66.59,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:35Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
   },
   "679376d5eacf8982": {
    "id": "679376d5eacf8982",
@@ -34623,7 +34353,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 8.08
+   "hot": 7.67
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37198,7 +36928,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.36
+   "hot": 5.09
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -40527,7 +40257,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 31.14,
+   "hot": 29.54,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -45341,7 +45071,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 5.36
+   "hot": 5.09
   },
   "8cdd775240c4c9bb": {
    "id": "8cdd775240c4c9bb",
@@ -47987,7 +47717,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.98,
+   "hot": 25.6,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49371,6 +49101,69 @@
    "topics": [],
    "applied": false
   },
+  "96b25153a090759e": {
+   "id": "96b25153a090759e",
+   "url": "https://arxiv.org/abs/2612.41259",
+   "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+   "text": "Must a large language model (LLM) reason about every individual to simulate a society accurately? We find that learning to predict individual actions can improve collective forecasts, yet accurate social simulation does not require reasoning about every individual. We introduce SocietyFold, which preserves individual interactions while adapting the scale of prediction. We train a unified social world model using Cross-Scale Social Reasoning (CSSR), a bottom-up approach that aggregates individual actions into group and population counts. During top-down inference, collective forecasts guide selective reasoning about who acts. We build TRACE-TREE from public social media records, linking 10,000 information cascades to a network of 22.1 million accounts. Joint fine-tuning outperforms single-scale training at all three scales. Under individual inference, our trained model, SocietyFold-4B, reduces mean absolute error (MAE) in next-generation share counts by 29.4% relative to the best zero-shot result among nine general-purpose LLMs. Across all 11 topics and five language groups, SocietyFold achieves lower prediction error than two efficient simulation baselines using the same model. By switching from individual to adaptive inference, we reduce MAE in final cascade size by 61% and token consumption by 93.4%.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-24T17:04:17Z",
+   "authors": [
+    "Yuqi Chen",
+    "Sixuan Li",
+    "Qinglin He",
+    "Xueai Li",
+    "Henry Hengyuan Zhao",
+    "Arden Sun",
+    "Sijie Hu",
+    "Zhan Lin",
+    "Yunfeng Cai",
+    "Bin Zhu",
+    "Zhiwu Chen",
+    "Ying Li"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.41259",
+    "categories": [
+     "cs.CL",
+     "cs.AI",
+     "cs.SI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "social simulation",
+    "world model",
+    "simulation",
+    "simulate",
+    "llm",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-25T06:29:23Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "96b25153a090759e",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 65.91
+  },
   "96b55961c3fa70d8": {
    "id": "96b55961c3fa70d8",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZy03Z09jYjNkR2xBRnoyUGQ5UHhlZ2RVVkFzRVg4X0FqZVNOZ0FzUjNOZGhQYWNBZWYyb3VJeC1EV1BPS2x1RXVCbXN2WGhBeUp3Smx1T0Q0cEt2YXlOck5KWDBhUzF0MU5NUzlsT2g4cG1JdDFxSlh5X0lBS0lsOHdSR1FLRzJzM3Q0LWlTU1RfUldIWDJfLWdHalJsRHFLOG9JTVFwTWtMMzNaTjFUNjliOWtHU2NWQldLaDFhVXlLd2ctRFlVY2M1R3ZhWkRRYXhKVmNnb25mejFGR1VWcDRLYW0?oc=5",
@@ -49417,7 +49210,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.15
+   "hot": 5.83
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -53658,7 +53451,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.47
+   "hot": 0.0
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -54455,12 +54248,17 @@
    "domain_guess": "game",
    "added": "2026-12-24T23:39:11Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 25,
+   "score": 12,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T06:27:36Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "a295251fe41cc0da": {
    "id": "a295251fe41cc0da",
@@ -55707,7 +55505,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.21
+   "hot": 17.28
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -65966,7 +65764,7 @@
    "cluster": "c5ef54bbd6792520",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.72,
+   "hot": 17.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-24T18:56:52Z",
    "relevant": true,
@@ -66724,7 +66522,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 8.08
+   "hot": 7.67
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -66880,7 +66678,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.03,
+   "hot": 11.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -67602,7 +67400,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.44,
+   "hot": 7.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -68015,17 +67813,32 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-24T23:39:11Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 55,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "academic",
+   "score": 10,
+   "tags": [
+    "具身智能",
+    "仿真评测",
+    "基准"
+   ],
+   "title_zh": "国产具身 Harness 评测中 DeepSeek 仿真成绩超过 GPT-6 Astra",
+   "summary_zh": "搜狐网报道称，国产具身 Harness 在仿真评测中让 DeepSeek 的成绩反超 GPT-6 Astra。材料只有标题，没有给出评测任务、环境或分数。",
    "cluster": "cb194b21db6bb785",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 42.12
+   "hot": 42.12,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T06:27:36Z",
+   "relevant": false,
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "cb517d005a384349": {
    "id": "cb517d005a384349",
@@ -70130,6 +69943,36 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "d180e4d2d0a03b13": {
+   "id": "d180e4d2d0a03b13",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83dVJmVE1QV194b1BjR3R4Z0lNcEN4cy01aDJqM1Zydk42eTRVYjFEV0ZxdlBNSm80bUd6WGFuNnNFem1Kdm4tZnRZRQ?oc=5",
+   "title": "厘清智能用物理仿真训练机器人做精细操作 - 36Kr",
+   "text": "厘清智能用物理仿真训练机器人做精细操作 36Kr",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-25T04:38:06Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-25T06:29:23Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "d1961dc2056e3fac": {
    "id": "d1961dc2056e3fac",
    "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747035&idx=1&sn=f43b000da18bdfd12f79fe3ff8001999",
@@ -70424,7 +70267,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.82,
+   "hot": 9.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -71867,7 +71710,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.01
+   "hot": 13.29
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -72881,6 +72724,65 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "d78e29ed563933af": {
+   "id": "d78e29ed563933af",
+   "url": "https://arxiv.org/abs/2612.40527",
+   "title": "RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes",
+   "text": "Agentic data synthesis for frontier models spans diverse tasks and continually evolving pipelines, creating shifting cluster workloads that static schedulers struggle to serve efficiently. Agent-driven recursive self-improvement (RSI) allows serving infrastructure to evolve alongside these workloads, but evaluation cost and speed bottleneck scaling RSI: testing candidate policies on GPUs consumes thousands of GPU-hours per trial, while existing simulators are too slow for iterative search at scale. We present RSI-Scale, a serving orchestration framework for fast RSI on large clusters. It combines a programmable policy runtime that updates cluster scheduling logic online as just-in-time (JIT) policies without interrupting jobs, and Sim-Scale, a fast, agent-calibrated CPU cluster simulator for off-path policy evolution. We evaluate across six multi-turn agent workloads and scaling BoN rollouts, where DeepSeek-V4.1-Flash-1017 evolves scheduling policies for its own cluster. Sim-Scale predicts live throughput within 1.3% mean error and runs 45-200x faster than Frontier at zero GPU cost. RSI-Scale evolves policies in 1.5-2.2 minutes per iteration, scales throughput monotonically on every workload, and reaches 1.11-4.64x the strongest baseline under heavy load. On large production clusters serving over 400K multi-turn agents, RSI-Scale reacts to traffic bursts and engine brownouts within 4-5 s and applies incremental live policy updates in 12-40 s with millisecond atomic switches and zero request errors. These updates lift sustained throughput by up to 1.91x over ThunderAgent (3.20x across GPU models) under tight KV memory, and by up to 29.8% over llm-d (up to 49.5% more completed agents) even without KV pressure.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-24T07:53:33Z",
+   "authors": [
+    "Tingfeng Lan",
+    "Haoyu Zhao",
+    "Huaizheng Zhang",
+    "Qinlong Wang",
+    "Boshi Wang",
+    "Xi Yang",
+    "Gaohong Liu",
+    "Chenhao Ye",
+    "Siyuan Chai",
+    "Kai Zhou",
+    "Chaolin Jin",
+    "Yanbo Liang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.40527",
+    "categories": [
+     "cs.DC"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 57,
+   "kw_terms": [
+    "simulator",
+    "llm",
+    "agentic",
+    "agents",
+    "agent",
+    "deepseek"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-25T06:29:23Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 57,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "d78e29ed563933af",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 41.13
   },
   "d7b1ab889cb350a4": {
    "id": "d7b1ab889cb350a4",
@@ -74991,7 +74893,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.21,
+   "hot": 7.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -75698,64 +75600,6 @@
    "applied": false,
    "brief_fail": 1
   },
-  "df139b75e220aeb3": {
-   "id": "df139b75e220aeb3",
-   "url": "https://arxiv.org/abs/2611.32958",
-   "title": "Attestation is All You Need: Toward a Zero-Trust Architecture for HPC AI Agents",
-   "text": "AI agents are beginning to automate data analysis, orchestration, and simulation steering in HPC environments, but they introduce a security problem that existing cluster defenses do not address: the hijacked authorized agent. An adversary can subvert an agent through prompt injection, poisoned shared data, compromised tools, or multi-agent coordination, then exfiltrate sensitive data through legitimate encrypted LLM API traffic. We propose behavioral attestation as a runtime defense for this setting. Our system, AEGIS, compiles task-derived behavioral constraints, monitors agent actions with ebpf-based syscall interception, verifies evidence against constraint profiles, correlates behavior across agents, and triggers slurm-level containment. On the real attestation path, AEGIS detects all four implemented attack classes with sub-second median latency at a 1-second interval and low measured verifier overhead. Controlled experiments show full attack-suite coverage, stronger detection than representative baselines, and no observed false positives on the evaluated benign workflows.",
-   "source_id": "arxiv-urban-mobility",
-   "source_name": "arXiv · 城市/交通/出行仿真",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T16:57:12Z",
-   "authors": [
-    "Jie Li",
-    "Chenxu Niu",
-    "Tongyang Wang",
-    "Yong Chen"
-   ],
-   "extra": {
-    "pdf": "https://arxiv.org/pdf/2611.32958",
-    "categories": [
-     "cs.CR",
-     "cs.AI"
-    ],
-    "venue": "arXiv",
-    "comment": ""
-   },
-   "kw_score": 60,
-   "kw_terms": [
-    "simulation",
-    "llm",
-    "ai agent",
-    "ai agents",
-    "agents",
-    "agent",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-25T05:04:57Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 20,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "df139b75e220aeb3",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 55.04,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "df963671d80fa43c": {
    "id": "df963671d80fa43c",
    "url": "https://arxiv.org/abs/2612.30146",
@@ -75818,7 +75662,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.35,
+   "hot": 6.02,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -82480,7 +82324,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.19,
+   "hot": 20.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -85057,7 +84901,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.02,
+   "hot": 18.04,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
