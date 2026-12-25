@@ -1221,61 +1221,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "0319c0a57aa9beac": {
-   "id": "0319c0a57aa9beac",
-   "url": "https://doi.org/10.32604/cmc.2026.089129",
-   "title": "Secure Generative Digital Twin-Enabled UAV Autonomy with Privacy-Preserving Obstacle Avoidance and Adaptive Mission Replanning in Dynamic Environments",
-   "text": "The increasing deployment of unmanned Aerial Vehicles (UAVs) in dynamic environments requires reliable, secure, and adaptive autonomous operation. Existing UAV navigation methods primarily rely on reactive perception and decision-making mechanisms, which are insufficient for handling unpredictable obstacles, environmental uncertainty, privacy concerns, and security threats. This study proposes a novel Secure Generative Digital Twin (SGDT)-enabled UAV autonomy framework with privacy-preserving obstacle avoidance and adaptive mission replanning. The proposed framework will depend on Generative Artificial Intelligence (GAI), privacy-preserving learning, and a Digital Twin (DT)-based understanding of the situation, along with trust-aware security mechanisms for predictive and resilient UAV decision-making. The secure DT continually updates the physical UAV model in the virtual environment, and the generative intelligence module forecasts possible future states of the environment and paths of obstacles. Trajectory optimization for UAVs is performed within an adaptive mission-replanning strategy that considers privacy, security, energy savings, the UAV’s mission objectives, and collision avoidance. Furthermore, there are privacy-respecting distributed learning and trust evaluation mechanisms that help protect data and the system’s implementation. Extensive simulation results show promise for achieving high mission success rates, reduced collision probabilities, improved prediction accuracy, and superior privacy and security performance compared with current approaches to UAV autonomy.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2027-01-01T00:00:00Z",
-   "authors": [
-    "Abdullah Alharbi"
-   ],
-   "extra": {
-    "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
-    "pdf": "https://www.techscience.com/files/onlinefirst/2026/10.15/TSP_CMC_89129/TSP_CMC_89129.pdf",
-    "doi": "https://doi.org/10.32604/cmc.2026.089129",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 60,
-   "kw_terms": [
-    "digital twin",
-    "simulation",
-    "artificial intelligence"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-25T11:49:15Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 38,
-   "tags": [
-    "数字孪生",
-    "无人机",
-    "生成式AI"
-   ],
-   "title_zh": "生成式数字孪生框架为无人机自主避障与任务重规划提供预测能力",
-   "summary_zh": "论文提出 SGDT 框架，用生成式 AI 与数字孪生持续更新无人机的虚拟模型，预测环境未来状态与障碍物轨迹，再结合隐私保护与安全约束做自适应任务重规划。摘要未给出实验规模与结果。",
-   "cluster": "0319c0a57aa9beac",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 66.0,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
-   "relevant": true,
-   "topics": [
-    "world-env"
-   ],
-   "applied": false
-  },
   "035439ae5b3992f0": {
    "id": "035439ae5b3992f0",
    "url": "https://arxiv.org/abs/2508.02269",
@@ -4165,7 +4110,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.3,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4467,7 +4412,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.09,
+   "hot": 23.23,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -5828,7 +5773,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.42,
+   "hot": 17.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -9564,59 +9509,6 @@
    ],
    "applied": false
   },
-  "1f8045a65d1958c0": {
-   "id": "1f8045a65d1958c0",
-   "url": "https://doi.org/10.32604/cmc.2026.088027",
-   "title": "Intelligent Large-Scale IoT: A Survey on Architectures, Learning, and Autonomous Decision-Making",
-   "text": "The rapid emergence of large-scale Internet of Things (IoT) systems leads to massive heterogeneous data generation, which raises significant challenges in scalability, semantic interoperability, security, and autonomous decision-making. Existing state-of-the-art surveys primarily focus on individual technologies such as Deep Learning (DL), Federated Learning (FL), or IoT security, in isolation, providing limited insight into their integration for realizing intelligent IoT ecosystems. To address this gap, this survey presents a comprehensive data-to-decision framework that encompasses the entire intelligent IoT pipeline, including data acquisition, communication architectures, distributed intelligence, semantic interoperability, security, and autonomous decision-making. Specifically, this survey includes both centralized and distributed intelligence paradigms, including DL, FL, and Automated Machine Learning (AutoML), together with semantic interoperability methods based on knowledge graphs and learning-based security mechanisms. Additionally, we investigate intelligent decision-making approaches, with particular emphasis on Reinforcement Learning (RL) and multi-agent systems for enabling autonomous IoT operations. A systematic analysis of existing approaches is provided, highlighting their strengths, limitations, and integration challenges. Finally, we identify key research gaps and outline promising future directions, including foundation models, edge-native generative artificial intelligence, digital twins, continual learning, and trustworthy autonomous IoT systems.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2027-01-01T00:00:00Z",
-   "authors": [
-    "Ateeq Ur Rehman",
-    "Gayathre Vaidyanathan",
-    "Kirubavathi Ganapathiyappan"
-   ],
-   "extra": {
-    "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
-    "pdf": "https://www.techscience.com/files/onlinefirst/2026/10.13/TSP_CMC_88027/TSP_CMC_88027.pdf",
-    "doi": "https://doi.org/10.32604/cmc.2026.088027",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 91,
-   "kw_terms": [
-    "digital twin",
-    "digital twins",
-    "agent",
-    "foundation model",
-    "artificial intelligence"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-25T11:49:15Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 18,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "1f8045a65d1958c0",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 88.0,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:35Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "201dfa265061782f": {
    "id": "201dfa265061782f",
    "url": "https://github.com/mesa/mesa/releases/tag/v4.0.0a1",
@@ -12966,7 +12858,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.98,
+   "hot": 15.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -15336,7 +15228,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 7.33
+   "hot": 6.79
   },
   "32bb8cc7362be29c": {
    "id": "32bb8cc7362be29c",
@@ -16347,7 +16239,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.54,
+   "hot": 22.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -17735,52 +17627,36 @@
    ],
    "applied": false
   },
-  "3a59fda9d41fa825": {
-   "id": "3a59fda9d41fa825",
-   "url": "https://doi.org/10.32604/cmc.2026.089295",
-   "title": "Knowledge Graph-Enhanced Deep Reinforcement Learning for Optimal Dispatch of Microgrids",
-   "text": "To address the challenges of incomplete state representation, hard-to-guarantee safety constraints, and slow convergence driven by sparse rewards in microgrid dispatch, a knowledge graph-enhanced deep reinforcement learning (DRL) optimization method is proposed. Based on the Soft Actor-Critic (SAC) framework, the approach integrates both static dispatch regulation and event knowledge graphs. Specifically, a Relational Graph Convolutional Network (R-GCN) is deployed to encode the static graph into the state space, thereby enhancing structural and semantic awareness of the system. To enhance operational safety, rule reasoning over the static knowledge graph formulates a safe action feasible region, where projection operators ensure strict satisfaction of device-level box constraints, while coupled constraints are addressed via reward penalties. Furthermore, event graph similarity retrieval is leveraged to construct potential-based reward shaping and adaptive behavioral regularization, which are combined with a knowledge-credibility-weighted experience replay mechanism to accelerate convergence. Simulation results on a modified IEEE 33-bus system across four distinct scenarios demonstrate that, compared to the baseline SAC algorithm in conventional settings, the proposed method reduces daily operational costs by 7.8%, lowers constraint violation rates by 81.3%, and decreases convergence episodes by 33.6% on this benchmark. Moreover, it exhibits superior robustness and performance across all metrics under complex perturbation scenarios.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
+  "3a1a1b8063964b4a": {
+   "id": "3a1a1b8063964b4a",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOHoyWE1GOUlaWEVxOHEzV2RLWk03TVNDSkVnRW15b1g2d1JhX0NkVlJQTGdrMWFIUVh0LTBGV0sxZjB4WERSNVAtNEhabWJYNnJuMWg2R1BxdnRyUG1MVXZfLVRsWFVRbTM1VjMyTkpmNGw2dEJ5dWZKb2dEd2wtcWQ3X3hEdks1R1E?oc=5",
+   "title": "Paper: GPU Sharing Cuts Simulated Humanoid Landing Success - Emergent",
+   "text": "Paper: GPU Sharing Cuts Simulated Humanoid Landing Success Emergent",
+   "source_id": "gnews-app-policy-sim",
+   "source_name": "Google 新闻 · 政策/城市/应急推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
    "focused": true,
    "skip_prefilter": false,
    "domain_hint": "",
-   "published": "2027-01-01T00:00:00Z",
-   "authors": [
-    "張基玉",
-    "Kehe Wu",
-    "Wenchao Cui",
-    "Fangfang Dang",
-    "Xiaoliang Zhang"
-   ],
-   "extra": {
-    "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
-    "pdf": "https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_CMC_89295/TSP_CMC_89295.pdf",
-    "doi": "https://doi.org/10.32604/cmc.2026.089295",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 25,
+   "published": "2026-12-25T11:52:55Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 27,
    "kw_terms": [
-    "simulation"
+    "simulated",
+    "simulate"
    ],
-   "domain_guess": "academic",
-   "added": "2026-11-25T11:49:15Z",
+   "domain_guess": "application",
+   "added": "2026-12-25T14:56:31Z",
    "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 18,
+   "llm": false,
+   "domain": "application",
+   "score": 27,
    "tags": [],
    "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:48Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
+   "summary_zh": ""
   },
   "3aa133ddce80f50f": {
    "id": "3aa133ddce80f50f",
@@ -21744,7 +21620,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 7.33,
+   "hot": 6.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -25948,17 +25824,22 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-25T09:35:42Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "game",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "application",
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "510e2e54c70472f2",
    "cluster_size": 2,
    "is_lead": true,
-   "hot": 35.27
+   "hot": 35.27,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "5161e9f679ba8559": {
    "id": "5161e9f679ba8559",
@@ -27853,7 +27734,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.13,
+   "hot": 17.71,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -31084,50 +30965,6 @@
    ],
    "applied": false
   },
-  "60956b5649b784a6": {
-   "id": "60956b5649b784a6",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMjZIS2NvX09id2dQWUVJNEI5dVlYeXpFRkFuWldiY0M5a0JnYXlVVlFjVVNEUGJrU3Q1QnVqYklCUHVXQ014cTVtVUdmSHF2Z1FOTU5jb2JKXzhWZkZBejEyVnZnTTdzMEg3Y1Jya29YYzA2UnNUZGY5bWdWNUZ3Tm1STzlydU9OX1JoLUVObnhkbGtub2xFc2t6ZllqeXRGVnVMbkl4akk2ZnVBdkV4X1ROSVdkSU93Y24zbjlfVUhZWnFQYV92TTBsdmJhQ2hTSHdieU9n?oc=5",
-   "title": "Rockwell Emulate3D Adds NVIDIA Omniverse to Factory Digital Twin but Cites No Accuracy Data - Tech Times",
-   "text": "Rockwell Emulate3D Adds NVIDIA Omniverse to Factory Digital Twin but Cites No Accuracy Data Tech Times",
-   "source_id": "gnews-biz-digital-twin-agents",
-   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-17T09:19:09Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 35,
-   "kw_terms": [
-    "digital twin"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-25T11:49:15Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 10,
-   "tags": [
-    "数字孪生",
-    "工厂仿真",
-    "Omniverse"
-   ],
-   "title_zh": "Rockwell 在 Emulate3D 工厂数字孪生中接入 NVIDIA Omniverse，未给出精度数据",
-   "summary_zh": "Rockwell 把 NVIDIA Omniverse 接入 Emulate3D 工厂数字孪生。报道指出公司没有公布任何精度或校准数据，无法判断仿真结果与真实产线的偏差。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:48Z",
-   "relevant": false,
-   "topics": [
-    "world-env"
-   ],
-   "score1": 48,
-   "score2": 10,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
   "60a7290887065d74": {
    "id": "60a7290887065d74",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UV0pHdHY1QUxsUy1aeDVhT25HRndMQW9nTG9TU1hGdWwyNkUyZnJDQU9yeFExNzhKb2tPVDhIaVFyQ0RfWWtQRlRreUtVZGlRazJEaWYzbHRRVFBEWENJ?oc=5",
@@ -32226,7 +32063,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.7,
+   "hot": 10.83,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -34388,7 +34225,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 7.33
+   "hot": 6.79
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -36963,7 +36800,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.86
+   "hot": 4.5
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -40292,7 +40129,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.25,
+   "hot": 26.15,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -40978,16 +40815,32 @@
    "domain_guess": "academic",
    "added": "2026-12-25T09:35:42Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 68,
+   "tags": [
+    "兵棋推演",
+    "多智能体",
+    "决策支持",
+    "综述"
+   ],
+   "title_zh": "面向行动方案生成与评估的智能决策支持系统综述：多智能体与 LLM 方法的研究缺口",
+   "summary_zh": "这篇论文系统梳理了智能决策支持系统中行动方案（CoA）的生成、评估与更新方法，覆盖从参谋作业、兵棋推演到优化方法、大语言模型和多智能体系统五类方向。比较分析发现现有研究大多只解决单一环节，缺少对动态态势下有界方案集的自适应管理。作者据此提出了方法的概念基础与需求。",
    "cluster": "80287ab5a35f57a9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.41
+   "hot": 13.7,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "relevant": true,
+   "topics": [
+    "wargame",
+    "framework"
+   ],
+   "score1": 62,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
+   "applied": false
   },
   "8045aa5102870e05": {
    "id": "8045aa5102870e05",
@@ -45153,7 +45006,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 4.86
+   "hot": 4.5
   },
   "8cdd775240c4c9bb": {
    "id": "8cdd775240c4c9bb",
@@ -46928,12 +46781,24 @@
    "domain_guess": "platform",
    "added": "2026-12-25T09:35:42Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "platform",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 34,
+   "tags": [
+    "开源框架",
+    "机器人仿真",
+    "语音控制"
+   ],
+   "title_zh": "京东开源 AUA 框架上手教程：语音控制电脑与机器人仿真",
+   "summary_zh": "材料只有标题，称这是一份 AnyDive 语音控制电脑的上手教程，包含京东开源 AUA 框架的安装配置与机器人仿真部分，没有更多细节。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "relevant": true,
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "applied": false
   },
   "91c736e21d4e3552": {
    "id": "91c736e21d4e3552",
@@ -47290,56 +47155,6 @@
     "org",
     "framework"
    ],
-   "applied": false
-  },
-  "92fcbde12bb6fdc0": {
-   "id": "92fcbde12bb6fdc0",
-   "url": "https://doi.org/10.32604/cmc.2026.086939",
-   "title": "Trustworthy LLM Grounding: Semantic Synchronization and Reliability-Weighted Verification across Heterogeneous Sources",
-   "text": "Trustworthy AI systems require LLMs to produce outputs that are factual, verifiable, transparent, and robust against conflicting information. Existing retrieval-augmented generation (RAG) systems rely on single-source or modular verification pipelines, leading to semantic inconsistencies, temporal drift, and unresolved contradictory evidence. This paper presents GROUND-SYNC, a novel framework for trustworthy and explainable LLM grounding and verification that integrates three algorithmic innovations: (1) an attention-based cross-source aggregation mechanism for dynamic knowledge integration; (2) a Semantic Synchronization Score (S3) that quantifies cross-source consensus through joint modeling of semantic similarity, source reliability, and temporal relevance; and (3) a reliability-weighted trust propagation scheme that resolves conflicting claims via consensus-based evidence scoring. GROUND-SYNC implements a hierarchical verification pipeline comprising multi-source retrieval, knowledge graph normalization, consensus-based fact validation, and explainable grounded generation. Extensive experiments on five benchmark datasets (Natural Questions, HotpotQA, FEVER, TriviaQA, MS MARCO) demonstrate that GROUND-SYNC achieves 94.7% factual accuracy (12.3% absolute improvement over baseline RAG), reduces hallucinations by 67.8% (from 25.8% to 8.3%), and attains a semantic consistency score of 0.872 across heterogeneous sources. Controlled simulation studies modeled on smart home assistant, e-commerce recommendation, and personalized health assistant use cases confirm low-latency operation (mean 1.8 s) and strong multi-source verification with 98.6% source attribution, enabling users to trace and validate information provenance. These results establish GROUND-SYNC as a practical, trustworthy solution for grounded LLM generation in consumer-facing applications where reliability and explainability are paramount.",
-   "source_id": "openalex-llm-abm",
-   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
-   "source_group": "academic",
-   "kind": "paper",
-   "tier": "T1",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2027-01-01T00:00:00Z",
-   "authors": [
-    "Danah Algawiaz"
-   ],
-   "extra": {
-    "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
-    "pdf": "https://www.techscience.com/files/onlinefirst/2026/10.14/TSP_CMC_86939/TSP_CMC_86939.pdf",
-    "doi": "https://doi.org/10.32604/cmc.2026.086939",
-    "cited_by": 0,
-    "type": "article"
-   },
-   "kw_score": 60,
-   "kw_terms": [
-    "simulation",
-    "llm",
-    "llms",
-    "ai"
-   ],
-   "domain_guess": "academic",
-   "added": "2026-11-25T11:49:15Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "92fcbde12bb6fdc0",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 66.0,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
-   "relevant": false,
-   "topics": [],
    "applied": false
   },
   "9340b30660ad2496": {
@@ -47829,7 +47644,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 24.47,
+   "hot": 22.65,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49265,16 +49080,30 @@
    "domain_guess": "academic",
    "added": "2026-12-25T06:29:23Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 86,
+   "tags": [
+    "社会仿真",
+    "世界模型",
+    "信息扩散",
+    "评测基准"
+   ],
+   "title_zh": "SocietyFold：用社会世界模型自适应选择推演个体，级联预测误差降六成",
+   "summary_zh": "作者提出 SocietyFold，训练一个统一的社会世界模型，自底上聚合个体行为为群体和总体计数，再在推理时用总体预测指导选择性推演个体。在千万级账号网络和一万条信息级联上微调后，SocietyFold-4B 把下一代转发量预测误差降低 29.4%，自适应推理把最终级联规模误差降低 61%，token 消耗减少 93.4%。",
    "cluster": "96b25153a090759e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 63.02
+   "hot": 62.71,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "relevant": true,
+   "topics": [
+    "social-sim",
+    "eval"
+   ],
+   "brief_fail": 1,
+   "applied": true
   },
   "96b55961c3fa70d8": {
    "id": "96b55961c3fa70d8",
@@ -49322,7 +49151,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.57
+   "hot": 5.16
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -51127,6 +50956,36 @@
    "cluster_size": 1,
    "is_lead": true,
    "hot": 0.0
+  },
+  "9995a2dbdf9b5982": {
+   "id": "9995a2dbdf9b5982",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaFhoU01iMkRaRW5qM3loa2dNbnc1NDhQUW4yVzhOcWxxUkVMTUlYTU1rZWplTFdGdG42bW1YQ2NPTXMyV0xHNThBVmJaMGNnYkVFamlubWZJcC00NUMzNEVqdHVnN3BrdmhxalNXQXV2aGFQYm5fblZkUGpRaUtWdFRJV3FYay1kNmZmVUZISF81QTJBb2Z2a1NyZ3U1QkhRY0pCUmNzb3p6dDlyak1r?oc=5",
+   "title": "The new God of War game featuring Kratos will tie into the events of the Faye game. - GameGPU",
+   "text": "The new God of War game featuring Kratos will tie into the events of the Faye game. GameGPU",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-22T05:22:40Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "war game"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-25T14:56:31Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "99eb8cb0fc2787c8": {
    "id": "99eb8cb0fc2787c8",
@@ -55617,7 +55476,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.52
+   "hot": 15.29
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -63943,17 +63802,22 @@
    ],
    "domain_guess": "game",
    "added": "2026-12-25T09:35:42Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "game",
-   "score": 60,
+   "status": "filtered",
+   "llm": true,
+   "domain": "application",
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "510e2e54c70472f2",
    "cluster_size": 2,
    "is_lead": false,
-   "hot": 35.27
+   "hot": 35.27,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "c072e6560a4655bd": {
    "id": "c072e6560a4655bd",
@@ -65911,7 +65775,7 @@
    "cluster": "c5ef54bbd6792520",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.98,
+   "hot": 15.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-24T18:56:52Z",
    "relevant": true,
@@ -66669,7 +66533,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 7.33
+   "hot": 6.79
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -66825,7 +66689,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.91,
+   "hot": 10.1,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -67547,7 +67411,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.74,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -70113,12 +69977,22 @@
    "domain_guess": "application",
    "added": "2026-12-25T06:29:23Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 38,
+   "tags": [
+    "机器人仿真",
+    "具身智能"
+   ],
+   "title_zh": "厘清智能用物理仿真训练机器人做精细操作",
+   "summary_zh": "材料只有标题，称厘清智能用物理仿真训练机器人完成精细操作，没有给出方法、规模或结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "d1961dc2056e3fac": {
    "id": "d1961dc2056e3fac",
@@ -70414,7 +70288,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.9,
+   "hot": 8.24,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -71857,7 +71731,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.7
+   "hot": 11.76
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -72919,17 +72793,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-25T06:29:23Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 57,
+   "score": 22,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "d78e29ed563933af",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 39.33
+   "hot": 39.33,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "d7b1ab889cb350a4": {
    "id": "d7b1ab889cb350a4",
@@ -73562,41 +73441,6 @@
    "summary_zh": "",
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
-  "d96f224a74bf8a45": {
-   "id": "d96f224a74bf8a45",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQckNyeVFKdDZiTXYwZ0lRN2h3T1gtdEk1dHJ0U3pVc0lTdm5hX3huNDFrdmxKeHl2YlBnZGZ0cTRaYmZDblRncGtQcmlZUU1jVVNRUzFJdVhjT0xJYUZIMXBlRF9teFI3Q2swcVg1WFNld3Y4NldwSUV1OUlYRkQwRDkyTl9PZWhXSXN6V09yZmI1cU4tcXlxZjNia1ViQUxpcEt5aWNibUcwQVZvVlJaRmo1MHg4V1kwSm1EbkVBTVdBQ25wYmpQQV9YOERjR1lSODEyWjFJODdlUmhPU1V5dzkyN0hnSW93Q0tvMGJ2MW03YkZ2U2o4UVNaNDJrbWIzbzkxV1V3eGVvYzg3Vm1jeA?oc=5",
-   "title": "Digital Twin Market Size to Grow from USD 33.97 Billion to USD 384.79 Billion by 2034, at 35.40% CAGR | Fortune Business Insights™ - PR Newswire",
-   "text": "Digital Twin Market Size to Grow from USD 33.97 Billion to USD 384.79 Billion by 2034, at 35.40% CAGR | Fortune Business Insights™ PR Newswire",
-   "source_id": "gnews-biz-digital-twin-agents",
-   "source_name": "Google 新闻 · AI 智能体数字孪生产品",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-25T10:00:00Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 35,
-   "kw_terms": [
-    "digital twin"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-25T11:49:15Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:48Z",
    "relevant": false,
    "topics": [],
    "applied": false
@@ -75040,7 +74884,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.45,
+   "hot": 6.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -82471,7 +82315,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.22,
+   "hot": 17.79,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -85048,7 +84892,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.25,
+   "hot": 15.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
@@ -85353,6 +85197,36 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "fa814b52206a1bca": {
+   "id": "fa814b52206a1bca",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBMURSRy1pTVhZNk1qaVNTeEhhSTRBQlZxcWw2YV9tZVQ5d3EybEljSzE1OWJiSGlFZFNUdUFOdFJWQXZJbzhBYzVCVXhUTjlTYWVmSmdiM3JMcml5YjJ4eg?oc=5",
+   "title": "厘清智能团队发布面向物理智能的多尺度物理仿真平台 - 每日经济",
+   "text": "厘清智能团队发布面向物理智能的多尺度物理仿真平台 每日经济",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-23T01:33:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-25T14:56:31Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "fa89da6f96daaa86": {
    "id": "fa89da6f96daaa86",
@@ -86623,12 +86497,17 @@
    "domain_guess": "game",
    "added": "2026-12-25T09:35:42Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "game",
-   "score": 45,
+   "score": 8,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T14:54:13Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "ff0261495c05f99e": {
    "id": "ff0261495c05f99e",
