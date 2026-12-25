@@ -4412,7 +4412,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.23,
+   "hot": 22.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -5773,7 +5773,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.98,
+   "hot": 17.34,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -12858,7 +12858,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.72,
+   "hot": 15.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -15228,7 +15228,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 6.79
+   "hot": 6.55
   },
   "32bb8cc7362be29c": {
    "id": "32bb8cc7362be29c",
@@ -16239,7 +16239,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.72,
+   "hot": 21.92,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -21620,7 +21620,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 6.79,
+   "hot": 6.55,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -27734,7 +27734,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.71,
+   "hot": 17.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -32063,7 +32063,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.83,
+   "hot": 10.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -34225,7 +34225,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 6.79
+   "hot": 6.55
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -36800,7 +36800,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.5
+   "hot": 0.0
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -40129,7 +40129,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.15,
+   "hot": 25.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -40829,7 +40829,7 @@
    "cluster": "80287ab5a35f57a9",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.7,
+   "hot": 13.22,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-25T14:54:13Z",
    "relevant": true,
@@ -45006,7 +45006,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 4.5
+   "hot": 0.0
   },
   "8cdd775240c4c9bb": {
    "id": "8cdd775240c4c9bb",
@@ -47644,7 +47644,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.65,
+   "hot": 21.85,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49094,7 +49094,7 @@
    "cluster": "96b25153a090759e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 62.71,
+   "hot": 60.49,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-25T14:54:13Z",
    "relevant": true,
@@ -49151,7 +49151,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.16
+   "hot": 4.98
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -55476,7 +55476,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.29
+   "hot": 14.75
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -57366,6 +57366,41 @@
     "eval"
    ],
    "applied": false
+  },
+  "aa9170acd4d18d46": {
+   "id": "aa9170acd4d18d46",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdkpMUkhObDlsR2M2ZlgxRW9lUjQwdXhRM1gtc2FDRUd2eWNGck94T2VaMko3VENhZ2RPZGRkYS1KTjRKMVJrbVJnRFM4MFRlSTlYX0g0bERrZ01KYk9LNWszZEphejc5ZGxUUHozOWVBaU4xUDJkSUY5aGMzejdwWmUzZVM3bEUza3l2TkQ5bU9mZkZJWEpj?oc=5",
+   "title": "Kirtland Air Force Base wraps up multinational war game simulation - Yahoo",
+   "text": "Kirtland Air Force Base wraps up multinational war game simulation Yahoo",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-21T20:47:34Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "war game",
+    "simulation"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-25T17:26:14Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "aa9170acd4d18d46",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 15.74
   },
   "aae474bd8a2d4565": {
    "id": "aae474bd8a2d4565",
@@ -65775,7 +65810,7 @@
    "cluster": "c5ef54bbd6792520",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.72,
+   "hot": 15.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-24T18:56:52Z",
    "relevant": true,
@@ -66533,7 +66568,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 6.79
+   "hot": 6.55
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -66689,7 +66724,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.1,
+   "hot": 9.74,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -70288,7 +70323,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.24,
+   "hot": 7.95,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -71731,7 +71766,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.76
+   "hot": 11.34
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -74884,7 +74919,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.9,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -82315,7 +82350,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.79,
+   "hot": 17.16,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -84892,7 +84927,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 15.97,
+   "hot": 15.4,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,

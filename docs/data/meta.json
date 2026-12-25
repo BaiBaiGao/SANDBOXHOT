@@ -4,15 +4,15 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-25T14:56:31Z",
+ "generated": "2026-12-25T17:26:15Z",
  "counts": {
   "academic": 966,
   "application": 236,
+  "game": 2,
   "business": 20,
-  "platform": 9,
-  "game": 1
+  "platform": 9
  },
- "total": 1033,
+ "total": 1034,
  "reads": 1030,
  "research": 15,
  "ai_items": 1033,
@@ -516,7 +516,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 20,
+   "items": 21,
    "home": "https://news.google.com/rss/search?q=%28wargaming+OR+wargame+OR+%22war+game%22%29+%28%22AI%22+OR+%22large+language+model%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "query": "",
    "ok": true
@@ -807,7 +807,7 @@
    "items": 0,
    "home": "http://www.gamelook.com.cn/feed",
    "query": "",
-   "ok": false
+   "ok": true
   },
   {
    "id": "rss-inworld",
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-25T14:56:31Z",
+  "at": "2026-12-25T17:26:15Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1194,
-  "kept_7d": 144,
+  "collected_7d": 1137,
+  "kept_7d": 139,
   "selected_7d": 26,
-  "digests_7d": 9
+  "digests_7d": 10
  }
 }
