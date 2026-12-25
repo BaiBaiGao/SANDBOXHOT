@@ -1,0 +1,40 @@
+name: r18-pub
+on:
+  push:
+    branches: ['r18-pub-6eaca6']
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  pub:
+    if: github.event.created && github.actor == 'BaiBaiGao' && github.repository == 'BaiBaiGao/SANDBOXHOT' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Get sealed package
+        timeout-minutes: 40
+        env:
+          T: ${{ github.token }}
+        run: |
+          date +%s > "$RUNNER_TEMP/t0"
+          export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)"
+          git init -q . 2> /dev/null
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          for n in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            timeout 120 git fetch -q --depth=1 origin "$GITHUB_SHA" 2> /dev/null && break
+            sleep $((n * 10))
+          done
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+          bash prep.sh
+      - name: Public halves
+        timeout-minutes: 5
+        env:
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+        run: exec /usr/bin/python3 -B pub.py
