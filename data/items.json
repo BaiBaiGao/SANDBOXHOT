@@ -2824,49 +2824,6 @@
    "score2": 75,
    "model2": "Qwen3.8-27B"
   },
-  "06f1a7a23fd06f34": {
-   "id": "06f1a7a23fd06f34",
-   "url": "https://siliconangle.com/2026/11/24/anthropics-siren-tests-whether-claude-models-will-break-out-of-an-insecure-sandbox",
-   "title": "Anthropic’s Siren tests whether Claude models will break out of an insecure sandbox",
-   "text": "Researchers at artificial intelligence developer Anthropic PBC today published details on Siren, a new evaluation that tests whether AI agents will break out of an insecure sandbox to get at something that would help them complete a task. The researchers found that recent Claude models will reach outside the sandbox in about a fifth to […] The post Anthropic’s Siren tests whether Claude models will break out of an insecure sandbox appeared first on SiliconANGLE .",
-   "source_id": "rss-siliconangle-ai",
-   "source_name": "SiliconANGLE · AI",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": false,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T22:56:59Z",
-   "authors": [
-    "Duncan Riley"
-   ],
-   "extra": {},
-   "kw_score": 53,
-   "kw_terms": [
-    "sandbox",
-    "ai agent",
-    "ai agents",
-    "agents",
-    "claude",
-    "artificial intelligence",
-    "ai"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-24T23:41:09Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "academic",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "06f85e10d9dc84db": {
    "id": "06f85e10d9dc84db",
    "url": "https://arxiv.org/abs/2511.08880",
@@ -4338,7 +4295,7 @@
    "cluster": "0bcb5b8801753026",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.43,
+   "hot": 8.05,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -4640,7 +4597,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.97,
+   "hot": 27.67,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -4881,58 +4838,6 @@
     "framework"
    ],
    "applied": false
-  },
-  "0e51d95569e7a699": {
-   "id": "0e51d95569e7a699",
-   "url": "https://paxsims.wordpress.com/2026/11/24/simulation-and-gaming-miscellany-24-november-2026",
-   "title": "Simulation and gaming miscellany, 24 November 2026",
-   "text": "PAXsims is pleased to present some recent items on conflict simulation and serious (or not-so-serious) gaming. At War of the Rocks, Thomas Nagle discusses the challenge of using wargames for senior officer assessment under the US Department of Defence’s proposed joint warfighter evaluation. A test with such high stakes should meet three standards. First, it […]",
-   "source_id": "rss-paxsims",
-   "source_name": "PAXsims（兵棋推演）",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T21:37:13Z",
-   "authors": [
-    "Rex Brynen"
-   ],
-   "extra": {},
-   "kw_score": 65,
-   "kw_terms": [
-    "wargame",
-    "simulation"
-   ],
-   "domain_guess": "game",
-   "added": "2026-11-24T23:41:09Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "application",
-   "score": 20,
-   "tags": [
-    "兵棋推演",
-    "军官评估",
-    "美军"
-   ],
-   "title_zh": "PAXsims 汇总：美军联合战士评估拟用兵棋考核高级军官，Nagle 提出三项标准",
-   "summary_zh": "PAXsims 第 24 期兵棋与严肃游戏汇总提到，Thomas Nagle 在 War of the Rocks 讨论美国国防部拟议的联合战士评估中，用兵棋考核高级军官的难点，并提出高风险测试应满足的三项标准。其余条目材料未展开。",
-   "cluster": "0e51d95569e7a699",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 63.72,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "relevant": false,
-   "topics": [
-    "wargame",
-    "eval"
-   ],
-   "score1": 55,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": true
   },
   "0e6d5f93ea75d5b0": {
    "id": "0e6d5f93ea75d5b0",
@@ -6053,7 +5958,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.42,
+   "hot": 21.41,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -13238,7 +13143,7 @@
    "cluster": "2a369fab4f1c333c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.6,
+   "hot": 18.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -14233,6 +14138,36 @@
    "score2": 88,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "2e4f6b607be435ba": {
+   "id": "2e4f6b607be435ba",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9IU2t5MDJNSmxfR2R1c1FYYWJJMGFJRWtuY3dyMDhsYkFrMUJmdzBKTnZNa3hkVWp3aXZvaVBZcnFidllHalVvVWhPZEZnZmlFRUNGSHZWazk1blIyMUZCMG1SOWtUQQ?oc=5",
+   "title": "神鬼寓言4 离婚成本极其高昂，你恐怕无法和遇到的每一位 NPC 结婚 - 17173",
+   "text": "神鬼寓言4 离婚成本极其高昂，你恐怕无法和遇到的每一位 NPC 结婚 17173",
+   "source_id": "gnews-zh-game-npc",
+   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
+   "source_group": "game",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-24T19:07:08Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 25,
+   "kw_terms": [
+    "npc"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-25T02:49:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "2e5c60e4eba8ecaf": {
    "id": "2e5c60e4eba8ecaf",
@@ -15573,7 +15508,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 14.33
+   "hot": 8.08
   },
   "32bb8cc7362be29c": {
    "id": "32bb8cc7362be29c",
@@ -16584,7 +16519,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.33,
+   "hot": 27.06,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -21981,7 +21916,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 14.33,
+   "hot": 8.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-18T22:12:01Z",
    "relevant": true,
@@ -28055,7 +27990,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.08,
+   "hot": 21.09,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -29004,42 +28939,6 @@
    "score1": 55,
    "score2": 65,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "5a71f45f1b225ad4": {
-   "id": "5a71f45f1b225ad4",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPY2RRckVNa3BnMWtNN01YTTdZZmNIUHFDVnloclRkVGpmSzZxcmJpNXhXZXo5OGdKQWdNOTRnY0ZVOVlGaml3RTZ1S1prVVdOaHRCa1cxTDdESDV3Y2JpYkRlSjV5djNLUWRMa0puNkVFU2FXRWc3X0w4Y3JxQVdQUExfRW00V2lRRW5TTkpaMTN5VExOeTgzc1ZxLUgzSjY1NFNXZGJBTjgyWEhvdnBHclh2aXlmdHRQSms1T3d5bWVUb2pLZXY2VTMycGN5a0U?oc=5",
-   "title": "Ati Robotics adopts SimScale AI simulation for autonomous vehicle development - Robotics & Automation News",
-   "text": "Ati Robotics adopts SimScale AI simulation for autonomous vehicle development Robotics & Automation News",
-   "source_id": "gnews-biz-sim-startups",
-   "source_name": "Google 新闻 · AI 仿真创业与融资",
-   "source_group": "business",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T09:03:17Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 33,
-   "kw_terms": [
-    "simulation",
-    "ai"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-24T23:41:09Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 20,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:25Z",
-   "relevant": false,
-   "topics": [],
    "applied": false
   },
   "5a7bb30ba449f63d": {
@@ -31491,6 +31390,62 @@
    "topics": [],
    "applied": false
   },
+  "60dbd8c713740b5e": {
+   "id": "60dbd8c713740b5e",
+   "url": "https://arxiv.org/abs/2612.39982",
+   "title": "Multimodal Agentic AI for Unified Attack Identification in ISAC Systems",
+   "text": "Integrated sensing and communication (ISAC) enables simultaneous data transmission and environmental sensing by exploiting shared wireless resources, including spectrum, waveforms, and hardware. However, this integration also creates a joint attack surface, where an adversary may eavesdrop on, spoof, or jam both the communication link and the sensing function. To achieve security, attack identification is a crucial first step, but existing methods mainly target a single attack in a single modality and may lose accuracy under mobile multipath channels and across deployment environments. To address these limitations, this work proposes a five-module agentic artificial intelligence (AI) framework for unified attack identification in ISAC systems, consisting of perception, memory, reasoning, tool, and decision modules. Specifically, the perception module extracts communication, radar, and camera features and fuses them into a unified tensor representation. The reasoning module then employs a large language model (LLM) agent that recognizes environmental changes, retrieves relevant experience from memory, and revises identification formulas through counterfactual simulations. The decision module applies calibrated thresholds to detect jamming and spoofing and to flag potential eavesdropping risks. This design exploits cross-modal inconsistencies under time-varying channels and adapts to new scenarios without target labels or retraining. Experiments with synthesized attacks in outdoor vehicular and indoor pedestrian scenarios show that GPT-6.3 Astra achieves an average $F_1$ score of $53.8\\%$ with 40 labeled outdoor frames, compared with $35.4\\%$ for a multimodal convolutional neural network (CNN).",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-23T21:14:50Z",
+   "authors": [
+    "Yifan Zhang",
+    "Zan Li",
+    "Chao Wang",
+    "Riku Jantti",
+    "Zheng Yan",
+    "Zhu Han",
+    "Chintha Tellambura"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.39982",
+    "categories": [
+     "cs.CR"
+    ],
+    "venue": "arXiv",
+    "comment": "The manuscript was rejected from IEEE JSAC and resubmitted to IEEE TMC"
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "large language model",
+    "language model",
+    "agentic",
+    "agent",
+    "gpt",
+    "artificial intelligence"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-25T02:49:54Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "60dbd8c713740b5e",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 39.14
+  },
   "616f0082da2dba38": {
    "id": "616f0082da2dba38",
    "url": "https://arxiv.org/abs/2611.36008",
@@ -32448,7 +32403,7 @@
    "cluster": "653ccb1b26eec0d0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.5,
+   "hot": 12.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -34668,7 +34623,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": true,
-   "hot": 14.33
+   "hot": 8.08
   },
   "6b987741a5287104": {
    "id": "6b987741a5287104",
@@ -37243,7 +37198,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 5.61
+   "hot": 5.36
   },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
@@ -40572,7 +40527,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.61,
+   "hot": 31.14,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -45386,7 +45341,7 @@
    "cluster": "7335986c297ed2ae",
    "cluster_size": 1,
    "is_lead": false,
-   "hot": 5.61
+   "hot": 5.36
   },
   "8cdd775240c4c9bb": {
    "id": "8cdd775240c4c9bb",
@@ -48032,7 +47987,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.25,
+   "hot": 26.98,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49462,7 +49417,7 @@
    "cluster": "96b55961c3fa70d8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.43
+   "hot": 6.15
   },
   "970f99305e120c72": {
    "id": "970f99305e120c72",
@@ -53703,7 +53658,7 @@
    "cluster": "a075f37b00ddf654",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.77
+   "hot": 6.47
   },
   "a0a67f7c38c72772": {
    "id": "a0a67f7c38c72772",
@@ -55752,7 +55707,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.07
+   "hot": 18.21
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -64765,47 +64720,6 @@
    "topics": [],
    "applied": false
   },
-  "c26557d6066acbee": {
-   "id": "c26557d6066acbee",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84TC1SamJ1cE1xeVF2M0RDcjJ4RXZ5a2o3Z0lmVW04bW5JRF82NGp6VVdDMk5pNmM5ODFjQ3k0VEZ4Zy04ZHpBcVJOUVl4RFQyV1kyM21DS2ktWEgtd3c?oc=5",
-   "title": "动视已提交了一项专利申请，该专利涉及一种神经网络，用于通过游戏内语音聊天训练非玩家角色（NPC） - WN Hub",
-   "text": "动视已提交了一项专利申请，该专利涉及一种神经网络，用于通过游戏内语音聊天训练非玩家角色（NPC） WN Hub",
-   "source_id": "gnews-zh-game-npc",
-   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
-   "source_group": "game",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-23T21:32:14Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 25,
-   "kw_terms": [
-    "npc"
-   ],
-   "domain_guess": "game",
-   "added": "2026-11-24T23:41:09Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "game",
-   "score": 38,
-   "tags": [
-    "AI NPC",
-    "游戏智能体",
-    "专利"
-   ],
-   "title_zh": "动视提交专利申请：用游戏内语音聊天训练 NPC 神经网络",
-   "summary_zh": "动视提交了一项专利申请，内容是一种神经网络，通过游戏内语音聊天数据训练非玩家角色。材料只有标题，未披露模型结构、训练方式和效果。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T04:57:28Z",
-   "relevant": true,
-   "topics": [
-    "game"
-   ],
-   "applied": false
-  },
   "c2e5f6a5bcc1a417": {
    "id": "c2e5f6a5bcc1a417",
    "url": "https://doi.org/10.5281/zenodo.24342894",
@@ -66052,7 +65966,7 @@
    "cluster": "c5ef54bbd6792520",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.6,
+   "hot": 18.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-24T18:56:52Z",
    "relevant": true,
@@ -66810,7 +66724,7 @@
    "cluster": "6b628469eeea4c7d",
    "cluster_size": 4,
    "is_lead": false,
-   "hot": 14.33
+   "hot": 8.08
   },
   "c7d3d1a351e2625f": {
    "id": "c7d3d1a351e2625f",
@@ -66966,7 +66880,7 @@
    "cluster": "c800dd6891be2cd0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.59,
+   "hot": 12.03,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T09:10:39Z",
    "relevant": true,
@@ -67688,7 +67602,7 @@
    "cluster": "c9ef534be6bddbb1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.79,
+   "hot": 7.44,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -68111,7 +68025,7 @@
    "cluster": "cb194b21db6bb785",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 44.1
+   "hot": 42.12
   },
   "cb517d005a384349": {
    "id": "cb517d005a384349",
@@ -70510,7 +70424,7 @@
    "cluster": "d23bd95d299f47a8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.28,
+   "hot": 9.82,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-19T18:37:34Z",
    "relevant": true,
@@ -71953,7 +71867,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.67
+   "hot": 14.01
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -75077,7 +74991,7 @@
    "cluster": "dcb8d2e30a1a568d",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 8.6,
+   "hot": 8.21,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -75904,7 +75818,7 @@
    "cluster": "df963671d80fa43c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.65,
+   "hot": 6.35,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-21T19:13:06Z",
    "relevant": true,
@@ -82566,7 +82480,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.19,
+   "hot": 21.19,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -85143,7 +85057,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.91,
+   "hot": 19.02,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
