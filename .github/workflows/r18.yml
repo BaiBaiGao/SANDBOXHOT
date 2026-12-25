@@ -1,0 +1,272 @@
+# 由 workflow.py 填空生成。一次推送触发一次运行，之后靠 needs 自己往下接，不用任何人点按钮。
+# 不用 environment、不用 artifact、不用定时器、不用第三方 action，也没有并发组。
+name: r18-f2-cf75258f
+on:
+  push:
+    branches: ['r18-f2-cf75258f-1']
+permissions:
+  contents: write
+  actions: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  check:
+    if: github.event.created && github.actor == 'BaiBaiGao' && github.repository == 'BaiBaiGao/SANDBOXHOT' && github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    outputs:
+      go: ${{ steps.main.outputs.go }}
+      pages: ${{ steps.main.outputs.pages }}
+    steps:
+      - name: Get sealed package
+        timeout-minutes: 40
+        env:
+          T: ${{ github.token }}
+        run: |
+          date +%s > "$RUNNER_TEMP/t0"
+          export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)"
+          git init -q . 2> /dev/null
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          for n in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            timeout 120 git fetch -q --depth=1 origin "$GITHUB_SHA" 2> /dev/null && break
+            sleep $((n * 10))
+          done
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+          bash prep.sh
+      - name: Check
+        id: main
+        timeout-minutes: 45
+        env:
+          T: ${{ github.token }}
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+        run: exec /usr/bin/python3 -B runner.py check 2> /dev/null
+  # 第一台没分到机器、半路失联或没放行时，换一台机器再验一次；第一台放行了这里就跳过。
+  # 两台都没跑成也照样往下走，每段班自己会再核；只有明确说“不行”才不开工
+  check2:
+    needs: check
+    if: "!cancelled() && needs.check.result != 'skipped' && needs.check.outputs.go != 'yes'"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    outputs:
+      go: ${{ steps.main.outputs.go }}
+      pages: ${{ steps.main.outputs.pages }}
+    steps:
+      - name: Get sealed package
+        timeout-minutes: 40
+        env:
+          T: ${{ github.token }}
+        run: |
+          date +%s > "$RUNNER_TEMP/t0"
+          export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)"
+          git init -q . 2> /dev/null
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          for n in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            timeout 120 git fetch -q --depth=1 origin "$GITHUB_SHA" 2> /dev/null && break
+            sleep $((n * 10))
+          done
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+          bash prep.sh
+      - name: Check
+        id: main
+        timeout-minutes: 45
+        env:
+          T: ${{ github.token }}
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+        run: exec /usr/bin/python3 -B runner.py check 2> /dev/null
+  a01:
+    needs: [check, check2]
+    if: "!cancelled() && needs.check.result != 'skipped' && (needs.check.outputs.go == 'yes' || needs.check2.outputs.go == 'yes' || (needs.check.outputs.go != 'no' && needs.check2.outputs.go != 'no'))"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 358
+    outputs:
+      done: ${{ steps.main.outputs.done }}
+      pages: ${{ steps.main.outputs.pages }}
+    steps:
+      - name: Get sealed package
+        timeout-minutes: 40
+        env:
+          T: ${{ github.token }}
+        run: |
+          date +%s > "$RUNNER_TEMP/t0"
+          export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)"
+          git init -q . 2> /dev/null
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          for n in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            timeout 120 git fetch -q --depth=1 origin "$GITHUB_SHA" 2> /dev/null && break
+            sleep $((n * 10))
+          done
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+          bash prep.sh
+      - name: Work
+        id: main
+        timeout-minutes: 346
+        env:
+          T: ${{ github.token }}
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          LEAST: ${{ needs.check2.outputs.pages || needs.check.outputs.pages }}
+        run: exec /usr/bin/python3 -B runner.py seg 330 2> /dev/null
+      - name: Save what is left on this disk
+        if: always()
+        timeout-minutes: 7
+        env:
+          T: ${{ github.token }}
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          LEAST: ${{ needs.check2.outputs.pages || needs.check.outputs.pages }}
+        run: exec /usr/bin/python3 -B runner.py save 2> /dev/null
+  b01:
+    needs: [check, check2]
+    if: "!cancelled() && needs.check.result != 'skipped' && (needs.check.outputs.go == 'yes' || needs.check2.outputs.go == 'yes' || (needs.check.outputs.go != 'no' && needs.check2.outputs.go != 'no'))"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 358
+    outputs:
+      done: ${{ steps.main.outputs.done }}
+      pages: ${{ steps.main.outputs.pages }}
+    steps:
+      - name: Get sealed package
+        timeout-minutes: 40
+        env:
+          T: ${{ github.token }}
+        run: |
+          date +%s > "$RUNNER_TEMP/t0"
+          export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)"
+          git init -q . 2> /dev/null
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          for n in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            timeout 120 git fetch -q --depth=1 origin "$GITHUB_SHA" 2> /dev/null && break
+            sleep $((n * 10))
+          done
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+          bash prep.sh
+      - name: Work
+        id: main
+        timeout-minutes: 181
+        env:
+          T: ${{ github.token }}
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          LEAST: ${{ needs.check2.outputs.pages || needs.check.outputs.pages }}
+        run: exec /usr/bin/python3 -B runner.py seg 165 2> /dev/null
+      - name: Save what is left on this disk
+        if: always()
+        timeout-minutes: 7
+        env:
+          T: ${{ github.token }}
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          LEAST: ${{ needs.check2.outputs.pages || needs.check.outputs.pages }}
+        run: exec /usr/bin/python3 -B runner.py save 2> /dev/null
+  final:
+    needs: [check, check2, a01, b01]
+    if: "!cancelled() && needs.check.result != 'skipped'"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Get sealed package
+        timeout-minutes: 40
+        env:
+          T: ${{ github.token }}
+        run: |
+          date +%s > "$RUNNER_TEMP/t0"
+          export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)"
+          git init -q . 2> /dev/null
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          for n in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            timeout 120 git fetch -q --depth=1 origin "$GITHUB_SHA" 2> /dev/null && break
+            sleep $((n * 10))
+          done
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+          bash prep.sh
+      - name: Reconcile
+        timeout-minutes: 25
+        env:
+          T: ${{ github.token }}
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          LEAST: ${{ needs.check2.outputs.pages || needs.check.outputs.pages }}
+        run: exec /usr/bin/python3 -B runner.py final 2> /dev/null
+  final2:
+    needs: [final, check, check2]
+    if: "!cancelled() && needs.final.result != 'skipped' && needs.final.result != 'success'"
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Get sealed package
+        timeout-minutes: 40
+        env:
+          T: ${{ github.token }}
+        run: |
+          date +%s > "$RUNNER_TEMP/t0"
+          export GIT_TERMINAL_PROMPT=0 GIT_CONFIG_COUNT=1 GIT_CONFIG_KEY_0=http.https://github.com/.extraheader
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$T" | base64 -w0)"
+          git init -q . 2> /dev/null
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          for n in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            timeout 120 git fetch -q --depth=1 origin "$GITHUB_SHA" 2> /dev/null && break
+            sleep $((n * 10))
+          done
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+          bash prep.sh
+      - name: Reconcile
+        timeout-minutes: 25
+        env:
+          T: ${{ github.token }}
+          K0: ${{ secrets.WBX_APIKEY }}
+          K1: ${{ secrets.ZDM_APIKEY }}
+          K2: ${{ secrets.XWD_APIKEY }}
+          K3: ${{ secrets.TONGJI_API_KEY }}
+          TONGJI_VPN_USER: ${{ secrets.TONGJI_VPN_USER }}
+          TONGJI_VPN_PASS: ${{ secrets.TONGJI_VPN_PASS }}
+          TONGJI_VPN_HOST: ${{ secrets.TONGJI_VPN_HOST }}
+          LEAST: ${{ needs.check2.outputs.pages || needs.check.outputs.pages }}
+        run: exec /usr/bin/python3 -B runner.py final 2> /dev/null
