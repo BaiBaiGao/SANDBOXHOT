@@ -442,26 +442,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "0319c0a57aa9beac": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
-   "domain": "academic",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "生成式数字孪生框架为无人机自主避障与任务重规划提供预测能力",
-   "summary_zh": "论文提出 SGDT 框架，用生成式 AI 与数字孪生持续更新无人机的虚拟模型，预测环境未来状态与障碍物轨迹，再结合隐私保护与安全约束做自适应任务重规划。摘要未给出实验规模与结果。",
-   "tags": [
-    "数字孪生",
-    "无人机",
-    "生成式AI"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "applied": false
-  },
   "035439ae5b3992f0": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3426,20 +3406,6 @@
    ],
    "applied": false
   },
-  "1f8045a65d1958c0": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:35Z",
-   "domain": "academic",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "201dfa265061782f": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -6345,18 +6311,24 @@
    ],
    "applied": false
   },
-  "3a59fda9d41fa825": {
+  "3a1a1b8063964b4a": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:48Z",
+   "triaged": "2026-12-25T20:39:26Z",
    "domain": "academic",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
+   "score": 38,
+   "relevant": true,
+   "title_zh": "论文称 GPU 共享会降低仿真人形机器人着陆成功率",
+   "summary_zh": "一篇论文报告，GPU 共享会降低仿真人形机器人的着陆成功率。材料只有标题，未给出实验设置、成功率数值和所用仿真环境。",
+   "tags": [
+    "具身智能",
+    "机器人仿真",
+    "论文"
+   ],
    "status": "filtered",
-   "topics": [],
+   "topics": [
+    "world-env"
+   ],
    "applied": false
   },
   "3aa133ddce80f50f": {
@@ -11277,29 +11249,6 @@
     "framework"
    ],
    "applied": false
-  },
-  "60956b5649b784a6": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:48Z",
-   "domain": "business",
-   "score": 10,
-   "relevant": false,
-   "title_zh": "Rockwell 在 Emulate3D 工厂数字孪生中接入 NVIDIA Omniverse，未给出精度数据",
-   "summary_zh": "Rockwell 把 NVIDIA Omniverse 接入 Emulate3D 工厂数字孪生。报道指出公司没有公布任何精度或校准数据，无法判断仿真结果与真实产线的偏差。",
-   "tags": [
-    "数字孪生",
-    "工厂仿真",
-    "Omniverse"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 48,
-   "score2": 10,
-   "model2": "Qwen3.8-27B",
-   "applied": true
   },
   "60a7290887065d74": {
    "llm": true,
@@ -17079,20 +17028,6 @@
    ],
    "applied": false
   },
-  "92fcbde12bb6fdc0": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:42Z",
-   "domain": "academic",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "9340b30660ad2496": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -18476,6 +18411,20 @@
     "generative-agents"
    ],
    "applied": true
+  },
+  "9995a2dbdf9b5982": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T20:39:26Z",
+   "domain": "game",
+   "score": 8,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "99eb8cb0fc2787c8": {
    "llm": true,
@@ -20752,6 +20701,29 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "aa9170acd4d18d46": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T20:39:26Z",
+   "domain": "application",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "Kirtland 空军基地结束一场多国兵棋推演仿真",
+   "summary_zh": "Kirtland 空军基地完成一场多国参与的兵棋推演仿真。材料只有标题，未说明参与国、推演想定以及 AI 在其中的作用。",
+   "tags": [
+    "兵棋推演",
+    "军事仿真",
+    "多国联合"
+   ],
+   "status": "filtered",
+   "topics": [
+    "wargame"
+   ],
+   "score1": 42,
+   "score2": 10,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "aae474bd8a2d4565": {
    "llm": true,
@@ -26574,20 +26546,6 @@
    "topics": [],
    "applied": false
   },
-  "d96f224a74bf8a45": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-25T15:48:48Z",
-   "domain": "business",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "d9747d391f1732ef": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -30866,6 +30824,27 @@
    "tags": [],
    "status": "filtered",
    "topics": [],
+   "applied": false
+  },
+  "fa814b52206a1bca": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-25T20:39:26Z",
+   "domain": "platform",
+   "score": 36,
+   "relevant": true,
+   "title_zh": "厘清智能团队发布面向物理智能的多尺度物理仿真平台",
+   "summary_zh": "厘清智能团队发布一个面向物理智能的多尺度物理仿真平台。材料只有标题，未说明平台支持的尺度、接口和是否开源。",
+   "tags": [
+    "物理仿真",
+    "具身智能",
+    "仿真平台"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
    "applied": false
   },
   "fa89da6f96daaa86": {
@@ -57720,6 +57699,15 @@
    "limits": "未说明",
    "reuse": "带 REST 接口的服务器可让任意游戏引擎直接集成 PANGeA；LLM 接口可适配本地或私有 LLM；自定义记忆系统和 LLM 校验机制可借鉴。代码是否开源未说明"
   },
+  "96b25153a090759e": {
+   "question": "社会仿真是否需要 LLM 对每个个体逐一推理才能准确预测集体行为，以及能否在保持个体交互的同时自适应调整预测规模。",
+   "setup": "构建 TRACE-TREE 数据集，来自公开社交媒体记录，包含 1 万条信息级联，关联 2210 万个账号网络。训练出 SocietyFold-4B 模型，覆盖 11 个话题和 5 个语言组。",
+   "method": "提出 Cross-Scale Social Reasoning（CSSR）自下而上方法，把个体行动聚合为群体和总体计数，训练统一的 social world model；推理时自上而下，用集体预测引导对哪些个体行动做选择性推理。",
+   "findings": "联合微调在三个尺度上均优于单尺度训练。个体推理下，SocietyFold-4B 在下一代分享数预测上比 9 个通用 LLM 中最佳零样本结果的 MAE 降低 29.4%。在全部 11 个话题和 5 个语言组上，预测误差低于两个使用相同模型的高效仿真基线。从个体推理切换到自适应推理，最终级联规模的 MAE 降低 61%，token 消耗降低 93.4%。",
+   "validation": "与 9 个通用 LLM 的零样本结果对比，以及与两个高效仿真基线在相同模型下对比，均给出具体 MAE 降幅；未说明与真实世界结果的绝对误差水平。",
+   "limits": "未说明。",
+   "reuse": "TRACE-TREE 数据集（1 万条级联、2210 万账号网络）和 CSSR 方法可复用于社会仿真与信息级联预测研究。"
+  },
   "971375198b0419b1": {
    "question": "多智能体 LLM 评测和社会仿真通常把同一模型生成的多个智能体当作独立重复样本，即使它们已经互动过。这个假设是否成立，即智能体间的社会互动会不会让它们失去独立性。",
    "setup": "使用 SocCogEval 受控克隆实验。克隆智能体共享同一个基座模型、系统提示和解码参数，只在各自的私有 brief 上不同。因子化协议分离 brief、30 轮互动和初始化噪声三个因素。主实验用 Qwen3-122B-FP8，另测试五个模型变体。",
@@ -68375,6 +68363,18 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-25",
+    "label": "12 月 25 日日报",
+    "markdown": "## 世界模型算总体，条令智能体当敌军\n\n今天两条新内容：一条讲怎么用社会世界模型替代逐个体仿真，把级联预测的成本砍掉九成；一条梳理了行动方案生成与评估的研究缺口。头脑风暴围绕这两条和近几天的兵棋、校准材料展开。\n\n### 今日新闻\n\n- SocietyFold 训练统一的社会世界模型，自底向上聚合个体行为为群体和总体计数，推理时再用总体预测指导选择性推演个体。在千万级账号网络和一万条信息级联上微调后，下一代转发量预测误差降低 29.4%，自适应推理把级联最终规模误差降低 61%，token 消耗减少 93.4%。对做大规模舆论仿真的人，这是把逐个体 LLM 仿真换成跨尺度推理的直接方案 [来源](https://arxiv.org/abs/2612.41259)。\n- 一篇综述把参谋作业、兵棋推演、优化方法、LLM 和多智能体五类行动方案（CoA）生成路线放进同一框架比较，发现现有研究大多只覆盖单一环节，缺少动态态势下有界方案集的自适应管理。作者据此提出了方法的概念基础，对做作战规划推演系统的人是选题参考 [来源](https://doi.org/10.58254/viti.10.2026.02.25.367)。\n\n### 头脑风暴\n\n- **跨尺度推理能不能搬进兵棋**：SocietyFold 的做法是总体预测指导选择性推演个体。可以试试在兵棋推演里做类似的事，只对关键单位跑完整的条令智能体，其余单位用聚合世界模型推演，看能不能在保持红蓝对抗质量的同时把成本压下来。排级以上能力受限的问题正好需要这种折中 [来源](https://arxiv.org/abs/2612.41259)、[来源](https://arxiv.org/abs/2612.35591)。\n- **方案集自适应管理做成实验**：综述指出的缺口是动态态势下有界方案集的自适应管理。可以设计一个对照实验，红方用条令智能体持续行动，蓝方分别用固定方案集和带淘汰、增补机制的方案集，量测后者在态势变化后的胜率差。OrdersLab 的 ALS+UCB 策略管理可以直接借来做方案淘汰 [来源](https://doi.org/10.58254/viti.10.2026.02.25.367)、[来源](https://arxiv.org/abs/2612.32086)。\n- **用 HabitusSim 的校准思路修 SocietyFold 的个体层**：SocietyFold 在选择推演哪些个体，HabitusSim 证明个体习性注入能修正怀疑声浪的失真。可以把两者接起来，被选中的个体不再用画像提示而用软 token 习性，检验总体误差下降时个体层分布是否也跟着变好 [来源](https://arxiv.org/abs/2612.41259)、[来源](https://arxiv.org/abs/2612.36631)。\n- **跨尺度仿真也需要 S2Bench 式的盲评**：S2Bench 发现通用基准成绩预测不了仿真保真度。如果按 token 成本和误差给 SocietyFold 这类方法建一个评测协议，把“省了 93.4% token”和保真度损失放在同一张表里，选型会容易很多 [来源](https://arxiv.org/abs/2612.30427)。\n\n### 值得追问\n\n- SocietyFold 的选择性推演会不会系统性忽略少数派行为，让级联尾部预测变差？\n- 综述说 CoA 研究各环节割裂，那有没有一个公开基准能把生成、评估、更新放在同一次推演里测？\n- 条令智能体目前只跑到排级，瓶颈在地理空间推理还是上下文长度？",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "96b25153a090759e",
+     "80287ab5a35f57a9"
+    ],
+    "created": "2026-12-25T20:39:44Z"
+   },
    {
     "key": "2026-12-24",
     "label": "12 月 24 日日报",

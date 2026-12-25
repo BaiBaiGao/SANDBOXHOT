@@ -22439,6 +22439,46 @@
    "completion": 362,
    "reasoning": 0,
    "credits": 0.33312
+  },
+  {
+   "at": "2026-12-25T20:39:26Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 2516,
+   "cached": 0,
+   "completion": 353,
+   "reasoning": 0,
+   "credits": 0.07856
+  },
+  {
+   "at": "2026-12-25T20:39:28Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 390,
+   "cached": 0,
+   "completion": 18,
+   "reasoning": 0,
+   "credits": 0.02772
+  },
+  {
+   "at": "2026-12-25T20:39:44Z",
+   "model": "GLM-5.3",
+   "purpose": "digest-brainstorm",
+   "prompt": 5040,
+   "cached": 0,
+   "completion": 887,
+   "reasoning": 23,
+   "credits": 1.30312
+  },
+  {
+   "at": "2026-12-25T20:39:49Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1156,
+   "cached": 768,
+   "completion": 344,
+   "reasoning": 0,
+   "credits": 0.28544
   }
  ]
 }
