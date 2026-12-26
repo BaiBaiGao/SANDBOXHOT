@@ -4,17 +4,17 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-26T09:09:52Z",
+ "generated": "2026-12-26T15:05:38Z",
  "counts": {
+  "platform": 10,
   "academic": 967,
   "application": 237,
   "business": 20,
-  "platform": 9,
   "game": 1
  },
- "total": 1034,
+ "total": 1035,
  "reads": 1031,
- "research": 17,
+ "research": 18,
  "ai_items": 1034,
  "sources": [
   {
@@ -840,7 +840,7 @@
    "group": "wechat",
    "tier": "T2",
    "enabled": true,
-   "items": 11,
+   "items": 12,
    "home": "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml",
    "query": "",
    "ok": true
@@ -895,14 +895,14 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-26T09:09:52Z",
+  "at": "2026-12-26T15:05:38Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1070,
-  "kept_7d": 131,
+  "collected_7d": 1046,
+  "kept_7d": 127,
   "selected_7d": 24,
   "digests_7d": 8
  }
