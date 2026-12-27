@@ -4,15 +4,15 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-27T22:42:05Z",
+ "generated": "2026-12-27T23:04:00Z",
  "counts": {
-  "platform": 13,
+  "platform": 12,
   "application": 238,
   "academic": 967,
   "business": 20,
   "game": 1
  },
- "total": 1038,
+ "total": 1037,
  "reads": 1034,
  "research": 18,
  "ai_items": 1037,
@@ -339,7 +339,7 @@
    "items": 157,
    "home": "",
    "query": "(abs:urban OR abs:traffic OR abs:mobility OR abs:\"travel behavior\") AND (abs:\"agent-based\" OR abs:\"generative agents\" OR abs:simulation) AND (abs:LLM OR abs:\"large language model\" OR abs:\"language agents\")",
-   "ok": true
+   "ok": false
   },
   {
    "id": "arxiv-negotiation-games",
@@ -840,7 +840,7 @@
    "group": "wechat",
    "tier": "T2",
    "enabled": true,
-   "items": 13,
+   "items": 12,
    "home": "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml",
    "query": "",
    "ok": true
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-27T22:42:05Z",
+  "at": "2026-12-27T23:04:00Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1078,
+  "collected_7d": 1081,
   "kept_7d": 130,
-  "selected_7d": 27,
+  "selected_7d": 26,
   "digests_7d": 8
  }
 }
