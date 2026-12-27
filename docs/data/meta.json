@@ -4,15 +4,15 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-27T13:40:31Z",
+ "generated": "2026-12-27T17:10:11Z",
  "counts": {
+  "platform": 11,
   "game": 2,
-  "platform": 10,
   "application": 238,
   "academic": 967,
   "business": 20
  },
- "total": 1036,
+ "total": 1037,
  "reads": 1032,
  "research": 18,
  "ai_items": 1035,
@@ -243,7 +243,7 @@
    "items": 0,
    "home": "https://importai.substack.com/feed",
    "query": "",
-   "ok": false
+   "ok": true
   },
   {
    "id": "rss-latent-space",
@@ -375,7 +375,7 @@
    "items": 10,
    "home": "",
    "query": "large language model agent-based simulation",
-   "ok": true
+   "ok": false
   },
   {
    "id": "openalex-generative-agents",
@@ -387,7 +387,7 @@
    "items": 9,
    "home": "",
    "query": "generative agents social simulation",
-   "ok": true
+   "ok": false
   },
   {
    "id": "openalex-wargame-llm",
@@ -399,7 +399,7 @@
    "items": 17,
    "home": "",
    "query": "wargaming artificial intelligence large language model",
-   "ok": true
+   "ok": false
   },
   {
    "id": "hn-agent-simulation",
@@ -612,7 +612,7 @@
    "group": "platform",
    "tier": "T1",
    "enabled": true,
-   "items": 1,
+   "items": 2,
    "home": "https://github.com/tsinghua-fib-lab/agentsociety/releases.atom",
    "query": "",
    "ok": true
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-27T13:40:31Z",
+  "at": "2026-12-27T17:10:11Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1079,
-  "kept_7d": 124,
-  "selected_7d": 25,
-  "digests_7d": 8
+  "collected_7d": 1083,
+  "kept_7d": 129,
+  "selected_7d": 26,
+  "digests_7d": 10
  }
 }
