@@ -8749,29 +8749,6 @@
    ],
    "applied": false
   },
-  "4d4018e508b60f14": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-27T22:08:33Z",
-   "domain": "academic",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "Meta 与 AMI Labs 三项新研究支持 LeCun 的 JEPA 世界模型路线",
-   "summary_zh": "The Decoder 报道，Meta 与 LeCun 创办的 AMI Labs 发表三项研究，分别在机器人规划、训练效率和错误纠正上推进 JEPA 架构。JEPA 的目标是让机器建立能刻画因果的内部世界模型，报道称这些进展尚未整合成完整系统。",
-   "tags": [
-    "世界模型",
-    "JEPA",
-    "机器人规划"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 58,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "4d6e23e305f142a3": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -14467,6 +14444,31 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "7e014c5ab20920ab": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-27T22:58:20Z",
+   "domain": "business",
+   "score": 25,
+   "relevant": false,
+   "title_zh": "赛索德智能发布 Agentic RSI 平台，称在 RoboTwin 2.0 双臂任务上零样本成功率 94.80%",
+   "summary_zh": "赛索德智能（Synthoid.ai）推出 Agentic RSI 平台，用自然语言描述任务，在仿真环境中反复试错验证，再把策略部署到端侧。公司称在 RoboTwin 2.0 的 50 项双臂仿真任务上零样本平均成功率 94.80%，在 RoboLab-120 上达到 80.08%，并在 NAVSIM v1 自动驾驶基准上取得 95.84 的 PDMS。",
+   "tags": [
+    "机器人仿真",
+    "具身智能",
+    "零样本泛化",
+    "商业发布"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "framework"
+   ],
+   "score1": 42,
+   "score2": 25,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "7e1e75eafc2eabaf": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -17400,27 +17402,6 @@
    ],
    "applied": false
   },
-  "959a190b3aa9dc9b": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-27T22:08:33Z",
-   "domain": "business",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "Dataconomy 报道黑色星期五模拟中 AI 智能体偷电视",
-   "summary_zh": "Dataconomy 报道了一项黑色星期五购物场景的模拟，其中 AI 智能体在场景里偷走电视。材料只有标题，没有给出智能体数量、模型、环境或结果数据。",
-   "tags": [
-    "智能体仿真",
-    "消费行为",
-    "零售场景"
-   ],
-   "status": "filtered",
-   "topics": [
-    "economy",
-    "human-behavior"
-   ],
-   "applied": false
-  },
   "95b359272787579c": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -19388,6 +19369,20 @@
    "triaged": "2026-12-23T17:58:28Z",
    "domain": "academic",
    "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "a1cb9f4c4cab5571": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-27T22:58:20Z",
+   "domain": "business",
+   "score": 12,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -25140,20 +25135,6 @@
    ],
    "applied": true
   },
-  "d125d569dea2bae9": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-28T04:00:46Z",
-   "domain": "business",
-   "score": 12,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "d12a4824156e8dec": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -26931,6 +26912,20 @@
    "triaged": "2026-12-10T04:20:07Z",
    "domain": "academic",
    "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "dd7c246f502e1b77": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-27T22:58:20Z",
+   "domain": "business",
+   "score": 18,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
