@@ -28633,6 +28633,24 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "ebd8b273a66c8ba8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-27T05:59:53Z",
+   "domain": "business",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "米其林与理想汽车在中国落地轮胎数字孪生首个商业化应用",
+   "summary_zh": "米其林与理想汽车合作，在中国推动轮胎数字孪生技术的首个商业化应用。材料仅有一句标题，未说明技术细节、部署规模或 AI 在其中的作用。",
+   "tags": [
+    "数字孪生",
+    "轮胎",
+    "商业化应用"
+   ],
+   "status": "filtered",
+   "topics": [],
+   "applied": true
+  },
   "ebeab6ce4fd0b974": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -69480,10 +69498,16 @@
    "window_days": 30
   },
   "framework": {
-   "markdown": "### 这段时间发生了什么\n可复用环境和评测工具集中出现。RehearseBot 让机器人先在物理沙盒彩排，长程任务成功率达到 75%；RoboScopeKit 统一十多个具身基准的接口，把 5000 回合评测从 17.5 小时压到 66.4 分钟。平台侧，TinyTroupe、Mesa、AgentSociety 都有版本更新，Miravo 和 scienceora 则只有发布消息。\n\n### 方法在往哪走\n- 真实数据正在自动转成可执行环境。[MARCS](https://arxiv.org/abs/2612.22690) 用五个分工智能体把 Waymo 场景转成 CARLA 程序，26 个让行案例成功 25 个；[ARGO](https://arxiv.org/abs/2612.01946) 从果园视频重建带物理和季节生长的场景。\n- 机理模型开始约束智能体行为。[Laal](https://arxiv.org/abs/2612.06607) 让系统动力学模型限定感知和动作，再由聚合行为驱动流量；[RESPOND](https://arxiv.org/abs/2612.06788) 耦合洪水预报与疏散行为。\n- 大模型被移出高频控制环。[CrowdDirector](https://doi.org/10.1145/3828647.3857300) 只在指令变化时调用 LLM，逐帧动作交给 GNN，降低成本和延迟。\n- 鲁棒性评测加入环境变化。[StaleWorld](https://arxiv.org/abs/2611.40585) 测静默漂移，[EmbodiedOSWorld](https://github.com/enkerewpo/EmbodiedOSWorld) 支持中途改指令和传感器故障。\n\n### 可信度与分歧\n多数方法有基准数字，CoSense、城市排水控制和 AlphaPoké 还用了真实出行数据、实际降雨或竞技天梯，但真人对照仍少。Laal 发现智能体能说出牛鞭风险却照样触发它；CoordX World 则发现制裁不改变后续行为，说明语言表态和规则惩罚都不能直接当作行为可信的证据。TinyTroupe 明确提示保存示例不构成校准验证。Miravo、scienceora 和污水处理数字孪生缺少公开验证细节，目前收录的材料不足以判断实际效果。\n\n### 接下来值得盯的\n- **推断：** StaleWorld 的过期记忆和 EmbodiedOSWorld 的故障注入，可能进入更多通用智能体基准。\n- **推断：** Mesa 4.0 的坐标与实验接口变更、AgentSociety 的检查点升级，会带来复现和迁移成本，旧实验的跨版本结果值得复查。",
-   "created": "2026-12-20T01:08:53Z",
+   "markdown": "### 这段时间发生了什么\n智能体开始参与仿真环境建设。[Litchi World](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652752305&idx=1&sn=d1488d691fb6b0623f313a9bd344d5da)让编程智能体搭建和修改物理环境，并完成三项真机验证；MARCS、ARGO分别把真实驾驶数据和果园视频转成可执行仿真。工具链也在更新，TinyTroupe 0.9.0改进动作与人群采样，Mesa 4.0 alpha统一事件和动作生命周期。Miravo与scienceora仿真实验室目前只有发布消息。\n\n### 方法在往哪走\n- 环境承担一致性和校验职责。[SWMM-ACE](https://arxiv.org/abs/2612.36099)自动检查模型版本，设计优化提交通过独立评估的比例为76.7%，预定义工具流程为9.1%；[Laal](https://arxiv.org/abs/2612.06607)用系统动力学模型约束智能体的感知和动作。\n- 大模型退出逐帧控制。[CrowdDirector](https://doi.org/10.1145/3828647.3857300)只在指令变化时调用LLM，逐帧动作交给GNN；[RehearseBot](https://arxiv.org/abs/2612.24939)让机器人先在物理沙盒彩排，长程任务成功率达到75%。\n- 记忆和经验增加执行验证。[DCB](https://arxiv.org/abs/2612.36782)用反事实重放和补丁对照筛选经验；[StaleWorld](https://arxiv.org/abs/2611.40585)要求读取记忆时验证前提证书，应对环境静默漂移。\n\n### 可信度与分歧\n基准评测占多数，真实验证也有几项硬结果：区域沙盒有线上地区实验，AlphaPoké登上真实对战天梯，Litchi公布真机成功次数，CoSense使用五个城市的出行数据。真人对照较少，战场后勤研究仅覆盖两个场景和两名上尉，外推依据有限。Laal发现智能体能说出牛鞭风险却仍触发牛鞭效应，说明语言解释不能代替行为验证。TinyTroupe明确提示保存示例不构成校准验证；Miravo、scienceora及污水数字孪生缺少公开效果数据，目前收录的材料不足以判断其实际能力。\n\n### 接下来值得盯的\n- **推断**：智能体自动建环境会与独立校验、留出测试绑定，重点看生成错误能否被系统性拦住。\n- **推断**：长周期仿真会继续补记忆失效和策略淘汰机制，StaleWorld与OrdersLab的指标可能被更多平台采用。\n- **推断**：LitchiCore及RoMA开源资产能否被第三方复现，将决定仿真到真机路线的说服力。",
+   "created": "2026-12-27T05:59:56Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
+    "a6f609fd111d5c81",
+    "3521b7a6e4fc1459",
+    "f229fec7016564f5",
+    "80287ab5a35f57a9",
+    "653ccb1b26eec0d0",
+    "df963671d80fa43c",
     "a075f37b00ddf654",
     "190a44380307393e",
     "7432b440937e54f8",
@@ -69492,6 +69516,7 @@
     "86ce370c0c1d7bc5",
     "e2f22621263b2a98",
     "b9c72c3f634fd94b",
+    "4af5aed91204d55b",
     "744027e9c36633ac",
     "61b12aa14f6ed0b8",
     "3267ae0c43ad144a",
@@ -69504,12 +69529,7 @@
     "1a1a4a97d82d0501",
     "f7a2eeb31163fba6",
     "201dfa265061782f",
-    "9b3a113a53bfffb1",
-    "9057cd3a1f1c9de5",
-    "c5a70dd0609bfa7e",
-    "f88b32686a7aa762",
-    "56532dce8567fc86",
-    "4b55c71e9cce2644"
+    "9b3a113a53bfffb1"
    ],
    "window_days": 30
   },
