@@ -4453,7 +4453,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.76,
+   "hot": 8.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -5814,7 +5814,7 @@
    "cluster": "12a4ae830f01e40c",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.56,
+   "hot": 6.78,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T16:58:35Z",
    "relevant": true,
@@ -16273,7 +16273,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.55,
+   "hot": 8.57,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -22227,7 +22227,7 @@
    "cluster": "4803739ae69457d7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 55.9
+   "hot": 50.15
   },
   "482c787f6a942b2d": {
    "id": "482c787f6a942b2d",
@@ -27815,7 +27815,7 @@
    "cluster": "55530f586a87a20a",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.44,
+   "hot": 6.68,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -33407,6 +33407,41 @@
    ],
    "applied": true
   },
+  "68a13dc4a9612d44": {
+   "id": "68a13dc4a9612d44",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBFa21DTzFHVjBFRFVQOUlHSEFkanlGTURXMEh3ZTlvX1RQTDR0NHB5X19BQkdFakRXQmZ4MUxtRzZqVV9ET3FncTlIaS0?oc=5",
+   "title": "网友用大模型流体仿真重设计马桶 高水花减少过半已开源 - www.itsdw.cn",
+   "text": "网友用大模型流体仿真重设计马桶 高水花减少过半已开源 www.itsdw.cn",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T06:23:34Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 60,
+   "kw_terms": [
+    "仿真",
+    "大模型"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-28T10:28:54Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "platform",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "68a13dc4a9612d44",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 56.56
+  },
   "68f08b273e033eea": {
    "id": "68f08b273e033eea",
    "url": "https://technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network",
@@ -34059,6 +34094,37 @@
    "score2": 85,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "6a419c896dcacca8": {
+   "id": "6a419c896dcacca8",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw%3D%3D&mid=2651083571&idx=1&sn=1394f152ea9e58c58045111ed8c216d8",
+   "title": "物理AI该Scale什么？通吃12大领域，物理仿真的「大一统」来了？",
+   "text": "让芯片、赛车、飞机乃至机器人等领域，共享同一个物理基础模型",
+   "source_id": "wechat-jiqizhixin",
+   "source_name": "机器之心",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T04:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 33,
+   "kw_terms": [
+    "仿真",
+    "ai"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-28T10:28:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 33,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "6a4cf305f5f066a3": {
    "id": "6a4cf305f5f066a3",
@@ -40212,7 +40278,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 10.99,
+   "hot": 9.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -47658,7 +47724,7 @@
    "cluster": "944267a54d6deae3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 9.52,
+   "hot": 8.54,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -49023,7 +49089,7 @@
    "cluster": "96b25153a090759e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.36,
+   "hot": 23.65,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-25T14:54:13Z",
    "relevant": true,
@@ -55368,7 +55434,7 @@
    "cluster": "a56acb01c7dc8107",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.43
+   "hot": 5.77
   },
   "a57dbc9408e6f0ef": {
    "id": "a57dbc9408e6f0ef",
@@ -56062,7 +56128,7 @@
    "cluster": "a6f609fd111d5c81",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 32.9,
+   "hot": 29.52,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T19:28:47Z",
    "relevant": true,
@@ -62820,6 +62886,36 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "bc54f45c36034d20": {
+   "id": "bc54f45c36034d20",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yYkRvMlAtUHZKamJ4ZUprNmRISDRjeUdKVTMwOVdIZXM2cEoza0hyb0dLbkpETDJ1UDBSLXpfVUJ0QWpabUZzYmZ2OUVrYnBCMmE0?oc=5",
+   "title": "Synthetic Populations Transform Business Decision-Making: iMario Secures Angel Round Funding - eu.36kr.com",
+   "text": "Synthetic Populations Transform Business Decision-Making: iMario Secures Angel Round Funding eu.36kr.com",
+   "source_id": "gnews-biz-sim-funding",
+   "source_name": "Google 新闻 · 智能体仿真融资",
+   "source_group": "business",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T03:11:55Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "synthetic population"
+   ],
+   "domain_guess": "business",
+   "added": "2026-12-28T10:28:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "business",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "bcb357fb3381eb40": {
    "id": "bcb357fb3381eb40",
    "url": "https://arxiv.org/abs/2601.16578",
@@ -64620,47 +64716,6 @@
     "urban",
     "framework",
     "eval"
-   ],
-   "applied": false
-  },
-  "c361c75aee41f073": {
-   "id": "c361c75aee41f073",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1TMHFmNVd4Qmd4Rm94ckRVZzM2a0hJb09La0dUQkRMbVlCUFBXVFktZmxEcnNSSTFpaURSVjFLM1pKMVpwemFmRVNQbDJCdFV1THdpa3psbFpnWlc2REloalNwMzI3clpUN1pJTUh2MTI2NXVUVW1MNXBB?oc=5",
-   "title": "Second Front Reforged Update Enhances AI, Combat, & Battlefield Immersion - Simulation Daily",
-   "text": "Second Front Reforged Update Enhances AI, Combat, & Battlefield Immersion Simulation Daily",
-   "source_id": "gnews-app-wargaming",
-   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-28T01:09:46Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 33,
-   "kw_terms": [
-    "simulation",
-    "ai"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-28T04:08:24Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "game",
-   "score": 38,
-   "tags": [
-    "AI NPC",
-    "策略游戏"
-   ],
-   "title_zh": "《Second Front Reforged》更新强化 AI 与战场沉浸感",
-   "summary_zh": "二战题材策略游戏《Second Front Reforged》发布更新，官方称改进了 AI、战斗表现与战场沉浸感。材料只有标题，未说明 AI 是否由大模型驱动或具体改动内容。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-28T13:17:50Z",
-   "relevant": true,
-   "topics": [
-    "game"
    ],
    "applied": false
   },
@@ -71218,7 +71273,7 @@
    "cluster": "d4921deda4c33a31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 52.6,
+   "hot": 47.19,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-27T18:57:23Z",
    "relevant": true,
@@ -71470,7 +71525,7 @@
    "cluster": "d4af3c3d677f5295",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 4.94
+   "hot": 0.0
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -72329,6 +72384,39 @@
     "eval"
    ],
    "applied": false
+  },
+  "d7320f619245a612": {
+   "id": "d7320f619245a612",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652752887&idx=2&sn=338109022fd19990b16f0fc22161e4d9",
+   "title": "Opus 5.6封神之作全网爆火！1.7万行代码，3D人在屏幕里「活」过来了",
+   "text": "原创 ASI启示录 2026-12-28 10:32 北京 新智元报道 不是，Claude写的代码，现在都能上手捏了？？？ 没有一张图片，没使用任何3D建模，仅靠1.7万行纯代码，一个3D数字人，在你的浏览器里「活」过来了！ 就在今天，一位开发者Eddiz在X上晒出了一个相当震撼的Demo。 屏幕里，一个头发花白的大叔正盯着你。把鼠标放到他的脸颊上，按住，往外拽。 这肉，居然真能拉起来！ 朝他脸上泼去一杯水，他会下意识躲闪，反应简直和真人没两样。 最离谱的是，只要拖动一根滑杆，向左一拉，大叔秒变8岁男孩；向右一拉，瞬间老到90岁。 这位大叔，就是Nobody！ 其实，他全身上下都是用17393行代码，加上近20万根虚拟毛发、5万多个软组织仿真单元攒出来的。每一行代码，都由Opus 5.6编写。 一个活灵活现的3D人，硬是塞进了只有3.3MB的网页里。 目前，这一项目已在GitHub上开源，开发者放出了一个官方网页，谁都可以进去捏一把。 链接一放出，瞬间引爆社区，火速冲上X热榜，阅读量以每小时3万的速度飙升。 地址： https://github.com/EddizEge/nobody/tree/main Claude Code之父、OpenAI应用研究负责人刷到后，忍不住惊叹，「恐怖谷」！ 这让人回想起《超级马力欧64》里的隐藏小游戏，你可以在里面抓住并拉伸马力欧的脸。 玩疯了！ 捏脸、泼水，还能一键变老 进入网页后，迎面就是一个58岁的大叔。 放大镜头，额头上一道道皱纹、鼻翼旁的毛孔、下巴上的胡茬，全部清晰可见。 在旁边移动鼠标，他的视线还会跟着移动。 这个3D人的物理交互反馈，实在让人头皮发麻。 「捏脸」这个动作，真实到肉疼。 当你用鼠标按住左键，往外扯他的脸时，你会清清楚楚看见：因为受力压迫，被拉扯处的皮肤血液会被挤出，呈现出真实的惨白色；当你松手时，血液回流，皮肤又会瞬间恢复红润。 简直太逼真了！ 玩着玩着就发现，这网页里的道具还真不少。 比如拿手电筒往大叔脸上照，光能直接穿过耳朵，把皮肤照得透红。 再换成电吹风，头发会被风吹动，衣服也会跟着气流一起动。 嫌不够刺激？那就调低或是调高房间温度。 温度变低后，他会开始打哆嗦、鼻尖发红，呼出来的气也有白雾，热起来，皮肤上则会冒出汗珠。 最震撼的，就是一个一眼万年的「岁月滑块」。 拖动它，你可以亲眼看着这个男人从8岁稚童，一路成长为24岁的青年，再到58岁的中年，最后变成90岁满脸沟壑的垂垂老者。 我们也试玩了一把拖动滑杆，把原本的58岁的脸，分别拉到了9岁和89岁。 效果相当直观，少年的脸颊更加饱满，到了89岁，皮肤褶皱、眼周和下颌轮廓也都跟着变了样。 同一张脸，肉眼可见地经历了几十年的岁月。 这一切，全都在一个仅3.3MB的HTML网页文件中运行。 最迷人的一幕 Gemini造梦，Claude量尺 过去，制作这样一个高精度的数字人，流水线是这样的—— 用高精度3D扫描仪采集真人模型，进ZBrush雕刻细节，进Maya拓扑，再用Substance Painter绘制漫反射、法线、粗糙度等几十张高清贴图，最后再进虚幻引擎进行物理绑定和渲染。 但Eddiz却表示：「没有3D扫描，没有图像文件。」 翻开GitHub上的开源仓库，我们彻底被它的逻辑震惊了。项目不依赖任何外部运行时库，纯靠TypeScript、WebGPU和Web Audio构建。 在README里，作者Ediz Ege Mercan专门辟出一节叫《测量了什么》。 这个不存在的男人，最初的样貌来自 Gemini 。 开发者先让Gemini生成了一个虚拟男人分别在8岁、24岁、58岁和90岁时的肖像。但这些图片 一张也没有放进代码仓库，也没有塞进网页 。 那AI是怎么把「长相」装进3.3MB里的？ Claude Opus 5.6自己写了一套测量脚本，拿着「数字卡尺」，把Gemini画出来的肖像量了个底朝天，然后压成了一堆纯数字表格。 比如.58岁那张脸，被拆解成了 12,000条皱纹 和 17,196个斑点 ；其他几个年龄段，各有1.5万到2.2万条。每一条只存位置、方向、大小和深浅。 至于血液和黑色素的光谱吸收率，用的是公开发表的医学光学数据；T恤尺码用的是公开商品尺寸；还找了大约30张开源真人照片，纯粹用来做盲测，校准整体的明暗和对比度。 这些纯数字表格，只占了源码里的84行，体积约占整个文件的三分之一。 这几乎是两个AI之间的一场接力造人： Gemini负责「感性」——在像素的梦境里，凭空想象出一个从未存在过的男人，并画出了他的一生。 而Claude Opus 5.6负责「理性」——把平面的像素量成精确的数据表，再搭起血肉、光学、流体和风场，让他在浏览器里真正「活」过来。 还有一个可爱的小细节。 因为「作者」是土耳其人，整套项目都是用土耳其语沟通开发的。点开代码你会发现，里面满屏都是土耳其语变量名和注释： kafa （头）、 deri （皮肤）、 kas （肌肉）、 goz （眼睛）、 su （水）。 Claude就这样顶着一门非主流编程语种的命名体系，在5天里写完了17,393行底层WebGPU图形代码，还不忘顺手把多线程Worker和浏览器本地缓存配齐。 项目的致谢名单，堪比图形学博士的论文书单： 顶点块下降（Vertex Block Descent）与切比雪夫加速； 稳定新胡克软组织模型（Stable Neo-Hookean Flesh）； 库贝尔卡-蒙克（Kubelka-Munk）分层光学模型； 基于位置的流体模拟（Position Based Fluids）； Catmull-Clark细分曲面、时间抗锯齿（TAA）、光线三角形求交、气泡发声公式…… 这些通常由不同引擎、不同插件拼起来的技术，Claude Opus 5.6 一行库没调，全部从零手写进了WGSL着色器和TypeScript里 。 至此艺术大成。 AI不再只是像扩散模型那样「靠概率画皮」，而是通过纯代码独立完成了全链路闭环。 捏一张脸 Claude算了5万个「小肉块」 不过，这么一个看似轻量的小网页，已经把不少人的电脑整不会了。 开发者Eddiz特意提醒，最好用带独立显卡的电脑、最新版Chrome来玩。 首次加载需要等待，RTX 4060 Ti上大约半分钟。 好家伙，一个3.3MB网页，居然也这么吃显卡。 这张脸背后，藏着巨大的工程细节。 这种无与伦比的「活着」的感觉，全部归功于物理引擎模拟，而这些算法完全集成在WebGPU的着色器中。 Claude将3D人头部的控制网格，细分出约16.5万个顶点。 这些点构成了一张真正可以变形的三维人脸。改变表情、调整年龄时，可以重新计算它们的位置，皮肤上的细节也随之移动。 但光有一层能变形的脸皮还不够，Claude还在皮肤下搭建了一套软组织仿真系统。 头骨之下的软组织，被程序用51,855个微小的四面体进行建模。因此，被扯脸颊时，手感如此Q弹。 这1.7万行代码中，还包含了一个完面部肌肉系统。一共23块肌肉，由面部动作编码的代码驱动。可以说，是肌肉在真实地收缩和舒张。 51,855个小四面体、GPU每秒480次物理求解、23块模拟肌肉 代码构建了一个包含31个波长的双层光照模型。程序记录了皮肤上每一个点的黑色素、血液和氧气含量。 光线射入皮肤后，会发生真实的「次表面散射」。如果你在视角里把手电筒移到他的耳朵后面，你会看到光线穿透耳朵，透出真实的血红色！ 那些细腻的毛孔，也不是贴图，而是计算着色器在初始阶段散布的。 当镜头拉近时，皮肤表面的起伏是在毫米级物理尺度下计算出来的，因此无论怎么拉扯他的脸颊，毛孔都不会失真。 再来看大叔的头发。 单是毛发系统，就从随机种子生成了整整197,162根毛发。 程序从毛囊种子开始「生长」出每一根头发，利用GPU的计算着色器一根一根地绘制，精确计算每根头发覆盖了多少个像素。 在眼睛中，发生的是真正的光学折射。 当你看着他的眼睛时，所有的视线光线都会被角膜折射，甚至会计算光线如何在虹膜上聚焦。 最有意思的是，那杯泼出去的水，在代码里对应34,800个粒子。 水砸到脸上后，程序还要处理水膜和水滴。水滴何时沿皮肤滑落，也有相应的计算规则。 硅基世界NPC 配置越来越高了 Z网友Zach则用Opus创造了一个光速为每秒4米的离奇世界。 这或许是AI史上一个正在发生的拐点： AI正从二维空间里「猜像素」的画师，蜕变为三维规则里「算世界」的造物主。 而Nobody还不是Eddiz这几天唯一一个让人脑洞大开的作品。 就在Nobody之前，他还开源了一个名叫MOTE的微型星球模拟器。 在网页中，你可以往这个星球上扔陨石、升起火山，甚至丢进一个黑洞，还可以回溯时间。 看到这儿，是不是有点熟悉？ 上一周，OpenAI公开GPT-Ada的动画中，一滴水从叶尖滑落，做到了0.14毫米级的仿真。 还有GPT-Ada为了模拟冰下城市的水流和气泡，计算了900万个流体网格。 Anthropic官宣Opus 5.6时，也放出了多个惊艳的3D动画，比如长达20秒的糖浆广告。 放到游戏、影视和数字人里，这种3D对象可比生成好的视频香多了。 Nobody的评论区里，已经有网友提议，干脆给这位大叔接上实时语音和口型同步。 作者Eddiz也有些心动，毕竟，他已经能动嘴了。 一个从未出生过的人，却有了自己的皮肤、毛发、肌肉，甚至被泼水还会躲。 再给他装上一个大模型当大脑…… 这下，硅基世界的NPC，离「觉醒」又近了一步。 编辑：编辑部 秒追ASI ⭐点赞、转发、在看一键三连⭐ 点亮星标，锁定新智元极速推送！ 跳转微信打开",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T02:32:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 50,
+   "kw_terms": [
+    "仿真",
+    "claude",
+    "gemini",
+    "ai"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-28T10:28:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 50,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "d76f62fcce704e41": {
    "id": "d76f62fcce704e41",
@@ -80348,7 +80436,7 @@
    "cluster": "edc4d1b408613fc4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.3,
+   "hot": 22.7,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T01:20:47Z",
    "relevant": true,
@@ -81723,6 +81811,44 @@
    ],
    "applied": false
   },
+  "f0fc3b6b6eac0ca2": {
+   "id": "f0fc3b6b6eac0ca2",
+   "url": "https://github.com/adamveld12/broland",
+   "title": "Show HN: Broland – Planetary simulation engine in the browser",
+   "text": "I built this over the last couple of days and am having a great time. This is heavily inspired by Eric Bruneton + Fabrice Neyret's work in planetary rendering engines (lookup their engine Proland). I enjoyed reading their papers and playing with these demoes when I was a kid circa 2009 and now I have time (and agents) to explore this stuff more. Feel free to play around, leave feedback or build on it. Docs/examples/how to guides/build log: https://adamveld12.github.io/broland/ I am currently attempting a bush plane simulator in this!",
+   "source_id": "hn-agent-simulation",
+   "source_name": "Hacker News · agent simulation",
+   "source_group": "community",
+   "kind": "news",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T03:11:20Z",
+   "authors": [
+    "adamveld12"
+   ],
+   "extra": {
+    "points": 7,
+    "comments": 3,
+    "discussion": "https://news.ycombinator.com/item?id=51081184"
+   },
+   "kw_score": 48,
+   "kw_terms": [
+    "simulation",
+    "simulator",
+    "agents"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-28T10:28:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 48,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "f124886f790e661d": {
    "id": "f124886f790e661d",
    "url": "https://arxiv.org/abs/2603.28561",
@@ -82179,7 +82305,7 @@
    "cluster": "f229fec7016564f5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.48,
+   "hot": 6.71,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -83459,6 +83585,44 @@
     "social-sim"
    ],
    "applied": false
+  },
+  "f579beec1449d373": {
+   "id": "f579beec1449d373",
+   "url": "https://orbi.uliege.be/handle/2268/352816",
+   "title": "Microalgal biofuels for the civil aviation: assessing the technoeconomic limitations of its autotrophic production via hydrothermal liquefaction under Belgian conditions",
+   "text": "The conversion of microalgae through thermochemical processes for advanced biofuel production is a promising solution to decarbonize the aviation sector. However, its industrial deployment remains constrained by cultivation costs and the technological maturity of thermochemical processes. These challenges are particularly relevant in land-constrained regions with unfavorable climatic conditions, such as Belgium, where conventional autotrophic cultivation may not provide sufficient biomass productivity for economic viability. Therefore, this dissertation evaluated the technoeconomic limitations of autotrophic microalgal biofuel production under Belgian conditions, and assessed the technical feasibility of an alternative strategy potentially suitable to regional constraints. Initially, research was focused on optimizing the hydrothermal liquefaction (HTL) of microalgae, by evaluating the effects of key reaction parameters on bio-oil yield. While moderate conditions favored bio-oil production, more severe conditions were required to improve its chemical composition prior to downstream upgrading. This demonstrated a trade-off between bio-oil yield and composition which is generally overlooked when optimization is based solely on maximizing yield. Consequently, a multi-objective optimization framework, integrating experimental results, process simulation, and technoeconomic analysis (TEA) was developed to identify conditions balancing bio-oil yield, composition, and minimum fuel selling price (MFSP). Although this approach reduced production costs compared with yield-based optimization, the analysis revealed substantially higher costs and greater economic uncertainty under low biomass productivity representative of Belgian autotrophic cultivation. Therefore, heterotrophic cultivation was investigated exploiting the recycling of the HTL aqueous phase (HTL-AP), coupling biomass production with the recovery of organic carbon and inorganic nutrients. A. protothecoides sustained growth at HTL-AP concentrations substantially higher than previously reported, and recycling increased biomass production during bench-scale cultivation without adversely affecting the yield or composition of the subsequent HTL bio-oil. These findings provided technical evidence that HTL-AP recycling can support heterotrophic cultivation while reducing external nitrogen and phosphorus requirements, thereby providing an alternative pathway for increasing biomass productivity under Belgian conditions. Collectively, these results demonstrated that microalgal biofuel development must be evaluated integrating technical and economic performance. Moreover, it established heterotrophy as a potential mid-term strategy for Belgium, requiring integration with local resources and complementary industrial activities, to support the long-term diversification of sustainable fuel pathways.",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-11T00:00:00Z",
+   "authors": [
+    "Sergio Martinez-Villarreal"
+   ],
+   "extra": {
+    "venue": "ORBi (University of Liège)",
+    "pdf": "https://orbi.uliege.be/bitstream/2268/352816/1/Martinez-Villarreal%202027%20-%20PhD%20Doctoral%20Thesis.pdf",
+    "doi": "",
+    "cited_by": 0,
+    "type": "dissertation"
+   },
+   "kw_score": 25,
+   "kw_terms": [
+    "simulation"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-28T10:28:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "f5a2c4ab3c4c2e6b": {
    "id": "f5a2c4ab3c4c2e6b",
@@ -84800,7 +84964,7 @@
    "cluster": "f904ec4bfa065e3b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.71,
+   "hot": 6.02,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-22T01:37:17Z",
    "relevant": true,
@@ -85506,6 +85670,36 @@
     "eval"
    ],
    "applied": true
+  },
+  "fbb47cc25ca346b4": {
+   "id": "fbb47cc25ca346b4",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tTzAxUThOMEt0MUJnOHBTVFNtTWhXTTZtdnZCWVJfOHpfdVBMZHA0OGxGOEM1YS1jazl5TGNmVDdQVkY1S0d4WHFUNHYwcmNNdUlJMVF5OFlDbXZDMC1LM0J3?oc=5",
+   "title": "“万物有理”写入白皮书，海外多家媒体关注物理仿真平台Litchi World - 中宏网",
+   "text": "“万物有理”写入白皮书，海外多家媒体关注物理仿真平台Litchi World 中宏网",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T07:27:22Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "platform",
+   "added": "2026-12-28T10:28:54Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "platform",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "fc1180f0851654b3": {
    "id": "fc1180f0851654b3",
