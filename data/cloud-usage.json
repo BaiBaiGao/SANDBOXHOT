@@ -1,16 +1,6 @@
 {
  "entries": [
   {
-   "at": "2026-11-23T02:57:22Z",
-   "model": "DeepSeek-V4.1-Flash",
-   "purpose": "triage",
-   "prompt": 2362,
-   "cached": 0,
-   "completion": 155,
-   "reasoning": 0,
-   "credits": 0.05964
-  },
-  {
    "at": "2026-11-23T13:15:54Z",
    "model": "DeepSeek-V4.1-Flash",
    "purpose": "triage",
@@ -18179,6 +18169,26 @@
    "completion": 118,
    "reasoning": 0,
    "credits": 0.05458
+  },
+  {
+   "at": "2026-12-28T11:53:20Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 3837,
+   "cached": 0,
+   "completion": 512,
+   "reasoning": 0,
+   "credits": 0.1177
+  },
+  {
+   "at": "2026-12-28T11:53:22Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 405,
+   "cached": 0,
+   "completion": 18,
+   "reasoning": 0,
+   "credits": 0.02862
   }
  ]
 }

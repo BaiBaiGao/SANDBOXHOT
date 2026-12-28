@@ -12123,6 +12123,20 @@
    ],
    "applied": true
   },
+  "68a13dc4a9612d44": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T11:53:20Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "68f08b273e033eea": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -12352,6 +12366,26 @@
    "score2": 85,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "6a419c896dcacca8": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T11:53:20Z",
+   "domain": "academic",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "机器之心：物理仿真基础模型能否统一芯片、赛车与机器人",
+   "summary_zh": "机器之心报道一个物理仿真基础模型，称其覆盖芯片、赛车、飞机、机器人等 12 个领域，试图用同一模型替代各领域专用仿真。材料只有导语，未给出模型名称、方法与验证结果。",
+   "tags": [
+    "物理仿真",
+    "基础模型",
+    "世界模型"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "6a4cf305f5f066a3": {
    "llm": true,
@@ -22646,6 +22680,30 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "bc54f45c36034d20": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T11:53:20Z",
+   "domain": "business",
+   "score": 48,
+   "relevant": true,
+   "title_zh": "iMario 获天使轮融资，主打合成人群支撑商业决策",
+   "summary_zh": "iMario 完成天使轮融资，主打用合成人群（synthetic populations）替代或补充真实受访者，服务商业决策。材料只有标题，未披露金额、投资方与产品细节。",
+   "tags": [
+    "合成人群",
+    "用户模拟",
+    "融资"
+   ],
+   "status": "filtered",
+   "topics": [
+    "human-behavior",
+    "economy"
+   ],
+   "score1": 52,
+   "score2": 45,
+   "model2": "Qwen3.8-27B",
+   "applied": false
+  },
   "bcb357fb3381eb40": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -23292,25 +23350,6 @@
     "urban",
     "framework",
     "eval"
-   ],
-   "applied": false
-  },
-  "c361c75aee41f073": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-28T13:17:50Z",
-   "domain": "game",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "《Second Front Reforged》更新强化 AI 与战场沉浸感",
-   "summary_zh": "二战题材策略游戏《Second Front Reforged》发布更新，官方称改进了 AI、战斗表现与战场沉浸感。材料只有标题，未说明 AI 是否由大模型驱动或具体改动内容。",
-   "tags": [
-    "AI NPC",
-    "策略游戏"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
    ],
    "applied": false
   },
@@ -26112,6 +26151,20 @@
     "human-behavior",
     "eval"
    ],
+   "applied": false
+  },
+  "d7320f619245a612": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T11:53:20Z",
+   "domain": "game",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "d76f62fcce704e41": {
@@ -29516,6 +29569,20 @@
    ],
    "applied": false
   },
+  "f0fc3b6b6eac0ca2": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T11:53:20Z",
+   "domain": "platform",
+   "score": 20,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "f124886f790e661d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -30154,6 +30221,20 @@
     "eval",
     "social-sim"
    ],
+   "applied": false
+  },
+  "f579beec1449d373": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T11:53:20Z",
+   "domain": "academic",
+   "score": 8,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "f5a2c4ab3c4c2e6b": {
@@ -30907,6 +30988,26 @@
     "eval"
    ],
    "applied": true
+  },
+  "fbb47cc25ca346b4": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T11:53:20Z",
+   "domain": "business",
+   "score": 30,
+   "relevant": true,
+   "title_zh": "物理仿真平台 Litchi World 发布白皮书，获海外媒体关注",
+   "summary_zh": "中宏网报道称，物理仿真平台 Litchi World 将“万物有理”写入白皮书，并获多家海外媒体关注。材料只有标题，未说明平台能力、客户或具体应用场景。",
+   "tags": [
+    "物理仿真",
+    "平台",
+    "白皮书"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "fc1180f0851654b3": {
    "llm": true,
