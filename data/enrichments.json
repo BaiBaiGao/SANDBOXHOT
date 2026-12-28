@@ -6682,20 +6682,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "3d4b9e6241c92c02": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-28T13:17:50Z",
-   "domain": "application",
-   "score": 12,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "3d927833ae6580c9": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -7038,6 +7024,20 @@
     "human-behavior",
     "eval"
    ],
+   "applied": false
+  },
+  "3f4c4cd38b099082": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T22:43:01Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "3f4cccd70fdb1d61": {
@@ -15119,6 +15119,26 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "82cb699bc72351df": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T22:43:01Z",
+   "domain": "business",
+   "score": 30,
+   "relevant": true,
+   "title_zh": "中国物理仿真平台Litchi World发布白皮书，获多家外媒关注",
+   "summary_zh": "中国物理仿真平台 Litchi World 发布白皮书，报道称获多家外媒关注。材料只有标题，未说明平台能力与白皮书内容。",
+   "tags": [
+    "物理仿真",
+    "平台",
+    "白皮书"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "82cce7ec9f5a35aa": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -16260,8 +16280,8 @@
    "domain": "application",
    "score": 56,
    "relevant": true,
-   "title_zh": "CNN 播出 AI 模拟针对美国国家安全的网络攻击演示",
-   "summary_zh": "CNN 播出一段 AI 模拟网络攻击的演示，场景设定为针对美国国家安全的攻击。材料只有标题，未给出所用模型、攻击路径或推演结论。",
+   "title_zh": "CNN 报道：观看一次针对美国国家安全的 AI 模拟网络攻击",
+   "summary_zh": "CNN 发布了一段关于 AI 模拟网络攻击美国国家安全的报道视频。材料只有标题，没有正文，无法确认模拟的具体内容、参与方和结果。",
    "tags": [
     "网络攻击模拟",
     "危机推演",
@@ -17538,29 +17558,6 @@
     "human-behavior"
    ],
    "applied": true
-  },
-  "964c87b5f05255b6": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-28T13:17:50Z",
-   "domain": "business",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "Embo 获 1.1 亿美元种子轮，用世界模型打造通用机器人大脑",
-   "summary_zh": "机器人初创公司 Embo 完成 1.1 亿美元种子轮融资，要构建基于世界模型的通用机器人大脑。其 AI 从互联网视频学习物理世界规律，并在仿真中练习运动技能。创始团队来自 Google DeepMind、Meta 和 MIT。",
-   "tags": [
-    "世界模型",
-    "机器人仿真",
-    "融资"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 52,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": false
   },
   "965fbf68a01424fe": {
    "llm": true,
@@ -20057,6 +20054,26 @@
    ],
    "applied": true
   },
+  "a5d65a8492f3418d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T22:43:01Z",
+   "domain": "application",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "厘清智能用物理仿真训练机器人做精细操作",
+   "summary_zh": "36氪报道厘清智能用物理仿真训练机器人完成精细操作，材料只有标题，未给出方法、规模或结果。",
+   "tags": [
+    "机器人仿真",
+    "具身智能",
+    "物理仿真"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "a5e42b2b6ba30ccc": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -20645,20 +20662,6 @@
    "triaged": "2026-12-16T06:41:11Z",
    "domain": "game",
    "score": 5,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "aa767d1260bdd08a": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-28T21:05:36Z",
-   "domain": "business",
-   "score": 12,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -21321,6 +21324,20 @@
     "org",
     "framework"
    ],
+   "applied": false
+  },
+  "b039fd0268af6f28": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T22:43:01Z",
+   "domain": "academic",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "b0518dd9386e624b": {
@@ -22679,6 +22696,26 @@
    "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "bc523e99b13916a9": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-28T22:43:01Z",
+   "domain": "business",
+   "score": 30,
+   "relevant": true,
+   "title_zh": "厘清智能称在多尺度物理仿真平台持续突破，白皮书引关注",
+   "summary_zh": "证券日报报道厘清智能在多尺度物理仿真平台持续突破，其白皮书受到关注。材料只有标题，没有具体技术细节或数据。",
+   "tags": [
+    "物理仿真",
+    "平台",
+    "白皮书"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "bc54f45c36034d20": {
    "llm": true,
@@ -28823,20 +28860,6 @@
     "eval",
     "world-env"
    ],
-   "applied": false
-  },
-  "ecae30672f48f7ca": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-28T21:05:36Z",
-   "domain": "academic",
-   "score": 28,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "ecf68f3e33641291": {
@@ -42948,6 +42971,20 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-27T22:11:21Z"
+  },
+  "8cc9258de61f73f5": {
+   "title_zh": "CNN 报道：观看一次针对美国国家安全的 AI 模拟网络攻击",
+   "summary_zh": "CNN 发布了一段关于 AI 模拟网络攻击美国国家安全的报道视频。材料只有标题，没有正文，无法确认模拟的具体内容、参与方和结果。",
+   "abstract_zh": "这条材料来自 Google 新闻的兵棋推演与军事 AI 仿真频道，是 CNN 的一篇报道，标题为“Watch an AI simulated cyberattack on US National Security”。从标题看，报道内容是用 AI 模拟一次针对美国国家安全的网络攻击，可能属于危机推演或演练演示类内容。但材料正文只有标题本身，没有摘要、正文或链接，无法得知模拟由谁执行、用了什么系统、攻击场景是什么、得出了什么结论。读者如需了解细节，需要查阅 CNN 原报道。",
+   "why": "标题指向 AI 网络攻击推演这一仿真推演方向，但材料只有标题没有正文，信息量不足以支撑精读，仅可作为线索追踪原报道。",
+   "topics": [
+    "wargame"
+   ],
+   "resources": [],
+   "validation": "unclear",
+   "applied": true,
+   "model": "GLM-5.3",
+   "at": "2026-12-28T22:43:22Z"
   },
   "8cdd775240c4c9bb": {
    "title_zh": "微博式环境下的受控实验：LLM 智能体的信息参与行为对信息负载与描述性规范有系统响应",
@@ -68567,6 +68604,18 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-28",
+    "label": "12 月 28 日日报",
+    "markdown": "## 两条工具链更新，都指向同一件事：仿真实验的可复现性\n\n今天没有重磅论文，两个仿真框架发了新版本，改动都集中在实验怎么跑、怎么复现。\n\n### 今日新闻\n\n- Mesa 4.0 alpha 3 发布：确定 step()/run_for()/run_until() 的运行模型，所有离散空间支持属性层，中断的参数扫描可以续跑。用 Mesa 做推演的人需要提前看迁移指南。[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a3)\n- AgentSociety 2.13.0：仿真支持按角色配置采样温度，运行清单登记请求设置，重复实验批次会核验温度是否与登记值一致，新增 plan-batch/run-batch/batch-status 命令。这些可复现性机制直接做进了工具链。[来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)\n\n### 头脑风暴\n\n- **温度即人设**：AgentSociety 允许按角色配温度，可以试一个实验：在一个有“激进派/温和派”分布的舆论仿真里，把怀疑型角色的温度调低、易信型调高，看群体极化和谣言扩散的动力学是否更接近 HabitusSim 校准后的怀疑声浪轨迹（[来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)、[来源](https://arxiv.org/abs/2612.36631)）。\n- **可续跑扫描 × 自适应推演**：Mesa 4.0 支持中断续跑的参数扫描，SocietyFold 用总体预测指导选择性推演个体。可以把两者接起来：在大规模社会仿真里按总体误差决定哪些个体需要细算，参数扫描中断续跑让网格搜索便宜很多（[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a3)、[来源](https://arxiv.org/abs/2612.41259)）。\n- **多样性当单独的评测维度**：硅采样那条发现提示词能修分布中心但修不回答案组合多样性（25 种对 107 种）。可以在 S2Bench 协议里加一个多样性指标，检验各种校准方法是不是都只修中心不修分布（[来源](https://arxiv.org/abs/2612.36546)、[来源](https://arxiv.org/abs/2612.30427)）。\n- **条令敌军的可复现批次**：用语言模型扮演敌军指挥官目前只到排级。可以用 AgentSociety 的批次核验机制跑红蓝对抗：登记温度和种子，看同一条令下敌方行为分布有多稳定，这直接回答“AI 敌军是不是每次都演得不一样”（[来源](https://arxiv.org/abs/2612.35591)、[来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)）。\n\n### 值得追问\n\n- 通用基准成绩几乎不能预测仿真保真度，那有没有可能构造一个专门预测仿真能力的轻量探针？\n- PPlug-BV 证明静态人设有信息论上限，那 HabitusSim 的习性软 token 离这个上限还有多远？",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "4803739ae69457d7",
+     "d4921deda4c33a31"
+    ],
+    "created": "2026-12-28T22:43:17Z"
+   },
    {
     "key": "2026-12-27",
     "label": "12 月 27 日日报 · 头脑风暴",
