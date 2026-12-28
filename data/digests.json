@@ -3,14 +3,14 @@
   {
    "key": "2026-12-28",
    "label": "12 月 28 日日报",
-   "markdown": "## 12 月 28 日日报\n\n（模型暂不可用，以下为按分数自动排列的条目，稍后会自动改写为编辑版。）\n\n### 商业 · 游戏 · 平台\n- Mesa 4.0 alpha 3 发布：统一 run_for/run_until 时间推进，离散空间全面支持属性层 [来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a3)\n- AgentSociety 2.13.0 发布：仿真支持按角色配置采样温度并核验重复实验批次 [来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)",
-   "ai": false,
-   "model": null,
+   "markdown": "## 两条工具链更新，都指向同一件事：仿真实验的可复现性\n\n今天没有重磅论文，两个仿真框架发了新版本，改动都集中在实验怎么跑、怎么复现。\n\n### 今日新闻\n\n- Mesa 4.0 alpha 3 发布：确定 step()/run_for()/run_until() 的运行模型，所有离散空间支持属性层，中断的参数扫描可以续跑。用 Mesa 做推演的人需要提前看迁移指南。[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a3)\n- AgentSociety 2.13.0：仿真支持按角色配置采样温度，运行清单登记请求设置，重复实验批次会核验温度是否与登记值一致，新增 plan-batch/run-batch/batch-status 命令。这些可复现性机制直接做进了工具链。[来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)\n\n### 头脑风暴\n\n- **温度即人设**：AgentSociety 允许按角色配温度，可以试一个实验：在一个有“激进派/温和派”分布的舆论仿真里，把怀疑型角色的温度调低、易信型调高，看群体极化和谣言扩散的动力学是否更接近 HabitusSim 校准后的怀疑声浪轨迹（[来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)、[来源](https://arxiv.org/abs/2612.36631)）。\n- **可续跑扫描 × 自适应推演**：Mesa 4.0 支持中断续跑的参数扫描，SocietyFold 用总体预测指导选择性推演个体。可以把两者接起来：在大规模社会仿真里按总体误差决定哪些个体需要细算，参数扫描中断续跑让网格搜索便宜很多（[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a3)、[来源](https://arxiv.org/abs/2612.41259)）。\n- **多样性当单独的评测维度**：硅采样那条发现提示词能修分布中心但修不回答案组合多样性（25 种对 107 种）。可以在 S2Bench 协议里加一个多样性指标，检验各种校准方法是不是都只修中心不修分布（[来源](https://arxiv.org/abs/2612.36546)、[来源](https://arxiv.org/abs/2612.30427)）。\n- **条令敌军的可复现批次**：用语言模型扮演敌军指挥官目前只到排级。可以用 AgentSociety 的批次核验机制跑红蓝对抗：登记温度和种子，看同一条令下敌方行为分布有多稳定，这直接回答“AI 敌军是不是每次都演得不一样”（[来源](https://arxiv.org/abs/2612.35591)、[来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)）。\n\n### 值得追问\n\n- 通用基准成绩几乎不能预测仿真保真度，那有没有可能构造一个专门预测仿真能力的轻量探针？\n- PPlug-BV 证明静态人设有信息论上限，那 HabitusSim 的习性软 token 离这个上限还有多远？",
+   "ai": true,
+   "model": "GLM-5.3",
    "item_ids": [
     "4803739ae69457d7",
     "d4921deda4c33a31"
    ],
-   "created": "2026-12-28T21:13:23Z"
+   "created": "2026-12-28T22:43:17Z"
   },
   {
    "key": "2026-12-27",
