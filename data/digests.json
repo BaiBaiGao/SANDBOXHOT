@@ -1,6 +1,21 @@
 {
  "daily": [
   {
+   "key": "2026-12-29",
+   "label": "12 月 29 日日报",
+   "markdown": "## 行星尺度仿真绕开逐智能体 LLM，多智能体社会仿真被泼冷水\n\n这期五条全部来自 arXiv。一条主线是规模与架构：AInur 把 LLM 移出每个智能体，单机模拟 100 亿人；SimProgrammer 和 WATCHER 也都在用确定性代码或可执行程序替代“处处调用 LLM”。另一条主线是审计：NormGenesis-Evo 用对照实验质疑多智能体仿真的常见结论，MindLoom 则用沙盒对话训练出盲评胜过原咨询师的模型。\n\n### 今日必读\n\n- AInur 是双层可微分智能体仿真器，LLM 只在外层监督环做诊断和政策解析，不进每个模拟公民内部，单台工作站可模拟最多 100 亿人。在八个历史社会上，它比 12 个统计和机器学习基线降低留出集误差 33.6% 到 73.5%，在 33 项任务的 fev-bench 社会套件上位列非预训练模型第一。做政策推演和危机模拟的人可以直接参考这套架构。[来源](https://arxiv.org/abs/2612.42560)\n- NormGenesis-Evo 检验了一个可证伪命题：多智能体仿真中数值状态的收敛不能证明智能体学会了人际适应。在 126 个多语言仿真世界和五组对照实验里，完整世界与打乱历史的对照表现相当，盲评中完整方案与仅记忆方案偏好接近持平。它的五组对照加盲评审计流程可以直接搬去检验自己的仿真结果。[来源](https://arxiv.org/abs/2612.44300)\n- SimProgrammer 让大模型根据任务描述自动生成仿真环境和模拟人类决策的程序，再自动运行评估，覆盖从搭建到评测的完整流程。在七个决策任务上，它复现真实人类行为的准确度在多数任务上达到或超过现有方法，代码已开源。[来源](https://arxiv.org/abs/2612.45002)\n\n### 学术前沿\n\n- WATCHER 是一个七层控制架构，把安全关键控制放在 LLM 之外的确定性代码里执行。在 2000 条蒙特卡洛路径的合成仿真中，假新闻注入下的平均最大回撤从 13.95% 降到 4.94%，日 95% VaR 从 1.51% 降到 0.59%；代价是干净行情下收益从 11.76% 降到 5.59%，但夏普比率反而更高。作者明确量化了安全控制的收益与代价，这个安全预算报告思路对做交易智能体的人直接可用。[来源](https://arxiv.org/abs/2612.43316)\n- MindLoom 在抑郁咨询对话中自主决定何时追问澄清、暂停、复述或给出试探性解释。在 43 个来访者档案的模拟中，它以高信任阈值引出事实的比例达 53.0%，基座模型 Qwen3-Omni 为零；识别核心困扰的准确率 85.5%，高于 GPT-5.4 和 Gemini 3.8 Flash。盲评中咨询师更多选择它的回复而非原咨询师的回复。[来源](https://arxiv.org/abs/2612.41898)\n\n### 方法动向\n\n- LLM 从仿真内核退到外围。AInur 让机制仿真器负责规模和精度，LLM 只做外层诊断；WATCHER 把安全关键控制交给确定性代码；SimProgrammer 用 LLM 生成可执行程序而非让 LLM 直接扮演智能体。三条路径都在压缩 LLM 在仿真循环内的调用位置。\n- 仿真结果开始接受对照审计。NormGenesis-Evo 用打乱历史的对照和盲评检验“智能体学会了适应”这类结论，MindLoom 也用盲评对比模型与原咨询师的回复。看起来这个领域正在从展示收敛指标转向做可证伪的检验。\n\n### 可复用资源\n\n- SimProgrammer 代码：[GitHub](https://github.com/ntt-dkiku/sim-programmer)\n- AInur 论文：[PDF](https://arxiv.org/pdf/2612.42560)\n- NormGenesis-Evo 论文：[PDF](https://arxiv.org/pdf/2612.44300)\n- WATCHER 论文：[PDF](https://arxiv.org/pdf/2612.43316)\n- MindLoom 论文：[PDF](https://arxiv.org/pdf/2612.41898)",
+   "ai": true,
+   "model": "GLM-5.3",
+   "item_ids": [
+    "2493c55488e1cfde",
+    "3f2b3e20b1bb7a5b",
+    "735105e98cd8446b",
+    "e42e8ac2825a61e3",
+    "f988f482280581b0"
+   ],
+   "created": "2026-12-29T21:21:19Z"
+  },
+  {
    "key": "2026-12-28",
    "label": "12 月 28 日日报",
    "markdown": "## 两条工具链更新，都指向同一件事：仿真实验的可复现性\n\n今天没有重磅论文，两个仿真框架发了新版本，改动都集中在实验怎么跑、怎么复现。\n\n### 今日新闻\n\n- Mesa 4.0 alpha 3 发布：确定 step()/run_for()/run_until() 的运行模型，所有离散空间支持属性层，中断的参数扫描可以续跑。用 Mesa 做推演的人需要提前看迁移指南。[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a3)\n- AgentSociety 2.13.0：仿真支持按角色配置采样温度，运行清单登记请求设置，重复实验批次会核验温度是否与登记值一致，新增 plan-batch/run-batch/batch-status 命令。这些可复现性机制直接做进了工具链。[来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)\n\n### 头脑风暴\n\n- **温度即人设**：AgentSociety 允许按角色配温度，可以试一个实验：在一个有“激进派/温和派”分布的舆论仿真里，把怀疑型角色的温度调低、易信型调高，看群体极化和谣言扩散的动力学是否更接近 HabitusSim 校准后的怀疑声浪轨迹（[来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)、[来源](https://arxiv.org/abs/2612.36631)）。\n- **可续跑扫描 × 自适应推演**：Mesa 4.0 支持中断续跑的参数扫描，SocietyFold 用总体预测指导选择性推演个体。可以把两者接起来：在大规模社会仿真里按总体误差决定哪些个体需要细算，参数扫描中断续跑让网格搜索便宜很多（[来源](https://github.com/mesa/mesa/releases/tag/v4.0.0a3)、[来源](https://arxiv.org/abs/2612.41259)）。\n- **多样性当单独的评测维度**：硅采样那条发现提示词能修分布中心但修不回答案组合多样性（25 种对 107 种）。可以在 S2Bench 协议里加一个多样性指标，检验各种校准方法是不是都只修中心不修分布（[来源](https://arxiv.org/abs/2612.36546)、[来源](https://arxiv.org/abs/2612.30427)）。\n- **条令敌军的可复现批次**：用语言模型扮演敌军指挥官目前只到排级。可以用 AgentSociety 的批次核验机制跑红蓝对抗：登记温度和种子，看同一条令下敌方行为分布有多稳定，这直接回答“AI 敌军是不是每次都演得不一样”（[来源](https://arxiv.org/abs/2612.35591)、[来源](https://github.com/tsinghua-fib-lab/AgentSociety/releases/tag/agentsociety2-v2.13.0)）。\n\n### 值得追问\n\n- 通用基准成绩几乎不能预测仿真保真度，那有没有可能构造一个专门预测仿真能力的轻量探针？\n- PPlug-BV 证明静态人设有信息论上限，那 HabitusSim 的习性软 token 离这个上限还有多远？",

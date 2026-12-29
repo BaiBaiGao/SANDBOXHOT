@@ -4,18 +4,18 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-29T15:30:10Z",
+ "generated": "2026-12-29T21:23:11Z",
  "counts": {
-  "application": 240,
-  "academic": 973,
-  "platform": 12,
+  "platform": 13,
+  "academic": 972,
+  "application": 239,
   "business": 20,
   "game": 1
  },
- "total": 1044,
- "reads": 1037,
+ "total": 1043,
+ "reads": 1040,
  "research": 18,
- "ai_items": 1039,
+ "ai_items": 1042,
  "sources": [
   {
    "id": "wechat-jiqizhixin",
@@ -243,7 +243,7 @@
    "items": 0,
    "home": "https://importai.substack.com/feed",
    "query": "",
-   "ok": true
+   "ok": false
   },
   {
    "id": "rss-latent-space",
@@ -336,7 +336,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 158,
+   "items": 157,
    "home": "",
    "query": "(abs:urban OR abs:traffic OR abs:mobility OR abs:\"travel behavior\") AND (abs:\"agent-based\" OR abs:\"generative agents\" OR abs:simulation) AND (abs:LLM OR abs:\"large language model\" OR abs:\"language agents\")",
    "ok": true
@@ -516,7 +516,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 21,
+   "items": 20,
    "home": "https://news.google.com/rss/search?q=%28wargaming+OR+wargame+OR+%22war+game%22%29+%28%22AI%22+OR+%22large+language+model%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "query": "",
    "ok": true
@@ -807,7 +807,7 @@
    "items": 0,
    "home": "http://www.gamelook.com.cn/feed",
    "query": "",
-   "ok": true
+   "ok": false
   },
   {
    "id": "rss-inworld",
@@ -840,7 +840,7 @@
    "group": "wechat",
    "tier": "T2",
    "enabled": true,
-   "items": 12,
+   "items": 13,
    "home": "https://wechat2rss.xlab.app/feed/ede30346413ea70dbef5d485ea5cbb95cca446e7.xml",
    "query": "",
    "ok": true
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-29T15:30:10Z",
+  "at": "2026-12-29T21:23:11Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1002,
+  "collected_7d": 983,
   "kept_7d": 111,
-  "selected_7d": 23,
+  "selected_7d": 22,
   "digests_7d": 8
  }
 }
