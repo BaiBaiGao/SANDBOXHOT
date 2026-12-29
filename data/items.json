@@ -4453,7 +4453,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.72,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -5433,6 +5433,44 @@
     "social-sim"
    ],
    "applied": false
+  },
+  "116348e49013103e": {
+   "id": "116348e49013103e",
+   "url": "https://doi.org/10.14295/bjs.v6i2.937",
+   "title": "Time-nonlocal modeling of khat addiction networks in Dire Dawa and Hararghe: Cultural persistence and economic feedback loops",
+   "text": "Khat (Catha edulis) use in Ethiopia, particularly in the Dire Dawa and Hararghe regions, represents a major public health challenge driven by neuroadaptive dependence, social reinforcement, and economic vulnerability. This study develops an integrated mathematical model combining Caputo fractional derivatives, nonlocal social influence, and economic feedback to describe addiction dynamics. The model was calibrated using cessation data (N = 87), household expenditure records (N = 423), and occupational social networks (387 nodes, 1,842 edges). Results indicate that persistent memory prolongs relapse periods and sustains higher long-term abstinence than conventional models, while nonlocal social influence accelerates the spread of consumption norms. Economic analysis identifies a poverty trap when khat expenditure exceeds 20% of household income. Key social influencers include cafe owners, elders, and taxi drivers, highlighting their central role in community-level transmission. Simulation results show that early preventive interventions combined with targeted economic support are substantially more effective and cost-efficient than delayed strategies. These findings demonstrate that long-term khat addiction is maintained by the interaction of neurobiological memory, social contagion, and economic constraints, emphasizing the importance of early intervention, community engagement, and timely economic assistance to prevent progression into persistent addiction-poverty cycles.",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-02-01T00:00:00Z",
+   "authors": [
+    "Belay Sitotaw Goshu"
+   ],
+   "extra": {
+    "venue": "Brazilian Journal of Science",
+    "pdf": "https://periodicos.cerradopub.com.br/bjs/article/download/937/706",
+    "doi": "https://doi.org/10.14295/bjs.v6i2.937",
+    "cited_by": 0,
+    "type": "article"
+   },
+   "kw_score": 25,
+   "kw_terms": [
+    "simulation"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 25,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "1185b77e483bd667": {
    "id": "1185b77e483bd667",
@@ -8995,6 +9033,36 @@
    "topics": [],
    "applied": false
   },
+  "1cbe9781ada16e02": {
+   "id": "1cbe9781ada16e02",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MeGpJMW1qS1hESmdDMnBXWDlwLXFGWFRCYmVTcXJoQ0FGZ3ZIMWcxQ09UMHNtQmxDQmh1R0ljc3dZVWEtYlBXUG1jOS1lYnBNNlV0dUhNWDM2eFBpSjFJZl9XYzFab2M?oc=5",
+   "title": "腾讯混元Hypa仿真测试，谁来判机器人把积木搭稳了？ - CSDN博客",
+   "text": "腾讯混元Hypa仿真测试，谁来判机器人把积木搭稳了？ CSDN博客",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-29T12:17:49Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 35,
+   "kw_terms": [
+    "仿真"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 35,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "1d5347e76d90dfb7": {
    "id": "1d5347e76d90dfb7",
    "url": "https://news.ycombinator.com/item?id=50840628",
@@ -11242,7 +11310,7 @@
    "cluster": "2493c55488e1cfde",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 29.58,
+   "hot": 25.99,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T04:43:39Z",
    "relevant": true,
@@ -16342,7 +16410,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.58,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -19529,6 +19597,54 @@
    "is_lead": true,
    "hot": 0.0
   },
+  "3f2b3e20b1bb7a5b": {
+   "id": "3f2b3e20b1bb7a5b",
+   "url": "https://arxiv.org/abs/2612.44300",
+   "title": "NormGenesis-Evo: Does Multi-Agent Social Simulation Teach Scope-Sensitive Dialogue Adaptation?",
+   "text": "A socially competent dialogue system must remember negotiated expectations without overgeneralizing them across people or settings. We test a falsifiable proposition: numeric state convergence during multi-agent simulation is neither a sufficient proxy for interpersonal adaptation nor a guarantee that exported public transcripts improve a downstream learner over episodic memory alone. We introduce NormGenesis-Evo, an auditable longitudinal generation framework pairing an evidence-linked API engine with a 126-world multilingual GPU experiment (English, Chinese, Korean; Qwen3.5-4B and OLMo 3 7B) across five paired controls (full, memory-only, static, shuffled other-agent history, and no interaction). Auditing state trajectories, behavioral probes, 16 LoRA adapters, 28 order-swapped LLM-judge contrasts (1,152 predictions), and blinded 2x2 evaluation establishes four findings. First, internal acceptance rises from 0.375 to 0.698 (Qwen) and 0.901 (OLMo) in full worlds, yet rises comparably under shuffled histories (0.702, 0.840), with only 35.7% inter-judge stance agreement. Second, full and memory-only adapters produce verbatim identical responses in 51.4% (74/144) of pairs, all eight judge intervals include 0.5, and order flips remove 35.9% and 58.2% of judgments. Third, isolating the relevant history segment at inference repairs cross-domain overtransfer. Fourth, blinded evaluation centers full-versus-memory preference near parity (0.556, 0.444), while history-use and overgeneralization ratings separate scope adherence from boundary violations. Our code and datasets will be released publicly.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T05:57:31Z",
+   "authors": [
+    "Minki Hong"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.44300",
+    "categories": [
+     "cs.CL"
+    ],
+    "venue": "arXiv",
+    "comment": "18 pages, including appendices"
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "multi-agent simulation",
+    "social simulation",
+    "simulation",
+    "llm",
+    "agent",
+    "qwen"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "3f2b3e20b1bb7a5b",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 50.54
+  },
   "3f42c133d5d0291f": {
    "id": "3f42c133d5d0291f",
    "url": "https://arxiv.org/abs/2603.03303",
@@ -22350,7 +22466,7 @@
    "cluster": "4803739ae69457d7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.5
+   "hot": 33.82
   },
   "482c787f6a942b2d": {
    "id": "482c787f6a942b2d",
@@ -22536,49 +22652,6 @@
     "policy"
    ],
    "applied": true
-  },
-  "49c3b770565e017e": {
-   "id": "49c3b770565e017e",
-   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652745684&idx=1&sn=fcf954f91ebc3b78892d1222b18075a6",
-   "title": "Anthropic将成全球最赚钱公司！25岁AI股神167页绝密信刷屏",
-   "text": "原创 ASI启示录 2026-11-29 10:05 北京 新智元报道 AI股神，又回来了！ 今年8月初，25岁前OpenAI神童Leopold Aschenbrenner在加州卡梅尔办了婚礼，新娘是Anthropic CEO的幕僚长Avital Balwit。 就在婚礼那一周，他管理的百亿美元基 金遭遇追保，一夜爆仓450亿。 四个月后，这位从爆仓边缘杀回牌桌的年轻人， 向投资人甩出了一份 整整167页的长信 。 这里面全是硬核测算和推演，信息含金量拉满。 甫一流出，整个硅谷和华尔街彻底沸腾了。 无数投资人和AI圈大佬连夜拆解，直呼这是 今年最值得好好拜读的「AI圣经」 。 说实话，看完这封信，很难不让人倒吸一口凉气。Leopold几乎把华尔街现有的认知，掀了个底朝天： 2027年，AI将迎来超级加 速，递归自我改进（RSI）已经点火，一年研发顶过去三年 2027年底，顶尖AI实验室的年化收入有望冲破1万亿美元， Anthropic将成为全球最赚钱的公司 2028年，人类将直面「全面超级智能」，所有靠人力堆护城河的传统科技巨头都将面临大洗牌 为什么Anthropic能成为全球最赚钱的公司？ 信里揭开了那个最核心的秘密：在内部， 全世界超1/3的Claude用量被自己人吃掉， AI 直接当上了「 总经理 助理」，自己管理下属虚拟部门、自己组织下一代研发 。 也正因为看清了「AI成为公司主体」带来的恐怖自我进化速度，长信中最狠的一刀，直接捅向了所有科技巨头。 英伟达、苹果、微软、特斯拉、SpaceX等全球科技巨头，都要面临残酷的重新定价。 一场科技圈的大洗牌，已经开始了！ 两年前，Leopold凭借「Situational Awareness」精准押中AGI算力狂潮，一战封神。 经历今年7月单月回撤67%的爆仓生死劫后，他又靠死拿Anthropic狂赚14.8倍（年内净赚88.5%）满血杀回牌桌。 如今，他的投资逻辑彻底变了。他不再只盯着算力卖家，而是 开始寻找超级智能时代真正把AI变成公司主体的「幸存者」 ！ Anthropic将成为全球最赚钱公司 Leopold最重仓的标杆，正是Anthropic！ 凭什么他敢断言，Anthropic明年就能登顶全球最赚钱的公司？ 全球1/3的Claude喂自己，「AI幕僚长」统管虚拟部门 整封167页长信，咱们先挑全网引爆热议的内部算力数据来看。 今年上半年，Anthropic内部每月烧在自家模型上的算力，还只有4410万美元。 到了第三季度，直接暴涨近十倍，冲到了每月4.2亿美元。 把Anthropic每月32.9亿美元的总算力拆开看，其中19.1亿美元用于模型训练和实验。 剩下的推理算力里，服务全球所有外部客户每月消耗9.61亿美元，留给自家内部使用的算力就高达4.2亿美元。 换算下来， 全球约1/3（30.4%）的Claude推理算力，全被Anthropic自己人吃掉了 （占全公司总算力的13%～15%）。 平摊到每个人身上，每名员工一年消耗超2000万美元算力，一天就要烧掉超过250亿个Token。 早从今年4月起， Anthropic内部用Claude的Token开销（按对外标价折算）就已经超过了全体员工的薪酬总额 。 目前这项AI支出占公司运营费用的比例高达 54% ，而传统财富500强企业平均还不到0.1%。 单靠人类肉身去写Prompt、看回复，一辈子都用不完每天250亿Token的额度。 能吃下如此庞大的算力，唯一的原因是实验室内部的工作与组织形态已经彻底变了。 外部多数人现在用的Agent还只是「虚拟实习生」，需要人每隔几小时盯着。 可在OpenAI和Anthropic围墙内，真正跑满算力的已经是下一代组织范式，即 HPMA（高度持久的多Agent系统），也就是「虚拟部门」 。 在这套架构下， 每名员工都不再单打独斗，而是配有一位全天候在线的「 AI 幕僚长」，底下整个部门都由它替你管理 。 人类只需设定整体方向，拍板最难的决策。 这位「AI幕僚长」就会自己指挥协调员Agent拆解任务，调度底下几百个执行Agent连续数周24小时写代码、跑实验，还能跨部门与同事的AI幕僚长自动对接。 这种「AI虚拟部门」还在从写代码迅速向公司的所有职能部门扩散。 在Anthropic内部，不仅工程师效率狂飙，连数据科学家的日均查询量、法务部门的日均合同处理量都双双暴涨了 3.1倍 ，销售（1.7倍）、财务与招聘（1.4倍）的人均产出也全面起飞。 这也引出了信中最核心的一条商业判断： Anthropic今天的内部用法，就是外部世界明天的先行指标。 代码产出暴涨45倍，RSI速度甩开OpenAI 当AI组成的「虚拟部门」开始反过来参战下一代AI的研发， 递归自我改进（RSI） 的飞轮就正式点火启动了。 谁让AI参与自身研发越深，谁的进化速度就越快。 信中用多组内部数据，把Anthropic与OpenAI的RSI研发加速拉到台面上做了直接对比。 先看每1小时人类工作撬动的Agent工时。今年2月，Anthropic研究员每工作1小时，调用的Agent只工作0.2小时。 到了8月底， Anthropic研究员每工作1小时，背后的Agent就要替他连续干上19小时 （外推至年底将达49小时），全公司平均也达到6.2倍。 OpenAI研究部门的走势也很相近，同期从5月初的0.7倍一路追到了 8倍 。 再看直接反映研发迭代快慢的工程师人均每日代码合并量。 多年来保持平缓的人均代码产出，在今年初夏突然迎来了陡峭跃升。 到了第三季度， Anthropic工程师的人均每日代码合并量已飙升至2025年前基准线的45倍以上 ，OpenAI在同期披露节点也达到了 5.1倍 。 按基金测算，每个研究员和工程师身后都像带着成百上千个不知疲倦的 AI 工程师，让实验室里区区几千人， 每天交付的代码量直接抵得上一个 10万人规模的超级工程军团 。 支撑这种产出差距的，是喂给每名研究员的算力火力。 Anthropic员工仅交互式会话人均每月消耗的AI算力就达 140万美元 ，算上后台自主运行的Agent会话更高达 220万美元/月 ，研究员自评提效中位数达12倍。 作为对比，OpenAI员工的人均月度AI算力消耗约为 38万美元 ，两边在算力投入强度上相差了近4到6倍。 这种研发身位的领先，很快外溢到了算力变现效率与跨领域通用能力上。 同样消耗1千瓦时（kWh）算力，挖比特币只赚0.15美元，OpenAI能创造1.30美元收入，而 Anthropic每度电算力已经能赚回2.70美元（纯对外推理更高达11美元/kWh） 。 在零机器人专项微调的RoboDojo具身智能基准上，Anthropic通用模型Claude Fable 5.2一举拿到 65分 。 这一成绩不仅超过了所有专用机器人模型（最高43分）， 得分也是OpenAI GPT-6 Astra（29分）的两倍多 。 基金在信中明确指出，Anthropic在「利用AI加速自身研发」上目前已领先OpenAI几个月。 而在递归自我改进启动后，更强的模型会更快造出下一代模型，短短几个月的领先很容易在复利下滚雪球般拉大。 当然，两大实验室在RSI点火后的整体爆发，都已经开始突破人类智力的上限。 继Claude协助数学家证明黎曼猜想后， OpenAI内部模型也调动10,000个同时运行的Agent集群，攻克了千禧年数学难题之一的纳维-斯托克斯（Navier-Stokes）方程 。 综合第三方机构METR的审计与内部数据，AI对自身研发效率的提升已从2025年秋天的5%，跳升到2026年底的 1.5到2倍 。 对照Anthropic内部的研发自动化分级（AL1至AL5），今年10月已有50%的研发任务进入AI主导的AL4级。 照每7个月升一级的S型曲线外推， 到2027年6月Claude将完全自动化（AL5级）一半的研发工作，到2027年11月完全自动化的比例将高达95% ！ 2027年AI进步的加速倍率将由此冲上3倍，也就是 一年之内走完过去三年才能走完的技术路程 ，并在2028年直面「全面超级智能」。 5万只「蚂蚁」撑起万亿收入 推理毛利率高达86% 如果2027年真的上演「一年顶三年」，AI实验室的商业变现将迎来指数级爆发。 信中梳理了一条清晰的行业传导链条， 数学领先代码6到9个月，代码再领先所有其他广义白领工作12到18个月 。 今年初在代码领域上演的暴力起飞，明后年就将在金融、法律、制药、工程设计等所有白领行业重演。 市场过去总盯着每月20美元的聊天机器人订阅数，却严重低估了企业买下整套「AI虚拟部门」后的付费深度。 Anthropic内部，把员工昵称为「Ant（蚂蚁）」。 只要全美有5万名核心知识工作者（仅占美国劳动力总数的0.03%）像Anthropic研究员一样每年指挥一支2000万美元算力的Agent虚拟部门，就能撑起1万亿美元的年收入！ 华尔街买方目前给Anthropic明年底的年化收入预期只有1200亿到2000亿美元，按基金模型反推，这相当于赌2027年AI只进步0.3到0.6年。 而在基金的推演中，哪怕2027年遭遇严格减速，收入也能达到4200亿美元。 一旦按基准路径走完3年技术进度，到2027年底OpenAI和Anthropic的合计年化收入必将突破1万亿美元 ！ 很多人以为大模型公司还在靠烧钱换增长，招股书披露的盈利能力却高得惊人。 Anthropic每1GW算力一年的成本约140亿美元，却能创造240亿美元收入。 其第三季度的推理 毛利率 已经高达86%，哪怕把全部",
-   "source_id": "wechat-xinzhiyuan",
-   "source_name": "新智元",
-   "source_group": "wechat",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": false,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-29T02:05:00Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 59,
-   "kw_terms": [
-    "推演",
-    "agent",
-    "gpt",
-    "claude",
-    "ai"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-29T10:49:33Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 18,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "cluster": "49c3b770565e017e",
-   "cluster_size": 1,
-   "is_lead": true,
-   "hot": 48.32,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-29T19:26:55Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
   },
   "49cd6dfdad394a02": {
    "id": "49cd6dfdad394a02",
@@ -23483,6 +23556,41 @@
    "score2": 75,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "4b4b98599e39082d": {
+   "id": "4b4b98599e39082d",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNzRsTC1Mb0tfZ0NEUkdPSVZxUjJVMzE5ZlBKZ0EyUkxrMnRkNThDVU9yVXZmRVEyZVhwZlgzS3pnSmxEUjlHckJ6VmhsOGJNVjhKeU1wTF8yYXNqZG02LU1EN1RHMS0taGtReUM0TjltTkJqZURad2RKWmRJa0VqOQ?oc=5",
+   "title": "Chris’s Top 10 Wargames of 2026 - Strategy and Wargaming",
+   "text": "Chris’s Top 10 Wargames of 2026 Strategy and Wargaming",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-29T13:04:10Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 80,
+   "kw_terms": [
+    "wargame",
+    "wargaming"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "4b4b98599e39082d",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 79.2
   },
   "4b55c71e9cce2644": {
    "id": "4b55c71e9cce2644",
@@ -37023,6 +37131,56 @@
    "is_lead": true,
    "hot": 0.0
   },
+  "735105e98cd8446b": {
+   "id": "735105e98cd8446b",
+   "url": "https://arxiv.org/abs/2612.45002",
+   "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
+   "text": "This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language models (LLMs). Given a task description, our framework uses an LLM to generate both a simulation environment and an optimized program that models how human participants make decisions within that environment. It then runs the simulation and evaluates the program's performance, thereby automating the entire workflow from simulation setup to evaluation. In addition to the automation workflow, we propose a general template for behavioral programs and an iterative optimization method that guides the LLM's search for task-specific programs that generalize to unseen participants. We evaluate our method on seven decision-making tasks using our framework. The results demonstrate that it reproduces observed human behavior as accurately as or more accurately than existing methods on most tasks. The code and docs are available at https://github.com/ntt-dkiku/sim-programmer.",
+   "source_id": "arxiv-human-behavior-sim",
+   "source_name": "arXiv · 人类行为/用户/市场模拟",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T15:23:02Z",
+   "authors": [
+    "Daisuke Kikuta"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.45002",
+    "categories": [
+     "cs.LG",
+     "cs.AI",
+     "cs.CL"
+    ],
+    "venue": "arXiv",
+    "comment": "Code & Docs will be available at https://github.com/ntt-dkiku/sim-programmer"
+   },
+   "kw_score": 80,
+   "kw_terms": [
+    "simulation environment",
+    "simulation",
+    "llm",
+    "llms",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "735105e98cd8446b",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 57.91
+  },
   "73b3e51c3d0af155": {
    "id": "73b3e51c3d0af155",
    "url": "https://arxiv.org/abs/2608.17150",
@@ -40407,7 +40565,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.57,
+   "hot": 0.0,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -41316,6 +41474,37 @@
     "human-behavior"
    ],
    "applied": false
+  },
+  "81417f95c2b9e8d3": {
+   "id": "81417f95c2b9e8d3",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsS011MnB1bmFZNHF5Y3N1NEJ0V2R4QlV2Vkc5dHg5a0FKZEVGRTNoUEtkQm9Pamc5akROWmd1QVhMMG94bHhESVNfbm5fVkVNNi0tMVY2THBlem8?oc=5",
+   "title": "ScoreGPT vs Dimers (2026): Multi-LLM Consensus vs Simulation Model - ScoreGPT",
+   "text": "ScoreGPT vs Dimers (2026): Multi-LLM Consensus vs Simulation Model ScoreGPT",
+   "source_id": "gnews-app-policy-sim",
+   "source_name": "Google 新闻 · 政策/城市/应急推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-26T08:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 45,
+   "kw_terms": [
+    "simulation",
+    "llm"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "application",
+   "score": 45,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "81d644a15235c2ff": {
    "id": "81d644a15235c2ff",
@@ -49156,41 +49345,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "96a93963caf004b8": {
-   "id": "96a93963caf004b8",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56TjhpZWUtemdma29UZFpMWExQWGVobnV1TnNCWnIwLWpYTGtsbkp5OHhiTVRzWEFoZk5pODhVdDcwZFFERFY2R0tVNXJweWJkaDZuNGVqWDdjNERteVJvMnVmaXNiRnp1NTVv?oc=5",
-   "title": "英伟达发布Rubin HPC：一款专攻科学仿真的新GPU，超5万个CUDA核心 - Sohu",
-   "text": "英伟达发布Rubin HPC：一款专攻科学仿真的新GPU，超5万个CUDA核心 Sohu",
-   "source_id": "gnews-zh-agent-sim",
-   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
-   "source_group": "application",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-17T09:52:36Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 32,
-   "kw_terms": [
-    "仿真"
-   ],
-   "domain_guess": "application",
-   "added": "2026-11-29T10:49:33Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "business",
-   "score": 22,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-29T19:26:55Z",
-   "relevant": false,
-   "topics": [],
-   "applied": false
-  },
   "96b25153a090759e": {
    "id": "96b25153a090759e",
    "url": "https://arxiv.org/abs/2612.41259",
@@ -49257,7 +49411,7 @@
    "cluster": "96b25153a090759e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.15,
+   "hot": 15.95,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-25T14:54:13Z",
    "relevant": true,
@@ -54693,6 +54847,47 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "a36df02308ffa458": {
+   "id": "a36df02308ffa458",
+   "url": "https://arxiv.org/abs/2612.43237",
+   "title": "WIDE: In-Cache Decompression for High-Bandwidth Weight Delivery in LLM Decoding",
+   "text": "Weight compression reduces DRAM traffic but can shift the bandwidth bottleneck to the matrix engine. In the two-codebook configuration we study for AQLM-based LLM inference, 128 bits of indices expand into 1,024 bits of FP16 weights. We present WIDE (Weight delivery via In-cache Decompression Engines), a distributed weight delivery engine for heterogeneous computing systems. Four groups of last-level cache banks use bit-parallel digital compute-in-memory (DCIM) to reconstruct weights for a separate matrix accelerator. Each lane starts the addition of two codewords at the SRAM sense interface and propagates carries locally. An offline compiler pairs output rows so that the banks feed two output columns over fixed paths. Only completed outputs need reordering. With a behavioral SRAM interface, the three-stage RTL sustains 64 FP16 weights per cycle, twice the rate of the single-column Vortex lookup-first path. Across five prompt lengths, WIDE outperforms Vortex's automatic schedule in cycle simulations at batch sizes 8-16 and trails it at 1-7. At batch 16 with 1,024 prompt tokens and equal MAC counts, the modeled decode speedups are 1.70x on Llama 2 7B and 1.80x on Mistral 7B. For Llama 2, modeled energy per step falls by 14.04%.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-27T04:47:50Z",
+   "authors": [
+    "Yufei Liu"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.43237",
+    "categories": [
+     "cs.AR"
+    ],
+    "venue": "arXiv",
+    "comment": "12 pages, 11 figures, 4 tables"
+   },
+   "kw_score": 53,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "llama"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 53,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "a38783bd4d4b64e0": {
    "id": "a38783bd4d4b64e0",
    "url": "https://arxiv.org/abs/2606.23764",
@@ -56301,7 +56496,7 @@
    "cluster": "a6f609fd111d5c81",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.66,
+   "hot": 19.9,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T19:28:47Z",
    "relevant": true,
@@ -60848,50 +61043,6 @@
    "triaged": "2026-12-14T15:51:00Z",
    "relevant": false,
    "topics": [],
-   "applied": false
-  },
-  "b4bb681c607948aa": {
-   "id": "b4bb681c607948aa",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xRF9oVlVIYlh6cktfYko5Wjg5Ulphdl94NU5JeWkwb2dIUFJGU3QyRW9IVzRfV1R5bjdjWV9DNWlWdFZMaVBOcFpUaFBlOVJHYkNhZkFqdXpxZmtQSEgwUzJycHU?oc=5",
-   "title": "细思极恐！动视AI新专利，NPC可偷听玩家语音实时回应 - 17173",
-   "text": "细思极恐！动视AI新专利，NPC可偷听玩家语音实时回应 17173",
-   "source_id": "gnews-zh-game-npc",
-   "source_name": "Google 新闻 · 中文：AI NPC 与游戏",
-   "source_group": "game",
-   "kind": "rss",
-   "tier": "T2",
-   "focused": true,
-   "skip_prefilter": false,
-   "domain_hint": "",
-   "published": "2026-11-24T07:31:23Z",
-   "authors": [],
-   "extra": {},
-   "kw_score": 33,
-   "kw_terms": [
-    "npc",
-    "ai"
-   ],
-   "domain_guess": "game",
-   "added": "2026-11-29T10:49:33Z",
-   "status": "filtered",
-   "llm": true,
-   "domain": "game",
-   "score": 20,
-   "tags": [
-    "AI NPC",
-    "游戏专利"
-   ],
-   "title_zh": "动视申请 AI 专利：NPC 可监听玩家语音并实时回应",
-   "summary_zh": "动视提交的一项专利让游戏 NPC 监听玩家语音聊天，并据此实时生成回应。材料只有标题，专利细节与是否落地均未披露。",
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-29T19:26:55Z",
-   "relevant": false,
-   "topics": [
-    "game"
-   ],
-   "score1": 45,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "b4c255aea1a2df19": {
@@ -65605,6 +65756,57 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "c4593560f7f7204f": {
+   "id": "c4593560f7f7204f",
+   "url": "https://arxiv.org/abs/2612.45266",
+   "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+   "text": "Autonomous robots operating in unpredictable environments need to generate effective task plans quickly. However, automatically producing high-quality plans for complex tasks remains challenging. This paper presents LARGE-TRE, a framework that combines a large language model (LLM) and genetic programming (GP) to generate behavior tree (BT)-based robot task plans from natural-language instructions and improve planning performance through fine-tuning. The framework integrates and automates task-plan generation, evaluation, refinement, collection of high-fitness task plans, and LLM fine-tuning for subsequent tasks. LARGE-TRE is evaluated on simulated mobile manipulation tasks of increasing complexity and compared with baseline methods. The results show that LARGE-TRE generates higher-fitness task plans within seconds, whereas the baseline methods require up to several hundred seconds. Fine-tuning the LLM enables the framework to generalize to more complex, unseen scenarios and to perform reliably under various uncertain conditions. A task plan generated by LARGE-TRE is successfully executed in a physics-based simulation, completing the assigned task.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T17:59:54Z",
+   "authors": [
+    "Azizjon Kobilov",
+    "Peizhuo Yu",
+    "Jianglin Lan"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.45266",
+    "categories": [
+     "cs.RO",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 80,
+   "kw_terms": [
+    "simulation",
+    "simulated",
+    "simulate",
+    "llm",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "c4593560f7f7204f",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 60.14
   },
   "c4634a95257b9252": {
    "id": "c4634a95257b9252",
@@ -71554,7 +71756,7 @@
    "cluster": "d4921deda4c33a31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 36.23,
+   "hot": 31.82,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-27T18:57:23Z",
    "relevant": true,
@@ -74196,6 +74398,50 @@
    "relevant": false,
    "topics": [],
    "applied": false
+  },
+  "dac0eb7854f0ae44": {
+   "id": "dac0eb7854f0ae44",
+   "url": "https://arxiv.org/abs/2612.43034",
+   "title": "Evaluating the Robustness of MCP Vulnerability Patches Against Tool-Poisoning Attacks",
+   "text": "The Model Context Protocol (MCP) connects LLM agents to external tools, and its rapid adoption has brought a growing stream of CVE disclosures involving command injection, path traversal, and argument injection. The usual response is a code-level patch, judged successful when the original proof-of-concept (PoC) exploit no longer works. That check shows the original bug is fixed, but it is easily mistaken for evidence that the patched server is safe to connect an agent to. These are different questions: agents read tool descriptions and treat them as guidance, so an adversary who controls tool metadata can inject instructions through a channel that a patch for the original bug does not touch. We measure this gap on three real CVEs from distinct vulnerability classes: OS command injection in mcp-remote (CVE-2025-6514), a filesystem sandbox escape (CVE-2025-53110), and git argument injection (CVE-2025-68144). For each, we reproduce the exploit and apply and verify a patch (AI-generated for one, official upstream for two). For the mcp-remote proxy, which relays server metadata to the agent, we measure directly that a tool-description poisoning payload still reaches the client unmodified through the patched proxy. For the filesystem and git servers, which do not relay other servers' metadata, we inspect the patched releases and find that the fixes leave tool metadata unchanged. All three patches block their original exploit, and none addresses the metadata channel. We examine delivery and fix scope as our main results; a small preliminary check of whether an agent obeys the poisoned instruction found that it did not in 7 runs with one model across two prompt framings, which we report but do not treat as general. PoC replay is therefore necessary but not sufficient for judging MCP patches, and we outline mitigations that treat tool metadata as untrusted input.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-26T21:00:34Z",
+   "authors": [
+    "Aditya Akella"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.43034",
+    "categories": [
+     "cs.CR",
+     "cs.AI"
+    ],
+    "venue": "arXiv",
+    "comment": "7 pages, 6 figures, 1 table. Accepted to AIDC'26 (co-located with ACSAC 2026); published in IEEE ACSAC Workshops 2026 proceedings"
+   },
+   "kw_score": 43,
+   "kw_terms": [
+    "sandbox",
+    "llm",
+    "agents",
+    "agent",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 43,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "dae935835b9c9345": {
    "id": "dae935835b9c9345",
@@ -77485,6 +77731,56 @@
    ],
    "applied": false
   },
+  "e42e8ac2825a61e3": {
+   "id": "e42e8ac2825a61e3",
+   "url": "https://arxiv.org/abs/2612.43316",
+   "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+   "text": "LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions. We propose WATCHER, a seven-layer control architecture--Witness, Authorize, Throttle, Corroborate, Halt, Evaluate, Record--in which safety-critical controls are enforced outside the LLM in deterministic code. We define a factorial evaluation protocol crossing control configurations with clean, fake-headline injection, and stale-data-plus-volatility scenarios, and run it in a reproducible synthetic simulation (2,000 Monte Carlo paths per cell, 252 days each; no real LLM, market data, or capital). Controls are failure-mode specific: source corroboration cut injection-following from 100% to 30.7%, while limits and halts bounded damage. Full WATCHER reduced mean maximum drawdown under injection from 13.95% to 4.94% and daily 95% VaR from 1.51% to 0.59%, with a leverage-matched baseline showing composition adds value beyond deleveraging. Safety has a measurable price, mostly in upside: clean mean return 5.59% vs 11.76% unguarded, but Sharpe 0.92 vs 0.78. We argue this safety budget should be reported as a first-class result in financial agent evaluations.",
+   "source_id": "arxiv-econ-finance",
+   "source_name": "arXiv · 经济/市场/金融智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-27T07:19:10Z",
+   "authors": [
+    "Naresh Tiwari"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.43316",
+    "categories": [
+     "cs.CY",
+     "cs.AI",
+     "q-fin.TR"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "agentic",
+    "agents",
+    "agent",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-29T13:45:50Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "e42e8ac2825a61e3",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 27.33
+  },
   "e46bfa537b3be9f9": {
    "id": "e46bfa537b3be9f9",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xeHJVUVRkMHBuN2k0cVB1QU9qTkY2ajB5UHFnNzdLRWdzQnMwcnpkU3dlQlBzTXM5NWlxQ0Q4bGZncXJncVNnS082QVpkVl9UcXFaaldyaVdpSHQ4UEkwa3pObHM?oc=5",
@@ -80677,7 +80973,7 @@
    "cluster": "edc4d1b408613fc4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.43,
+   "hot": 15.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T01:20:47Z",
    "relevant": true,
@@ -85502,7 +85798,7 @@
    "cluster": "f988f482280581b0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.24,
+   "hot": 15.15,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T04:43:39Z",
    "relevant": true,

@@ -4,15 +4,15 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-29T04:47:17Z",
+ "generated": "2026-12-29T13:45:50Z",
  "counts": {
+  "application": 240,
+  "academic": 973,
   "platform": 12,
-  "application": 239,
-  "academic": 969,
   "business": 20,
   "game": 1
  },
- "total": 1039,
+ "total": 1044,
  "reads": 1037,
  "research": 18,
  "ai_items": 1039,
@@ -264,7 +264,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 264,
+   "items": 265,
    "home": "",
    "query": "(abs:\"social simulation\" OR abs:\"agent-based model\" OR abs:\"agent-based modeling\" OR abs:\"agent-based simulation\" OR abs:\"multi-agent simulation\" OR abs:\"generative agents\" OR abs:\"simulated society\" OR abs:\"society simulation\") AND (abs:LLM OR abs:\"large language model\" OR abs:\"language agents\")",
    "ok": true
@@ -288,7 +288,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 276,
+   "items": 277,
    "home": "",
    "query": "(abs:\"simulate human\" OR abs:\"human behavior simulation\" OR abs:\"user simulation\" OR abs:\"synthetic respondents\" OR abs:\"silicon sampling\" OR abs:\"market simulation\" OR abs:\"economic simulation\" OR abs:\"persona simulation\") AND (abs:LLM OR abs:\"large language model\")",
    "ok": true
@@ -312,7 +312,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 37,
+   "items": 38,
    "home": "",
    "query": "(abs:\"market simulation\" OR abs:\"economic simulation\" OR abs:\"agent-based economic\" OR abs:\"financial market\" OR abs:\"trading agents\" OR abs:\"macroeconomic\") AND (abs:LLM OR abs:\"large language model\" OR abs:\"language agents\")",
    "ok": true
@@ -336,7 +336,7 @@
    "group": "academic",
    "tier": "T1",
    "enabled": true,
-   "items": 157,
+   "items": 158,
    "home": "",
    "query": "(abs:urban OR abs:traffic OR abs:mobility OR abs:\"travel behavior\") AND (abs:\"agent-based\" OR abs:\"generative agents\" OR abs:simulation) AND (abs:LLM OR abs:\"large language model\" OR abs:\"language agents\")",
    "ok": true
@@ -516,7 +516,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 20,
+   "items": 21,
    "home": "https://news.google.com/rss/search?q=%28wargaming+OR+wargame+OR+%22war+game%22%29+%28%22AI%22+OR+%22large+language+model%22%29+when%3A14d&hl=en-US&gl=US&ceid=US%3Aen",
    "query": "",
    "ok": true
@@ -807,7 +807,7 @@
    "items": 0,
    "home": "http://www.gamelook.com.cn/feed",
    "query": "",
-   "ok": false
+   "ok": true
   },
   {
    "id": "rss-inworld",
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-29T04:47:17Z",
+  "at": "2026-12-29T13:45:50Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1007,
-  "kept_7d": 119,
-  "selected_7d": 20,
+  "collected_7d": 1035,
+  "kept_7d": 113,
+  "selected_7d": 23,
   "digests_7d": 8
  }
 }
