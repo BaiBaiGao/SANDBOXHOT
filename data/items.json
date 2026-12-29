@@ -4453,7 +4453,7 @@
    "cluster": "0c62694f9f92a229",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.75,
+   "hot": 6.72,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -11228,16 +11228,30 @@
    "domain_guess": "academic",
    "added": "2026-12-29T04:28:21Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 82,
+   "tags": [
+    "社会仿真",
+    "可微仿真",
+    "政策推演",
+    "大规模"
+   ],
+   "title_zh": "AInur：不用每个智能体跑 LLM 的行星尺度社会模拟器",
+   "summary_zh": "AInur 是一个双层可微分智能体仿真器，把 LLM 放在外层监督环而非每个模拟公民内部，单台工作站可模拟最多 100 亿人。在八个历史社会上，它比 12 个统计和机器学习基线降低留出集误差 33.6% 到 73.5%，并在 33 项任务的 fev-bench 社会套件上位列非预训练模型第一。",
    "cluster": "2493c55488e1cfde",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.99
+   "hot": 29.58,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T04:43:39Z",
+   "relevant": true,
+   "topics": [
+    "social-sim",
+    "policy",
+    "framework"
+   ],
+   "applied": true
   },
   "24de5df133b0dd56": {
    "id": "24de5df133b0dd56",
@@ -16328,7 +16342,7 @@
    "cluster": "3521b7a6e4fc1459",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 6.61,
+   "hot": 6.58,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:32Z",
    "relevant": true,
@@ -21561,17 +21575,22 @@
    ],
    "domain_guess": "academic",
    "added": "2026-12-29T04:28:21Z",
-   "status": "selected",
-   "llm": false,
+   "status": "filtered",
+   "llm": true,
    "domain": "academic",
-   "score": 62,
+   "score": 18,
    "tags": [],
    "title_zh": "",
    "summary_zh": "",
    "cluster": "44fa3f1731e7bd0f",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.53
+   "hot": 14.53,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T04:43:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "45408b849db64b4f": {
    "id": "45408b849db64b4f",
@@ -22331,7 +22350,7 @@
    "cluster": "4803739ae69457d7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.68
+   "hot": 38.5
   },
   "482c787f6a942b2d": {
    "id": "482c787f6a942b2d",
@@ -28332,12 +28351,22 @@
    "domain_guess": "application",
    "added": "2026-12-29T04:28:21Z",
    "status": "filtered",
-   "llm": false,
+   "llm": true,
    "domain": "application",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "score": 32,
+   "tags": [
+    "数字孪生",
+    "城市"
+   ],
+   "title_zh": "越南媒体讨论城市数字孪生与城市“数字大脑”",
+   "summary_zh": "越南媒体 Vietnam.vn 刊文讨论城市数字孪生，把城市比作拥有“数字大脑”。材料只有标题，未说明具体城市、技术方案或应用结果。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T04:43:39Z",
+   "relevant": true,
+   "topics": [
+    "urban"
+   ],
+   "applied": false
   },
   "57d282ad24a13238": {
    "id": "57d282ad24a13238",
@@ -40378,7 +40407,7 @@
    "cluster": "7e917938cbdf08ad",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 7.6,
+   "hot": 7.57,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-23T17:58:28Z",
    "relevant": true,
@@ -42539,17 +42568,28 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-29T04:28:21Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 55,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "物理智能",
+    "智能体",
+    "产品发布"
+   ],
+   "title_zh": "腾讯混元发布物理世界智能体 Hypa，称仿真成功率提升 30.7 个百分点",
+   "summary_zh": "腾讯混元发布面向物理世界的智能体 Hypa，标题称其仿真成功率提升 30.7 个百分点。材料只有一句标题，没有给出仿真环境、任务类型或对比基线。",
    "cluster": "84f79dd1c7f5ca30",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 45.14
+   "hot": 45.14,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T04:43:39Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "8518e446044bad12": {
    "id": "8518e446044bad12",
@@ -49217,7 +49257,7 @@
    "cluster": "96b25153a090759e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 18.24,
+   "hot": 18.15,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-25T14:54:13Z",
    "relevant": true,
@@ -56261,7 +56301,7 @@
    "cluster": "a6f609fd111d5c81",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 22.76,
+   "hot": 22.66,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T19:28:47Z",
    "relevant": true,
@@ -62936,12 +62976,23 @@
    "domain_guess": "platform",
    "added": "2026-12-29T04:28:21Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "platform",
-   "score": 35,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": ""
+   "llm": true,
+   "domain": "business",
+   "score": 36,
+   "tags": [
+    "物理仿真",
+    "平台发布",
+    "具身智能"
+   ],
+   "title_zh": "厘清智能团队发布面向物理智能的多尺度物理仿真平台",
+   "summary_zh": "厘清智能团队发布一个面向物理智能的多尺度物理仿真平台。材料只有标题，没有平台名称、尺度范围或使用案例。",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T04:43:39Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "bbc9b4d66e7e40f5": {
    "id": "bbc9b4d66e7e40f5",
@@ -71503,7 +71554,7 @@
    "cluster": "d4921deda4c33a31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 36.39,
+   "hot": 36.23,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-27T18:57:23Z",
    "relevant": true,
@@ -80626,7 +80677,7 @@
    "cluster": "edc4d1b408613fc4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 17.51,
+   "hot": 17.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T01:20:47Z",
    "relevant": true,
@@ -83410,12 +83461,17 @@
    "domain_guess": "application",
    "added": "2026-12-28T22:47:27Z",
    "status": "filtered",
-   "llm": false,
-   "domain": "application",
-   "score": 35,
+   "llm": true,
+   "domain": "business",
+   "score": 22,
    "tags": [],
    "title_zh": "",
-   "summary_zh": ""
+   "summary_zh": "",
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T04:43:39Z",
+   "relevant": false,
+   "topics": [],
+   "applied": false
   },
   "f4a24bf226024f74": {
    "id": "f4a24bf226024f74",
@@ -85432,16 +85488,30 @@
    "domain_guess": "academic",
    "added": "2026-12-29T04:28:21Z",
    "status": "selected",
-   "llm": false,
+   "llm": true,
    "domain": "academic",
-   "score": 80,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "score": 66,
+   "tags": [
+    "多智能体沙盒",
+    "心理咨询",
+    "合成对话",
+    "评测"
+   ],
+   "title_zh": "MindLoom：面向抑郁症咨询的语言模型，学会主动澄清并识别来访者核心困扰",
+   "summary_zh": "作者训练了 MindLoom 语言模型，在抑郁咨询对话中自主决定何时追问澄清、暂停、复述还是给出试探性解释。在 43 个来访者档案的模拟中，它以高信任阈值引出事实的比例达 53.0%，基座模型 Qwen3-Omni 为零；识别核心困扰的准确率 85.5%，高于 GPT-5.4 和 Gemini 3.8 Flash。盲评中咨询师更多选择它的回复而非原咨询师的回复。",
    "cluster": "f988f482280581b0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 20.99
+   "hot": 17.24,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T04:43:39Z",
+   "relevant": true,
+   "topics": [
+    "generative-agents",
+    "human-behavior",
+    "world-env"
+   ],
+   "applied": false
   },
   "f9c8e1e204500847": {
    "id": "f9c8e1e204500847",
