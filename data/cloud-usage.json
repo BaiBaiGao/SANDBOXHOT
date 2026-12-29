@@ -16179,6 +16179,116 @@
    "completion": 524,
    "reasoning": 0,
    "credits": 0.42304
+  },
+  {
+   "at": "2026-12-29T21:20:39Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 4246,
+   "cached": 0,
+   "completion": 689,
+   "reasoning": 0,
+   "credits": 0.14004
+  },
+  {
+   "at": "2026-12-29T21:20:42Z",
+   "model": "DeepSeek-V4.1-Flash",
+   "purpose": "triage",
+   "prompt": 2654,
+   "cached": 0,
+   "completion": 321,
+   "reasoning": 0,
+   "credits": 0.07876
+  },
+  {
+   "at": "2026-12-29T21:20:43Z",
+   "model": "Qwen3.8-27B",
+   "purpose": "second",
+   "prompt": 613,
+   "cached": 0,
+   "completion": 18,
+   "reasoning": 0,
+   "credits": 0.0411
+  },
+  {
+   "at": "2026-12-29T21:20:52Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1904,
+   "cached": 0,
+   "completion": 632,
+   "reasoning": 5,
+   "credits": 0.65856
+  },
+  {
+   "at": "2026-12-29T21:20:57Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1740,
+   "cached": 1024,
+   "completion": 344,
+   "reasoning": 0,
+   "credits": 0.34816
+  },
+  {
+   "at": "2026-12-29T21:21:04Z",
+   "model": "GLM-5.3",
+   "purpose": "精读-new",
+   "prompt": 1839,
+   "cached": 1024,
+   "completion": 611,
+   "reasoning": 0,
+   "credits": 0.51352
+  },
+  {
+   "at": "2026-12-29T21:21:05Z",
+   "model": "Qwen3-Embedding",
+   "purpose": "embed",
+   "prompt": 414,
+   "cached": 0,
+   "completion": 0,
+   "reasoning": 0,
+   "credits": 0.00021
+  },
+  {
+   "at": "2026-12-29T21:21:19Z",
+   "model": "GLM-5.3",
+   "purpose": "digest-daily",
+   "prompt": 2289,
+   "cached": 0,
+   "completion": 981,
+   "reasoning": 0,
+   "credits": 0.9156
+  },
+  {
+   "at": "2026-12-29T21:21:26Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1261,
+   "cached": 0,
+   "completion": 520,
+   "reasoning": 0,
+   "credits": 0.49296
+  },
+  {
+   "at": "2026-12-29T21:21:30Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1079,
+   "cached": 0,
+   "completion": 216,
+   "reasoning": 0,
+   "credits": 0.2936
+  },
+  {
+   "at": "2026-12-29T21:21:35Z",
+   "model": "GLM-5.3",
+   "purpose": "速读卡-new",
+   "prompt": 1194,
+   "cached": 512,
+   "completion": 399,
+   "reasoning": 0,
+   "credits": 0.35304
   }
  ]
 }

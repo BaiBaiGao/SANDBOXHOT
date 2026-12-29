@@ -1947,6 +1947,32 @@
    ],
    "applied": false
   },
+  "116348e49013103e": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:42Z",
+   "domain": "academic",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "埃塞俄比亚恰特草成瘾网络模型：非局部社会影响与经济反馈",
+   "summary_zh": "研究用 Caputo 分数阶导数、非局部社会影响和经济反馈构建成瘾动力学模型，以 87 份戒断数据、423 户家庭支出记录和 387 节点、1842 条边的职业社交网络校准。结果显示记忆效应延长复发期，恰特草支出超过家庭收入 20% 时出现贫困陷阱，早期预防加经济支持优于延迟干预。",
+   "tags": [
+    "成瘾传播",
+    "社会网络",
+    "经济反馈",
+    "公共卫生"
+   ],
+   "status": "filtered",
+   "topics": [
+    "health",
+    "social-sim",
+    "economy"
+   ],
+   "score1": 52,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": true
+  },
   "1185b77e483bd667": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3232,6 +3258,26 @@
    "topics": [],
    "applied": false
   },
+  "1cbe9781ada16e02": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:42Z",
+   "domain": "platform",
+   "score": 38,
+   "relevant": true,
+   "title_zh": "腾讯混元 Hypa 仿真测试：机器人搭积木的稳定性如何判定",
+   "summary_zh": "CSDN 博客讨论腾讯混元 Hypa 的仿真测试，关注机器人搭积木时如何判定结构是否稳定。材料只有标题，没有给出方法、数据或结果。",
+   "tags": [
+    "机器人仿真",
+    "具身智能",
+    "仿真测试"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
+  },
   "1d5347e76d90dfb7": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3894,6 +3940,20 @@
     "eval"
    ],
    "applied": true
+  },
+  "23520a3e2badb83b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:42Z",
+   "domain": "academic",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "2389a96618303f62": {
    "llm": true,
@@ -7027,6 +7087,29 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "3f2b3e20b1bb7a5b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:39Z",
+   "domain": "academic",
+   "score": 78,
+   "relevant": true,
+   "title_zh": "NormGenesis-Evo：多智能体社会仿真未必教会对话系统分场合的适应",
+   "summary_zh": "作者提出并检验一个可证伪命题：多智能体仿真中数值状态的收敛既不能证明智能体学会了人际适应，也不保证导出的公开对话记录比情景记忆更能提升下游学习者。在 126 个多语言仿真世界和五组对照实验中，完整世界与打乱历史的对照表现相当，盲评显示完整方案与仅记忆方案偏好接近持平。",
+   "tags": [
+    "社会仿真",
+    "多智能体",
+    "评测基准",
+    "可信度"
+   ],
+   "status": "selected",
+   "topics": [
+    "eval",
+    "social-sim",
+    "generative-agents"
+   ],
+   "applied": false
+  },
   "3f42c133d5d0291f": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -8141,20 +8224,6 @@
    ],
    "applied": true
   },
-  "49c3b770565e017e": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-29T19:26:55Z",
-   "domain": "business",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "49cd6dfdad394a02": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -8499,6 +8568,20 @@
    "score1": 52,
    "score2": 75,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "4b4b98599e39082d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:39Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "4b55c71e9cce2644": {
@@ -13426,6 +13509,28 @@
    "model2": "Qwen3.8-27B",
    "applied": true
   },
+  "735105e98cd8446b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:39Z",
+   "domain": "academic",
+   "score": 76,
+   "relevant": true,
+   "title_zh": "SimProgrammer：用大模型生成程序模拟人类决策行为",
+   "summary_zh": "SimProgrammer 是一个通用框架，让大模型根据任务描述自动生成仿真环境和模拟人类决策的程序，再自动运行并评估，覆盖从搭建到评测的完整流程。在七个决策任务上，它复现真实人类行为的准确度在多数任务上达到或超过现有方法。代码已开源。",
+   "tags": [
+    "人类行为模拟",
+    "合成样本",
+    "开源框架",
+    "程序生成"
+   ],
+   "status": "selected",
+   "topics": [
+    "human-behavior",
+    "framework"
+   ],
+   "applied": false
+  },
   "73b3e51c3d0af155": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -14952,6 +15057,20 @@
     "urban",
     "human-behavior"
    ],
+   "applied": false
+  },
+  "81417f95c2b9e8d3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:39Z",
+   "domain": "business",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "81d644a15235c2ff": {
@@ -17727,20 +17846,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "96a93963caf004b8": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-29T19:26:55Z",
-   "domain": "business",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "96b25153a090759e": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -19708,6 +19813,20 @@
    "score2": 70,
    "model2": "Qwen3.8-27B",
    "applied": true
+  },
+  "a36df02308ffa458": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:39Z",
+   "domain": "academic",
+   "score": 8,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "a38783bd4d4b64e0": {
    "llm": true,
@@ -21920,28 +22039,6 @@
    "topics": [],
    "applied": false
   },
-  "b4bb681c607948aa": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-29T19:26:55Z",
-   "domain": "game",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "动视申请 AI 专利：NPC 可监听玩家语音并实时回应",
-   "summary_zh": "动视提交的一项专利让游戏 NPC 监听玩家语音聊天，并据此实时生成回应。材料只有标题，专利细节与是否落地均未披露。",
-   "tags": [
-    "AI NPC",
-    "游戏专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 45,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "b4c255aea1a2df19": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -23647,6 +23744,20 @@
    "triaged": "2026-12-10T19:55:47Z",
    "domain": "business",
    "score": 25,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
+  "c4593560f7f7204f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:39Z",
+   "domain": "academic",
+   "score": 22,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -26765,6 +26876,20 @@
    "topics": [],
    "applied": false
   },
+  "dac0eb7854f0ae44": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:39Z",
+   "domain": "academic",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "dae935835b9c9345": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -27952,6 +28077,28 @@
    "status": "filtered",
    "topics": [
     "world-env"
+   ],
+   "applied": false
+  },
+  "e42e8ac2825a61e3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-29T21:20:39Z",
+   "domain": "academic",
+   "score": 68,
+   "relevant": true,
+   "title_zh": "WATCHER 七层控制架构让 LLM 交易智能体在假新闻注入下最大回撤从 13.95% 降到 4.94%",
+   "summary_zh": "作者提出 WATCHER，一个七层控制架构，把安全关键控制放在 LLM 之外的确定性代码里执行。在 2000 条蒙特卡洛路径的合成仿真中，完整 WATCHER 把假新闻注入下的平均最大回撤从 13.95% 降到 4.94%，日 95% VaR 从 1.51% 降到 0.59%，代价是干净行情下的收益从 11.76% 降到 5.59%，但夏普比率反而更高。",
+   "tags": [
+    "金融智能体",
+    "市场仿真",
+    "安全控制",
+    "蒙特卡洛"
+   ],
+   "status": "selected",
+   "topics": [
+    "economy",
+    "eval"
    ],
    "applied": false
   },
@@ -36563,6 +36710,28 @@
    "model": "GLM-5.3",
    "at": "2026-11-29T10:43:51Z"
   },
+  "3f2b3e20b1bb7a5b": {
+   "title_zh": "NormGenesis-Evo：多智能体社会仿真未必教会对话系统分场合的适应",
+   "summary_zh": "作者提出并检验一个可证伪命题：多智能体仿真中数值状态的收敛既不能证明智能体学会了人际适应，也不保证导出的公开对话记录比情景记忆更能提升下游学习者。在 126 个多语言仿真世界和五组对照实验中，完整世界与打乱历史的对照表现相当，盲评显示完整方案与仅记忆方案偏好接近持平。",
+   "abstract_zh": "一个有社交能力的对话系统需要记住协商出的期望，又不能把对不同人、不同场合的期望混用。作者检验了一个可证伪命题：多智能体仿真中数值状态的收敛，既不是人际适应的充分指标，也不保证导出的公开对话记录能比情景记忆本身更好地训练下游模型。为此作者提出 NormGenesis-Evo，一个可审计的纵向生成框架，包含一个证据链接的 API 引擎，以及 126 个世界的多语言 GPU 实验，覆盖英语、中文、韩语，使用 Qwen3.5-4B 和 OLMo 3 7B 两个模型，设置五组配对对照：完整条件、仅记忆、静态、打乱其他智能体历史、无交互。审计手段包括状态轨迹、行为探针、16 个 LoRA 适配器、28 组交换顺序的 LLM 评审对照（1152 次预测）和盲评 2x2 设计。结果有四点。第一，完整世界中内部接受度从 0.375 升到 0.698（Qwen）和 0.901（OLMo），但打乱历史条件下也升到 0.702 和 0.840，评审之间立场一致率只有 35.7%。第二，完整条件和仅记忆条件训练出的适配器在 51.4%（74/144）的配对中给出逐字相同的回复，全部八个评审置信区间都包含 0.5，交换评审顺序会改变 35.9% 和 58.2% 的判断。第三，在推理时隔离相关的历史片段可以修复跨领域的过度迁移。第四，盲评中完整方案对仅记忆方案的偏好接近持平（0.556 对 0.444），而历史使用和过度泛化的评分能把范围遵守和边界违反区分开。作者称代码和数据将公开发布。",
+   "why": "它给多智能体社会仿真的常见做法泼了冷水：状态收敛和 LLM 评审都不足以证明智能体真的学会了分场合的适应，这套五组对照加盲评的审计流程可以直接搬去检验自己的仿真结果。",
+   "topics": [
+    "eval",
+    "social-sim",
+    "generative-agents"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "NormGenesis-Evo 论文",
+     "url": "https://arxiv.org/pdf/2612.44300"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-29T21:20:52Z"
+  },
   "3f42c133d5d0291f": {
    "title_zh": "HumanLM：让用户模拟器先对齐心理状态再生成回复，超越单纯模仿回复的方法",
    "summary_zh": "作者提出 HumanLM 训练框架，让用户模拟器用自然语言生成信念、情绪等潜在心理状态，并通过强化学习使这些状态与真实用户回复对齐，再据此合成回复。在自建的 Humanual 基准（6 个数据集、2.6 万用户、21.6 万条回复）上，HumanLM 的对齐分数平均相对提升 16.3%，并在 111 人参与的实时模拟研究中与真实用户回复相似度最高。",
@@ -40839,6 +41008,27 @@
    "applied": true,
    "model": "GLM-5.3",
    "at": "2026-12-18T22:13:02Z"
+  },
+  "735105e98cd8446b": {
+   "title_zh": "SimProgrammer：用大模型生成程序模拟人类决策行为",
+   "summary_zh": "SimProgrammer 是一个通用框架，让大模型根据任务描述自动生成仿真环境和模拟人类决策的程序，再自动运行并评估，覆盖从搭建到评测的完整流程。在七个决策任务上，它复现真实人类行为的准确度在多数任务上达到或超过现有方法。代码已开源。",
+   "abstract_zh": "论文提出 SimProgrammer，一个用大模型生成程序来模拟人类决策的通用框架。给定一段任务描述，框架先用大模型生成仿真环境，再生成一个优化过的程序来建模人类参与者在环境中的决策方式，然后运行仿真并评估程序表现，把从仿真搭建到评估的整个流程自动化。除了自动化流程，作者还提出了行为程序的通用模板，以及一种迭代优化方法，引导大模型搜索能泛化到未见过参与者的任务专用程序。作者在自己的框架上用七个决策任务做了评估，结果显示在多数任务上，该方法复现观察到的人类行为的准确度与现有方法持平或更高。局限方面材料未展开讨论。",
+   "why": "它把人类行为仿真从手写规则或提示词智能体换成大模型生成的可执行程序，并给出可复用的模板和迭代优化方法，代码开源，适合做行为仿真和合成样本的人直接拿来对比或复用。",
+   "topics": [
+    "human-behavior",
+    "framework"
+   ],
+   "resources": [
+    {
+     "type": "code",
+     "name": "SimProgrammer 代码与文档",
+     "url": "https://github.com/ntt-dkiku/sim-programmer"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-29T21:20:57Z"
   },
   "73b3e51c3d0af155": {
    "title_zh": "KnowSim：用会学习知识状态的用户模拟器评测 LLM 助手的信息校准能力",
@@ -51060,6 +51250,27 @@
    "model": "GLM-5.3",
    "at": "2026-11-25T15:52:20Z"
   },
+  "e42e8ac2825a61e3": {
+   "title_zh": "WATCHER 七层控制架构让 LLM 交易智能体在假新闻注入下最大回撤从 13.95% 降到 4.94%",
+   "summary_zh": "作者提出 WATCHER，一个七层控制架构，把安全关键控制放在 LLM 之外的确定性代码里执行。在 2000 条蒙特卡洛路径的合成仿真中，完整 WATCHER 把假新闻注入下的平均最大回撤从 13.95% 降到 4.94%，日 95% VaR 从 1.51% 降到 0.59%，代价是干净行情下的收益从 11.76% 降到 5.59%，但夏普比率反而更高。",
+   "abstract_zh": "LLM 智能体正从总结市场走向直接在市场中下单，一个被操纵或依赖过期数据的交易智能体可能建立不可逆的金融头寸。作者提出 WATCHER，一个七层控制架构：Witness、Authorize、Throttle、Corroborate、Halt、Evaluate、Record，安全关键控制全部在 LLM 之外的确定性代码中执行。\n\n评估采用因子实验设计，把控制配置与三种场景交叉：干净行情、假新闻标题注入、过期数据加波动率。仿真环境是可复现的合成模拟，每个单元格跑 2000 条蒙特卡洛路径，每条 252 天，不使用真实 LLM、真实市场数据或真实资金。\n\n各层控制针对不同失效模式：来源交叉验证把跟随注入消息的交易比例从 100% 压到 30.7%，限额和熔断则约束了损失规模。完整 WATCHER 把注入场景下的平均最大回撤从 13.95% 降到 4.94%，日 95% VaR 从 1.51% 降到 0.59%。作者还设了一个杠杆匹配的基线，说明控制层的组合价值超过单纯降杠杆。安全有可测量的代价，主要损失在上行空间：干净行情下平均收益 5.59%，无防护时是 11.76%，但夏普比率 0.92 高于无防护的 0.78。作者主张把这份安全预算作为金融智能体评估中的一等结果来报告。\n\n局限在于仿真完全合成，没有真实 LLM、市场数据或资金参与，结论能否迁移到实盘环境需要进一步验证。",
+   "why": "它给金融智能体安全提供了一个可复用的控制架构和一套因子化评估协议，并明确量化了安全控制的收益与代价，这个安全预算报告思路对任何做交易智能体的人都直接可用。",
+   "topics": [
+    "economy",
+    "eval"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "arXiv 论文 PDF",
+     "url": "https://arxiv.org/pdf/2612.43316"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-29T21:21:04Z"
+  },
   "e46f455c3d8fc8e2": {
    "title_zh": "GeomHerd 用 Ricci 曲率在智能体交互图上提前数百步预警羊群效应",
    "summary_zh": "作者提出 GeomHerd，绕开只能事后反映羊群行为的价格相关性统计，直接在 LLM 多智能体交易模拟器的行为交互图上计算 Ollivier-Ricci 曲率来量化协同。在 Cividino-Sornette 连续自旋基底上，主检测器比序参量出现早中位数 272 步，传染检测器提前 318 步召回 65% 的临界轨迹，且几何信号可迁移到 Vicsek 模型。",
@@ -55352,6 +55563,15 @@
    "limits": "未说明。",
    "reuse": "目标条件 RL 加 NURBS 轨迹建模、用 OpenScenario DSL 式约束构造目标的场景生成方法可借鉴；未说明是否开源代码或数据。"
   },
+  "3f2b3e20b1bb7a5b": {
+   "question": "检验一个可证伪命题：多智能体社会仿真中数值状态收敛既不能充分代表人际适应，也不保证导出的公开对话记录比仅用情景记忆更能提升下游学习器。核心场景是对话系统如何记住协商形成的期望而不跨人物、跨场景过度泛化。",
+   "setup": "NormGenesis-Evo 框架，126 个世界的多语言 GPU 实验，覆盖英语、中文、韩语，模型为 Qwen3.5-4B 和 OLMo 3 7B，设五组配对对照：full、memory-only、static、shuffled other-agent history、no interaction。",
+   "method": "证据链接的 API 引擎生成纵向数据，配合状态轨迹审计、行为探针、16 个 LoRA 适配器、28 组顺序交换的 LLM-judge 对比（1,152 次预测）以及盲评 2x2 评估。",
+   "findings": "完整世界中内部接受度从 0.375 升至 0.698（Qwen）和 0.901（OLMo），但打乱对方历史时也出现可比上升（0.702、0.840），judge 间立场一致率仅 35.7%。full 与 memory-only 适配器在 51.4%（74/144）的配对中输出逐字相同，全部八个 judge 置信区间都包含 0.5，顺序交换会改变 35.9% 和 58.2% 的判断。推理时隔离相关历史片段可修复跨域过度迁移。盲评中 full 对 memory 的偏好接近持平（0.556 对 0.444）。",
+   "validation": "验证强度较高：五组配对对照加消融（shuffled history、no interaction）、顺序交换的 judge 稳健性测试、盲评设计，并用行为探针区分 scope 遵守与边界违规。但 LLM judge 本身一致性低（35.7%），判断对顺序敏感，说明评估工具有明显噪声。",
+   "limits": "LLM judge 立场一致率仅 35.7%，且顺序交换会翻转大量判断，评估可靠性存疑；数值收敛与真实人际适应之间的差距未被充分刻画。",
+   "reuse": "作者称代码和数据集将公开发开，可复用其配对对照设计、顺序交换 judge 测试和盲评 2x2 评估流程。"
+  },
   "3f42c133d5d0291f": {
    "question": "现有 LLM 用户模拟器大多只模仿表层语言风格，无法反映真实用户的信念、情绪等内在状态，HumanLM 要解决如何让模拟器准确代表真实用户的问题。",
    "setup": "训练框架 HumanLM 构建用户模拟器，基于公开数据构建评测基准 Humanual，包含 6 个大规模数据集、26k 用户、216k 回复，覆盖日常生活问题、政治博客、与 LLM 助手聊天等任务。",
@@ -56854,6 +57074,15 @@
    "validation": "与实证数据做分布对比：persona 群体在订单量、拼单、波次距离上的排序与真实数据中的 persona 排序一致，但材料未给出具体误差数字。",
    "limits": "未说明（材料仅提到配送优化和 LLM 出行生成两条路线此前未充分覆盖这一组合，未列具体局限）。",
    "reuse": "LLM-DR 框架本身可作为骑手策略的 benchmark；persona 驱动 LLM 智能体的参考实现（实证画像+本地观察+短期记忆+路径工具）可复用。代码和数据可用性未说明。"
+  },
+  "735105e98cd8446b": {
+   "question": "如何自动化地仿真人类决策行为，让 LLM 生成的程序替代人工设计仿真环境和行为模型。",
+   "setup": "未说明具体智能体数量与环境细节。框架由 LLM 根据任务描述生成仿真环境和模拟人类参与者决策的程序，在七个决策任务上评估。",
+   "method": "LLM 生成仿真环境与行为程序，配合一个通用行为程序模板和迭代优化方法，引导 LLM 搜索能泛化到未见过参与者的任务专用程序，仿真运行后自动评估程序表现。",
+   "findings": "在七个决策任务上，SimProgrammer 复现观测到的人类行为的准确度在多数任务上达到或超过现有方法。",
+   "validation": "与现有方法在七个决策任务上对比复现人类行为的准确度，未说明具体误差数字或消融实验。",
+   "limits": "未说明。",
+   "reuse": "代码和文档开源在 https://github.com/ntt-dkiku/sim-programmer，通用行为程序模板和迭代优化方法可直接复用。"
   },
   "73b3e51c3d0af155": {
    "question": "评估 LLM 助手在知识密集任务中的信息校准能力，即内容是否匹配用户不断变化的知识水平和认知容量。现有用户模拟器不显式建模用户知识，无法产生跨知识水平的真实交互。",
@@ -60599,6 +60828,15 @@
    "limits": "未说明。",
    "reuse": "代码开源在 https://github.com/MingyuJ666/Stockagent。"
   },
+  "e42e8ac2825a61e3": {
+   "question": "LLM 交易智能体从总结市场转向直接交易后，被操纵或使用过期数据的智能体可能造成不可逆的金融头寸，如何在智能体外加一层安全控制并量化安全控制的代价。",
+   "setup": "可复现的合成仿真，每个实验单元跑 2,000 条 Monte Carlo 路径，每条 252 天；没有使用真实 LLM、真实市场数据或真实资金。",
+   "method": "提出 WATCHER 七层控制架构（Witness、Authorize、Throttle、Corroborate、Halt、Evaluate、Record），安全关键控制由 LLM 之外的确定性代码执行；用因子实验设计，把控制配置与三种场景（干净、假新闻注入、过期数据加波动）交叉测试。",
+   "findings": "控制按失效模式起作用：来源佐证把跟随注入的比例从 100% 降到 30.7%，限额和熔断限制了损失。完整 WATCHER 把注入场景下的平均最大回撤从 13.95% 降到 4.94%，日度 95% VaR 从 1.51% 降到 0.59%；杠杆匹配的基线显示组合控制的价值超出单纯降杠杆。安全有可测代价：干净场景平均收益 5.59% 对无防护的 11.76%，但 Sharpe 为 0.92 对 0.78。",
+   "validation": "与杠杆匹配基线对比，证明 WATCHER 的收益来自控制组合而非单纯去杠杆；仿真本身不含真实 LLM 和市场数据，与真实交易数据的对比未说明。",
+   "limits": "仿真不含真实 LLM、真实市场数据或真实资金，结论基于合成环境；其他局限未说明。",
+   "reuse": "WATCHER 七层架构、因子评估协议（控制配置×攻击场景）以及把安全预算作为一等结果报告的做法可以直接借鉴；代码和数据未说明。"
+  },
   "e46f455c3d8fc8e2": {
    "question": "量化金融市场中的羊群行为（herding），并解决传统价格相关性方法只能在羊群行为已经推动实际收益后才检测到协调行为的滞后问题，目标是提前预警市场脆弱性和系统性风险。",
    "setup": "在 Cividino–Sornette 连续自旋 agent-based 底座上测试，每个金融交易者由一个带 persona 的 LLM 调用实例化，构成异构 LLM 多智能体模拟器；另在 Vicsek 自驱动粒子模型上做域外迁移测试。时间尺度以仿真步数计。",
@@ -61538,10 +61776,10 @@
   ],
   "00798a23152e25ac": [
    "0c62bc20e5192e24",
+   "3f2b3e20b1bb7a5b",
    "3b960dae69d37e03",
    "faee0d08ee4ca530",
-   "7112c6f5b5b1c52d",
-   "1836246dfbfb504c"
+   "7112c6f5b5b1c52d"
   ],
   "00d9f407e28f62f8": [
    "12f64111a08d91c8",
@@ -63045,8 +63283,8 @@
    "a117eac2d4c4b1fb",
    "537aa3c2025edc52",
    "12f64111a08d91c8",
-   "33fef958a60b85a2",
-   "a6f3c45fa068f434"
+   "3f2b3e20b1bb7a5b",
+   "33fef958a60b85a2"
   ],
   "3c096beab19bc742": [
    "95e33ecfe0ac0232",
@@ -63180,6 +63418,13 @@
    "82417a27a131d5d9",
    "c3ac1c168ce68ab1",
    "5315bf5df2fb86a3"
+  ],
+  "3f2b3e20b1bb7a5b": [
+   "d7e85a3c38702b15",
+   "9340b30660ad2496",
+   "12f64111a08d91c8",
+   "8ad5220a89a9bd3a",
+   "a9a85fcb41e84458"
   ],
   "3f42c133d5d0291f": [
    "b5d6734182857bca",
@@ -63455,11 +63700,11 @@
    "73b3e51c3d0af155"
   ],
   "4a74f3a1283d0947": [
+   "3f2b3e20b1bb7a5b",
    "12180247f6a5d271",
    "ea45479b566e851a",
    "3314461fbb1f6834",
-   "e4b77e3a36fbc8ee",
-   "a9a85fcb41e84458"
+   "e4b77e3a36fbc8ee"
   ],
   "4a9036644eac9d36": [
    "db83adb19c3dac72",
@@ -64597,10 +64842,10 @@
   ],
   "7112c6f5b5b1c52d": [
    "3cbcf6022a9093ab",
+   "3f2b3e20b1bb7a5b",
    "24de5df133b0dd56",
    "26cf1ab046ac0375",
-   "045163ecd1444c47",
-   "b6469672b92c7679"
+   "045163ecd1444c47"
   ],
   "71861e9f33081306": [
    "f1be77ffa321b464",
@@ -64636,6 +64881,13 @@
    "3c8b801a97b06734",
    "367ac758ecfef5ec",
    "32ab069b240695ab"
+  ],
+  "735105e98cd8446b": [
+   "c3808aacf816453d",
+   "50edd38fb888a3f0",
+   "b5d6734182857bca",
+   "31ae75f36948c88b",
+   "5d4d9019747b098f"
   ],
   "73b3e51c3d0af155": [
    "b56883435d2a519d",
@@ -64961,10 +65213,10 @@
   ],
   "7f16167cab3e5bdc": [
    "045163ecd1444c47",
+   "e42e8ac2825a61e3",
    "9abfee5a01f3dabf",
    "b779dd73e7ae4534",
-   "4af5aed91204d55b",
-   "d23bd95d299f47a8"
+   "4af5aed91204d55b"
   ],
   "7f79d15ff76689eb": [
    "48a877f02d199009",
@@ -65121,11 +65373,11 @@
    "40f378fd3bda92a7"
   ],
   "84b21af4658669d8": [
+   "3f2b3e20b1bb7a5b",
    "a9a85fcb41e84458",
    "8493d1c006f44666",
    "a4ed1dfafff3f816",
-   "482c787f6a942b2d",
-   "af73011e2a5a8e4e"
+   "482c787f6a942b2d"
   ],
   "84c2a306221ac2b7": [
    "12f64111a08d91c8",
@@ -65698,8 +65950,8 @@
    "68629790b6213956",
    "9340b30660ad2496",
    "6a4cf305f5f066a3",
-   "056049c248a6ef9d",
-   "ea45479b566e851a"
+   "3f2b3e20b1bb7a5b",
+   "056049c248a6ef9d"
   ],
   "972da3992f246e57": [
    "ae8822a42f91d324",
@@ -67622,7 +67874,7 @@
    "c9ef534be6bddbb1",
    "b27f075fff46c7e5",
    "9340b30660ad2496",
-   "7112c6f5b5b1c52d"
+   "3f2b3e20b1bb7a5b"
   ],
   "d6ca2118dda38265": [
    "9d55a9f268496eee",
@@ -67988,6 +68240,13 @@
    "a81df975afe0f0fb",
    "182e71ca4f407794"
   ],
+  "e42e8ac2825a61e3": [
+   "147e4be29034a8b1",
+   "00ea8f9ea2f21b5d",
+   "c13e6d1e7b4c09d8",
+   "91c736e21d4e3552",
+   "3b4f92832d18160f"
+  ],
   "e46f455c3d8fc8e2": [
    "f33402009004622a",
    "9d25417a3d92c202",
@@ -68145,9 +68404,9 @@
   "ea4ec8bb42c1fcbf": [
    "990b7476d704f163",
    "edc4d1b408613fc4",
+   "735105e98cd8446b",
    "ec973f9004e2c79c",
-   "cbb1a4f0811584d7",
-   "8b0536dbeacf530a"
+   "cbb1a4f0811584d7"
   ],
   "ead3150194ce2b63": [
    "ddc765104147e571",
@@ -68776,6 +69035,21 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2026-12-29",
+    "label": "12 月 29 日日报",
+    "markdown": "## 行星尺度仿真绕开逐智能体 LLM，多智能体社会仿真被泼冷水\n\n这期五条全部来自 arXiv。一条主线是规模与架构：AInur 把 LLM 移出每个智能体，单机模拟 100 亿人；SimProgrammer 和 WATCHER 也都在用确定性代码或可执行程序替代“处处调用 LLM”。另一条主线是审计：NormGenesis-Evo 用对照实验质疑多智能体仿真的常见结论，MindLoom 则用沙盒对话训练出盲评胜过原咨询师的模型。\n\n### 今日必读\n\n- AInur 是双层可微分智能体仿真器，LLM 只在外层监督环做诊断和政策解析，不进每个模拟公民内部，单台工作站可模拟最多 100 亿人。在八个历史社会上，它比 12 个统计和机器学习基线降低留出集误差 33.6% 到 73.5%，在 33 项任务的 fev-bench 社会套件上位列非预训练模型第一。做政策推演和危机模拟的人可以直接参考这套架构。[来源](https://arxiv.org/abs/2612.42560)\n- NormGenesis-Evo 检验了一个可证伪命题：多智能体仿真中数值状态的收敛不能证明智能体学会了人际适应。在 126 个多语言仿真世界和五组对照实验里，完整世界与打乱历史的对照表现相当，盲评中完整方案与仅记忆方案偏好接近持平。它的五组对照加盲评审计流程可以直接搬去检验自己的仿真结果。[来源](https://arxiv.org/abs/2612.44300)\n- SimProgrammer 让大模型根据任务描述自动生成仿真环境和模拟人类决策的程序，再自动运行评估，覆盖从搭建到评测的完整流程。在七个决策任务上，它复现真实人类行为的准确度在多数任务上达到或超过现有方法，代码已开源。[来源](https://arxiv.org/abs/2612.45002)\n\n### 学术前沿\n\n- WATCHER 是一个七层控制架构，把安全关键控制放在 LLM 之外的确定性代码里执行。在 2000 条蒙特卡洛路径的合成仿真中，假新闻注入下的平均最大回撤从 13.95% 降到 4.94%，日 95% VaR 从 1.51% 降到 0.59%；代价是干净行情下收益从 11.76% 降到 5.59%，但夏普比率反而更高。作者明确量化了安全控制的收益与代价，这个安全预算报告思路对做交易智能体的人直接可用。[来源](https://arxiv.org/abs/2612.43316)\n- MindLoom 在抑郁咨询对话中自主决定何时追问澄清、暂停、复述或给出试探性解释。在 43 个来访者档案的模拟中，它以高信任阈值引出事实的比例达 53.0%，基座模型 Qwen3-Omni 为零；识别核心困扰的准确率 85.5%，高于 GPT-5.4 和 Gemini 3.8 Flash。盲评中咨询师更多选择它的回复而非原咨询师的回复。[来源](https://arxiv.org/abs/2612.41898)\n\n### 方法动向\n\n- LLM 从仿真内核退到外围。AInur 让机制仿真器负责规模和精度，LLM 只做外层诊断；WATCHER 把安全关键控制交给确定性代码；SimProgrammer 用 LLM 生成可执行程序而非让 LLM 直接扮演智能体。三条路径都在压缩 LLM 在仿真循环内的调用位置。\n- 仿真结果开始接受对照审计。NormGenesis-Evo 用打乱历史的对照和盲评检验“智能体学会了适应”这类结论，MindLoom 也用盲评对比模型与原咨询师的回复。看起来这个领域正在从展示收敛指标转向做可证伪的检验。\n\n### 可复用资源\n\n- SimProgrammer 代码：[GitHub](https://github.com/ntt-dkiku/sim-programmer)\n- AInur 论文：[PDF](https://arxiv.org/pdf/2612.42560)\n- NormGenesis-Evo 论文：[PDF](https://arxiv.org/pdf/2612.44300)\n- WATCHER 论文：[PDF](https://arxiv.org/pdf/2612.43316)\n- MindLoom 论文：[PDF](https://arxiv.org/pdf/2612.41898)",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "2493c55488e1cfde",
+     "3f2b3e20b1bb7a5b",
+     "735105e98cd8446b",
+     "e42e8ac2825a61e3",
+     "f988f482280581b0"
+    ],
+    "created": "2026-12-29T21:21:19Z"
+   },
    {
     "key": "2026-12-28",
     "label": "12 月 28 日日报",
