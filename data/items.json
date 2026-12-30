@@ -11374,7 +11374,7 @@
    "cluster": "2493c55488e1cfde",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 19.51,
+   "hot": 19.4,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T04:43:39Z",
    "relevant": true,
@@ -19677,7 +19677,7 @@
    "cluster": "3f2b3e20b1bb7a5b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 36.99,
+   "hot": 36.8,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T21:20:39Z",
    "relevant": true,
@@ -21567,7 +21567,7 @@
    "cluster": "4417e7193005fb27",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 60.0
+   "hot": 59.68
   },
   "442531c9eef4b7e1": {
    "id": "442531c9eef4b7e1",
@@ -22596,7 +22596,7 @@
    "cluster": "4803739ae69457d7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.39
+   "hot": 25.26
   },
   "482c787f6a942b2d": {
    "id": "482c787f6a942b2d",
@@ -31191,7 +31191,7 @@
    "cluster": "5f98c9dd9368cf02",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 60.0
+   "hot": 59.68
   },
   "5fa1845b1b3c5f1d": {
    "id": "5fa1845b1b3c5f1d",
@@ -32146,7 +32146,7 @@
    "cluster": "62f51e049a3122d1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 60.9
+   "hot": 60.57
   },
   "63581cc1ecc301d8": {
    "id": "63581cc1ecc301d8",
@@ -32959,7 +32959,7 @@
    "cluster": "65a8e2133c711aef",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 38.99
+   "hot": 38.78
   },
   "65b1d9fdbd016b08": {
    "id": "65b1d9fdbd016b08",
@@ -37554,7 +37554,7 @@
    "cluster": "735105e98cd8446b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.3,
+   "hot": 41.08,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T21:20:39Z",
    "relevant": true,
@@ -40822,6 +40822,42 @@
    "score2": 65,
    "model2": "Qwen3.8-27B",
    "applied": false
+  },
+  "7e323fa470e1e3cb": {
+   "id": "7e323fa470e1e3cb",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tTUZxdXpqdW93TEUtRGM1dnhXM1ljZS00ckx0bl9GNkI2VU8yb25KUDEwMklFYkFFRWVzR0ZvVU5SZnBkWjZWTEU5Z3pJRGhUQkhxOGZYMEdCSVU?oc=5",
+   "title": "端到端real2sim：基于大模型的机器人仿真迁移技术实践 - Baidu AI Cloud",
+   "text": "端到端real2sim：基于大模型的机器人仿真迁移技术实践 Baidu AI Cloud",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-29T17:05:10Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 68,
+   "kw_terms": [
+    "仿真",
+    "ai",
+    "大模型"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-30T09:59:19Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 68,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "7e323fa470e1e3cb",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 53.27
   },
   "7e4320adea834c32": {
    "id": "7e4320adea834c32",
@@ -47256,7 +47292,7 @@
    "cluster": "90b4ded0e7e6c0c8",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 54.35
+   "hot": 54.06
   },
   "90d59ad88cb08ab4": {
    "id": "90d59ad88cb08ab4",
@@ -49764,7 +49800,7 @@
    "cluster": "968c33df838abe96",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.64
+   "hot": 41.42
   },
   "96b25153a090759e": {
    "id": "96b25153a090759e",
@@ -49832,7 +49868,7 @@
    "cluster": "96b25153a090759e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.97,
+   "hot": 11.91,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-25T14:54:13Z",
    "relevant": true,
@@ -56507,7 +56543,7 @@
    "cluster": "a6183a682e405ab3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 47.26,
+   "hot": 47.01,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-30T01:57:55Z",
    "relevant": true,
@@ -56936,7 +56972,7 @@
    "cluster": "a6f609fd111d5c81",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 14.94,
+   "hot": 14.86,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T19:28:47Z",
    "relevant": true,
@@ -72228,7 +72264,7 @@
    "cluster": "d4921deda4c33a31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.89,
+   "hot": 23.76,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-27T18:57:23Z",
    "relevant": true,
@@ -72531,7 +72567,7 @@
    "cluster": "d4bb77232011b297",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.14
+   "hot": 45.89
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -78268,7 +78304,7 @@
    "cluster": "e42e8ac2825a61e3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 23.26,
+   "hot": 23.13,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T21:20:39Z",
    "relevant": true,
@@ -81470,7 +81506,7 @@
    "cluster": "edc4d1b408613fc4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.49,
+   "hot": 11.43,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T01:20:47Z",
    "relevant": true,
@@ -86279,7 +86315,7 @@
    "cluster": "f9556eda208998f1",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 34.84
+   "hot": 34.65
   },
   "f988f482280581b0": {
    "id": "f988f482280581b0",
@@ -86347,7 +86383,7 @@
    "cluster": "f988f482280581b0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 11.37,
+   "hot": 11.31,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T04:43:39Z",
    "relevant": true,
@@ -87621,7 +87657,7 @@
    "cluster": "fd8a629037f3171b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 56.13
+   "hot": 55.83
   },
   "fdc27a58a50de826": {
    "id": "fdc27a58a50de826",

@@ -4,15 +4,15 @@
   "tagline": "收集用 AI 智能体做沙盘推演、仿真与模拟的学术论文、落地应用、商业、游戏和平台动态，学术与应用优先。",
   "timezone_offset_hours": 8
  },
- "generated": "2026-12-30T09:36:51Z",
+ "generated": "2026-12-30T09:59:19Z",
  "counts": {
   "academic": 980,
   "game": 2,
-  "application": 240,
+  "application": 241,
   "platform": 12,
   "business": 20
  },
- "total": 1052,
+ "total": 1053,
  "reads": 1041,
  "research": 18,
  "ai_items": 1043,
@@ -375,7 +375,7 @@
    "items": 12,
    "home": "",
    "query": "large language model agent-based simulation",
-   "ok": true
+   "ok": false
   },
   {
    "id": "openalex-generative-agents",
@@ -387,7 +387,7 @@
    "items": 9,
    "home": "",
    "query": "generative agents social simulation",
-   "ok": false
+   "ok": true
   },
   {
    "id": "openalex-wargame-llm",
@@ -399,7 +399,7 @@
    "items": 17,
    "home": "",
    "query": "wargaming artificial intelligence large language model",
-   "ok": true
+   "ok": false
   },
   {
    "id": "hn-agent-simulation",
@@ -552,7 +552,7 @@
    "group": "application",
    "tier": "T2",
    "enabled": true,
-   "items": 11,
+   "items": 12,
    "home": "https://news.google.com/rss/search?q=%28%E6%99%BA%E8%83%BD%E4%BD%93+OR+%E5%A4%A7%E6%A8%A1%E5%9E%8B%29+%28%E4%BB%BF%E7%9C%9F+OR+%E6%B2%99%E7%9B%98%E6%8E%A8%E6%BC%94+OR+%E6%83%85%E6%99%AF%E6%8E%A8%E6%BC%94+OR+%E6%A8%A1%E6%8B%9F%E6%BC%94%E7%BB%83%29+when%3A14d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
    "query": "",
    "ok": true
@@ -807,7 +807,7 @@
    "items": 0,
    "home": "http://www.gamelook.com.cn/feed",
    "query": "",
-   "ok": false
+   "ok": true
   },
   {
    "id": "rss-inworld",
@@ -895,15 +895,15 @@
   }
  ],
  "last_run": {
-  "at": "2026-12-30T09:36:51Z",
+  "at": "2026-12-30T09:59:19Z",
   "llm": false,
   "spent_run": 0.0
  },
  "funnel": {
   "sources": 73,
-  "collected_7d": 1001,
-  "kept_7d": 118,
-  "selected_7d": 29,
+  "collected_7d": 1019,
+  "kept_7d": 119,
+  "selected_7d": 30,
   "digests_7d": 8
  }
 }
