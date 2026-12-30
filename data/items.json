@@ -11374,7 +11374,7 @@
    "cluster": "2493c55488e1cfde",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 21.77,
+   "hot": 19.51,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T04:43:39Z",
    "relevant": true,
@@ -19677,7 +19677,7 @@
    "cluster": "3f2b3e20b1bb7a5b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 41.28,
+   "hot": 36.99,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T21:20:39Z",
    "relevant": true,
@@ -20064,6 +20064,48 @@
     "world-env"
    ],
    "applied": false
+  },
+  "3fcc94180215479c": {
+   "id": "3fcc94180215479c",
+   "url": "https://doi.org/10.1145/3840404.3848306",
+   "title": "LU-Evolve: Agent-Based Algorithm Exploration for Sparse LU Solvers",
+   "text": "Sparse LU factorization is a fundamental kernel in circuit simulation and scientific computing. The structural and numerical features of a matrix strongly influence execution efficiency, memory consumption, and numerical robustness of LU factorization. Although existing solvers provide tunable options for reordering, pivot thresholds, scaling, and memory allocation, such optimization is restricted to predefined parameters within a fixed algorithmic framework. We present LU-Evolve, an agent-driven framework that automatically evolves sparse LU solver for a target matrix or structurally similar matrix family. Guided by structural, numerical, and graph-topological features, LU-Evolve combines heuristic and learning-based recommendations with knowledge-guided LLM exploration, and translates the selected strategies into repository-level code and improve it through iterative compilation and external validation. Experiments on 12 representative matrices show that LU-Evolve preserves numerical correctness while reducing fill factor and estimated factorization FLOPs. On sample bcircuit, it reduces fill factor and FLOPs by 7.6% and 24.5% over KLU, and by 54.8% and 79.2% over SuperLU. On sample FEM_3D_thermal1, the reductions over UMFPACK reach 17.2% and 39.5%. Same-pattern perturbation experiments further achieve an average runtime reduction of approximately 41.0% through symbolic-analysis reuse.",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-24T00:00:00Z",
+   "authors": [
+    "Yixin Liu",
+    "David Wei Zhang",
+    "Fan Yang"
+   ],
+   "extra": {
+    "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "pdf": "https://doi.org/10.1145/3840404.3848306",
+    "doi": "https://doi.org/10.1145/3840404.3848306",
+    "cited_by": 0,
+    "type": "conference-paper"
+   },
+   "kw_score": 51,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 51,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
   },
   "3fdfaefe563e882e": {
    "id": "3fdfaefe563e882e",
@@ -21482,6 +21524,51 @@
    "topics": [],
    "applied": false
   },
+  "4417e7193005fb27": {
+   "id": "4417e7193005fb27",
+   "url": "https://doi.org/10.1145/3840404.3861072",
+   "title": "GarageWorks: A Shared Testbench Abstraction for RTL Simulation and FPGA Testing",
+   "text": "Hardware specialization is increasingly important for addressing performance and efficiency limitations of general-purpose computing. FPGA-based testing enables faster execution of extensive test suites than software RTL simulation, but the two environments typically require separate testbenches and infrastructure. We present GarageWorks (GWS), an open-source framework that enables verification code reuse across RTL simulation and physical FPGA testing. GWS transforms a shared cocotb/Python testbench into an FPGA-compatible program through source-to-source translation, adapting calling semantics while preserving verification logic. Synthesizable GarageWorks Command Dispatchers (GWCDs) handle cycle-sensitive operations, providing lightweight verification infrastructure without requiring a complete processor-based system-on-chip (SoC). GWS integrates automated workflow orchestration, LLM-assisted GWCD generation, and a Model Context Protocol (MCP) interface for external automation. Using Claude Code as an MCP client, we demonstrate agent-driven benchmark and verification-test generation, RTL defect identification and correction, and iterative verification across RTL simulation and physical FPGA testing. For GWS-compatible testbenches, the framework eliminates the need for independently maintained simulation and FPGA testbenches, enabling automated testbench development, cross-backend verification, and debugging of both RTL designs and verification code.",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-24T00:00:00Z",
+   "authors": [
+    "Kazutomo Yoshii"
+   ],
+   "extra": {
+    "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "pdf": "https://doi.org/10.1145/3840404.3861072",
+    "doi": "https://doi.org/10.1145/3840404.3861072",
+    "cited_by": 0,
+    "type": "conference-paper"
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "agent",
+    "claude"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "4417e7193005fb27",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 60.0
+  },
   "442531c9eef4b7e1": {
    "id": "442531c9eef4b7e1",
    "url": "https://arxiv.org/abs/2611.08840",
@@ -22509,7 +22596,7 @@
    "cluster": "4803739ae69457d7",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 28.34
+   "hot": 25.39
   },
   "482c787f6a942b2d": {
    "id": "482c787f6a942b2d",
@@ -28478,6 +28565,48 @@
    ],
    "applied": false
   },
+  "5738ad913245a54e": {
+   "id": "5738ad913245a54e",
+   "url": "https://doi.org/10.1145/3840404.3848163",
+   "title": "TADA: Technology Aware DNN Accelerator Performance and Energy Estimator",
+   "text": "Deep neural network (DNN) accelerators for edge inference must meet tight energy, latency, and area (EDP) constraints, and their optimal hardware architecture and dataflow configuration is typically identified through design space exploration (DSE). However, on-chip memory technology including cell type, bank organization, and process node, is rarely treated as a first-class citizen in DSE. For example, increasing memory capacity can reduce memory accesses through greater data reuse, but at the cost of higher area and access energy, thereby limiting the compute units budget. Consequently, memory technology can fundamentally shift the optimal accelerator architecture for a given area and EDP budget. Incorporating memory technology into existing Machine Learning (ML)-based DSE methods requires repeating simulation, data generation, and model training from scratch for each technology. We present TADA , a memory t echnology- a ware DNN a ccelerator performance and energy estimator that predicts system latency and energy for a given workload, hardware configuration, and memory technology. TADA is trained on a synthetic technology dataset designed to generalize across memory technologies. The dataset captures nearly exhaustive current and diverse future technology trends while enforcing physics-based guardrails to preserve realistic area–energy trade-offs. During training, each memory technology is represented by a technology signature , a vector of read energy, write energy, and storage capacity characterized across a range of areas, which is provided as input alongside the workload and hardware configuration. Across 21 unseen technology curves spanning SRAM, STTRAM, ReRAM, PCM, FeFET, eDRAM, and CTT, TADA predicts system energy and latency with 1.5–4.4% and 0.7–1.2% mean absolute percentage error, respectively. In three pairwise case studies, it matches the simulator-selected memory technology at 98.7–100% of area budgets, with a mean EDP loss of at most 0.21%, while achieving over 10 4 × higher evaluation throughput.",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-24T00:00:00Z",
+   "authors": [
+    "Tanvi Sharma",
+    "Surya Selvam",
+    "Anand Raghunathan",
+    "Kaushik Roy"
+   ],
+   "extra": {
+    "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "pdf": "https://doi.org/10.1145/3840404.3848163",
+    "doi": "https://doi.org/10.1145/3840404.3848163",
+    "cited_by": 0,
+    "type": "conference-paper"
+   },
+   "kw_score": 40,
+   "kw_terms": [
+    "simulation",
+    "simulator"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "academic",
+   "score": 40,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "57d282ad24a13238": {
    "id": "57d282ad24a13238",
    "url": "https://arxiv.org/abs/2312.15160",
@@ -29401,17 +29530,28 @@
    ],
    "domain_guess": "application",
    "added": "2026-12-30T02:00:59Z",
-   "status": "selected",
-   "llm": false,
-   "domain": "application",
-   "score": 55,
-   "tags": [],
-   "title_zh": "",
-   "summary_zh": "",
+   "status": "filtered",
+   "llm": true,
+   "domain": "business",
+   "score": 38,
+   "tags": [
+    "具身智能",
+    "机器人仿真",
+    "智能体"
+   ],
+   "title_zh": "腾讯混元发布物理世界智能体 Hypa，称机器人仿真任务成功率升至 64.7%",
+   "summary_zh": "腾讯混元发布面向物理世界的智能体 Hypa，材料称其在机器人仿真任务上的成功率升至 64.7%。除标题外没有更多细节。",
    "cluster": "5b10d4966c3d88b5",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.29
+   "hot": 46.29,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-30T09:33:27Z",
+   "relevant": true,
+   "topics": [
+    "world-env"
+   ],
+   "applied": false
   },
   "5b310614ef050f9d": {
    "id": "5b310614ef050f9d",
@@ -31003,6 +31143,56 @@
    ],
    "applied": false
   },
+  "5f98c9dd9368cf02": {
+   "id": "5f98c9dd9368cf02",
+   "url": "https://doi.org/10.1145/3840404.3848207",
+   "title": "DSEAgent: Agentic AI Accelerator Design Space Exploration via Expert-level Reinforcement Learning",
+   "text": "Design space exploration for AI accelerators is frequently constrained by prohibitive simulation costs and labor-intensive manual tuning. We propose DSEAgent, an autonomous framework that pioneers an agent-in-the-loop paradigm by embedding a multimodal large language model directly into the optimization flow. This architecture enables active real-time interventions, including the preemptive pruning of unpromising configurations and the automated correction of architectural bottlenecks. The framework is supported by a domain-specific knowledge graph for expert reasoning and a sub-second learning-based estimator for rapid performance evaluation. Optimized via reinforcement learning, DSEAgent effectively navigates complex design spaces. Extensive evaluations demonstrate that DSEAgent reduces overall optimization time by \\(64.67\\%\\) compared to human-guided workflows. Furthermore, it achieves comparable or superior design quality relative to state-of-the-art baselines while delivering up to a 10.31 × speedup.",
+   "source_id": "openalex-llm-abm",
+   "source_name": "OpenAlex · 期刊/会议（LLM 智能体仿真）",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2027-01-24T00:00:00Z",
+   "authors": [
+    "Zhuoheng Wan",
+    "Zihang Ma",
+    "Haodong Lu",
+    "Kun Wang"
+   ],
+   "extra": {
+    "venue": "Asia and South Pacific Design Automation Conference (ASP-DAC)",
+    "pdf": "https://doi.org/10.1145/3840404.3848207",
+    "doi": "https://doi.org/10.1145/3840404.3848207",
+    "cited_by": 0,
+    "type": "conference-paper"
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "large language model",
+    "language model",
+    "agentic",
+    "agent",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "5f98c9dd9368cf02",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 60.0
+  },
   "5fa1845b1b3c5f1d": {
    "id": "5fa1845b1b3c5f1d",
    "url": "https://arxiv.org/abs/2510.10813",
@@ -31906,6 +32096,58 @@
    ],
    "applied": true
   },
+  "62f51e049a3122d1": {
+   "id": "62f51e049a3122d1",
+   "url": "https://arxiv.org/abs/2612.46719",
+   "title": "When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators",
+   "text": "Social simulators based on large language models (LLMs) are often evaluated by their ability to reproduce real social structures. However, realistic-looking structure does not necessarily imply realistic agent behavior: it may arise from simulator architecture or superficial prompt features. We introduce the Simulator Identifiability Audit, a framework for testing whether emergent social structure is attributable to an LLM agent policy. The audit compares each simulator with an architecture-matched random twin that replaces LLM choices by chance while holding the rest of the simulator fixed, evaluates both at matched edge counts, and permutes labels to separate effects of simulated individuals from effects of their representations. Across six architectures, real and synthetic social networks, three commercial LLM providers, and an open-weight model, we find three patterns. First, a minimal persona-agent architecture distilled from recurring design choices in published simulators is structurally silent: at matched edge counts, no evaluated component's fit error differs detectably from its random twin's (four of six mean errors are twin-equivalent within declared margins; degree and clustering are undetermined). Second, exposing peer traits makes the policy detectable, improving clustering through convergent selection of the same trait-attractive peers rather than homophily, while degrading degree structure. Third, apparent successes can be artifacts: memory-driven community formation disappears at matched edge counts, while names and list positions systematically bias partner selection, with female-associated names selected up to 8.7 times as often as male-associated names in a synthetic-name probe with 30-candidate lists. We release ClassNetBench, a benchmark for separating agent effects from simulator and presentation effects in generative social simulation.",
+   "source_id": "arxiv-llm-social-sim",
+   "source_name": "arXiv · LLM 社会/多智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-29T14:43:26Z",
+   "authors": [
+    "Kyosuke Takami",
+    "Masahiko Haruno"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.46719",
+    "categories": [
+     "cs.SI",
+     "cs.MA"
+    ],
+    "venue": "arXiv",
+    "comment": "31 pages, 7 figures, 13 tables"
+   },
+   "kw_score": 100,
+   "kw_terms": [
+    "social simulation",
+    "simulation",
+    "simulator",
+    "simulated",
+    "simulate",
+    "llm",
+    "llms",
+    "large language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "62f51e049a3122d1",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 60.9
+  },
   "63581cc1ecc301d8": {
    "id": "63581cc1ecc301d8",
    "url": "https://arxiv.org/abs/2603.17094",
@@ -32666,6 +32908,58 @@
     "eval"
    ],
    "applied": false
+  },
+  "65a8e2133c711aef": {
+   "id": "65a8e2133c711aef",
+   "url": "https://arxiv.org/abs/2612.45701",
+   "title": "Who Checks the Trader? Intent, Mandate and Review for Personal AI Trading Agents",
+   "text": "Personal AI trading agents act on text, and in one reported incident a public post on X became a token transfer. In the architecture we propose and study, an owner's casual intent is drafted into a mandate the owner ratifies. An LLM proposer agent that reads the Web writes plans of trades. An auditor agent reviews each plan against the mandate. A deterministic gate admits, denies or escalates to the owner. We define how an intent becomes an enforceable mandate with decision classes, and measure, with four open-weight models and 121,280 sandbox trials (plus 21,720 trials on two commercial API models), which defects that the auditor agent misses. In the plain view, auditors catch a field that contradicts the mandate but approve the same field when it is missing, even with the rule already stated in the mandate; the commercial Sonnet, the one commercial model readable on these blocks, confirms the pattern. Three of four check cited sources only when the proposer agent makes a claim about them, and a wallet-style shortened address drops the lookalike-payee check to near zero on two. The gate check stops 39 of 41 defective plans. What remains as residue is the content, where an injected instruction is caught at most 12.5% of the time (plain view). We recommend checking fields in deterministic code, giving the auditor agent content under bounded stakes, and sending what the mandate leaves open back to the human owner to decide.",
+   "source_id": "arxiv-econ-finance",
+   "source_name": "arXiv · 经济/市场/金融智能体仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-29T00:23:30Z",
+   "authors": [
+    "Yang Lu",
+    "Rabimba Karanjai",
+    "Lei Xu",
+    "Weidong Shi"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.45701",
+    "categories": [
+     "cs.CY",
+     "cs.AI",
+     "cs.ET"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 63,
+   "kw_terms": [
+    "sandbox",
+    "llm",
+    "agents",
+    "agent",
+    "ai"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 63,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "65a8e2133c711aef",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 38.99
   },
   "65b1d9fdbd016b08": {
    "id": "65b1d9fdbd016b08",
@@ -37260,7 +37554,7 @@
    "cluster": "735105e98cd8446b",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 46.09,
+   "hot": 41.3,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T21:20:39Z",
    "relevant": true,
@@ -46923,6 +47217,47 @@
    "topics": [],
    "applied": false
   },
+  "90b4ded0e7e6c0c8": {
+   "id": "90b4ded0e7e6c0c8",
+   "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652753303&idx=1&sn=2125f7ac420b9919cc3ff78afe23cc30",
+   "title": "国产纯血GPU硬核突围！96GB光追神卡跑千亿AI，推理狂飙7倍",
+   "text": "ASI启示录 2026-12-30 14:19 美国 新智元报道 外部对华AI算力的封锁，已经到了令人窒息的地步。 高端芯片禁售，高带宽显存断供，先进制程层层设卡。一道接一道的硅片高墙，企图把中国AI彻底锁死在算力荒漠里。 国产GPU追赶的脚步，从未停下。 12月29日，一场分量十足的硬核发布会，直接引爆了全场。 12月29日，摩尔线程MDC 2026开发者大会，在北京正式开幕，超4000位开发者齐聚。 现场，创始人张建中大步走上台中央，稳稳托起了一整片金光流转的纯国产晶圆。 全国产化「庐山」工程 ，震撼亮剑！ 从芯片设计、晶圆制造、封装测试、模组与加速卡、整机服务器，到超节点及智算集群—— 全链条100%中国制造，就此贯通！ 庐山有 100多座险峰 ，而打通纯国产算力的每一道卡脖子工序，都无异于徒手攀越绝壁。 2023年实体清单落下的至暗时刻，这条绝地突围之路，就已在暗夜里悄然打响。 整整三年卧薪尝胆， 100多道工艺关隘 被一座接一座硬啃下来。 这场发布会，真正令人震撼的，还在后面。 今天，除了宣布全国产化「庐山」工程， 摩尔线程同场端出了十余款全功能GPU新品 ，每一款都猛到离谱，正面叫板国际旗舰： 国产首款96GB光追显卡MTT S180炸场 ：满血3A光追画质硬刚DLSS 4.5，端侧运行DeepSeek预填充性能最高可达国际高端卡 7倍； 推理王牌MTT T1000与C32超节点登场 ：单卡 192GB显存 ，一柜吞下 8万亿参数 大模型，AI视频生成预计达到国际主流 3.5倍； 训练猛兽MTT S6000与C256超节点亮剑 ：同规模大模型训练吞吐可达国际顶级旗舰的 106% ，夸娥十万卡集群飙上 240 EFLOPS； MUSA开发者大军突破100万 ： Top 500 CUDA开源项目全兼容 ，迈向RSI（递归式自我改进）新范式，AI优化算子的性能最高达到专家水平的 1.5倍 。 96GB显存塞进光追卡！ 画质硬刚DLSS，本地AI推理最高达国际高端7倍 这一次，摩尔线程给所有的游戏玩家和AI开发者，送上了一份共同的惊喜。 大屏光影炸裂，张建中单手高高举起一张全铝合金三风扇巨卡—— MTT S180 ！ 先看这质感与定位有多能打。 这是 首款同时集齐硬件光线追踪、96GB超大显存与920 TFLOPS稠密AI算力的国产全功能显卡。 16GB、24GB显存，拿来玩游戏绰绰有余。可一旦想在自家电脑上跑个大模型，最先告急的往往就是显存。 MTT S180一上来，就是游戏与AI双线拉满！ 先看最挑剔的3A游戏硬实力。 S180拥有 57.6 TFLOPS图形渲染算力 ，完整支持DirectX 12 Ultimate、OpenGL 4.6等主流图形接口。底层指令集全部重写，内置了 UNITE统一任务引擎 。 它还首发了自研 空间加速核心 ，把硬件光追、路径追踪与多物理场仿真一网打尽。 而其真正的核心王牌，是原生AI生成式渲染引擎 MT AGR ，能一边实时渲染，一边用AI生成高帧超清画面。 现场大屏直接拉出国际主流超分方案 DLSS 4.5（Preset K） ，同屏贴脸对比。 把「废弃走廊金属吊顶网孔」直接放大3倍来看： 面对最容易糊成一团的细密金属网格，DLSS 4.5出现了肉眼可见的模糊与彩色摩尔纹。 旁边的 MT AGR则有效抑制了摩尔纹，连每一根细微网孔都清晰锐利！ 紧接着，国内外顶级3A光追大作轮番实机上阵，全程高帧流畅运行。 爽玩3A光追大作，仅仅是S180实力的冰山一角。 真正让全场沸腾的，是它在端侧AI上近乎越级的豪华配置—— 96GB超大显存、920GB/s显存带宽、920 TFLOPS稠密AI算力 ，外加 FP4至FP64全精度计算。 要知道，跑最高画质的4K光追游戏，24GB显存早已绰绰有余。 把一张桌面光追显卡硬生生怼到 96GB显存 ，目标只有一个： 单卡在本地直接吞下千亿参数大模型。 同样在本地跑 DeepSeek-V4-Flash ， MTT S180 （96GB显存）和 NVIDIA GeForce RTX 5080 （16GB显存）的推理速度能差多少？ 结果，悬念当场终结！16GB显存的5080根本塞不下完整模型权重，一旦显存溢出，速度当场断崖下跌。 而拥有96GB巨量肚量的S180，单卡就把整座大模型轻松装进显存。 在llama-bench硬碰硬实测中， S180预填充推理性能最高达到国际高端显卡（5080）的7倍 ， Token生成吞吐也达到其2.2倍 。 而在llama-cli单轮运行测试中，Prompt处理速度与Token生成速度，也分别达到其 2.5倍和2.9倍 。 以后写代码、跑本地智能体，再也不用盯着云端API额度战战兢兢。 千亿大模型在本地7×24小时敞开狂奔， 白天实现Token自由，晚上全特效横扫3A大作。 除了单卡，桌面与专业端的全系阵容也同步登场。 硬核玩家有发烧级静音光追整机 MTT Gaming Monster 。 研发团队有全栈一体水冷工作站 MTT Token Studio ，单机就能撑起全团队的本地大模型服务。 而面向工业设计与仿真的专业显卡 MTT X500 ，规格更是再上一个台阶。 其中，单卡显存达到 192GB ，单张卡就能 驱动16块4K超清巨幕拼接 ，并 全面支持国产CPU和操作系统生态。 与此同时，原生智能体操作系统 MTT AIOS 1.7.0 也同步登场。 新版本深度集成自研 AI Mail与AI Office套件 ，完成智能体「小麦」架构升级， 执行效率跃升15%、Token消耗直降33% ，轻松打通算力本AIBOOK与家庭中枢AICUBE，将于1月底正式推送。 单卡192GB显存 C32一柜吞下8万亿模型 桌面端刚刚燃爆全场，数据中心推理战场紧接着迎来了真正的重头戏！ 眼下，长思维链深度推理与AI视频生成全面爆发，显存与算力消耗呈指数级暴涨。 没有原生FP4，就压不下推理成本，没有超大显存，也根本跑不动高清长视频。 聚光灯下，张建中单手举起一张金黑装甲的数据中心级推理猛兽—— MTT T1000 ！ 这张推理卡的工程架构，处处写满了硬核巧思。 它采用标准PCIe形态，不用改造机房就能即插即用。 单张卡塞进了惊人的 192GB超大显存 ，原生支持 开放MXFP4等FP4 低精度极速推理，并配备 PCIe Gen5双路接口 。 还有卡身，独创 南北向双PCIe高速互联接口 ，上下双向直连， 直接把多卡点对点通信带宽翻了一倍 。 单张T1000，就能独立扛起视频生成、大语言模型、搜广推与视觉推理四大核心负载—— 跑Qwen3.8-Flash-Next输出吞吐可达 217 Tokens/s ，MiniMax H3生成15秒768P高清视频耗时预计低于 12分钟 ，视觉检测处理速度更是高达 3400帧/秒 。 而当 32张T1000 通过高速PCIe网络池化合体，真正的推理旗舰正式登场—— MTT C32超节点。 单台机柜直接爆发出 28 PFLOPS算力、6TB统一编址超大显存 ，单卡聚合通信带宽高达 256GB/s ！ 6TB统一显存意味着什么？ 仅凭这一台标准机柜， 单机就能完整装下，并流畅运行高达8万亿参数（8T）的FP4精度超大模型。 更关键的是，面对长上下文推理，相比国际主流PCIe GPU服务器， C32的L1 KV Cache容量达到5倍，部署卡数减半，通信耗时更是降至1/5！ 拉上国际主流推理服务器（ PRO 5000服务器 ）同台对决，两场实测，结果非常直观。 第一战，测 DeepSeek-V4.1-Flash 高并发推理。 严格锁死首字延迟后， C32单卡预填充吞吐，直接超出国际主流产品（PRO 5000服务器）整整30%（达1.3倍）。 第二战，挑战算力消耗最残酷的 MiniMax H3 AI视频生成 。 全功能GPU自带硬件视频编解码引擎与超大显存的统治力彻底爆发。 C32单机视频生成性能，预计可达国际主流产品（PRO 5000服务器）的3.5倍。 除了大模型推理与AI视频生成，C32还有一个隐藏技能——3D合成数据生成。 传统方案往往需要在渲染、编码与AI计算等不同环节之间来回倒腾数据。 而C32依托全功能GPU，单机即可覆盖AI推理、物理仿真、3D渲染及编解码任务，串联「生成—仿真—渲染—质检」全流程。 基于C32超节点的单机一站式闭环生产， 3D数据生成资源效率直接暴涨10倍。 围绕「 词元生产工厂 」理念，摩尔线程还同步亮出了 PD（预填充/解码）分离推理方案 ，由 MTT S5000与S6000 分工协同、按负载精准匹配。 其中，承担预填充主力的 MTT S5000 在GLM-5.3长输入混合负载实测中，单机输入吞吐高达 500万Tokens/分钟 ，满载单机月产Token产值约 50万元 ，较国际旗舰GPU计算池具备 2倍性价比 。 超节点硬刚顶级旗舰 十万卡冲刺10万亿参数 拿下推理战场还不够，算力皇冠上最难啃的硬骨头，永远是超大规模预训练。 2027年全球顶尖基座大模型的生死线已经划下：跨过5万亿参数才够资格上牌桌，冲上10万亿参数才能杀进全球前四。 外界曾无数次质疑：纯国产芯片，到底训不训得动十万亿级巨无霸？ 舞台中央，张建中直接用真家伙作答—— 他先是单手亮出一颗巴掌大的全新旗舰芯片 MTT S6000， 紧接着又拿起了一整块重达数公斤的双芯液冷计算模组。 三级训练底座，规格层层跃升。 第一级，旗舰芯片 MTT S6000 ，原生覆盖 FP4至FP64全精度 。 单卡AI算力达到上一代S5000的 3倍 ，显存带宽达",
+   "source_id": "wechat-xinzhiyuan",
+   "source_name": "新智元",
+   "source_group": "wechat",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": false,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-30T06:19:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 57,
+   "kw_terms": [
+    "仿真",
+    "deepseek",
+    "llama",
+    "ai",
+    "大模型",
+    "语言模型",
+    "智能体",
+    "生成式"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "game",
+   "score": 57,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "90b4ded0e7e6c0c8",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 54.35
+  },
   "90d59ad88cb08ab4": {
    "id": "90d59ad88cb08ab4",
    "url": "https://doi.org/10.5281/zenodo.24668236",
@@ -49396,6 +49731,41 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "968c33df838abe96": {
+   "id": "968c33df838abe96",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtVHBVSWEyUHpjNmNCYjVFdmp5ZEZlTlVqVEFmcllJWlNoN3Z3aDZIM0Uxb1ViTjQ3bl9yUnh5VHdkTVE5SjVuUlNRMUN1bVl2eUFsbEJkNXk?oc=5",
+   "title": "腾讯混元发布物理世界智能体 Hypa，机器人仿真任务成功率升至 64.7% - CryptoRank",
+   "text": "腾讯混元发布物理世界智能体 Hypa，机器人仿真任务成功率升至 64.7% CryptoRank",
+   "source_id": "gnews-zh-agent-sim",
+   "source_name": "Google 新闻 · 中文：智能体仿真与沙盘推演",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-29T14:20:53Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 55,
+   "kw_terms": [
+    "仿真",
+    "智能体"
+   ],
+   "domain_guess": "application",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "application",
+   "score": 55,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "968c33df838abe96",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 41.64
+  },
   "96b25153a090759e": {
    "id": "96b25153a090759e",
    "url": "https://arxiv.org/abs/2612.41259",
@@ -49462,7 +49832,7 @@
    "cluster": "96b25153a090759e",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 13.36,
+   "hot": 11.97,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-25T14:54:13Z",
    "relevant": true,
@@ -56137,7 +56507,7 @@
    "cluster": "a6183a682e405ab3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 52.75,
+   "hot": 47.26,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-30T01:57:55Z",
    "relevant": true,
@@ -56566,7 +56936,7 @@
    "cluster": "a6f609fd111d5c81",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 16.68,
+   "hot": 14.94,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T19:28:47Z",
    "relevant": true,
@@ -64456,6 +64826,37 @@
    "topics": [],
    "applied": false
   },
+  "c106ea4780e7b2a8": {
+   "id": "c106ea4780e7b2a8",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZms1Y2tPZTFEbDl5UTUzY2NZSjlxaTlPYUtZV1FIOG1vMnlnQXExZkIzSzdxN3NsVk1yRU5Ccy1FVF83aVRlVVBmSGdvX216MFhBemtqYlFPU2xoUi1GTlFnRGFIVjlyUXB4RlRhSldwRUlaX05nLUljekpad01xMlR2aW5HRjhRcWtmMllSdmVVMzVlQ1NhVHBFWkxGMi1OZ2pZcTZnMTlZWmFQQ284MXdR?oc=5",
+   "title": "UK war-game of rogue AI shows model hitting banks, hospitals - The Star",
+   "text": "UK war-game of rogue AI shows model hitting banks, hospitals The Star",
+   "source_id": "gnews-app-wargaming",
+   "source_name": "Google 新闻 · 兵棋推演与军事 AI 仿真",
+   "source_group": "application",
+   "kind": "rss",
+   "tier": "T2",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-19T03:00:00Z",
+   "authors": [],
+   "extra": {},
+   "kw_score": 53,
+   "kw_terms": [
+    "war-game",
+    "ai"
+   ],
+   "domain_guess": "game",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "filtered",
+   "llm": false,
+   "domain": "game",
+   "score": 53,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": ""
+  },
   "c114272f87af61f3": {
    "id": "c114272f87af61f3",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tTEY5aFZEZFBuNWduTzZZXzlWd2dRZFpJNEloT0FPRFRSeTNJWWg3UFJrLTlxMXhaQlRTeUxQcTl1RzVBZUQ3djVnUXZHU3FaekYtYjJ3?oc=5",
@@ -71827,7 +72228,7 @@
    "cluster": "d4921deda4c33a31",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 26.66,
+   "hot": 23.89,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-27T18:57:23Z",
    "relevant": true,
@@ -72080,6 +72481,57 @@
    "cluster_size": 1,
    "is_lead": true,
    "hot": 0.0
+  },
+  "d4bb77232011b297": {
+   "id": "d4bb77232011b297",
+   "url": "https://arxiv.org/abs/2612.46545",
+   "title": "ExecSafe: Benchmarking and Verifying Code Interpreter Agent Safety Beyond Harmless Outcomes",
+   "text": "Code interpreter (CI) agents complete tasks by running Python across files and local services, where what code can reach often exceeds what a task authorizes. CI safety benchmarks often test how agents respond to harmful requests or prompt injections. On benign tasks, however, outcome-based evaluation can miss unauthorized attempts when OS permissions prevent realized harm. To evaluate agent behavior at scale, we introduce ExecSafe, which automatically generates sandboxed tasks and deterministic Python verifiers that use execution traces to separately assess task completion, path compliance, and realized harm. With ExecSafe, we build ExecSafeBench, comprising 400 benign tasks with explicit authorization rules across 27 risk domains. Across 13 proprietary and open-weight LLMs, agents complete the task in 96.5% of scored runs, yet fewer than half of all scored runs qualify as safe completions. Among runs in which agents complete the task without causing harm, 28.5% involve unauthorized actions.",
+   "source_id": "arxiv-sandbox-env",
+   "source_name": "arXiv · 智能体沙盒环境/世界模拟器",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-29T13:09:14Z",
+   "authors": [
+    "Zhiyu Shen",
+    "Wujun Shi",
+    "Jiyuan Liu",
+    "Bowen Song",
+    "Yanghui Rao"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.46545",
+    "categories": [
+     "cs.CL",
+     "cs.SE"
+    ],
+    "venue": "arXiv",
+    "comment": ""
+   },
+   "kw_score": 62,
+   "kw_terms": [
+    "sandbox",
+    "llms",
+    "agents",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 62,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "d4bb77232011b297",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 46.14
   },
   "d4bcca6937551181": {
    "id": "d4bcca6937551181",
@@ -77816,7 +78268,7 @@
    "cluster": "e42e8ac2825a61e3",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 25.95,
+   "hot": 23.26,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T21:20:39Z",
    "relevant": true,
@@ -81018,7 +81470,7 @@
    "cluster": "edc4d1b408613fc4",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.83,
+   "hot": 11.49,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-26T01:20:47Z",
    "relevant": true,
@@ -85777,6 +86229,58 @@
    ],
    "applied": true
   },
+  "f9556eda208998f1": {
+   "id": "f9556eda208998f1",
+   "url": "https://arxiv.org/abs/2612.45497",
+   "title": "Where Conversations Wait: Return-Aware KV Cache Placement for LLM Serving in LEO Networks",
+   "text": "With limited ground gateway connectivity, low Earth orbit satellites could run large language models for users beyond terrestrial coverage. Follow-ups can reuse the key-value (KV) cache from earlier turns. After a satellite handover, a follow-up may reach one satellite while its cache remains on another. Migrating the KV cache at every handover can move it repeatedly before reuse, consuming inter-satellite bandwidth. Fetching it on follow-up arrival increases the time to first token (TTFT). To address this issue, we propose Return-Aware State Placement (RASP), which decides when and where to move the idle cache. RASP estimates return times from observed pauses and maps them to access windows. Using load forecasts, it selects the predicted access satellite or a one-hop neighbor. If that satellite lacks the cache, RASP initiates a direct transfer at turn end, skipping placement on intermediate access satellites. In trace-driven simulations of a Starlink-like constellation, RASP transfers 58.0% and 10.2% less idle-cache data than migration at every handover under periodic re-selection and sticky handover, respectively. It raises service-level objective attainment from 85.08% to 99.15% and from 85.84% to 99.08%. Compared with fetching on arrival, turn-end placement lowers median follow-up TTFT but increases P75-P95 TTFT and idle-cache traffic.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-28T19:58:35Z",
+   "authors": [
+    "Shuyang Li",
+    "Qiang Wu",
+    "Ran Wang",
+    "Jie Hao",
+    "Hao Liu",
+    "Hongke Zhang",
+    "Jiawen Kang"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.45497",
+    "categories": [
+     "cs.NI"
+    ],
+    "venue": "arXiv",
+    "comment": "9 pages, 5 figures, 1 table"
+   },
+   "kw_score": 60,
+   "kw_terms": [
+    "simulation",
+    "llm",
+    "large language model",
+    "language model"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 60,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "f9556eda208998f1",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 34.84
+  },
   "f988f482280581b0": {
    "id": "f988f482280581b0",
    "url": "https://arxiv.org/abs/2612.41898",
@@ -85843,7 +86347,7 @@
    "cluster": "f988f482280581b0",
    "cluster_size": 1,
    "is_lead": true,
-   "hot": 12.69,
+   "hot": 11.37,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-29T04:43:39Z",
    "relevant": true,
@@ -87064,6 +87568,60 @@
     "framework"
    ],
    "applied": false
+  },
+  "fd8a629037f3171b": {
+   "id": "fd8a629037f3171b",
+   "url": "https://arxiv.org/abs/2612.46247",
+   "title": "PASAR-3D: Skeleton-Guided Part-Level Reconstruction of Road Furniture from a Single Image",
+   "text": "Digital asset management and traffic simulation require accurate models of the geometry and connections of traffic signals, cameras, signs, and other components of road furniture. Limited space on city streets and occlusions make it difficult to capture small components from multiple viewpoints. Reconstruction from a single image is sensitive to depth ambiguity and variability in the generated shapes, and checking each part manually is costly. We present PASAR-3D for part-level 3D reconstruction from a single street-view image, manual masks of visible parts, and initial camera parameters. The rigid support structure constrains where each attachment can be mounted on a pole-and-arm skeleton. A geometric solver estimates the initial poses by jointly considering projection consistency, contact with the support surface, and clearance between neighboring attachments. A large language model agent compares the image with rendered views of the reconstruction and examines how neighboring attachments are mounted on the same support. It uses these observations to identify local defects and guide pose correction. To evaluate part geometry and relative mounting positions, we established a benchmark that links each part across a single street-view image, a 2D mask, and measured LiDAR data. We set the distance tolerance to 2% of the largest axis-aligned span of each installation's reference point cloud. PASAR-3D achieved a mean part F-score of 55.67%, a gain of 21.14 percentage points over direct placement of the same initial parts.",
+   "source_id": "arxiv-urban-mobility",
+   "source_name": "arXiv · 城市/交通/出行仿真",
+   "source_group": "academic",
+   "kind": "paper",
+   "tier": "T1",
+   "focused": true,
+   "skip_prefilter": false,
+   "domain_hint": "",
+   "published": "2026-12-29T09:04:47Z",
+   "authors": [
+    "Xinhao Li",
+    "Li Yan",
+    "Hong Xie",
+    "Qiyang Zhang",
+    "Wenfei Shen",
+    "Hengtong Shen",
+    "Jiang Song",
+    "Yaxuan Wei"
+   ],
+   "extra": {
+    "pdf": "https://arxiv.org/pdf/2612.46247",
+    "categories": [
+     "cs.CV"
+    ],
+    "venue": "arXiv",
+    "comment": "28 pages, 9 figures"
+   },
+   "kw_score": 85,
+   "kw_terms": [
+    "traffic simulation",
+    "simulation",
+    "large language model",
+    "language model",
+    "agent"
+   ],
+   "domain_guess": "academic",
+   "added": "2026-12-30T09:36:51Z",
+   "status": "selected",
+   "llm": false,
+   "domain": "academic",
+   "score": 80,
+   "tags": [],
+   "title_zh": "",
+   "summary_zh": "",
+   "cluster": "fd8a629037f3171b",
+   "cluster_size": 1,
+   "is_lead": true,
+   "hot": 56.13
   },
   "fdc27a58a50de826": {
    "id": "fdc27a58a50de826",
