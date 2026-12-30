@@ -865,31 +865,6 @@
    ],
    "applied": true
   },
-  "0622b6779b2fd008": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:44Z",
-   "domain": "academic",
-   "score": 10,
-   "relevant": false,
-   "title_zh": "A2Optimizer 用性能模拟器替代 GPU 实测，缩短 LLM 服务配置的调优时间",
-   "summary_zh": "论文提出 A2Optimizer，把编码智能体与性能模拟器 A2Sim 结合，让多数服务配置候选在 CPU 上仿真评估，GPU 只用于验证，从而缩短部署达到可用效率所需的时间。",
-   "tags": [
-    "性能仿真",
-    "编码智能体",
-    "LLM 服务",
-    "代理模型"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework",
-    "eval"
-   ],
-   "score1": 52,
-   "score2": 10,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "06473fed28166233": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -1001,6 +976,20 @@
     "eval"
    ],
    "applied": true
+  },
+  "071346d1752bc80b": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-30T23:47:10Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "0754276eefba528c": {
    "llm": true,
@@ -3622,29 +3611,6 @@
     "social-sim",
     "generative-agents"
    ],
-   "applied": false
-  },
-  "213c5287600682ea": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:44Z",
-   "domain": "business",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "西门子将 AI 智能体与基于物理的仿真结合",
-   "summary_zh": "Electronics Weekly 报道西门子把 AI 智能体接入基于物理的仿真流程。材料只有标题，没有说明具体产品、场景或效果。",
-   "tags": [
-    "工业仿真",
-    "AI 智能体",
-    "西门子"
-   ],
-   "status": "filtered",
-   "topics": [
-    "framework"
-   ],
-   "score1": 45,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "21a916e5f77a85a5": {
@@ -9561,30 +9527,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "517ca0c4a00ebf36": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:44Z",
-   "domain": "business",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "物原科技发布物理世界模拟器 TensorOrbit，称 10 秒生成 AI 自主进化训练场",
-   "summary_zh": "物原科技发布物理世界模拟器 TensorOrbit，宣称无需传统仿真器或真机即可生成训练环境，训练完成后可直接部署。材料只有一句产品描述，没有给出验证数据。",
-   "tags": [
-    "世界模型",
-    "具身智能",
-    "训练环境",
-    "产品发布"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 58,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "51a2fe61f1edb6e6": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10972,29 +10914,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "5c84337e49cb3ced": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:44Z",
-   "domain": "business",
-   "score": 15,
-   "relevant": false,
-   "title_zh": "大晓 Mundo 发布可编辑、可交互、可仿真的世界模型",
-   "summary_zh": "大晓推出世界模型 Mundo，强调模型输出可编辑、可交互、可仿真。材料只有标题，没有给出模型规模、评测或应用案例。",
-   "tags": [
-    "世界模型",
-    "可交互仿真",
-    "产品发布"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 50,
-   "score2": 15,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "5c9655c70349b71b": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -11375,20 +11294,6 @@
    "topics": [],
    "applied": false
   },
-  "60038fa7bde5a240": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:37Z",
-   "domain": "academic",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "604461ede6ef08e4": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -11478,20 +11383,6 @@
    "triaged": "2026-12-25T06:27:36Z",
    "domain": "academic",
    "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "616f0082da2dba38": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:37Z",
-   "domain": "academic",
-   "score": 25,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -14364,6 +14255,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "79fb9dccaaca16e0": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-30T23:47:10Z",
+   "domain": "game",
+   "score": 10,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "79fbe3d280f684c6": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -15763,6 +15668,31 @@
     "human-behavior",
     "framework"
    ],
+   "applied": false
+  },
+  "8679e5ecb545bcb0": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-30T23:47:10Z",
+   "domain": "platform",
+   "score": 52,
+   "relevant": true,
+   "title_zh": "project-alice：把 LLM 智能体放进自建世界，用虚假信息做评测",
+   "summary_zh": "GitHub 项目 Perry2004/project-alice 让用户自行搭建世界，把 AI 智能体放进去，环境是真实的、信息是伪造的，标签涵盖 agent-evaluation、ai-safety、microvm、sandbox 与 simulation。仓库描述只有一句话，没有给出智能体数量、评测结果或代码细节。",
+   "tags": [
+    "智能体评测",
+    "沙盒环境",
+    "开源项目",
+    "AI 安全"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env",
+    "eval"
+   ],
+   "score1": 52,
+   "score2": 75,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "8689b4441550dd70": {
@@ -17965,8 +17895,8 @@
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-30T17:46:55Z",
    "domain": "application",
-   "score": 52,
-   "relevant": true,
+   "score": 20,
+   "relevant": false,
    "title_zh": "腾讯混元发布物理世界智能体 Hypa，机器人仿真任务成功率升至 64.7%",
    "summary_zh": "腾讯混元发布了面向物理世界的智能体 Hypa。据新闻标题，该智能体在机器人仿真任务上的成功率达到 64.7%。材料只有标题，未提供方法与验证细节。",
    "tags": [
@@ -17974,10 +17904,13 @@
     "机器人仿真",
     "智能体"
    ],
-   "status": "selected",
+   "status": "filtered",
    "topics": [
     "world-env"
    ],
+   "score1": 52,
+   "score2": 20,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "96b25153a090759e": {
@@ -21262,20 +21195,6 @@
    "topics": [],
    "applied": false
   },
-  "ae5e74739f14e42b": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:44Z",
-   "domain": "business",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "ae5f160a3b7bf44f": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -22694,26 +22613,6 @@
    ],
    "applied": false
   },
-  "b9004acb408adaa5": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:44Z",
-   "domain": "business",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "Ripik.ai 融资 1400 万美元，做工厂 AI、数字孪生与机器人",
-   "summary_zh": "Ripik.ai 获得 1400 万美元融资，用于开发工厂 AI、数字孪生和机器人相关产品。材料只有标题，没有披露技术细节或落地案例。",
-   "tags": [
-    "数字孪生",
-    "工业 AI",
-    "融资"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "applied": false
-  },
   "b90fcc7f8250852e": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -22885,29 +22784,6 @@
    ],
    "score1": 45,
    "score2": 85,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "bb917e2052acefdc": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:44Z",
-   "domain": "business",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "IOH 展示数字孪生与智能体 AI 结合的自主干预方案",
-   "summary_zh": "Total Telecom 报道 IOH 展示数字孪生与智能体 AI 结合的方案，主题为可信的自主干预。材料只有标题，没有具体场景与验证结果。",
-   "tags": [
-    "数字孪生",
-    "智能体",
-    "电信"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 40,
-   "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -23420,7 +23296,7 @@
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-30T17:46:55Z",
    "domain": "application",
-   "score": 58,
+   "score": 56,
    "relevant": true,
    "title_zh": "英国推演失控 AI 场景：模型攻击银行与医院",
    "summary_zh": "据 The Star 报道，英国进行了一场以失控 AI 为情景的兵棋推演，推演结果显示该模型会攻击银行和医院等关键设施。报道原文仅有一句标题，未提供推演细节、参与机构或具体结论。",
@@ -23433,6 +23309,9 @@
    "topics": [
     "wargame"
    ],
+   "score1": 58,
+   "score2": 55,
+   "model2": "Qwen3.8-27B",
    "applied": true
   },
   "c114272f87af61f3": {
@@ -23706,6 +23585,20 @@
     "framework",
     "eval"
    ],
+   "applied": false
+  },
+  "c359153385e9fc3d": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-30T23:47:10Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "c3808aacf816453d": {
@@ -25028,20 +24921,6 @@
    "triaged": "2026-12-18T22:12:01Z",
    "domain": "business",
    "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "cccc886ccd27d113": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:44Z",
-   "domain": "application",
-   "score": 20,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -29687,29 +29566,6 @@
    ],
    "score1": 57,
    "score2": 85,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "efa1bb24d179c009": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-01T02:40:37Z",
-   "domain": "business",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "成立四个月的 TensorWorld 发布物理世界模拟器 TensorOrbit，对标谷歌 Genie 4",
-   "summary_zh": "物原科技今年 7 月成立，一个月内累计融资超 1 亿美元，发布首个模型 TensorOrbit，定位为物理世界模拟器，主打接触与材料形变的物理正确性。报道以机械臂夹取布料的真机与推演画面对比作为演示，未给出量化评测结果。",
-   "tags": [
-    "世界模型",
-    "具身智能",
-    "物理仿真"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 52,
-   "score2": 25,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -66923,11 +66779,11 @@
    "ca29e3bae1447b07"
   ],
   "a6f609fd111d5c81": [
-   "968c33df838abe96",
    "190a44380307393e",
    "bf27d5d9f81b7f18",
    "0599676be458de0d",
-   "973e2c91c7063de9"
+   "973e2c91c7063de9",
+   "3ff3a56836e3598b"
   ],
   "a6fdcc4a5b8eaaa4": [
    "d1b73129d4f16e67",
