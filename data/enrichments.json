@@ -6765,20 +6765,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "3d927833ae6580c9": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-30T02:02:49Z",
-   "domain": "game",
-   "score": 5,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "3d9de61a3afac4d1": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -9320,25 +9306,6 @@
    "score2": 60,
    "model2": "Qwen3.8-27B",
    "applied": false
-  },
-  "501a4d2e1f1528a9": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-29T19:26:55Z",
-   "domain": "application",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "第十二届北京高校兵棋推演大赛在清华大学举办",
-   "summary_zh": "第十二届北京高校兵棋推演大赛在清华大学举办，材料只有标题，没有参赛规模、赛制或是否使用 AI 智能体的信息。",
-   "tags": [
-    "兵棋推演",
-    "高校赛事"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame"
-   ],
-   "applied": true
   },
   "5071f896f798eb83": {
    "llm": true,
@@ -12828,6 +12795,20 @@
    ],
    "applied": false
   },
+  "6dcb883e8d2b7d81": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-30T01:57:55Z",
+   "domain": "platform",
+   "score": 8,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "6ddafee4b82b6024": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -15417,28 +15398,6 @@
     "human-behavior",
     "eval"
    ],
-   "applied": false
-  },
-  "841dd8da2ef4d22e": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-29T19:26:55Z",
-   "domain": "game",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "动视专利拟让 NPC 通过玩家语音聊天学习拟人化反应",
-   "summary_zh": "动视的专利申请描述让游戏 NPC 从玩家语音聊天中学习更拟人化的反应。与同日另一条报道指向同一专利，材料只有标题，没有技术细节。",
-   "tags": [
-    "AI NPC",
-    "游戏专利"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "score1": 45,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "8493d1c006f44666": {
@@ -20254,6 +20213,28 @@
    ],
    "applied": true
   },
+  "a6183a682e405ab3": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-30T01:57:55Z",
+   "domain": "academic",
+   "score": 72,
+   "relevant": true,
+   "title_zh": "18家高校联合发布RoboQuiz1.0：把机器人失败拆成答题、预测与执行三类分开测",
+   "summary_zh": "北大、清华、电子科大等18家高校与科研机构联合发布RoboQuiz1.0基准，设四条赛道分别评测具身智能体、动作条件世界模型、仿真策略和真机策略。首批结果显示，56次问答全对但任务没完成；在63个原动作会失败的决策点上，即便直接给出仿真真实后果也只修好8个；仿真与真机的榜首也不是同一个模型。",
+   "tags": [
+    "具身智能",
+    "仿真评测",
+    "基准",
+    "世界模型"
+   ],
+   "status": "selected",
+   "topics": [
+    "eval",
+    "world-env"
+   ],
+   "applied": false
+  },
   "a690c1c7cb0107d6": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -20370,20 +20351,6 @@
     "generative-agents"
    ],
    "applied": true
-  },
-  "a6f08fdd46fb6199": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-30T02:02:49Z",
-   "domain": "game",
-   "score": 8,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
   },
   "a6f3c45fa068f434": {
    "llm": true,
@@ -23200,6 +23167,20 @@
    "score1": 42,
    "score2": 65,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "c0020b6e0a502402": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-30T01:57:55Z",
+   "domain": "business",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "c00fa1b58bc9d319": {
@@ -27652,20 +27633,6 @@
    "triaged": "2026-12-06T01:48:03Z",
    "domain": "application",
    "score": 5,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "e19717296f7d5392": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-11-29T19:26:55Z",
-   "domain": "business",
-   "score": 15,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -46059,6 +46026,47 @@
    "model": "GLM-5.3",
    "at": "2026-11-19T17:35:08Z"
   },
+  "a6183a682e405ab3": {
+   "title_zh": "18家高校联合发布RoboQuiz1.0：把机器人失败拆成答题、预测与执行三类分开测",
+   "summary_zh": "北大、清华、电子科大等18家高校与科研机构联合发布RoboQuiz1.0基准，设四条赛道分别评测具身智能体、动作条件世界模型、仿真策略和真机策略。首批结果显示，56次问答全对但任务没完成；在63个原动作会失败的决策点上，即便直接给出仿真真实后果也只修好8个；仿真与真机的榜首也不是同一个模型。",
+   "abstract_zh": "RoboQuiz1.0由北京大学、电子科技大学、清华大学、香港大学、新加坡国立大学等18家高校与科研机构联合发布，目的是把机器人失败拆开看清：它是否理解任务、能否预测动作后果、看出问题后能否改对那一步。基准设四条赛道：三条仿真赛道共用600个案例，分别考具身智能体、动作条件世界模型和仿真策略；第四条赛道把策略放到真机上，用69个独立设计的物理案例测试。首批评测了5款具身智能体模型、5个世界模型、8个仿真策略和5个真机策略。仿真案例分布在常规条件、视觉偏移、语义偏移、行为偏移和失败恢复五种条件下，以挂杯任务为例，换桌面光照、换说法、多加一只杯子、从失误中接手，分别考验不同的能力。三条仿真赛道共享任务目标、初始状态和案例编号，但答卷形式不同：智能体调用工具驱动机械臂并回答场景与计划问题，世界模型根据初始画面和给定动作预测后续画面，策略边看边做。\n\n首批结果里有几个明显落差。具身智能体在常规条件下运行600次，其中56次答对了全部适用的感知、理解和规划问题，任务却没完成，34次没有任何进展。以GPT-6.1 Sol为例，在正确指出同一目标的90道配对题里，只有38次把该物体的三维中心定位在2厘米误差内，说明选对物体和抓住物体必须分开检查。规划问答分与执行进度关联最明显。世界模型赛道中，Pelican-Sim以58.3分综合第一，末端位置误差8.17毫米；但在63个原动作会失败的决策点上，不提供未来画面修好5个，五款世界模型的预测分别只修好3至7个，即便直接给出仿真中的真实后果也只修好8个。仿真部署赛道里，Pelican-Unify-2.0-Nano-Preview以25.1分居首；智能体与策略在不同任务上互有胜负，找异类题智能体平均领先32.7个百分点，叠碗题策略领先37.1个百分点。真机赛道上，π₀.₅完成69例中的18例，以26.1%居首，与仿真榜首不是同一个模型。",
+   "why": "它把「会答题、能预测、能执行」放进同一次测试对照，暴露出问答正确不等于任务完成、预测准确不等于控制可用的断层，对做具身智能体和世界模型评测的人是可直接复用的基准与数据资源。",
+   "topics": [
+    "eval",
+    "world-env"
+   ],
+   "resources": [
+    {
+     "type": "benchmark",
+     "name": "RoboQuiz1.0 排行榜",
+     "url": "https://roboquiz.github.io/track-1"
+    },
+    {
+     "type": "project",
+     "name": "RoboQuiz 项目主页",
+     "url": "https://roboquiz.github.io/"
+    },
+    {
+     "type": "code",
+     "name": "RoboQuiz 代码",
+     "url": "https://github.com/roboquiz/roboquiz"
+    },
+    {
+     "type": "data",
+     "name": "RoboQuiz 数据（Hugging Face）",
+     "url": "https://huggingface.co/datasets/roboquiz/roboquiz"
+    },
+    {
+     "type": "data",
+     "name": "RoboQuiz 数据（ModelScope）",
+     "url": "https://modelscope.cn/datasets/roboquiz/roboquiz"
+    }
+   ],
+   "validation": "benchmark",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2026-12-30T01:58:05Z"
+  },
   "a690c1c7cb0107d6": {
    "title_zh": "用“仿真生成”合成 CTI 知识图谱，并证明一致性校验的形式化局限",
    "summary_zh": "作者提出“仿真式生成”范式：语言模型智能体提出意图，确定性裁判依据显式世界模型裁决结果，关系只在事件发生时产生，使一致性成为构造的产物。他们在 STIX 2.1 标准下用三个引擎实现了 CTI 知识图谱合成，并证明了一个警示性结论：凡是结构匹配的随机图能复现的图特征，校验器都无法区分真实一致性。",
@@ -58929,6 +58937,15 @@
    "limits": "材料未说明。",
    "reuse": "可复用的是这套对用户意图、满足标准、出现条件建模的 user simulator 方法，可用于回放录制会话评估新 coding agent。材料未说明是否开源代码或数据。"
   },
+  "a6183a682e405ab3": {
+   "question": "把「机器人做不到」拆开看清：智能体是否理解任务、世界模型能否预测动作后果、控制器能否据预测修正动作、仿真里领先的策略到真机是否还领先。RoboQuiz1.0 用同一批案例对照测试这几种能力。",
+   "setup": "北京大学、电子科技大学、清华大学、香港大学、新加坡国立大学等18家高校与科研机构联合发布。四条赛道：三条仿真赛道共用600个案例，分别测具身智能体（5款）、动作条件世界模型（5个）和仿真策略（8个）；第四条真机赛道用69个独立设计的物理案例测5个真机策略。600个仿真案例分布在常规、视觉偏移、语义偏移、行为偏移、失败恢复五种条件下。",
+   "method": "三条仿真赛道共享任务目标、初始状态和案例编号但答卷形式不同：智能体调用工具驱动机械臂并回答场景与规划问题，世界模型根据初始画面与给定动作预测后续画面，策略边看边做。世界模型预测与仿真参考画面按0.16秒对齐，用冻结的 AnyPos 式位姿估计器读出机械臂末端位姿。世界模型赛道还从154个回合复原200个历史决策点，控制器可看预测画面或仿真真实后果后修改动作，修改后的动作在复原场景中实际执行，以碗是否离开桌面等物理结果核验。",
+   "findings": "智能体赛道：56次答对全部问题却未完成任务，其中34次无任何进展；GPT-6.1 Sol 正确指出目标的90道配对题里只有38次把三维中心定位在2厘米误差内；GPT-6.1 Sol 以45.6分居综合榜第一，600案例任务成功率26.33%；MiniMax-M3.1 Flash 问答分最低但综合分排第三。世界模型赛道：63个原动作会失败的决策点，不看画面修好5个，五款世界模型各修好3至7个，直接给真实后果也只修好8个；21个确有可行修复的状态上63次重试只达成1次局部目标。Pelican-Sim 综合第一（58.3分），末端位置误差8.17毫米、旋转误差6.50°；LingBot-VA 的 V-JEPA 特征相似度最高（0.656）。仿真部署赛道 Pelican-Unify-2.0-Nano-Preview 以",
+   "validation": "修改动作后在复原场景中实际执行，以物体是否离开桌面等物理结果判定，不采信控制器的文字自述；世界模型预测用位姿估计器量化末端误差；问答与执行轨迹在同一回合内一一对应比较；从失败决策点中经仿真验证确认可行修复状态再重试，并设不看画面的对照（0次成功）。",
+   "limits": "材料未说明各赛道的整体局限，但结果显示：问答正确不能保证执行成功，二维指向到三维定位存在断点；即便给出真实后果，控制器在63个失败点最多修好8个，说明看懂后果与找到正确修改之间有缝隙；仿真与真机排名不一致。",
+   "reuse": "论文（roboquiz.github.io/RoboQuiz-1.0.pdf）、项目主页与排行榜、GitHub 代码（github.com/roboquiz/roboquiz）、HuggingFace 与 ModelScope 数据集、参评申请入口和 Discord 社区均公开。"
+  },
   "a690c1c7cb0107d6": {
    "question": "如何生成关系型训练数据（如知识图谱）时保证对象间关系的一致性，以及一致性验证在什么条件下失效",
    "setup": "针对 STIX 2.1 标准的网络威胁情报（CTI）知识图谱，用三个生成引擎实例化，其中一个是演化引擎，把语言模型遗传算子作用于结构化图基因组；未说明智能体数量、环境细节和时间尺度",
@@ -62512,9 +62529,9 @@
   "1c3b9b32b25c608e": [
    "444706051de0471a",
    "990b7476d704f163",
+   "a6183a682e405ab3",
    "ddc765104147e571",
-   "afa2cc5c72af1d76",
-   "8b0536dbeacf530a"
+   "afa2cc5c72af1d76"
   ],
   "1c9556dec7157d23": [
    "bcbc6e9ed72f9565",
@@ -63584,8 +63601,8 @@
    "1c3b9b32b25c608e",
    "8b0536dbeacf530a",
    "ead3150194ce2b63",
-   "c5a70dd0609bfa7e",
-   "ec973f9004e2c79c"
+   "a6183a682e405ab3",
+   "c5a70dd0609bfa7e"
   ],
   "45b3ce91455f3edf": [
    "a0281e3faa488261",
@@ -66089,9 +66106,9 @@
   "990b7476d704f163": [
    "ddc765104147e571",
    "ead3150194ce2b63",
+   "a6183a682e405ab3",
    "444706051de0471a",
-   "b0518dd9386e624b",
-   "ea4ec8bb42c1fcbf"
+   "b0518dd9386e624b"
   ],
   "9947314626cf5e94": [
    "cd3069afe2dbf23e",
@@ -66517,6 +66534,13 @@
    "7f79d15ff76689eb",
    "14456bbcd189934a",
    "a4ed1dfafff3f816"
+  ],
+  "a6183a682e405ab3": [
+   "ec973f9004e2c79c",
+   "444706051de0471a",
+   "ead3150194ce2b63",
+   "ddc765104147e571",
+   "990b7476d704f163"
   ],
   "a690c1c7cb0107d6": [
    "9057cd3a1f1c9de5",
@@ -67307,7 +67331,7 @@
    "3267ae0c43ad144a",
    "ec973f9004e2c79c",
    "d439fd83fa75fc11",
-   "5620a73c87bd97ec"
+   "a6183a682e405ab3"
   ],
   "c5ef54bbd6792520": [
    "2a369fab4f1c333c",
@@ -68047,9 +68071,9 @@
   "ddc765104147e571": [
    "990b7476d704f163",
    "ead3150194ce2b63",
+   "a6183a682e405ab3",
    "444706051de0471a",
-   "b0518dd9386e624b",
-   "ec973f9004e2c79c"
+   "b0518dd9386e624b"
   ],
   "de1c64e7e93f5d82": [
    "c3808aacf816453d",
@@ -68413,7 +68437,7 @@
    "444706051de0471a",
    "ec973f9004e2c79c",
    "990b7476d704f163",
-   "5620a73c87bd97ec"
+   "a6183a682e405ab3"
   ],
   "eafa3ae19e2190fd": [
    "c419a6790d29db36",
@@ -68458,11 +68482,11 @@
    "7eedae3ee3b085c0"
   ],
   "ec973f9004e2c79c": [
+   "a6183a682e405ab3",
    "ead3150194ce2b63",
    "444706051de0471a",
    "ddc765104147e571",
-   "c5a70dd0609bfa7e",
-   "ea4ec8bb42c1fcbf"
+   "c5a70dd0609bfa7e"
   ],
   "ed0bbbb9f0d78bc8": [
    "86750a924e107414",
