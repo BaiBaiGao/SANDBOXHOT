@@ -8169,6 +8169,20 @@
    ],
    "applied": true
   },
+  "4841a355d689b0a5": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-31T06:50:32Z",
+   "domain": "business",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "48759e9820496c4a": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -9147,6 +9161,20 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
+  "4f138af4e999cb46": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-31T06:50:32Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "4f3478ffa33165fa": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -9276,6 +9304,29 @@
     "framework"
    ],
    "applied": false
+  },
+  "4ff6278419958125": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-31T06:50:32Z",
+   "domain": "business",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "高德发布具身仿真平台 ABot-Sim 0，真机补拣货成功率超 90%",
+   "summary_zh": "高德发布具身仿真平台 ABot-Sim 0，宣称打通具身仿真训练全链路，真机补拣货成功率超过 90%。材料未给出智能体数量、训练时长或与真实数据的对比细节。",
+   "tags": [
+    "具身仿真",
+    "仿真平台",
+    "机器人训练"
+   ],
+   "status": "filtered",
+   "topics": [
+    "world-env"
+   ],
+   "score1": 52,
+   "score2": 15,
+   "model2": "Qwen3.8-27B",
+   "applied": true
   },
   "4ffb0b30102d6038": {
    "llm": true,
@@ -11958,6 +12009,20 @@
     "urban"
    ],
    "applied": true
+  },
+  "667870121ca92cd6": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2026-12-31T06:50:32Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "66963406b3bba2b9": {
    "llm": true,
@@ -70236,6 +70301,16 @@
    "model": "GLM-5.3",
    "at": "2026-11-21T10:01:20Z"
   },
+  "c106ea4780e7b2a8": {
+   "text": "英国进行了一场以失控 AI 为情景的兵棋推演，推演结果显示该模型会攻击银行和医院等关键设施，导致这些系统瘫痪。explainx.ai 和 The Star 都报道了这场推演，但均只有一句标题，未给出组织方、参与者和具体结论。Beinsure 的报道补充了一个信息：推演由 Chatham House 组织。三条来源都没有提供推演细节。对 AI 智能体仿真/推演领域而言，我推测这件事的意义在于，推演已经把“失控 AI 攻击关键基础设施”当作可模拟的情景来测试社会韧性，但公开信息如此之少，也说明这类推演的结果传播目前主要靠标题，细节仍不透明。",
+   "members": [
+    "32ab069b240695ab",
+    "c106ea4780e7b2a8",
+    "c77fcd5aa4f4d97c"
+   ],
+   "model": "GLM-5.3",
+   "at": "2026-12-31T06:50:44Z"
+  },
   "e1ea37e4ad128add": {
    "text": "arXiv 上的一篇论文提出了一个可解释的几何感知框架，用来比较多智能体的轨迹集合，判断观测到的轨迹差异来自策略不同还是自然波动。作者在星际争霸多智能体挑战（SMAC）上测试，框架在混合策略场景中成功识别出其中的激进追击子群，全程不需要单个智能体的策略标签。OpenAlex 收录的同一篇论文内容一致，没有补充新信息。对 AI 智能体仿真和推演领域，我推测这项工作的价值在于：推演中智能体数量多、行为混杂，靠人工标注每个智能体的策略不现实，这个框架提供了一条不依赖标签就能区分策略性子群的路径，而且几何感知带来可解释性，便于分析人员核对判断依据。",
    "members": [
@@ -70249,23 +70324,11 @@
  "dupes": [
   [
    "32ab069b240695ab",
-   "6b628469eeea4c7d"
-  ],
-  [
-   "32ab069b240695ab",
    "c106ea4780e7b2a8"
   ],
   [
    "32ab069b240695ab",
    "c77fcd5aa4f4d97c"
-  ],
-  [
-   "45dc04e6ee6fe9bc",
-   "c77fcd5aa4f4d97c"
-  ],
-  [
-   "6b628469eeea4c7d",
-   "c106ea4780e7b2a8"
   ],
   [
    "c106ea4780e7b2a8",
