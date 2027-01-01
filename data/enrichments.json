@@ -526,27 +526,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "03f5d2092f62e909": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:56Z",
-   "domain": "game",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "搜狐文章称仿生 Agent 让游戏 NPC 具备自主行为",
-   "summary_zh": "搜狐一篇标题为“游戏圈该慌了，仿生 Agent 真把 NPC 养活了”的文章讨论用仿生 Agent 驱动游戏 NPC。材料只有标题，没有给出技术方案、智能体数量或实际效果。",
-   "tags": [
-    "AI NPC",
-    "智能体",
-    "游戏"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game",
-    "generative-agents"
-   ],
-   "applied": false
-  },
   "045163ecd1444c47": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -3735,6 +3714,20 @@
    "brief_fail": 1,
    "applied": true
   },
+  "222d60801d1d8fc1": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2027-01-01T20:03:52Z",
+   "domain": "game",
+   "score": 15,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "22549d09f11263fb": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -4259,20 +4252,6 @@
    "score1": 52,
    "score2": 75,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "2656633ceb5aeae4": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:53Z",
-   "domain": "business",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "268d1198708eddae": {
@@ -5125,20 +5104,6 @@
    "triaged": "2026-12-21T19:13:06Z",
    "domain": "academic",
    "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "2ec1e5780451ae02": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:34Z",
-   "domain": "academic",
-   "score": 30,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -6000,29 +5965,6 @@
    ],
    "score1": 62,
    "score2": 75,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
-  "367ae1e863e9021b": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:50Z",
-   "domain": "application",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "Arctic Today 走进一场北极风暴情景兵棋演练",
-   "summary_zh": "Arctic Today 报道了一场以北极风暴为情景的兵棋演练现场。材料只有标题，未说明推演主体、规模，也没有提到 AI 智能体参与。",
-   "tags": [
-    "兵棋推演",
-    "危机模拟",
-    "北极"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame"
-   ],
-   "score1": 48,
-   "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": true
   },
@@ -8671,20 +8613,6 @@
    ],
    "applied": false
   },
-  "4bd47cd23cea6661": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:39Z",
-   "domain": "academic",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "4be2ddb84408c0d9": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -10993,20 +10921,6 @@
     "eval"
    ],
    "applied": true
-  },
-  "5ccd32e6ff9e8ec8": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:34Z",
-   "domain": "platform",
-   "score": 12,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
   },
   "5d057ae8fcc2e58a": {
    "llm": true,
@@ -14173,20 +14087,6 @@
    "topics": [],
    "applied": false
   },
-  "7953b8a0a85dec59": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:39Z",
-   "domain": "academic",
-   "score": 28,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "799d45c57b9a0c45": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -14366,29 +14266,6 @@
    ],
    "score1": 58,
    "score2": 72,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "7a628cc06cb4cf00": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:50Z",
-   "domain": "business",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "物原科技发布物理世界模拟器 TensorOrbit，10 秒生成 AI 训练场",
-   "summary_zh": "物原科技发布物理世界模拟器 TensorOrbit，称可在 10 秒内生成供 AI 自主进化训练的场景。材料只有标题，未给出技术细节、验证结果或开放情况。",
-   "tags": [
-    "世界模拟器",
-    "具身智能",
-    "训练环境"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 58,
-   "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": false
   },
@@ -15904,20 +15781,6 @@
    "triaged": "2026-12-18T22:12:05Z",
    "domain": "business",
    "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "87b5b51fc30be24b": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:39Z",
-   "domain": "academic",
-   "score": 22,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -19416,29 +19279,6 @@
     "framework"
    ],
    "applied": true
-  },
-  "9ea0461c78d3df13": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:53Z",
-   "domain": "business",
-   "score": 10,
-   "relevant": false,
-   "title_zh": "OriginalVoices 发布 Twineo 2.0，用数字分身模拟受访者",
-   "summary_zh": "OriginalVoices 推出 Twineo 2.0 数字分身应用。材料只有标题，未说明分身如何构建、能否替代真人样本，以及与真实调研数据的对比结果。",
-   "tags": [
-    "数字分身",
-    "合成样本",
-    "用户模拟"
-   ],
-   "status": "filtered",
-   "topics": [
-    "human-behavior"
-   ],
-   "score1": 48,
-   "score2": 10,
-   "model2": "Qwen3.8-27B",
-   "applied": false
   },
   "9ee50c398aa46576": {
    "llm": true,
@@ -23990,20 +23830,6 @@
    "topics": [],
    "applied": false
   },
-  "c59039eeb7b8fc93": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:45Z",
-   "domain": "academic",
-   "score": 15,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "c5a70dd0609bfa7e": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -26168,20 +25994,6 @@
    "topics": [],
    "applied": false
   },
-  "d4bcca6937551181": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:56Z",
-   "domain": "business",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "d4fa3f60c05211e8": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -26946,20 +26758,6 @@
    "topics": [],
    "applied": false
   },
-  "da66b8be327fba62": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:53Z",
-   "domain": "business",
-   "score": 28,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "da923726abac4af2": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -27572,6 +27370,29 @@
     "eval"
    ],
    "brief_fail": 1,
+   "applied": false
+  },
+  "dee0279d6975b2c1": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2027-01-01T20:03:52Z",
+   "domain": "platform",
+   "score": 52,
+   "relevant": true,
+   "title_zh": "AgentSociety2 发布 2.13.1，新增多模型网关与用量统计",
+   "summary_zh": "清华 FIB Lab 的仿真框架 AgentSociety2 更新到 2.13.1，扩展升至 1.12.0。新版本让 Agent 网关按助手和接入方式分组，增加 OpenRouter、硅基流动、LiteLLM 等预设，回放地图升级到 deck.gl 10，并支持跳过仿真配置只用对话功能。",
+   "tags": [
+    "仿真框架",
+    "开源工具",
+    "大模型网关"
+   ],
+   "status": "filtered",
+   "topics": [
+    "framework"
+   ],
+   "score1": 58,
+   "score2": 45,
+   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "df963671d80fa43c": {
@@ -28373,6 +28194,20 @@
     "wargame"
    ],
    "applied": true
+  },
+  "e60a248360c72a34": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2027-01-01T20:03:52Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "e6238cb2b4a4c1b0": {
    "llm": true,
@@ -29456,20 +29291,6 @@
    ],
    "applied": false
   },
-  "ee2e4208ac2e8a91": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:53Z",
-   "domain": "business",
-   "score": 22,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "ee31925e0a34b674": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -30098,29 +29919,6 @@
    "score2": 60,
    "model2": "Qwen3.8-27B",
    "applied": false
-  },
-  "f22dcc6bf1b73639": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:50Z",
-   "domain": "application",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "美太空军与盟国在 UCF 启动首届 Partner to Win 兵棋推演",
-   "summary_zh": "美国太空军与盟国在中佛罗里达大学（UCF）举办首届“Partner to Win”兵棋推演。材料只有标题，未披露推演内容、参与国名单及是否引入 AI 智能体。",
-   "tags": [
-    "兵棋推演",
-    "太空军",
-    "盟友协作"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame"
-   ],
-   "score1": 50,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": true
   },
   "f23f3f241ac47b98": {
    "llm": true,
@@ -69572,6 +69370,19 @@
  "attempts": {},
  "digests": {
   "daily": [
+   {
+    "key": "2027-01-01",
+    "label": "1 月 1 日日报",
+    "markdown": "## LLM 仿真的可信度边界与智能体架构的解耦思路\n\n这期只有三条，但两条学术条目都指向同一个问题：用 LLM 做仿真，哪些环节靠得住，哪些环节要靠架构设计补上。一条博士论文验证了 LLM 能当群体对话的代理却复现不了虚假真实效应，另一条用运行时监控替代反复调用模型，在交通仿真里同时提高了成功率和效率。\n\n### 今日必读\n\n- 博士论文研究社交媒体错误信息和仇恨言论的干预政策，先分析真实用户行为，发现搜索能确认真新闻却难以驳倒假新闻，社区毒性上升的观感部分来自温和用户退出对话；再用 LLM 生成群体对话做仿真，验证显示 LLM 可作为群体对话的合理代理，但无法系统复现与错误信息采纳相关的虚假真实效应。这个结论直接关系到用 LLM 仿真推演干预政策的可信度 [来源](https://arxiv.org/abs/2612.49171)\n- 作者提出 Hypothesis-Evidence-Decision（HED）框架，把场景解释交给 LLM、把持续监控交给运行时，无需反复调用模型即可校验假设。在交通中断的闭环仿真里，HED 完成 50 次运行中的 44 次，同模型的 ReAct 智能体只完成 38 次，模型调用量是 HED 的两倍多 [来源](https://arxiv.org/abs/2612.49521)\n\n### 学术前沿\n\n- HED 框架把 LLM 的解释能力和运行时的持续监控解耦，闭环交通仿真中任务成功率从 ReAct 的 38/50 提到 44/50，模型调用量降到一半以下，对需要持续环境监控的智能体系统有直接参考价值 [来源](https://arxiv.org/abs/2612.49521)\n\n### 落地应用\n\n- 一位 HN 用户发布业余项目，汇集世界经济等统计数据，用 AI 智能体生成经济、社会与气候之间的交互，跑一万次蒙特卡洛模拟推演未来。项目细节披露很少，参考价值主要在思路 [来源](https://doomanalysis.com/)\n\n### 方法动向\n\n- 把 LLM 的解释职责和运行时的监控职责拆开，是这期 HED 框架的核心做法：模型只负责生成假设和解释，持续校验交给运行时，省掉了反复调用模型的成本。\n- 生成式仿真的验证要分环节下结论：这篇博士论文验证了 LLM 可以代理群体对话，但虚假真实效应这类与错误信息采纳相关的现象复现不了，说明仿真结论要用到干预政策推演前需要逐项验证。",
+    "ai": true,
+    "model": "GLM-5.3",
+    "item_ids": [
+     "801268ef6e736e8b",
+     "2ff219ea47e92e2d",
+     "bc4ed7ce6f210265"
+    ],
+    "created": "2027-01-01T20:04:08Z"
+   },
    {
     "key": "2026-12-31",
     "label": "12 月 31 日日报",
