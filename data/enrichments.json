@@ -3721,30 +3721,6 @@
    "brief_fail": 1,
    "applied": true
   },
-  "222953fce1cef836": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-02T17:38:40Z",
-   "domain": "application",
-   "score": 30,
-   "relevant": false,
-   "title_zh": "欧洲以兵棋推演推演 AMOC 崩溃情景",
-   "summary_zh": "Wisevoter 报道欧洲就大西洋经向翻转环流（AMOC）崩溃情景开展兵棋推演。材料只有标题，未披露参与方、推演方法与是否使用 AI。",
-   "tags": [
-    "兵棋推演",
-    "气候风险",
-    "情景推演"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame",
-    "policy"
-   ],
-   "score1": 48,
-   "score2": 30,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
   "22549d09f11263fb": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -11037,26 +11013,6 @@
    ],
    "applied": false
   },
-  "5d4417870bf7d5df": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-02T17:38:45Z",
-   "domain": "game",
-   "score": 35,
-   "relevant": true,
-   "title_zh": "36氪讨论生活模拟游戏能否做出最真实、有人味的生活感",
-   "summary_zh": "36氪欧洲站发文讨论生活模拟游戏，问这类游戏是否终于能做到最真实、最有生活气息的人味。材料只有标题，没有提到 AI 驱动角色或具体技术方案。",
-   "tags": [
-    "生活模拟",
-    "游戏",
-    "AI NPC"
-   ],
-   "status": "filtered",
-   "topics": [
-    "game"
-   ],
-   "applied": false
-  },
   "5d4d9019747b098f": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -12278,20 +12234,6 @@
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
    "triaged": "2026-12-28T11:53:20Z",
-   "domain": "academic",
-   "score": 18,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "68f08b273e033eea": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-02T17:38:45Z",
    "domain": "academic",
    "score": 18,
    "relevant": false,
@@ -16575,30 +16517,6 @@
     "eval",
     "human-behavior"
    ],
-   "applied": false
-  },
-  "8ce253a3f85cd04a": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-02T17:38:40Z",
-   "domain": "platform",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "Allen AI 发布 DR Tulu 2：在多样模拟环境中训练的开放深度研究智能体",
-   "summary_zh": "Hugging Face 博客介绍 DR Tulu 2，一个在多种模拟环境中训练的开放深度研究智能体。材料正文为空，训练环境的具体构成、规模与评测结果均未披露。",
-   "tags": [
-    "深度研究智能体",
-    "模拟环境",
-    "开源模型"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env",
-    "framework"
-   ],
-   "score1": 58,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
    "applied": false
   },
   "8d9a67c180135d02": {
@@ -24121,26 +24039,6 @@
    ],
    "applied": false
   },
-  "c6f7ec97a1127029": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-02T17:38:45Z",
-   "domain": "business",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "数字孪生手术室市场预计到2030年保持25%年复合增长",
-   "summary_zh": "EIN News 报道，数字孪生医院手术室市场预计到 2030 年以 25% 的年复合增长率稳步增长。材料只有标题，没有厂商、规模或技术细节。",
-   "tags": [
-    "数字孪生",
-    "医疗仿真",
-    "市场分析"
-   ],
-   "status": "filtered",
-   "topics": [
-    "health"
-   ],
-   "applied": false
-  },
   "c6fd0694b18109c4": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -24866,29 +24764,6 @@
    ],
    "applied": true
   },
-  "cb72a80716254543": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-02T17:38:45Z",
-   "domain": "academic",
-   "score": 30,
-   "relevant": false,
-   "title_zh": "中兴发表面向6G核心网数字孪生的探索研究",
-   "summary_zh": "中兴发布《面向6G核心网数字孪生的探索与研究》，讨论用数字孪生建模 6G 核心网。材料只有标题，没有给出方法、数据或验证结果。",
-   "tags": [
-    "数字孪生",
-    "网络仿真",
-    "6G"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "score1": 42,
-   "score2": 30,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "cb7e66c2aaff6939": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -25355,30 +25230,6 @@
    "score2": 20,
    "model2": "Qwen3.8-27B",
    "applied": false
-  },
-  "cfb10a7264bd85c4": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-02T17:38:40Z",
-   "domain": "application",
-   "score": 30,
-   "relevant": false,
-   "title_zh": "兵棋推演尝试弥补气候安全议题的想象缺口",
-   "summary_zh": "Mirage News 报道一场针对气候安全“想象缺口”的兵棋推演。材料仅有标题，未说明推演设计、参与机构与 AI 的使用情况。",
-   "tags": [
-    "兵棋推演",
-    "气候安全",
-    "情景推演"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame",
-    "policy"
-   ],
-   "score1": 48,
-   "score2": 30,
-   "model2": "Qwen3.8-27B",
-   "applied": true
   },
   "d00c5b82363bbf5e": {
    "llm": true,
@@ -27373,6 +27224,20 @@
     "eval",
     "human-behavior"
    ],
+   "applied": false
+  },
+  "ddbe462dfcb71b27": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2027-01-01T02:52:46Z",
+   "domain": "game",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "ddc765104147e571": {
@@ -30663,6 +30528,20 @@
    "status": "filtered",
    "topics": [],
    "applied": false
+  },
+  "f67a16da93a88307": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2027-01-01T02:52:46Z",
+   "domain": "application",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": true
   },
   "f712dad26d4def88": {
    "llm": true,
