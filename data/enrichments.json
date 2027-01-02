@@ -886,30 +886,6 @@
    "topics": [],
    "applied": false
   },
-  "06c9e3b734cad3a1": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:39Z",
-   "domain": "business",
-   "score": 45,
-   "relevant": true,
-   "title_zh": "Digital Twin Consortium 谈判测试床中，不同公司的 AI 智能体数秒内达成协议",
-   "summary_zh": "据 Detroit Free Press 报道，Digital Twin Consortium 搭建的谈判测试床让来自不同企业的 AI 智能体在数秒内完成协商并达成一致。材料只有标题，未披露参与方、协议内容与验证方式。",
-   "tags": [
-    "数字孪生",
-    "谈判",
-    "多智能体"
-   ],
-   "status": "filtered",
-   "topics": [
-    "org",
-    "framework"
-   ],
-   "score1": 45,
-   "score2": 75,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
   "06cd215f478bdf9e": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -2349,29 +2325,6 @@
    "topics": [],
    "applied": false
   },
-  "155d933bb4d81e76": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:53Z",
-   "domain": "application",
-   "score": 20,
-   "relevant": false,
-   "title_zh": "英国兵棋推演警告：三天内一个旅或损失六成战斗力",
-   "summary_zh": "伦敦商业新闻报道的一场兵棋推演给出结论，英国一个旅在三天内可能损失 60% 的作战效能。材料只有标题，未披露推演方、想定设置和是否使用 AI 智能体。",
-   "tags": [
-    "兵棋推演",
-    "军事仿真",
-    "作战效能"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame"
-   ],
-   "score1": 52,
-   "score2": 20,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
   "1601caa884a2ecff": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -2917,6 +2870,20 @@
    "score1": 48,
    "score2": 65,
    "model2": "Qwen3.8-27B",
+   "applied": false
+  },
+  "1a00846de90ed573": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2027-01-02T15:30:49Z",
+   "domain": "business",
+   "score": 12,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
    "applied": false
   },
   "1a115a06063086e5": {
@@ -3626,20 +3593,6 @@
     "social-sim",
     "human-behavior"
    ],
-   "applied": false
-  },
-  "21c9cf5bc491951f": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:45Z",
-   "domain": "business",
-   "score": 28,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "21cdddd171e04f50": {
@@ -5733,20 +5686,6 @@
    "score1": 60,
    "score2": 80,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "340822134e80f1c2": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:50Z",
-   "domain": "game",
-   "score": 12,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "345d7ee3caec1c45": {
@@ -7849,26 +7788,6 @@
    "topics": [],
    "applied": false
   },
-  "45408b849db64b4f": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:50Z",
-   "domain": "application",
-   "score": 35,
-   "relevant": true,
-   "title_zh": "Claude 接入活体小鼠脑电信号，三晚构建数字孪生体",
-   "summary_zh": "报道称 Claude 接入活体小鼠的脑电信号，用三个晚上构建出对应的数字孪生体。材料只有标题，来源为小型站点，未说明方法、数据规模与验证方式。",
-   "tags": [
-    "数字孪生",
-    "脑电信号",
-    "生物模拟"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "applied": true
-  },
   "45b3ce91455f3edf": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -9002,6 +8921,20 @@
     "eval"
    ],
    "applied": true
+  },
+  "4e4bc3b0cb637457": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2027-01-02T15:30:49Z",
+   "domain": "business",
+   "score": 22,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
   },
   "4e4bd3ad705c8e2d": {
    "llm": true,
@@ -10207,20 +10140,6 @@
    "score1": 58,
    "score2": 40,
    "model2": "Qwen3.8-27B",
-   "applied": false
-  },
-  "5635584c5f55c134": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:34Z",
-   "domain": "academic",
-   "score": 28,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
    "applied": false
   },
   "563e5eb689c5c0c5": {
@@ -16997,30 +16916,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "9118511a23b43f81": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:39Z",
-   "domain": "academic",
-   "score": 15,
-   "relevant": false,
-   "title_zh": "ActiveMoMa 用仿真中验证过的重试结果蒸馏移动操作智能体，可迁移到真机",
-   "summary_zh": "作者把教师模型对失败技能的回答当作待验证假设，在保存的仿真状态里执行候选重试，用结果监督“重试还是重规划”的决策。学生模型只在仿真中训练，换到另一台机器人后仍能迁移到真机和新任务。",
-   "tags": [
-    "具身智能",
-    "仿真训练",
-    "蒸馏"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env",
-    "eval"
-   ],
-   "score1": 52,
-   "score2": 15,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "91403e38602c1d0b": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -18124,30 +18019,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "97619f37415d597d": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:50Z",
-   "domain": "application",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "AMOC 崩溃兵棋推演警示欧洲严寒与国家安全风险",
-   "summary_zh": "Beinsure 报道了一场以 AMOC（大西洋经向翻转环流）崩溃为设定的兵棋推演，结论指向欧洲气温骤降与国家安全风险。材料只有标题，未披露推演组织方、参与方与是否使用 AI。",
-   "tags": [
-    "兵棋推演",
-    "气候风险",
-    "国家安全"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame",
-    "policy"
-   ],
-   "score1": 52,
-   "score2": 25,
-   "model2": "Qwen3.8-27B",
-   "applied": true
-  },
   "9773c1ebbc83374d": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -18457,6 +18328,20 @@
    ],
    "applied": true
   },
+  "98db919a1e1c63c6": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2027-01-02T15:30:49Z",
+   "domain": "business",
+   "score": 18,
+   "relevant": false,
+   "title_zh": "",
+   "summary_zh": "",
+   "tags": [],
+   "status": "filtered",
+   "topics": [],
+   "applied": false
+  },
   "98deb96c6c2a1194": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -18475,6 +18360,28 @@
    "topics": [
     "human-behavior",
     "eval"
+   ],
+   "applied": false
+  },
+  "98eaa9ca170ca84f": {
+   "llm": true,
+   "model": "DeepSeek-V4.1-Flash",
+   "triaged": "2027-01-02T15:30:49Z",
+   "domain": "academic",
+   "score": 74,
+   "relevant": true,
+   "title_zh": "KSCCN 战略专著：2027 年认知战争从大众说服转向人机认知架构的可编程化",
+   "summary_zh": "这份发布在 Zenodo 的战略专著认为，到 2027 年认知战争已从面向大众的说服跨入结构性新阶段，即对人类与 AI 智能体混合认知架构的直接编程。作者综合 2025–2026 年多份实证报告，分析了智能体记忆投毒、MCP 工具劫持等威胁，并提出五层认知防御栈和一场 90 分钟的桌面推演。",
+   "tags": [
+    "认知战",
+    "战略推演",
+    "智能体安全",
+    "兵棋框架"
+   ],
+   "status": "selected",
+   "topics": [
+    "wargame",
+    "policy"
    ],
    "applied": false
   },
@@ -19655,20 +19562,6 @@
    "triaged": "2026-12-11T10:25:49Z",
    "domain": "academic",
    "score": 15,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "a21051c43157ff66": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:45Z",
-   "domain": "academic",
-   "score": 22,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -21796,20 +21689,6 @@
    "model2": "Qwen3.8-27B",
    "applied": false
   },
-  "b2bbd22007c59647": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:53Z",
-   "domain": "academic",
-   "score": 25,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
   "b2c485b53a59b6fb": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -22659,20 +22538,6 @@
    "triaged": "2026-12-16T06:40:38Z",
    "domain": "application",
    "score": 20,
-   "relevant": false,
-   "title_zh": "",
-   "summary_zh": "",
-   "tags": [],
-   "status": "filtered",
-   "topics": [],
-   "applied": false
-  },
-  "ba6342ba7cb10dd9": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:53Z",
-   "domain": "business",
-   "score": 28,
    "relevant": false,
    "title_zh": "",
    "summary_zh": "",
@@ -27769,29 +27634,6 @@
    ],
    "applied": false
   },
-  "e27d0d3403156b20": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:45Z",
-   "domain": "academic",
-   "score": 10,
-   "relevant": false,
-   "title_zh": "弗吉尼亚理工开设兵棋推演研究生证书项目，面向国家安全决策训练",
-   "summary_zh": "弗吉尼亚理工公共与国际事务学院（SPIA）推出兵棋推演研究生证书项目，面向需要研判未来国家安全挑战的分析人员与决策者，用推演检验设想、暴露风险。项目由 Paul Kearney 提供介绍，未提及 AI 相关内容。",
-   "tags": [
-    "兵棋推演",
-    "人才培养",
-    "国家安全"
-   ],
-   "status": "filtered",
-   "topics": [
-    "wargame"
-   ],
-   "score1": 58,
-   "score2": 10,
-   "model2": "Qwen3.8-27B",
-   "applied": false
-  },
   "e2a7006ff05d8867": {
    "llm": true,
    "model": "DeepSeek-V4.1-Flash",
@@ -29554,26 +29396,6 @@
     "economy"
    ],
    "applied": false
-  },
-  "efec7af03c8598f1": {
-   "llm": true,
-   "model": "DeepSeek-V4.1-Flash",
-   "triaged": "2026-12-03T19:43:50Z",
-   "domain": "application",
-   "score": 38,
-   "relevant": true,
-   "title_zh": "Claude Opus 5 接入活体小鼠脑电信号，三晚构建数字孪生体",
-   "summary_zh": "凤凰网科技报道称 Claude Opus 5 接入活体小鼠脑电信号，三个晚上构建出数字孪生体。材料只有标题，未披露实验设计、样本量与结果验证。",
-   "tags": [
-    "数字孪生",
-    "脑电信号",
-    "生物模拟"
-   ],
-   "status": "filtered",
-   "topics": [
-    "world-env"
-   ],
-   "applied": true
   },
   "f010dba357a1c2e7": {
    "llm": true,
@@ -44799,6 +44621,32 @@
    "applied": false,
    "model": "GLM-5.3",
    "at": "2026-11-23T13:16:53Z"
+  },
+  "98eaa9ca170ca84f": {
+   "title_zh": "KSCCN 战略专著：2027 年认知战争从大众说服转向人机认知架构的可编程化",
+   "summary_zh": "这份发布在 Zenodo 的战略专著认为，到 2027 年认知战争已从面向大众的说服跨入结构性新阶段，即对人类与 AI 智能体混合认知架构的直接编程。作者综合 2025–2026 年多份实证报告，分析了智能体记忆投毒、MCP 工具劫持等威胁，并提出五层认知防御栈和一场 90 分钟的桌面推演。",
+   "abstract_zh": "这是作者 Syed Muntasir Mamun 以个人学术身份撰写的 KSC/KSCCN 战略专著（2026 年 12 月 31 日）。核心论点是：到 2027 年，认知战争发生结构性相变，从面向大众受众的说服转向对混合人机认知架构的可编程化，作者称之为后威斯特伐利亚式的意义建构架构。材料依据包括路透社研究所 2026 年数字新闻报告、欧盟对外行动署第四份 FIMI 威胁报告、斯坦福 HAI AI Index 2026、Sumsub 身份欺诈报告、ITU 2026 数据以及跨语言分词审计等 2025–2026 年实证数据集。专著共含 23 幅编号图（5 幅原创图形、12 幅实证数据图、6 幅原创 KSCCN 分析模型）和 10 张结构化表格，构成一个战争学院级别的战略框架。威胁分析部分覆盖：AI 智能体持久记忆投毒（OWASP ASI06）、Model Context Protocol 工具劫持、说服调优的对话蜂群（提升 51%）、深度伪造取证检测能力衰减、脑基础模型解码，以及非拉丁文字的子词分词税（带来 50–80 倍的二次计算惩罚）。作为回应，专著给出 KSCCN 五层双核认知防御栈，映射各主要战略学派的影响，并附带标注置信度的情报评估式执行摘要、统计附录、教学附录（8 个研讨问题和 90 分钟桌面兵棋推演 Exercise ORIENTATION-27）以及 20 条术语表。配套文件包括完整 PDF、8 个独立交互式 HTML/SVG 图形（含 OODA 认知杀伤链、学说比较罗盘、2027–2035 升级阶梯三个原创模型），以及全部图表对应的 32 个机器可读 CSV 数据集。局限在于这是一份个人观点性质的专著，作者明确声明观点仅代表个人，材料本身没有给出防御栈有效性的验证实验。",
+   "why": "它把认知战威胁具体落到 AI 智能体的技术弱点上（记忆投毒、MCP 劫持、分词税），并附上可直接复用的桌面推演设计、交互图形和 32 个 CSV 数据集，适合做危机推演脚本和防御框架的参考素材。",
+   "topics": [
+    "wargame",
+    "policy"
+   ],
+   "resources": [
+    {
+     "type": "project",
+     "name": "GitHub 仓库（数据集与交互图形）",
+     "url": "https://github.com/drmuntasir/ksccn-cognitive-warfare-2027"
+    },
+    {
+     "type": "demo",
+     "name": "专著全文 PDF（Zenodo）",
+     "url": "https://zenodo.org/records/25820612/files/KSCCN_Cognitive_Warfare_2027.pdf"
+    }
+   ],
+   "validation": "unclear",
+   "applied": false,
+   "model": "GLM-5.3",
+   "at": "2027-01-02T15:31:00Z"
   },
   "98fb20f80efbdd1e": {
    "title_zh": "AI 与机器人自动化的情景推演：三部门假想经济中的就业、贫困与收入分配模拟",
@@ -66054,7 +65902,7 @@
    "db255b3b91a7c953",
    "8045aa5102870e05",
    "3c963032cb39ba26",
-   "13a0c3ba04fb07c9"
+   "98eaa9ca170ca84f"
   ],
   "90d95cad3128e268": [
    "9ff36f330ad0ff8d",
@@ -66405,6 +66253,13 @@
    "95e33ecfe0ac0232",
    "a790bfc68a4cc381",
    "fd305cb0a1a17974"
+  ],
+  "98eaa9ca170ca84f": [
+   "6e7e908a03c9b4d0",
+   "db255b3b91a7c953",
+   "3c963032cb39ba26",
+   "4b55c71e9cce2644",
+   "90d59ad88cb08ab4"
   ],
   "98fb20f80efbdd1e": [
    "d932aa51001d5a73",
@@ -68352,10 +68207,10 @@
   ],
   "db255b3b91a7c953": [
    "90d59ad88cb08ab4",
+   "98eaa9ca170ca84f",
    "6e7e908a03c9b4d0",
    "05b34358031c0070",
-   "4b55c71e9cce2644",
-   "27586cc6f39d01bf"
+   "4b55c71e9cce2644"
   ],
   "db5807f04cd66534": [
    "d49a28d2bcc3bca0",
@@ -69103,8 +68958,8 @@
    "aa8e964eeccef16d",
    "3c963032cb39ba26",
    "979b0111a3cd4e96",
-   "8045aa5102870e05",
-   "db255b3b91a7c953"
+   "98eaa9ca170ca84f",
+   "8045aa5102870e05"
   ],
   "f4a24bf226024f74": [
    "d932aa51001d5a73",
@@ -70465,14 +70320,13 @@
    "window_days": 30
   },
   "policy": {
-   "markdown": "### 这段时间发生了什么\n最近 30 天收录的 4 条材料覆盖政治制度、城市治理、应急准备和 AI 风险推演。[PoliticalSim](https://arxiv.org/abs/2611.39340) 用 LLM 智能体分层模拟选民、议会及制度互动，并支持单独开关政治因素。[面向棘手政策问题的社会仿真](https://arxiv.org/abs/2612.30558) 记录了与应急准备人员合作 28 个月的建模过程。城市方向出现[公民数字孪生](https://doi.org/10.3389/fdata.2026.2042880)框架；[Chatham House 兵棋推演](https://news.google.com/rss/articles/CBMimAFBVV95cUxPMXgwcnVFTVdrakxrS1NPNGp4WlpyOGlqN3l1clI4cmZQV0d5aEFveHd1OHkyR1FDVkdtb2R5bGlvY18xVEVoZDYxWTFXUjJLZlpWS0JCRnFHQUhJWEwyVHR1X1VKWnV6T0RxczVFYUhvaGtsYTBINk9MbXBpYzI1WWNGQVpwMUtSZWZtWGQ0ZlowZlRVQ3cxOQ?oc=5)则只有标题信息，无法判断其设计和结论。\n\n### 方法在往哪走\n- 用受控实验拆解制度机制。[PoliticalSim](https://arxiv.org/abs/2611.39340) 将投票、议会审议和制度互动放进分层环境，在保持其他条件不变时开关单个因素。\n- 把建模本身变成反复修订的过程。[递归建模](https://arxiv.org/abs/2612.30558) 用临时仿真暴露假设、行为和新依赖关系，LLM 智能体负责落实新出现的情境。\n- 城市孪生开始纳入公民行动。[CDT](https://doi.org/10.3389/fdata.2026.2042880) 基于博洛尼亚经验提出组件和挑战，把市民视为城市变革的行动者。\n\n### 可信度与分歧\n验证材料整体偏少。CDT 是立场与展望文章，没有仿真实验；递归建模条目标注为无验证；PoliticalSim 的验证情况不明确，虽称能在假设和真实场景中复现若干政治学现象，但摘要未给出真实数据、真人对照或基准细节。材料没有相互矛盾的结论，不过存在一处明显张力：LLM 让新情境更容易落地，规范不完整时却更需要落地依据。Chatham House 条目也不足以支撑效果判断。\n\n### 接下来值得盯的\n- **推断：** PoliticalSim 后续能否公开受控实验细节，并补足真实场景对照和可比较基准。\n- **推断：** 递归建模如何检查 LLM 智能体的行为依据，避免修订情境时累积未经检验的假设。\n- **推断：** CDT 提出的微观模型组合、不确定性沟通和可解释性挑战，能否进入有验证结果的城市案例。",
-   "created": "2026-12-26T14:58:57Z",
+   "markdown": "### 这段时间发生了什么\n收录的三条材料分别处理政策仿真的规模、建模过程和新型威胁。[AInur](https://arxiv.org/abs/2612.42560) 把 LLM 放到外层监督环，单台工作站最多模拟 100 亿人。[情境化社会仿真研究](https://arxiv.org/abs/2612.30558) 记录与应急准备人员合作 28 个月的过程，讨论建模对象不明确时如何反复修订。[KSCCN 战略专著](https://doi.org/10.5281/zenodo.25820611) 则把认知战落到智能体记忆投毒、MCP 工具劫持等技术弱点，并给出 90 分钟桌面推演。\n\n### 方法在往哪走\n- 用机制仿真器承担规模，LLM 负责诊断和政策解析。[AInur](https://arxiv.org/abs/2612.42560) 在八个历史社会上将留出集误差比 12 个基线降低 33.6% 到 73.5%，并在 33 项任务的 fev-bench 社会套件中位列非预训练模型第一。\n- 把建模本身写成可检查的迭代过程。[递归建模研究](https://arxiv.org/abs/2612.30558) 让临时仿真暴露假设、行为和新依赖关系，LLM 智能体用于落实新出现的情境。\n- 将防御框架和推演脚本一起交付。[KSCCN](https://doi.org/10.5281/zenodo.25820611) 提出五层认知防御栈，附交互图形和 32 个 CSV 数据集，覆盖人机混合认知架构的威胁。\n\n### 可信度与分歧\n三条材料的验证强度差异很大。AInur 有历史社会留出集、统计与机器学习基线和公开基准，是目前收录中证据最具体的一条；这些数字仍来自作者报告。递归建模研究有 28 个月的从业者合作，但条目标注为无验证，材料也没有给出政策结果或真人对照。KSCCN 综合了 2025–2026 年实证报告，自身验证情况不明，桌面推演和数据集能否支持其 2027 年判断，目前无法确认。AInur 强调误差和基准，递归建模研究则指出规范不完整时更需要落地依据，两者对“怎样算可信”的侧重不同，尚不能直接比较效果。\n\n### 接下来值得盯的\n- **推断：** AInur 的误差优势能否在更多社会、政策任务和独立复现中保持。\n- **推断：** 递归建模能否留下从业者修订记录，并检验仿真对实际应急准备决策的影响。\n- **推断：** KSCCN 的桌面推演和 CSV 数据集是否会被用于可重复的红队测试，而不只作为框架素材。",
+   "created": "2027-01-02T15:31:05Z",
    "model": "Kimi-K3.1-Pro",
    "item_ids": [
-    "c77fcd5aa4f4d97c",
-    "c9ef534be6bddbb1",
-    "18182722a6d19915",
-    "48a877f02d199009"
+    "98eaa9ca170ca84f",
+    "2493c55488e1cfde",
+    "c9ef534be6bddbb1"
    ],
    "window_days": 30
   },
